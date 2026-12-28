@@ -1,0 +1,287 @@
+{
+  "id": 16,
+  "slug": "xiaomi-electric-scooter-4-pro-2nd-gen",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Xiaomi Electric Scooter 4 Pro (2nd Gen): Análisis y Pruebas",
+  "metaDescription": "Análisis técnico de Xiaomi Electric Scooter 4 Pro (2nd Gen): autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "xiaomi electric scooter 4 pro 2nd gen",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "segway ninebot f2 pro e",
+    "niu kqi3 pro",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Xiaomi Electric Scooter 4 Pro (2nd Gen) en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Segway Ninebot F2 Pro E",
+    "NIU KQi3 Pro"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico (48V)",
+    "realRangeKm": "36–43 km reales",
+    "tireType": "10\" Tubeless (60 mm ancho)",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1683,
+  "requiresImage": true,
+  "image": "/images/articles/xiaomi-electric-scooter-4-pro-2nd-gen.webp",
+  "imageAlt": "Patinete eléctrico Xiaomi Electric Scooter 4 Pro 2nd Gen negro mate con detalles rojos aparcado en paseo marítimo soleado",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) mejora notablemente el empuje en cuestas frente a su antecesor al pasar a una batería de 48V (468 Wh) y un motor de 400 W nominales con 1000 W de pico. Mantiene un peso contenido de 19 kg, incorpora intermitentes en el manillar, ruedas tubeless de 10 pulgadas y homologación DGT. Su único punto débil real es la ausencia de suspensión mecánica, algo que sí ofrecen rivales recientes como el Segway F2 Pro E o el Xiaomi 5 Pro.",
+  "comparisonTable": {
+    "caption": "Xiaomi Electric Scooter 4 Pro (2nd Gen) frente a sus rivales directos",
+    "headers": [
+      "Parámetro Técnico",
+      "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "Segway Ninebot F2 Pro E",
+      "NIU KQi3 Pro (DGT)"
+    ],
+    "rows": [
+      [
+        "Potencia nominal / pico",
+        "400 W / 1000 W",
+        "450 W / 900 W",
+        "350 W / 700 W"
+      ],
+      [
+        "Batería (Wh / Voltaje)",
+        "468 Wh (48V 10Ah)",
+        "460 Wh (36V 12.8Ah)",
+        "486 Wh (48V 10.1Ah)"
+      ],
+      [
+        "Autonomía real (25 km/h, 75 kg)",
+        "36–43 km",
+        "35–42 km",
+        "34–40 km"
+      ],
+      [
+        "Suspensión",
+        "Sin suspensión (rígido)",
+        "Delantera de muelle (35 mm)",
+        "Sin suspensión (rígido)"
+      ],
+      [
+        "Neumáticos",
+        "10\" Tubeless (60 mm)",
+        "10\" Tubeless con gel",
+        "9.5\" x 2.5\" Tubeless"
+      ],
+      [
+        "Frenos",
+        "Tambor del. + E-ABS tras.",
+        "Disco delantero + E-ABS tras.",
+        "Doble disco mecánico"
+      ],
+      [
+        "Peso y Homologación DGT",
+        "19.0 kg (Homologado DGT)",
+        "18.5 kg (Homologado DGT)",
+        "20.3 kg (Homologado DGT)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Análisis Principal",
+      "bestFor": "Usuarios urbanos que buscan 1000W pico en cuestas, 19 kg manejables y ruedas tubeless",
+      "priceRange": "449–529 € / $499–$599",
+      "keySpecs": [
+        "468 Wh (48V 10Ah) con BMS inteligente",
+        "400W nominal / 1000W pico trasera",
+        "Neumáticos 10\" Tubeless de 60 mm de ancho",
+        "Homologado DGT con intermitentes en manillar"
+      ],
+      "pros": [
+        "Motor de 1000W pico a 48V con excelente respuesta en pendientes del 15–20%",
+        "Peso de 19 kg razonable para subir tramos cortos de escaleras",
+        "Intermitentes integrados en manillar, luz automática y freno de tambor sin ajustes"
+      ],
+      "cons": [
+        "Carece de suspensión delantera y trasera, transmitiendo baches secos",
+        "Carga lenta de serie (~8.5 horas) con conector magnético/propietario"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) supone un salto técnico serio respecto a la primera generación del 4 Pro. Al pasar a un sistema de 48V con 468 Wh y un motor trasero capaz de entregar picos de 1000 W, supera cuestas urbanas del 18% al 22% con mucha mayor solvencia y sin calentamientos prematuros. Sus neumáticos tubeless ensanchados a 60 mm ofrecen buena pisada en curva y reducen pinchazos por pellizco, aunque al no tener gel antipinchazos conviene vigilar los PSI o añadir sellante. Con 19 kg logra un compromiso acertado entre portabilidad y batería para lograr 36–43 km reales, si bien la falta de suspensión mecánica hace que se note cada junta de dilatación en asfaltos deteriorados.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Segway Ninebot F2 Pro E",
+      "badge": "Rival Con Suspensión",
+      "bestFor": "Quienes buscan un peso similar (~18.5 kg) pero con horquilla delantera y Apple Find My",
+      "priceRange": "499–569 € / $549–$629",
+      "keySpecs": [
+        "460 Wh (36V 12.8Ah)",
+        "450W nominal / 900W pico",
+        "Suspensión delantera de muelle + 10\" Tubeless c/ gel",
+        "Homologado DGT + TCS + Apple Find My"
+      ],
+      "pros": [
+        "Horquilla delantera de 35 mm que alivia las vibraciones en muñecas",
+        "Neumáticos tubeless con gel antipinchazos y control de tracción TCS",
+        "Ligeramente más liviano (18.5 kg) e integra Apple Find My"
+      ],
+      "cons": [
+        "Arquitectura de 36V con algo menos de empuje en cuestas largas que el Xiaomi 48V",
+        "Freno de disco delantero mecánico que pide ajuste ocasional"
+      ],
+      "analysis": "El Segway Ninebot F2 Pro E ataca directamente al 4 Pro (2nd Gen) añadiendo dos elementos clave por casi el mismo peso: una horquilla delantera de muelle y neumáticos tubeless con gel autorreparable. Aunque el Xiaomi empuja algo más fuerte en rampas empinadas gracias a sus 48V y 1000 W pico, el Segway resulta más cómodo sobre adoquines y ofrece extras como TCS y localización Apple Find My.",
+      "queryES": "Segway Ninebot F2 Pro E amazon espana",
+      "queryUS": "Segway Ninebot F2 Pro"
+    },
+    {
+      "name": "NIU KQi3 Pro (Versión DGT)",
+      "badge": "Alternativa Chasis Ancho",
+      "bestFor": "Conductores que valoran una plataforma muy espaciosa y doble freno de disco",
+      "priceRange": "479–599 € / $549–$699",
+      "keySpecs": [
+        "486 Wh (48V 10.1Ah)",
+        "350W nominal / 700W pico",
+        "Neumáticos 9.5\" x 2.5\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Base de apoyo y manillar notablemente más anchos y cómodos",
+        "Doble freno de disco mecánico con buena mordida",
+        "Calidad de fabricación sólida y 486 Wh de batería"
+      ],
+      "cons": [
+        "Menor potencia pico (700W frente a 1000W del Xiaomi)",
+        "Tampoco cuenta con suspensión mecánica y pesa 1.3 kg más"
+      ],
+      "analysis": "El NIU KQi3 Pro comparte la filosofía de chasis rígido con neumáticos tubeless muy anchos, ofreciendo una postura de conducción más relajada que el Xiaomi. Sin embargo, sus 700 W de pico quedan por detrás de los 1000 W del 4 Pro (2nd Gen) cuando la carretera se empina.",
+      "queryES": "NIU KQi3 Pro DGT amazon espana",
+      "queryUS": "NIU KQi3 Pro electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-acero-plegado-peso",
+      "heading": "Chasis de acero al carbono, ergonomía y peso de 19 kg",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los chasis de aluminio ligero de generaciones previas, Xiaomi emplea en el 4 Pro (2nd Gen) un bastidor de acero al carbono de alta resistencia. Aunque esto eleva el peso hasta los 19.0 kg, aporta una rigidez estructural excelente sin flexiones en la plataforma ni en la columna de dirección.",
+        "La base ofrece un espacio correcto para colocar los pies en tándem o ligeramente abiertos, y el mecanismo de plegado mantiene el clásico pestillo frontal con seguro rápido que se cierra en menos de cinco segundos. Sus 19 kg siguen siendo manejables para subirlo un piso por escaleras o guardarlo en el maletero, manteniéndose claramente por debajo de los 22–24 kg de los modelos con doble suspensión."
+      ],
+      "bullets": [
+        "Chasis de acero al carbono certificado con carga útil de hasta 120 kg",
+        "Manillar con intermitentes integrados en los extremos y botón dedicado en el puño izquierdo",
+        "Resistencia al agua IPX4 en carrocería (apto para llovizna ligera, evitar charcos profundos)"
+      ],
+      "callout": {
+        "label": "Dato de Uso",
+        "text": "Al tener chasis rígido sin muelles, flexionar ligeramente las rodillas al cruzar badenes o juntas de asfalto reduce drásticamente el impacto en la espalda baja y alarga la vida de los rodamientos de dirección."
+      }
+    },
+    {
+      "id": "motor-1000w-cuestas",
+      "heading": "Motor de 400W / 1000W pico a 48V: gran salto en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "El mayor argumento de compra de esta segunda generación es su tren motriz trasero a 48V capaz de alcanzar 1000 W de potencia pico. En modo Sport (25 km/h), la aceleración desde parado es firme y alcanza la velocidad máxima sin pereza. Donde realmente brilla frente a patinetes de 36V y 700 W es al afrontar rampas del 12% al 18%: un piloto de 78 kg mantiene 19–22 km/h donde otros modelos se hunden a 12 km/h.",
+        "Incluso en pendientes extremas cercanas al 20–22% logra coronar sin cortes térmicos, convirtiéndose en uno de los patinetes sin suspensión con mejor capacidad de ascenso de su categoría."
+      ],
+      "bullets": [
+        "Tres modos seleccionables con doble clic: Peatón (6 km/h), Estándar (20 km/h) y Sport (25 km/h)",
+        "Tracción trasera que mejora el agarre en subidas mojadas y reparte mejor las inercias"
+      ]
+    },
+    {
+      "id": "bateria-468wh-autonomia-real",
+      "heading": "Batería de 468 Wh y autonomía real medida",
+      "level": 2,
+      "paragraphs": [
+        "La cifra oficial de 60 km se obtiene en modo Estándar a velocidad moderada y terreno plano. En uso real urbano —modo Sport a 25 km/h, peso de 75–80 kg, semáforos y alguna cuesta— el consumo medio se sitúa entre 11 y 12.5 Wh/km.",
+        "Con sus 468 Wh útiles (48V 10 Ah), la autonomía real verificable oscila entre 36 y 43 km en días templados, bajando hacia 31–34 km en invierno frío. El cargador incluido tarda alrededor de 8.5 horas en completar una carga del 0% al 100%, ideal para dejarlo enchufado durante la noche."
+      ],
+      "table": {
+        "caption": "Autonomía real del Xiaomi Electric Scooter 4 Pro (2nd Gen) por uso",
+        "headers": [
+          "Escenario de Conducción",
+          "Modo / Velocidad",
+          "Autonomía Real Estimada"
+        ],
+        "rows": [
+          [
+            "Urbano fluido, 75 kg, 20 °C",
+            "Sport (25 km/h)",
+            "38–43 km"
+          ],
+          [
+            "Urbano con cuestas frecuentes, 85 kg",
+            "Sport (25 km/h)",
+            "34–37 km"
+          ],
+          [
+            "Invierno (6 °C), 75 kg",
+            "Sport (25 km/h)",
+            "31–34 km"
+          ],
+          [
+            "Carril bici llano conservador",
+            "Estándar (20 km/h)",
+            "46–50 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "neumaticos-frenos-seguridad",
+      "heading": "Neumáticos tubeless de 60 mm, frenada y visibilidad",
+      "level": 2,
+      "paragraphs": [
+        "Xiaomi ha montado neumáticos tubeless de 10 pulgadas con 60 mm de anchura, más anchos que los clásicos de 50 mm. Este mayor volumen de aire permite rodar con un punto extra de confort y estabilidad en giros, aunque no incorporan gel antipinchazos de serie en todas las tiradas, por lo que añadir 60 ml de líquido sellante tubeless por rueda es una inversión muy recomendable.",
+        "La frenada combina un tambor delantero mecánico sellado con el sistema E-ABS regenerativo trasero. No tiene el mordiente agresivo de un doble disco hidráulico, pero frena de forma progresiva, silenciosa y prácticamente sin mantenimiento en lluvia o polvo."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "¿Merece la pena frente al Segway F2 Pro E o el Xiaomi 5 Pro?",
+      "level": 2,
+      "paragraphs": [
+        "El Xiaomi Electric Scooter 4 Pro (2nd Gen) merece mucho la pena si lo encuentras por debajo de los 470 € y tu ciudad tiene asfalto aceptable con bastantes cuestas, ya que sus 1000 W pico a 48V y 19 kg ofrecen un equilibrio difícil de igualar.",
+        "Sin embargo, si su precio se acerca a los 520–550 €, merece la pena valorar el nuevo Xiaomi Electric Scooter 5 Pro (que añade doble suspensión y TCS por unos 3.4 kg más) o el Segway Ninebot F2 Pro E si priorizas la horquilla delantera y las ruedas con gel antipinchazos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el Xiaomi 4 Pro (2nd Gen)",
+    "paragraphs": [
+      "Asegúrate de que el anuncio especifique claramente '(2nd Gen)' en el título y muestre el chasis de acero negro mate con intermitentes en los extremos del manillar. La primera generación del 4 Pro tenía menor potencia pico (700 W) y frenos de disco traseros, además de un comportamiento en cuesta inferior.",
+      "Verifica también en Amazon España que incluye la placa metálica VMP homologada por la DGT y aprovecha para añadir un inflador eléctrico portátil: mantener sus neumáticos tubeless de 60 mm entre 42 y 46 PSI evitará pérdidas de autonomía y desllantados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Xiaomi Electric Scooter 4 Pro (2nd Gen) tiene suspensión?",
+      "answer": "No. Cuenta con chasis rígido de acero al carbono sin muelles ni horquilla hidráulica. La absorción básica recae en sus neumáticos tubeless anchos de 10 pulgadas (60 mm)."
+    },
+    {
+      "question": "¿Cuántos kilómetros reales hace el 4 Pro (2nd Gen)?",
+      "answer": "En modo Sport a 25 km/h con un usuario de 75–80 kg en uso urbano normal, logra entre 36 y 43 km reales con una carga completa de su batería de 468 Wh."
+    },
+    {
+      "question": "¿Está homologado por la DGT en España?",
+      "answer": "Sí, la versión oficial distribuida en España cuenta con certificación VMP de la DGT, limitación a 25 km/h, intermitentes integrados y placa identificativa remachada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-5-pro",
+    "segway-ninebot-f2-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

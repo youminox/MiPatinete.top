@@ -1,0 +1,251 @@
+{
+  "id": 283,
+  "slug": "kukirin-g4",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "KuKirin G4 2000W: Análisis, Estabilidad y Uso Privado",
+  "metaDescription": "Análisis técnico de KuKirin G4: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "kukirin g4 analisis",
+  "secondaryKeywords": [
+    "kukirin g4",
+    "kukirin g2 master",
+    "dualtron popular",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto KuKirin G4 en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "KuKirin G4",
+    "KuKirin G2 Master",
+    "Dualtron Popular"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "2000W nominal (60V)",
+    "realRangeKm": "50–65 km reales",
+    "tireType": "11\" Tubeless anchos",
+    "dgtStatus": "Uso privado / Sin DGT",
+    "weightKg": "37 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1538,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El KuKirin G4 es un patinete monomotor trasero de 2000W a 60V con batería de 1200 Wh (60V 20Ah) y enormes neumáticos tubeless de 11 pulgadas, capaz de alcanzar hasta 70 km/h en circuito cerrado. Destaca por su aplomo en rectas y su gran autonomía real de 50–65 km, pero sus 37 kg de peso, su volumen y la ausencia de homologación DGT lo restringen en España a fincas privadas o pistas cerradas.",
+  "comparisonTable": {
+    "caption": "KuKirin G4 frente a sus rivales directos de alto voltaje y potencia",
+    "headers": [
+      "Especificación",
+      "KuKirin G4",
+      "KuKirin G2 Master",
+      "Dualtron Popular (Single)"
+    ],
+    "rows": [
+      [
+        "Configuración de motor",
+        "Trasero único 2000W (60V)",
+        "Doble motor 2 x 1000W (52V)",
+        "Trasero único 450W / 1450W pico (52V)"
+      ],
+      [
+        "Batería (Wh y Voltaje)",
+        "1200 Wh (60V 20Ah)",
+        "1081,6 Wh (52V 20,8Ah)",
+        "728 Wh a 1092 Wh (52V 14Ah–21Ah)"
+      ],
+      [
+        "Autonomía real estimada",
+        "50–65 km",
+        "45–58 km",
+        "40–65 km según versión"
+      ],
+      [
+        "Velocidad máxima (sin limitar)",
+        "Hasta 70 km/h",
+        "Hasta 60 km/h",
+        "Limitado 25 km/h (DGT) / ~55 km/h"
+      ],
+      [
+        "Neumáticos",
+        "11\" x 3,5\" tubeless mixtos",
+        "10\" x 2,75\" off-road con cámara",
+        "9\" con cámara"
+      ],
+      [
+        "Peso",
+        "37 kg",
+        "33 kg",
+        "28–30 kg"
+      ],
+      [
+        "Homologación DGT España",
+        "No (solo recinto privado)",
+        "No (solo recinto privado)",
+        "Sí (versiones limitadas 25 km/h)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "KuKirin G4",
+      "badge": "Rey de la Velocidad 60V",
+      "bestFor": "Usuarios de circuitos privados, fincas asfaltadas y mercados sin límite de 25 km/h que buscan 11 pulgadas tubeless y 60V.",
+      "priceRange": "829–929 € / $879–$979",
+      "keySpecs": [
+        "Motor trasero 2000W (arquitectura 60V)",
+        "Batería 1200 Wh (60V 20Ah)",
+        "Neumáticos 11\" tubeless de perfil ancho",
+        "Frenos de disco del. y tras. + pantalla táctil LED"
+      ],
+      "pros": [
+        "Arquitectura de 60V con aceleración progresiva y velocidad punta de hasta 70 km/h",
+        "Neumáticos tubeless de 11 x 3,5 pulgadas con enorme huella de pisada",
+        "Batería de 1200 Wh que permite rutas largas de 50 a 65 km reales"
+      ],
+      "cons": [
+        "Muy pesado (37 kg) y voluminoso incluso plegado",
+        "Sin homologación DGT en España por potencia y velocidad",
+        "Frenos mecánicos justos si se apuran frenadas desde 65–70 km/h"
+      ],
+      "analysis": "El KuKirin G4 impresiona por su presencia física: chasis hueco de aluminio de una sola pieza, horquilla delantera de brazo oscilante y unas ruedas tubeless de 11 pulgadas con 3,5 pulgadas de anchura que parecen de minimoto. Su motor trasero de 2000W alimentado a 60V ofrece una entrega de par muy lineal y evita la pérdida de tracción delantera en salidas fuertes sobre asfalto seco. La batería de 1200 Wh (60V 20Ah) mantiene el voltaje estable durante más kilómetros, logrando entre 50 y 65 km reales a ritmos de 35–45 km/h. A cambio, exige espacio de almacenamiento a pie de calle (pesa 37 kg) y en España solo puede utilizarse fuera de la vía pública.",
+      "queryES": "KuKirin G4 amazon espana",
+      "queryUS": "KuKirin G4 electric scooter"
+    },
+    {
+      "name": "KuKirin G2 Master",
+      "badge": "Mejor para Tierra y Cuestas",
+      "bestFor": "Quienes prefieren tracción total 2x1000W para caminos rotos, grava y pendientes superiores al 20%.",
+      "priceRange": "849–949 € / $899–$999",
+      "keySpecs": [
+        "Doble motor 2 x 1000W (52V)",
+        "Batería 1081,6 Wh (52V 20,8Ah)",
+        "Suspensión hidráulica delantera y trasera",
+        "Peso de 33 kg"
+      ],
+      "pros": [
+        "Tracción integral en ambos ejes ideal para tierra suelta y rampas empinadas",
+        "4 kg más ligero que el G4 y suspensión hidráulica más refinada"
+      ],
+      "cons": [
+        "Ruedas de 10 pulgadas con cámara en lugar de 11 pulgadas tubeless",
+        "Menor velocidad punta máxima (60 km/h frente a 70 km/h)"
+      ],
+      "analysis": "Si tu uso principal es fuera del asfalto o en fincas con pendientes fuertes de tierra y grava, el KuKirin G2 Master resulta más eficaz que el G4 gracias a su doble motor de 1000W por eje y a sus 4 kg menos de peso.",
+      "queryES": "KuKirin G2 Master amazon espana",
+      "queryUS": "KuKirin G2 Master electric scooter"
+    },
+    {
+      "name": "Dualtron Popular",
+      "badge": "Alternativa Legal DGT",
+      "bestFor": "Conductores que buscan estética Dualtron, batería de 52V y posibilidad de circular legalmente en España a 25 km/h.",
+      "priceRange": "890–1.150 € / $950–$1.190",
+      "keySpecs": [
+        "Motor 450W nominal / 1450W pico (52V)",
+        "Batería 52V 14Ah a 21Ah según versión",
+        "Suspensión de goma Dualtron",
+        "Disponible con certificado DGT"
+      ],
+      "pros": [
+        "Calidad de componentes Minimotors y versiones homologadas DGT en España",
+        "Más ligero (28–30 kg) y manejable en entorno urbano"
+      ],
+      "cons": [
+        "Ruedas de 9 pulgadas con cámara, menos estables que las 11\" del G4",
+        "Precio superior por Wh de batería"
+      ],
+      "analysis": "Para quienes desean un patinete de gama alta pero necesitan circular legalmente por ciudad en España, el Dualtron Popular limitado a 25 km/h con placa DGT ofrece chasis de 52V y hasta 1092 Wh en su versión superior sin exponerse a sanciones.",
+      "queryES": "Dualtron Popular amazon espana",
+      "queryUS": "Dualtron Popular electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-estabilidad-y-peso",
+      "heading": "Chasis hueco de aluminio, estabilidad y sus 37 kg de peso",
+      "level": 2,
+      "paragraphs": [
+        "El KuKirin G4 está construido alrededor de un bastidor de aluminio fundido de estética agresiva y gran rigidez longitudinal. Su plataforma es larga y ancha, con un reposapiés trasero integrado que permite retrasar el centro de gravedad al acelerar fuerte o frenar de golpe.",
+        "El peaje de esta solidez y de una batería de 60V 20Ah es un peso en báscula de 37 kg. No es un patinete portátil: aunque el mástil se pliega y engancha en la parte trasera, subirlo por escaleras o meterlo solo en el maletero de un compacto requiere fuerza física considerable."
+      ],
+      "bullets": [
+        "Peso neto: 37 kg (carga máxima soportada de 120 kg).",
+        "Display táctil LED central con lectura de voltaje, modo de potencia y kilometraje."
+      ]
+    },
+    {
+      "id": "motor-2000w-60v-y-cuestas",
+      "heading": "Motor trasero de 2000W a 60V y comportamiento en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del G2 Master (doble motor a 52V), el KuKirin G4 monta un único motor brushless trasero de 2000W nominales alimentado a 60V. En asfalto seco, la entrega es contundente pero controlable, sin el patinazo típico de la rueda delantera en los modelos duales cuando se acelera a fondo desde parado.",
+        "En pendientes asfaltadas del 15% al 20%, el par de la arquitectura de 60V empuja sin desfallecer manteniendo velocidades de 35 a 45 km/h. Únicamente en subidas de tierra muy suelta o barro se echa de menos la tracción delantera del G2 Master."
+      ],
+      "callout": {
+        "label": "Nota Normativa España",
+        "text": "Por sus 2000W de potencia y su velocidad máxima de 70 km/h, el KuKirin G4 no es apto para vías públicas en España bajo la normativa DGT VMP. Úsalo únicamente en recintos privados o en países donde la legislación local lo permita."
+      }
+    },
+    {
+      "id": "bateria-1200wh-y-autonomia-real",
+      "heading": "Batería de 1200 Wh (60V 20Ah) y autonomía real",
+      "level": 2,
+      "paragraphs": [
+        "El paquete de baterías de 60V y 20Ah suma 1200 Wh de energía total. Trabajar a 60V permite entregar alta potencia con menor amperaje y menos calentamiento en cables y controladora, lo que mejora la eficiencia global respecto a sistemas de 36V o 48V.",
+        "En pruebas reales a velocidades sostenidas de 35–45 km/h, un usuario de 80 kg obtiene entre 50 y 65 km por carga. Si se exprime el modo Race rozando los 65–70 km/h de forma continua, el consumo se dispara y la autonomía real baja a unos 35–42 km. El cargador de 67,2V 2A tarda entre 10 y 12 horas en completar el ciclo."
+      ]
+    },
+    {
+      "id": "neumaticos-11-pulgadas-suspension-y-frenos",
+      "heading": "Neumáticos de 11 pulgadas, suspensión y frenada a alta velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas tubeless de 11 x 3,5 pulgadas son el mayor acierto dinámico del KuKirin G4. Su enorme anchura proporciona una pisada aplomada en curva y una estabilidad en recta muy superior a la de cualquier patinete de 10 pulgadas, además de permitir rodar sin cámara con menor riesgo de pinchazo por pellizco.",
+        "La suspensión utiliza brazos oscilantes tipo C con elastómero/muelle tanto delante como detrás: resulta firme y deportiva para asfalto rápido, aunque algo más seca en baches profundos que la hidráulica del G2 Master. En frenada, equipa discos mecánicos delanteros y traseros con E-ABS; cumplen bien hasta 45 km/h, pero si ruedas habitualmente por encima de 55 km/h conviene vigilar el desgaste de pastillas o actualizar a pinzas hidráulicas."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-es-el-kukirin-g4",
+      "heading": "Para quién sí y para quién no es el KuKirin G4",
+      "level": 2,
+      "paragraphs": [
+        "El KuKirin G4 es ideal para entusiastas que buscan sensaciones de estabilidad en rectas largas de circuito privado, caminos asfaltados en fincas o desplazamientos rápidos en regiones sin restricción de 25 km/h, valorando unas ruedas anchas de 11 pulgadas tubeless y una gran batería de 1200 Wh por debajo de los 950 euros.",
+        "No es recomendable si vives en un piso sin ascensor, si buscas un patinete ligero para meter en el transporte público, o si necesitas homologación oficial DGT para moverte por ciudad en España."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Seguridad y ajustes obligatorios en patinetes de +50 km/h",
+    "paragraphs": [
+      "Circular por encima de 45 km/h en un patinete de ruedas pequeñas exige equipamiento de protección real: casco integral o de descenso (no basta un casco abierto de bici urbana), guantes con protección en nudillos y protecciones de rodilla y codo.",
+      "Además, en el KuKirin G4 conviene revisar la presión de los neumáticos tubeless de 11 pulgadas cada dos semanas (mantener entre 40 y 45 PSI para máximo agarre) y comprobar que las pinzas de freno mecánicas estén centradas antes de cada salida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la velocidad máxima real del KuKirin G4?",
+      "answer": "En llano con un piloto de 75–80 kg y la batería por encima del 70%, el KuKirin G4 alcanza entre 65 y 70 km/h reales por GPS en modo Race (marcha 3)."
+    },
+    {
+      "question": "¿Qué es mejor, el KuKirin G4 o el KuKirin G2 Master?",
+      "answer": "Depende del terreno: el KuKirin G4 es más rápido y estable en asfalto rápido gracias a sus 60V y ruedas tubeless de 11 pulgadas; el G2 Master sube mejor cuestas de tierra y absorbe mejor los baches gracias al doble motor y la suspensión hidráulica."
+    },
+    {
+      "question": "¿Se puede limitar el KuKirin G4 a 25 km/h para que sea legal en España?",
+      "answer": "No. Aunque limites electrónicamente la velocidad desde la pantalla o un selector, el patinete sigue sin tener certificado VMP ni placa de marcaje de la DGT, y su motor supera con creces la potencia nominal homologable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

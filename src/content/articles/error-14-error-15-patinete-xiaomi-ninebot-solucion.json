@@ -1,0 +1,259 @@
+{
+  "id": 50,
+  "slug": "error-14-error-15-patinete-xiaomi-ninebot-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Error 14 y Error 15 en Xiaomi y Ninebot: Reparar Acelerador y Freno",
+  "metaDescription": "Guía técnica en español sobre error 14 error 15 patinete xiaomi ninebot: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "error 14 error 15 patinete xiaomi ninebot",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre error 14 error 15 patinete xiaomi ninebot",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "45–55 km reales",
+    "tireType": "10\" Tubeless con gel",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1620,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Error 14 indica un fallo en el acelerador y el Error 15 señala un problema en el sensor de la maneta de freno en patinetes Xiaomi y Ninebot. Ambos emplean un sensor magnético de efecto Hall alimentado a 5V que debe entregar entre 0,8V y 1,0V en reposo. Un golpe, humedad, suciedad en el muelle de retorno o un cable cortado sacan esa tensión de rango y bloquean el patinete al encender.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre Error 14 (acelerador) y Error 15 (maneta de freno)",
+    "headers": [
+      "Parámetro",
+      "Error 14 (Acelerador)",
+      "Error 15 (Freno)"
+    ],
+    "rows": [
+      [
+        "Secuencia de pitidos",
+        "1 pitido largo + 4 cortos",
+        "1 pitido largo + 5 cortos"
+      ],
+      [
+        "Componente implicado",
+        "Gatillo derecho con sensor Hall 49E",
+        "Maneta izquierda con sensor Hall 49E"
+      ],
+      [
+        "Tensión de alimentación",
+        "5V DC desde el dashboard",
+        "5V DC desde el dashboard"
+      ],
+      [
+        "Señal correcta en reposo",
+        "0.80V – 1.05V DC",
+        "0.80V – 1.05V DC"
+      ],
+      [
+        "Señal correcta a fondo",
+        "3.80V – 4.25V DC",
+        "3.80V – 4.25V DC"
+      ],
+      [
+        "Causa mecánica más común",
+        "Muelle desplazado o gatillo rozando el puño",
+        "Maneta doblada por caída que no vuelve a 0"
+      ],
+      [
+        "Coste orientativo del repuesto",
+        "10 € – 16 €",
+        "12 € – 18 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Arquitectura Mejorada",
+      "bestFor": "Usuarios que buscan un manillar mejor sellado contra humedad y fallos de sensores Hall",
+      "priceRange": "499–549 € / $529–$579",
+      "keySpecs": [
+        "468 Wh (48V 10Ah)",
+        "400W / 1000W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Cableado del manillar con mejor protección frente a lluvia y polvo",
+        "Freno delantero de tambor combinado con E-ABS trasero menos propenso a desajustes",
+        "Chasis robusto y homologación DGT oficial"
+      ],
+      "cons": [
+        "No es compatible con gatillos antiguos de M365 sin adaptador de conector",
+        "Peso elevado de 19 kg para transporte en mano"
+      ],
+      "analysis": "En generaciones veteranas de Xiaomi y Ninebot, la entrada de agua por la junta del acelerador o del freno era una fuente habitual de errores 14 y 15. El Xiaomi Electric Scooter 4 Pro (2nd Gen) mejora el sellado superior del conjunto de mandos e integra freno de tambor delantero con regenerativo trasero E-ABS, reduciendo tanto el mantenimiento mecánico como las falsas lecturas por humedad en los sensores del manillar.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Básico de Taller",
+      "bestFor": "Completar la puesta a punto tras reparar mandos y evitar vibraciones excesivas en el manillar",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI (10.3 Bar)",
+        "Batería 2000 mAh USB-C",
+        "Pantalla digital precisa",
+        "Boquilla rápida"
+      ],
+      "pros": [
+        "Reduce las vibraciones transmitidas al manillar al llevar la presión correcta",
+        "Lectura instantánea en PSI y Bar",
+        "Carga rápida por USB-C"
+      ],
+      "cons": [
+        "Tarda unos 45 segundos en inflar una rueda de 10 pulgadas desde cero",
+        "Cable de carga corto incluido"
+      ],
+      "analysis": "Aunque parezca un detalle menor, rodar con neumáticos sobreinflados a 65 PSI transmite golpes secos continuos al manillar que terminan soltando los imanes internos del acelerador o fatigando las soldaduras del sensor Hall. Con el Xiaomi Portable Electric Air Compressor 2 mantienes la presión óptima entre 45 y 50 PSI sin esfuerzo.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-sensor-hall-acelerador-freno",
+      "heading": "Cómo funcionan los sensores Hall del acelerador y del freno",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el acelerador como la maneta de freno de un patinete Xiaomi o Ninebot utilizan un sensor lineal de efecto Hall (habitualmente modelo SS49E o equivalente) conectado mediante tres cables: positivo de 5V (rojo), masa GND (negro) y señal de salida (blanco, verde o azul según fabricante). Frente a este chip gira un pequeño imán de neodimio solidario al gatillo o a la leva de la maneta.",
+        "Al encender el patinete, el microcontrolador del dashboard realiza una comprobación de seguridad en menos de medio segundo. Espera recibir alrededor de 0,85V en ambos canales. Si la señal está en 0V (cable partido o sensor muerto) o por encima de 1,3V (gatillo atascado o imán movido), el sistema interpreta que podrías salir disparado nada más arrancar y muestra Error 14 o Error 15."
+      ],
+      "bullets": [
+        "0V en el cable de señal suele indicar cable roto en la curva del manillar o fallo de alimentación de 5V.",
+        "Lectura fija superior a 4,5V apunta a cortocircuito entre positivo y señal o imán invertido.",
+        "Lectura fija en torno a 2,5V significa sensor Hall dañado o imán caído de su alojamiento."
+      ]
+    },
+    {
+      "id": "causas-frecuentes-error-14-y-15",
+      "heading": "Causas reales del Error 14 y Error 15 tras golpes o lluvia",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno del Error 15 es una caída lateral del patinete que dobla ligeramente la maneta de freno o ensucia su pivote. Aunque a simple vista parezca en su sitio, si la maneta no regresa al tope mecánico por falta de 2 milímetros, el sensor ya marca 1,4V y el patinete pita nada más encender.",
+        "En el caso del Error 14, el fallo suele venir de dos sitios: el muelle de retorno del gatillo se sale de su pestaña plástica tras un golpe, o el puño de goma derecho se desplaza hacia dentro y frena el giro del acelerador. La humedad por lluvia también oxida las tres patillas del sensor Hall bajo la carcasa plástica del mando."
+      ],
+      "callout": {
+        "label": "Truco de Emergencia",
+        "text": "Antes de desmontar nada, empuja suavemente la maneta de freno hacia delante y el gatillo del acelerador hacia arriba mientras enciendes el patinete; si arranca, el problema es suciedad o atasco mecánico."
+      }
+    },
+    {
+      "id": "diagnostico-con-multimetro-paso-a-paso",
+      "heading": "Diagnóstico con multímetro paso a paso sin cambiar piezas a ciegas",
+      "level": 2,
+      "paragraphs": [
+        "Para confirmar si el fallo está en el mando o en la placa superior (dashboard), retira la tapa embellecedora del manillar con un destornillador fino o una púa plástica y desatornilla los 3 tornillos del dashboard. Verás dos conectores pequeños de 3 pines (uno para el acelerador y otro para el freno).",
+        "Con el patinete encendido y el multímetro en voltios DC (escala 20V), coloca la punta negra en el cable negro (masa) y la roja en el cable de señal del conector sospechoso. En reposo debes leer entre 0,80V y 1,05V; al pulsar progresivamente hasta el final, la tensión debe subir de forma lineal hasta unos 4,1V. Si no varía o marca 0V, verifica primero que llegan 5V entre el cable rojo y el negro."
+      ],
+      "table": {
+        "caption": "Interpretación de lecturas eléctricas en conectores de 3 pines",
+        "headers": [
+          "Lectura Roja-Negra (Alimentación)",
+          "Lectura Señal-Negra (Reposo)",
+          "Lectura Señal-Negra (Pulsado)",
+          "Diagnóstico exacto"
+        ],
+        "rows": [
+          [
+            "5.0V",
+            "0.85V",
+            "4.15V",
+            "Mando en buen estado; revisar cableado hacia ESC"
+          ],
+          [
+            "5.0V",
+            "0.00V o 2.50V fijos",
+            "Sin cambios",
+            "Sensor Hall roto o imán despegado en el mando"
+          ],
+          [
+            "5.0V",
+            "1.40V – 2.10V",
+            "Sube hasta 4.2V",
+            "Muelle vencido o atasco mecánico del retorno"
+          ],
+          [
+            "0.0V",
+            "0.00V",
+            "0.00V",
+            "Regulador de 5V dañado en el dashboard"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reparacion-o-sustitucion-del-mando",
+      "heading": "Cómo reparar o sustituir el acelerador o la maneta de freno",
+      "level": 2,
+      "paragraphs": [
+        "Si el problema es mecánico, desmonta el puño del lado afectado aplicando un poco de alcohol isopropílico para que deslice sin romper la goma, afloja el tornillo Allen (normalmente de 3 mm) que fija el mando al tubo y limpia el pivote con aire comprimido y grasa de silicona. Revisa que el imán semicircular esté bien pegado con cianoacrilato en su ranura.",
+        "Cuando el sensor Hall está quemado o el cable cortado junto al cuerpo plástico, lo más práctico es sustituir el conjunto completo. Desconecta el pin de 3 vías en el dashboard, saca el mando viejo por el extremo del manillar, pasa el cable nuevo por el orificio inferior del manillar y conecta respetando la muesca de polaridad."
+      ],
+      "bullets": [
+        "Usa alcohol isopropílico para sacar y volver a meter los puños de goma sin esfuerzo.",
+        "Aplica una gota de fijador de roscas suave en el tornillo de sujeción de la maneta.",
+        "Si cambias solo el sensor Hall 49E soldando, respeta la orientación de la cara biselada hacia el imán."
+      ]
+    },
+    {
+      "id": "como-evitar-que-vuelva-el-error-14-15",
+      "heading": "Cómo evitar que el Error 14 y el Error 15 reaparezcan",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios cambian el acelerador y a las tres semanas vuelven a sufrir el Error 14 porque el origen real estaba en la entrada de agua por el botón central del dashboard o en el roce del cable contra el borde metálico del manillar. Sellar la junta de la tapa superior con una fina película de silicona neutra protege tanto los conectores como la placa BLE.",
+        "Además, evita dejar el patinete apoyado sobre el gatillo o la maneta contra paredes rugosas. Un simple tope de goma en el extremo del manillar absorbe los golpes laterales y evita que la maneta pierda su punto cero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué repuesto comprar si tienes Error 14 o Error 15",
+    "paragraphs": [
+      "Antes de pedir un recambio, identifica exactamente el modelo de tu patinete y el tipo de conector de 3 pines. Los Xiaomi M365, 1S, Essential y Pro 2 comparten en su mayoría conectores JST-GH/PH estándar, mientras que los Ninebot ES/E/Max G30 y la serie Xiaomi 4 pueden variar la longitud del cable o la geometría de la abrazadera.",
+      "Si prefieres una reparación definitiva, elige un conjunto de acelerador o maneta con cableado siliconado y junta tórica contra salpicaduras. En caso de que el dashboard no entregue los 5V de alimentación en ninguno de los dos conectores, necesitarás reemplazar la placa BLE superior completa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué me sale Error 14 o 15 solo cuando llueve o hay mucha humedad?",
+      "answer": "La humedad condensa dentro de la carcasa del mando o sobre los conectores del dashboard y crea pequeñas derivaciones de corriente entre los 5V y el pin de señal, alterando el voltaje de reposo de 0,85V. Secar bien el conjunto con aire frío y usar limpiador de contactos dieléctrico suele devolverlo a la normalidad."
+    },
+    {
+      "question": "¿Se puede desconectar el sensor del freno para quitar el Error 15 y seguir andando?",
+      "answer": "No funciona: si desconectas el cable de la maneta, la señal cae a 0V y la controladora seguirá mostrando Error 15 porque exige leer alrededor de 0,85V al encender. Además, perderías el freno eléctrico E-ABS y la luz trasera de frenado, comprometiendo la seguridad."
+    },
+    {
+      "question": "¿Sirve el mismo acelerador para Xiaomi M365 y Ninebot Max G30?",
+      "answer": "El principio electrónico con sensor Hall 49E a 5V es idéntico, pero la forma de la carcasa, la longitud del cable y el conector suelen cambiar entre modelos. Conviene comprar el repuesto específico para tu chasis para encajarlo en el manillar sin empalmes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "mejores-frenos-hidraulicos-pastillas-patinete",
+    "freno-hidraulico-xtech-hb-100-zoom",
+    "cargador-42v-2a-xiaomi-ninebot",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

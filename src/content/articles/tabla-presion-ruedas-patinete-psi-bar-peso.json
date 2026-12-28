@@ -1,0 +1,256 @@
+{
+  "id": 53,
+  "slug": "tabla-presion-ruedas-patinete-psi-bar-peso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neumaticos-camaras-antipinchazos",
+  "title": "Tabla Exacta de Presión de Ruedas (PSI y Bar) Según Peso y Pulgadas",
+  "metaDescription": "Guía técnica en español sobre presion ruedas patinete electrico psi bar peso: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "presion ruedas patinete electrico psi bar peso",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre presion ruedas patinete electrico psi bar peso",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "150 PSI / 10.3 Bar",
+    "realRangeKm": "Hasta 45 inflados/carga",
+    "tireType": "8.5\" / 10\" Cámara y Tubeless",
+    "dgtStatus": "Compatible todo VMP",
+    "weightKg": "0.49 kg (inflador)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1543,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La presión correcta de las ruedas de un patinete eléctrico oscila entre 42 y 55 PSI (2,9 a 3,8 Bar) según el diámetro del neumático y el peso del conductor. En ruedas de 8,5 pulgadas con cámara (como Xiaomi M365, 1S o Pro 2) conviene llevar entre 45 y 55 PSI para evitar pinchazos por pellizco, mientras que en cubiertas tubeless de 10 pulgadas la cifra ideal se sitúa entre 42 y 50 PSI.",
+  "comparisonTable": {
+    "caption": "Tabla exacta de presión recomendada (PSI y Bar) según peso del usuario y diámetro de rueda",
+    "headers": [
+      "Peso del conductor",
+      "8.5\" con cámara (Del. / Tras.)",
+      "10\" con cámara (Del. / Tras.)",
+      "10\" Tubeless (Del. / Tras.)",
+      "Conversión orientativa"
+    ],
+    "rows": [
+      [
+        "Menos de 60 kg",
+        "42–45 PSI / 45–48 PSI",
+        "38–42 PSI / 42–45 PSI",
+        "38–42 PSI / 40–44 PSI",
+        "2.6 – 3.3 Bar"
+      ],
+      [
+        "60 a 75 kg",
+        "45–48 PSI / 48–50 PSI",
+        "42–45 PSI / 45–48 PSI",
+        "42–45 PSI / 44–46 PSI",
+        "2.9 – 3.4 Bar"
+      ],
+      [
+        "75 a 90 kg",
+        "48–52 PSI / 52–55 PSI",
+        "45–48 PSI / 48–50 PSI",
+        "45–48 PSI / 47–50 PSI",
+        "3.1 – 3.8 Bar"
+      ],
+      [
+        "90 a 105 kg",
+        "52–55 PSI / 55–58 PSI",
+        "48–50 PSI / 50–52 PSI",
+        "48–50 PSI / 50–52 PSI",
+        "3.3 – 4.0 Bar"
+      ],
+      [
+        "Más de 105 kg",
+        "55–58 PSI / 58–60 PSI",
+        "50–52 PSI / 52–55 PSI",
+        "50–52 PSI / 52–55 PSI",
+        "3.5 – 4.1 Bar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Estándar de Precisión",
+      "bestFor": "Ajustar la presión exacta en válvulas pequeñas de patinete sin perder aire al desconectar",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión máx. 150 PSI (10.3 Bar)",
+        "Batería 2000 mAh USB-C",
+        "Adaptador rápido incluido",
+        "Parada automática"
+      ],
+      "pros": [
+        "Boquilla de palanca rápida que evita perder 5–8 PSI al desenroscar",
+        "Sensor digital con precisión de ±1 PSI ideal para cámaras pequeñas",
+        "Batería recargable por USB-C con modo predefinido para patinete"
+      ],
+      "cons": [
+        "La manguera es corta si la válvula queda muy pegada al disco de freno",
+        "Nivel sonoro apreciable en interiores"
+      ],
+      "analysis": "En una cámara de patinete de 8,5 o 10 pulgadas cabe un volumen de aire minúsculo: apenas medio segundo de fuga al quitar una bomba convencional puede hacer caer la presión de 50 a 40 PSI. El Xiaomi Portable Electric Air Compressor 2 soluciona este problema gracias a su boquilla de acople rápido y parada automática al alcanzar la cifra programada, convirtiéndose en la herramienta más práctica para evitar pinchazos por pellizco.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Tubeless 10\" Antillantas",
+      "bestFor": "Quienes están cansados de pinchar cámaras de 8,5\" y buscan cubiertas tubeless de 10 pulgadas",
+      "priceRange": "499–549 € / $529–$579",
+      "keySpecs": [
+        "Ruedas 10\" Tubeless",
+        "468 Wh (48V 10Ah)",
+        "400W / 1000W pico",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Neumáticos anchos sin cámara mucho más resistentes al pellizco por bordillos",
+        "Mayor confort sobre adoquines sin necesidad de ir a presiones extremas",
+        "Homologado DGT con intermitentes integrados"
+      ],
+      "cons": [
+        "Sigue requiriendo revisión de presión cada 15 días",
+        "Peso total de 19 kg"
+      ],
+      "analysis": "Si ya has pinchado varias veces pese a vigilar la presión, el diámetro y la arquitectura del neumático marcan la diferencia. El Xiaomi Electric Scooter 4 Pro (2nd Gen) monta cubiertas tubeless de 10 pulgadas que trabajan con mayor volumen de aire y menor riesgo de pellizco interno frente a las cámaras tradicionales de 8,5 pulgadas.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-tanto-la-presion-en-patinetes",
+      "heading": "Por qué 10 PSI menos arruinan tu autonomía y provocan pinchazos",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un coche o una bicicleta de montaña, una rueda de patinete eléctrico contiene muy poco aire comprimido y soporta prácticamente todo el peso sobre una huella de contacto minúscula. Bajar de 50 PSI a 30 PSI hace que los flancos del neumático se aplasten en cada bache, comprimiendo la cámara interna contra el borde metálico de la llanta.",
+        "Ese fenómeno se conoce como pinchazo por pellizco o mordedura de serpiente: aparecen dos pequeños cortes paralelos en la cámara sin que haya ningún clavo clavado en la cubierta. Además, rodar blando aumenta la resistencia a la rodadura entre un 15 % y un 25 %, restando varios kilómetros de autonomía real y calentando más el motor y la batería."
+      ],
+      "bullets": [
+        "Presión baja (<35 PSI): alto riesgo de pinchazo por pellizco, menor autonomía y dirección pesada.",
+        "Presión óptima (45–52 PSI): equilibrio entre agarre, absorción de baches y eficiencia energética.",
+        "Presión excesiva (>60 PSI): pérdida de agarre en mojado, rebotes secos y desgaste rápido del centro."
+      ]
+    },
+    {
+      "id": "diferencia-presion-rueda-delantera-y-trasera",
+      "heading": "Por qué la rueda trasera debe llevar entre 2 y 5 PSI más",
+      "level": 2,
+      "paragraphs": [
+        "En la postura natural sobre un patinete eléctrico, entre el 55 % y el 65 % del peso del cuerpo recae sobre el eje trasero, especialmente al acelerar o al subir pequeños resaltes. Por ese motivo, inflar ambas ruedas exactamente igual no es lo más eficiente.",
+        "Dar entre 2 y 5 PSI adicionales a la rueda trasera compensa ese reparto de carga, evita que la cámara trasera se deforme al bajar bordillos y mejora la estabilidad en curva. En la rueda delantera, llevar un par de PSI menos aporta mejor filtrado de vibraciones en el manillar y mayor superficie de contacto en frenadas de emergencia."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Mide y ajusta la presión siempre en frío, antes de salir de casa. Tras rodar 20 minutos en verano, el aire interno se calienta y la lectura puede subir artificialmente entre 2 y 4 PSI."
+      }
+    },
+    {
+      "id": "camara-vs-tubeless-vs-maciza-como-inflar",
+      "heading": "Neumáticos con cámara vs. Tubeless: qué cambia al inflar",
+      "level": 2,
+      "paragraphs": [
+        "Los neumáticos con cámara de 8,5 pulgadas (clásicos en Xiaomi M365, 1S, Essential o Pro 2) son los más exigentes con la presión: por debajo de 42 PSI el riesgo de pellizco se dispara, así que conviene mantenerse en la parte alta de la tabla. Si usas líquido antipinchazos dentro de la cámara, gira la válvula hacia las 4 o las 8 en punto antes de inflar para que el sellador no obstruya el obús.",
+        "Las cubiertas Tubeless (sin cámara) de 10 pulgadas admiten presiones ligeramente más cómodas —en torno a 42–48 PSI— porque no existe cámara interior que pueda pellizcarse contra la llanta. Eso sí, si pierden aire por completo y siguen rodando, pueden destalonar, por lo que revisar la presión cada dos semanas sigue siendo obligatorio."
+      ],
+      "table": {
+        "caption": "Conversión rápida de PSI a Bar para patinetes eléctricos",
+        "headers": [
+          "PSI",
+          "Bar (aprox.)",
+          "Uso habitual recomendado"
+        ],
+        "rows": [
+          [
+            "40 PSI",
+            "2.76 Bar",
+            "Conductores ligeros (<60 kg) en rueda de 10\""
+          ],
+          [
+            "45 PSI",
+            "3.10 Bar",
+            "Estándar cómodo para 60–75 kg en 10\" o delantera 8.5\""
+          ],
+          [
+            "50 PSI",
+            "3.45 Bar",
+            "Estándar ideal para 75–90 kg en 8.5\" y trasera 10\""
+          ],
+          [
+            "55 PSI",
+            "3.79 Bar",
+            "Conductores de 90–105 kg o carga pesada"
+          ],
+          [
+            "60 PSI",
+            "4.14 Bar",
+            "Límite máximo habitual marcado en flanco; no superar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cada-cuanto-revisar-y-como-no-perder-aire",
+      "heading": "Cada cuánto revisar la presión y el truco de la válvula delantera",
+      "level": 2,
+      "paragraphs": [
+        "Por su tamaño reducido, una rueda de patinete pierde entre 3 y 6 PSI cada dos semanas de forma natural por porosidad del caucho y microfugas en el obús de la válvula. Revisar la presión cada 10–15 días garantiza que nunca bajes de la zona de seguridad.",
+        "En muchos motores delanteros la válvula queda muy hundida respecto al cuerpo del motor y las boquillas de rosca estándar pierden hasta 8 PSI mientras las desenroscas. Usar un alargador de válvula con válvula antirretorno integrada o un compresor portátil con boquilla de liberación rápida elimina esa pérdida por completo."
+      ]
+    },
+    {
+      "id": "que-dice-el-flanco-del-neumatico",
+      "heading": "Cómo leer el límite máximo en el lateral de tu cubierta",
+      "level": 2,
+      "paragraphs": [
+        "Todas las cubiertas homologadas graban en relieve en el flanco lateral la presión máxima admisible en frío (por ejemplo, 'MAX LOAD 75 KG AT 50 PSI' o 'MAX INFLATE 340 kPa / 50 PSI'). Ese dato indica el tope estructural de la carcasa para el que fue ensayada, no necesariamente la presión única de uso.",
+        "Si pesas 65 kg y tu neumático marca un máximo de 50 PSI, inflar a 44–46 PSI te dará mejor agarre y comodidad sin superar el límite. En cambio, si el fabricante de la cubierta fija el máximo en 50 PSI y pesas 95 kg, puedes trabajar en torno a 50–52 PSI como máximo o valorar el cambio a cubiertas reforzadas de 10 pulgadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué compresor elegir para mantener la presión exacta",
+    "paragraphs": [
+      "Olvida las bombas de pie sin manómetro fiable o los infladores de gasolinera diseñados para ruedas de coche de gran volumen: en una rueda de patinete pueden pasar de 30 a 70 PSI en un segundo y reventar la cámara.",
+      "Un compresor eléctrico portátil con pantalla digital, ajuste automático en PSI/Bar y boquilla rápida de palanca es la mejor inversión de mantenimiento para cualquier usuario de VMP. Se amortiza con el primer pinchazo por pellizco que evitas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la presión recomendada para un patinete Xiaomi M365, 1S o Pro 2?",
+      "answer": "En las ruedas originales de 8,5 pulgadas con cámara de Xiaomi, la presión ideal está entre 45 y 50 PSI delante y entre 48 y 55 PSI detrás según tu peso. Para conductores de más de 85 kg conviene acercarse a 52–55 PSI para evitar pinchazos por pellizco."
+    },
+    {
+      "question": "¿Pasa algo si inflo las ruedas del patinete a 60 PSI?",
+      "answer": "Superar la presión máxima indicada en el flanco vuelve la rueda excesivamente dura, reduce la superficie de goma en contacto con el asfalto en frenadas y suelo mojado, y transmite vibraciones fuertes que pueden aflojar tornillos o dañar soldaduras de la batería."
+    },
+    {
+      "question": "¿Cómo sé si tengo que usar PSI o Bar en el inflador?",
+      "answer": "Es indiferente porque miden lo mismo en escalas distintas: 1 Bar equivale aproximadamente a 14,5 PSI. Sin embargo, para patinetes eléctricos resulta más cómodo usar PSI porque ofrece saltos más finos (por ejemplo, pasar de 46 a 48 PSI) sin trabajar con decimales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neumaticos-ruedas-antipinchazos-patinete",
+    "mejores-infladores-compresores-portatiles-patinete",
+    "xiaomi-portable-electric-air-compressor-2",
+    "bosch-easypump-inflador-patinete",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

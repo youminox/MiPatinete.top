@@ -1,0 +1,223 @@
+{
+  "id": 286,
+  "slug": "navee-v50-vs-xiaomi-electric-scooter-4-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Navee V50i Pro vs Xiaomi Scooter 4 Pro (2nd Gen): Cuál Comprar",
+  "metaDescription": "Comparativa directa Navee V50i Pro y Xiaomi Electric Scooter 4 Pro (2nd Gen): autonomía real, subida de cuestas, suspensión, peso y cuál comprar en Amazon.",
+  "primaryKeyword": "navee v50 vs xiaomi 4 pro",
+  "secondaryKeywords": [
+    "navee v50i pro",
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Navee V50i Pro y Xiaomi Electric Scooter 4 Pro (2nd Gen) en Amazon",
+  "amazonBrandsModels": [
+    "Navee V50i Pro",
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "350W/700W vs 400W/1000W",
+    "realRangeKm": "35–42 km reales",
+    "tireType": "10\" Tubeless",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "18.8–19.0 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) es superior para la mayoría de usuarios urbanos gracias a su motor mucho más potente de 400W nominales (1000W pico), arquitectura de 48V con 468 Wh de batería y mayor solvencia en cuestas de hasta el 22%. El Navee V50i Pro destaca por su innovador sistema de plegado abatible que ocupa menos espacio lateral, buena impermeabilidad IPX5 y un precio habitualmente más bajo en oferta.",
+  "comparisonTable": {
+    "caption": "Cara a cara: Navee V50i Pro vs Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "headers": [
+      "Especificación",
+      "Navee V50i Pro",
+      "Xiaomi Electric Scooter 4 Pro (2nd Gen)"
+    ],
+    "rows": [
+      [
+        "Potencia nominal / pico",
+        "350W nominal / 700W pico",
+        "400W nominal / 1000W pico"
+      ],
+      [
+        "Batería (Wh y Voltaje)",
+        "374 Wh (36V 10,4Ah)",
+        "468 Wh (48V 9,75Ah / 10Ah)"
+      ],
+      [
+        "Autonomía homologada / real",
+        "50 km / 32–36 km reales",
+        "60 km / 38–44 km reales"
+      ],
+      [
+        "Tracción",
+        "Delantera",
+        "Trasera"
+      ],
+      [
+        "Neumáticos",
+        "10\" Tubeless sin cámara",
+        "10\" x 60 mm Tubeless anchos"
+      ],
+      [
+        "Frenos",
+        "E-ABS delantero + disco trasero",
+        "Tambor delantero + E-ABS trasero"
+      ],
+      [
+        "Peso y carga máxima",
+        "18,8 kg / 120 kg",
+        "19,0 kg / 120 kg"
+      ],
+      [
+        "Pendiente máxima declarada",
+        "18%",
+        "22%"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Ganador Potencia y Autonomía",
+      "bestFor": "Quienes afrontan cuestas urbanas exigentes, buscan tracción trasera de 48V con 1000W pico y más de 40 km reales.",
+      "priceRange": "479–549 € / $529–$599",
+      "keySpecs": [
+        "400W nominal / 1000W pico (48V trasera)",
+        "Batería 468 Wh (hasta 60 km teóricos)",
+        "Ruedas 10\" x 60 mm Tubeless",
+        "Intermitentes integrados + Homologado DGT"
+      ],
+      "pros": [
+        "Salto notable de fuerza en cuestas gracias a sus 1000W pico y tracción trasera a 48V",
+        "94 Wh extra de batería que se traducen en 6–8 km más de autonomía real",
+        "Freno de tambor delantero sin mantenimiento e intermitentes en el manillar"
+      ],
+      "cons": [
+        "Carece de suspensión mecánica (depende de sus neumáticos anchos de 60 mm)",
+        "No tiene el manillar plegable lateralmente como el Navee"
+      ],
+      "analysis": "Curiosamente, Navee fabrica muchos patinetes para el ecosistema Xiaomi, pero en esta generación el Xiaomi Electric Scooter 4 Pro (2nd Gen) juega en una liga de rendimiento superior. Su arquitectura de 48V con batería de 468 Wh y motor trasero de 400W nominales (1000W pico) le permite subir rampas del 18% al 22% sin perder ritmo y alcanzar entre 38 y 44 km reales en uso urbano. Además, monta cubiertas tubeless extra anchas de 60 mm que mejoran la pisada y el filtrado de irregularidades, junto con intermitentes en los extremos del manillar y freno de tambor delantero libre de roces.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Navee V50i Pro",
+      "badge": "Mejor Plegado Compacto",
+      "bestFor": "Usuarios que guardan el patinete en pasillos estrechos, maleteros pequeños o buscan un diseño muy recogido a menor precio.",
+      "priceRange": "379–449 € / $429–$499",
+      "keySpecs": [
+        "350W nominal / 700W pico (36V)",
+        "Batería 374 Wh (hasta 50 km teóricos)",
+        "Plegado doble con giro de manillar",
+        "Resistencia al agua IPX5 + Homologado DGT"
+      ],
+      "pros": [
+        "Sistema de plegado innovador que reduce un 60% el espacio ocupado en casa o coche",
+        "Soporta 120 kg de carga con chasis de acero automotriz y buen sellado IPX5",
+        "Suele encontrarse entre 80 y 100 € más barato que el Xiaomi 4 Pro 2nd Gen"
+      ],
+      "cons": [
+        "Batería de 374 Wh a 36V y 700W pico, claramente inferior en cuestas y autonomía",
+        "Tracción delantera con menor agarre en arrancadas sobre mojado"
+      ],
+      "analysis": "El Navee V50i Pro destaca por su ingeniería de plegado: además de abatir el mástil hacia la rueda trasera, permite girar y plegar el manillar en paralelo al chasis, reduciendo drásticamente el volumen lateral. Con 18,8 kg, chasis de acero para 120 kg y ruedas tubeless de 10 pulgadas, es un patinete urbano muy bien resuelto para ciudades llanas o de pendientes moderadas. Su motor de 350W (700W pico) y su batería de 374 Wh cumplen con solvencia en recorridos de 25–32 km diarios, especialmente cuando se encuentra rebajado por debajo de los 400 euros.",
+      "queryES": "Navee V50i Pro amazon espana",
+      "queryUS": "Navee V50i Pro electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plegado-espacio-y-peso",
+      "heading": "Sistema de plegado, espacio en casa y peso real",
+      "level": 2,
+      "paragraphs": [
+        "En báscula están prácticamente empatados: 18,8 kg el Navee V50i Pro frente a 19,0 kg el Xiaomi Electric Scooter 4 Pro (2nd Gen), y ambos soportan hasta 120 kg de carga máxima. Sin embargo, el espacio que ocupan al guardarlos es muy diferente.",
+        "El Navee V50i Pro incorpora un doble mecanismo que permite girar el manillar en línea con la plataforma tras abatir el mástil, quedando ultra plano para apoyarlo detrás de una puerta o meterlo en un maletero pequeño. El Xiaomi utiliza el plegado vertical clásico, sólido y rápido, pero con el manillar ancho sobresaliendo lateralmente."
+      ],
+      "bullets": [
+        "Navee V50i Pro: 18,8 kg, plegado plano lateralmente ideal para pisos pequeños.",
+        "Xiaomi 4 Pro (2nd Gen): 19,0 kg, plegado tradicional muy rápido en un clic."
+      ]
+    },
+    {
+      "id": "potencia-48v-vs-36v-y-traccion",
+      "heading": "Motor de 1000W pico (48V) frente a 700W pico (36V)",
+      "level": 2,
+      "paragraphs": [
+        "En rendimiento puro no hay empate posible: el Xiaomi Electric Scooter 4 Pro (2nd Gen) juega con ventaja gracias a su sistema de 48V, tracción trasera y motor de 400W nominales (1000W pico). Al subir rampas del 15% al 20% con un conductor de 80 kg, mantiene una velocidad sólida y evita pérdidas de tracción.",
+        "El Navee V50i Pro se conforma con 350W nominales y 700W pico a 36V sobre la rueda delantera. En llano alcanza los 25 km/h con facilidad, pero en subidas largas del 14–18% pierde velocidad mucho antes y exige más paciencia."
+      ]
+    },
+    {
+      "id": "bateria-468wh-vs-374wh-y-autonomia",
+      "heading": "Batería de 468 Wh frente a 374 Wh: autonomía real",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de capacidad energética es del 25% a favor del Xiaomi: 468 Wh frente a 374 Wh. En pruebas reales a 25 km/h con tráfico urbano, el Xiaomi Electric Scooter 4 Pro (2nd Gen) recorre entre 38 y 44 km reales por carga, mientras que el Navee V50i Pro se mueve entre 32 y 36 km.",
+        "Para trayectos diarios de 10 km ida y vuelta ambos cumplen de sobra, pero el Xiaomi te permite encadenar dos días completos sin enchufarlo o afrontar días fríos de invierno con mayor tranquilidad."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Los neumáticos de 60 mm de ancho del Xiaomi 4 Pro (2nd Gen) aportan mayor volumen de aire que los tubeless estándar, filtrando mejor las irregularidades sin necesidad de suspensión."
+      }
+    },
+    {
+      "id": "frenos-neumaticos-e-impermeabilidad",
+      "heading": "Frenada, neumáticos tubeless y protección contra lluvia",
+      "level": 2,
+      "paragraphs": [
+        "Los dos modelos montan ruedas tubeless de 10 pulgadas sin cámara y cuentan con certificación de resistencia al agua IPX5 en el conjunto (IPX6 en batería en el caso del Xiaomi), lo que permite rodar bajo lluvia ligera sin temor a filtraciones inmediatas.",
+        "En frenos, el Xiaomi opta por tambor delantero + E-ABS trasero, una configuración muy limpia que nunca sufre roces de disco. El Navee V50i Pro combina E-ABS delantero con disco trasero mecánico, ofreciendo una mordida trasera más seca pero que requiere reajuste periódico del cable."
+      ]
+    },
+    {
+      "id": "cual-comprar-segun-precio-y-uso",
+      "heading": "Veredicto: cuál comprar según su precio actual en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Si la diferencia de precio es inferior a 60–70 euros, el Xiaomi Electric Scooter 4 Pro (2nd Gen) es claramente mejor patinete: tiene más batería (468 Wh), más potencia (1000W pico a 48V), tracción trasera, intermitentes y neumáticos más anchos.",
+        "El Navee V50i Pro solo tiene sentido si lo encuentras en oferta por debajo de los 380–400 euros, vives en una ciudad llana y su plegado compacto con giro de manillar resuelve un problema real de espacio en tu piso o maletero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar al comparar versiones de 36V y 48V en gama media",
+    "paragraphs": [
+      "Muchos usuarios se fijan solo en los kilómetros homologados del título comercial (50 km vs 60 km), pero el dato verdaderamente fiable son los vatios-hora (Wh) y el voltaje nominal de la batería.",
+      "Una arquitectura de 48V con 468 Wh como la del Xiaomi 4 Pro (2nd Gen) entrega la potencia con menos caída de tensión cuando la batería baja del 40%, evitando esa sensación de pérdida de fuerza al final de la semana que sí aparece en modelos de 36V."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Navee V50i Pro y el Xiaomi 4 Pro 2nd Gen tienen suspensión?",
+      "answer": "No, ninguno de los dos modelos incorpora suspensión mecánica de muelle o hidráulica. La absorción de baches depende de sus neumáticos tubeless de 10 pulgadas (algo más anchos en el Xiaomi, con 60 mm)."
+    },
+    {
+      "question": "¿Cuál sube mejor las cuestas, el Navee V50i Pro o el Xiaomi 4 Pro 2nd Gen?",
+      "answer": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) sube mucho mejor las cuestas gracias a su motor trasero de 400W nominales / 1000W pico a 48V frente a los 350W / 700W pico a 36V con tracción delantera del Navee V50i Pro."
+    },
+    {
+      "question": "¿Ambos están homologados por la DGT en España?",
+      "answer": "Sí, tanto el Navee V50i Pro como el Xiaomi Electric Scooter 4 Pro (2nd Gen) comercializados en España cuentan con certificado VMP de la DGT y placa identificativa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

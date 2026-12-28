@@ -1,0 +1,237 @@
+{
+  "id": 95,
+  "slug": "localizador-knog-scout-airtag-patinete",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "candados-antirrobo-seguridad",
+  "title": "Localizador Knog Scout y Soportes AirTag para Patinete: Análisis",
+  "metaDescription": "Análisis técnico de Knog Scout: materiales, compatibilidad real, pros, contras y alternativas en Amazon España y USA/Latam.",
+  "primaryKeyword": "knog scout airtag patinete electrico",
+  "secondaryKeywords": [
+    "knog scout",
+    "apple airtag + soporte oculto",
+    "invoxia gps",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Knog Scout en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Knog Scout",
+    "Apple AirTag + Soporte Oculto",
+    "Invoxia GPS"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Alarma 85 dB + Red Find My",
+    "realRangeKm": "Autonomía hasta 6 meses",
+    "tireType": "Resistencia agua IP66",
+    "dgtStatus": "Sin suscripción mensual",
+    "weightKg": "25 g (107 × 25 × 8 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "12 min de lectura",
+  "wordCount": 2311,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Knog Scout es el localizador antirrobo más equilibrado para usuarios de iPhone que quieren proteger un patinete eléctrico sin pagar cuotas mensuales: combina la red global Apple Find My con una alarma física de 85 dB sensible al movimiento, batería recargable por USB-C de hasta 6 meses y sellado IP66 en solo 25 gramos. Aunque nació con anclaje estándar de portabidón (64 mm), puede instalarse en el mástil mediante abrazaderas o tornillos antivandálicos; frente al Apple AirTag clásico añade disuasión sonora inmediata, aunque para usuarios Android o seguimiento celular autónomo sigue siendo mejor un Invoxia GPS.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de sistemas de localización para patinete eléctrico",
+    "headers": [
+      "Dispositivo",
+      "Red de rastreo",
+      "Alarma sonora",
+      "Batería y recarga",
+      "Cuota mensual"
+    ],
+    "rows": [
+      [
+        "Knog Scout",
+        "Apple Find My (solo iOS)",
+        "Sí, 85 dB por vibración/movimiento",
+        "Li-Po interna USB-C (~6 meses)",
+        "No (0 €/mes)"
+      ],
+      [
+        "Apple AirTag + Soporte Oculto",
+        "Apple Find My (solo iOS + UWB)",
+        "Altavoz interno bajo (~60 dB)",
+        "Pila CR2032 (~12 meses)",
+        "No (0 €/mes)"
+      ],
+      [
+        "Invoxia GPS",
+        "Redes LTE-M / LoRa + GPS real",
+        "No integrada (alertas al móvil)",
+        "USB recargable (1–3 meses)",
+        "Sí (incluida 2–3 años, luego ~35 €/año)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Knog Scout",
+      "badge": "Mejor Alarma + Rastreo iOS",
+      "bestFor": "Propietarios de iPhone que aparcan el patinete en la calle y quieren alarma sonora + Find My sin cuotas",
+      "priceRange": "49–59 € / $55–$65",
+      "keySpecs": [
+        "Compatible nativo con Apple Find My (Buscar) y notificaciones en iPhone",
+        "Alarma integrada de 85 dB con acelerómetro configurable desde app Knog",
+        "Tornillos de seguridad antivandálicos + llave específica y funda de silicona neón opcional",
+        "Peso ultraligero de 25 g, certificación IP66 y carga USB-C (hasta 6 meses)"
+      ],
+      "pros": [
+        "Disuade al instante cuando alguien toca o intenta cortar el candado gracias a sus 85 dB",
+        "No requiere suscripción ni tarjetas SIM; aprovecha millones de iPhones en ciudad",
+        "Batería recargable USB-C con aviso de carga baja en el móvil"
+      ],
+      "cons": [
+        "Exclusivo para ecosistema Apple iOS (no funciona con teléfonos Android)",
+        "Su anclaje de fábrica usa distancia de portabidón (64 mm), lo que exige adaptador de mástil en la mayoría de VMP"
+      ],
+      "analysis": "El Knog Scout resuelve de un plumazo la mayor carencia de un AirTag convencional: la falta de disuasión activa en el momento del intento de robo. Mientras un AirTag escondido solo te permite ver dónde ha acabado tu patinete después de que se lo lleven, el Scout arma un sensor de movimiento conectado a una sirena piezoeléctrica de 85 dB y te envía una notificación instantánea al iPhone si alguien manipula el vehículo en un radio Bluetooth cercano. Su cuerpo de policarbonato reforzado pesa apenas 25 gramos y resiste lluvia intensa y salpicaduras de rueda trasera (IP66). En patinetes eléctricos que no disponen de roscas M5 de portabidón en el mástil, se instala fácilmente usando una abrazadera metálica de tija o remaches roscados, o bien oculto bajo la tapa inferior del chasis si no bloquea por completo la señal Bluetooth. Incluye funda amarilla de alta visibilidad para efecto disuasorio o puede montarse desnudo en negro mate para pasar totalmente desapercibido.",
+      "queryES": "knog scout localizador alarma amazon espana",
+      "queryUS": "knog scout bike alarm finder"
+    },
+    {
+      "name": "Apple AirTag + Soporte Oculto",
+      "badge": "Opción Más Discreta",
+      "bestFor": "Quienes buscan esconder el rastreador dentro del mástil, timbre o bajo el deck sin que se vea",
+      "priceRange": "35–49 € (AirTag + soporte) / $39–$55",
+      "keySpecs": [
+        "Chip U1 de banda ultraancha (UWB) para búsqueda de precisión a corta distancia",
+        "Pila de botón CR2032 reemplazable por el usuario (aprox. 1 año)",
+        "Resistencia al agua IP67 (inmersión breve)",
+        "Ecosistema enorme de soportes ocultos para patinetes Xiaomi, Segway y VMP"
+      ],
+      "pros": [
+        "Tamaño minúsculo (31,9 mm) que cabe dentro del tubo de dirección o en reflectores falsos",
+        "Búsqueda de precisión con flecha direccional en iPhone en los últimos 10 metros",
+        "Sin cables ni recargas periódicas: cambias la pila una vez al año"
+      ],
+      "cons": [
+        "No tiene alarma de movimiento de 85 dB ni te avisa si alguien toca el patinete",
+        "Emite alerta sonora y notificación anti-acoso al móvil del ladrón si lleva iPhone tras unas horas"
+      ],
+      "analysis": "Combinar un Apple AirTag original con un soporte oculto específico para patinete eléctrico (como los que imitan un reflector delantero/lateral, se atornillan bajo el guardabarros con tornillos Torx de seguridad o se alojan dentro del tubo del manillar) sigue siendo la alternativa más sigilosa del mercado. Su ventaja diferencial frente al Knog Scout es el chip U1 de banda ultraancha: si la policía o tú mismo llegáis a un bloque de trasteros o garaje comunitario, el iPhone te guía con precisión de centímetros hasta la puerta exacta. Eso sí, al carecer de acelerómetro con alarma disuasoria, su papel es puramente pasivo (recuperación tras el hurto) y conviene elegir un soporte no metálico o con ventana plástica para no atenuar la señal Bluetooth.",
+      "queryES": "apple airtag soporte oculto patinete electrico amazon espana",
+      "queryUS": "apple airtag hidden mount electric scooter"
+    },
+    {
+      "name": "Invoxia GPS",
+      "badge": "Rastreo Real GPS Sin iPhone",
+      "bestFor": "Usuarios de Android o zonas rurales/polígonos donde no hay densidad de iPhones cercanos",
+      "priceRange": "119–149 € / $129–$159",
+      "keySpecs": [
+        "Posicionamiento real por GPS + Wi-Fi + redes de bajo consumo (LTE-M / LoRa)",
+        "Compatible con Android e iOS sin restricciones",
+        "Alertas de movimiento, inclinación y geocercas (geofencing) en tiempo real",
+        "Autonomía de 1 a 3 meses según frecuencia de actualización"
+      ],
+      "pros": [
+        "Funciona en cualquier lugar con cobertura móvil, aunque no haya ningún iPhone cerca",
+        "No avisa al ladrón mediante notificaciones anti-rastreo de Apple/Google",
+        "Historial completo de rutas y alerta instantánea si el patinete sale de tu zona segura"
+      ],
+      "cons": [
+        "Requiere renovación de suscripción tras los 2 o 3 años incluidos iniciales",
+        "Volumen mayor (105 × 27 × 9,5 mm) que dificulta esconderlo en mástiles estrechos"
+      ],
+      "analysis": "Si utilizas teléfono Android o aparcas en zonas periféricas, campus universitarios aislados o polígonos donde la densidad de dispositivos Apple es baja, ni el Knog Scout ni el AirTag te darán actualizaciones frecuentes. El Invoxia GPS opera de forma totalmente autónoma mediante redes celulares de bajo consumo y posicionamiento satelital/Wi-Fi, enviando alertas de movimiento sospechoso aunque el ladrón no lleve móvil encima o use Android. Además, al no pertenecer a la red Find My, no dispara los avisos de 'AirTag detectado viajando contigo' que hoy en día alertan a los ladrones profesionales para buscar y arrancar el rastreador.",
+      "queryES": "invoxia gps tracker bicicleta patinete amazon espana",
+      "queryUS": "invoxia cellular gps tracker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "red-find-my-vs-gps-celular",
+      "heading": "Arquitectura de rastreo: red Apple Find My frente a GPS celular",
+      "level": 2,
+      "paragraphs": [
+        "Entender cómo transmite la posición cada dispositivo evita falsas expectativas cuando ocurre un robo. Tanto el Knog Scout como el Apple AirTag carecen de módulo GPS propio y de tarjeta SIM: emiten una baliza Bluetooth Low Energy (BLE) cifrada cada pocos segundos. Cuando cualquier iPhone, iPad o Mac de un transeúnte pasa a menos de 20–30 metros, recoge esa baliza de forma anónima y sube la ubicación GPS de ese teléfono a los servidores de iCloud para que tú la veas en la app Buscar.",
+        "En grandes ciudades de España y Latinoamérica con alta densidad de iPhones, la actualización suele producirse cada pocos minutos en vías transitadas. Sin embargo, si el patinete entra en un sótano profundo, una furgoneta cerrada o una zona rural poco poblada, la red Find My se queda ciega hasta que otro dispositivo Apple se acerque. Un rastreador GPS real como el Invoxia trabaja con antenas LTE-M/LoRa y satélites propios: consume más batería y exige suscripción, pero mantiene el seguimiento autónomo en carretera abierta."
+      ]
+    },
+    {
+      "id": "alarma-85db-knog-scout",
+      "heading": "Alarma de 85 dB y sensores de movimiento en el Knog Scout",
+      "level": 2,
+      "paragraphs": [
+        "Lo que diferencia al Knog Scout de cualquier soporte genérico para AirTag es su electrónica activa controlada desde la aplicación oficial de Knog. Una vez aparcado y candado el patinete, activas el modo armado con un toque en tu iPhone (o manteniendo pulsado el botón lateral del dispositivo si llevas el teléfono en el bolsillo). A partir de ese instante, su acelerómetro de tres ejes monitoriza vibraciones e inclinaciones.",
+        "Si alguien golpea el patinete, intenta manipular el candado en U o lo levanta para meterlo en un maletero, el Scout dispara un aviso breve inicial y, si el movimiento continúa, desata una sirena de 85 dB acompañada de parpadeo LED rojo. Paralelamente, si estás dentro del alcance Bluetooth (unos 15–30 metros en exterior, por ejemplo en una terraza o tienda), tu iPhone recibe una notificación de alarma inmediata para que salgas a comprobar qué ocurre."
+      ],
+      "callout": {
+        "label": "Consejo de Configuración",
+        "text": "Ajusta la sensibilidad del acelerómetro en nivel medio si aparcas junto a calles con tráfico pesado o viento fuerte; evitarás falsas alarmas por vibración del asfalto sin perder detección ante intentos reales de corte o levantamiento."
+      }
+    },
+    {
+      "id": "instalacion-fisica-en-patinetes",
+      "heading": "Instalación física en patinetes: tornillos Torx antivandálicos vs soportes ocultos",
+      "level": 2,
+      "paragraphs": [
+        "Las bicicletas traen de serie dos roscas M5 separadas a 64 mm para el portabidón, que es donde el Knog Scout encaja directamente con sus tornillos de seguridad incluidos. En cambio, la gran mayoría de patinetes eléctricos (Xiaomi, Segway Ninebot, SmartGyro, NIU, Kukirin) no traen esas roscas en el mástil. Para montar el Scout con firmeza sin taladrar el tubo de dirección de aluminio 6061, la solución más limpia es utilizar una abrazadera metálica adaptadora para tija/mástil con distancia de 64 mm o bridas de acero inoxidable recubiertas en goma.",
+        "Si prefieres ocultación total frente a disuasión visible, muchos usuarios alojan un AirTag dentro del tubo hueco del mástil (bajo el manillar) o en la base del guardabarros trasero usando un soporte impreso en ABS con tornillos Torx inviolables. Ten siempre presente una regla física básica de radiofrecuencia: encerrar un localizador Bluetooth completamente dentro de un chasis de aluminio cerrado (como el deck donde va la batería) actúa como una jaula de Faraday y reduce el alcance de detección de 30 metros a menos de 2 metros."
+      ],
+      "bullets": [
+        "Nunca metas un Knog Scout ni un AirTag dentro del compartimento metálico cerrado de la batería: perderás cobertura Bluetooth y amortiguarás la alarma.",
+        "Si montas el Scout en el mástil con su funda amarilla neón, colócalo a media altura mirando hacia el lateral para que el posible ladrón lo vea antes de tocar el candado.",
+        "Aplica una gota de fijador de roscas medio (Loctite azul) en los tornillos de seguridad para evitar que se aflojen con los adoquines."
+      ]
+    },
+    {
+      "id": "autonomia-usbc-ip66",
+      "heading": "Autonomía, recarga USB-C y resistencia IP66 bajo lluvia",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del AirTag, que depende de pilas CR2032 desechables, el Knog Scout integra una batería recargable mediante puerto USB-C protegido por un tapón de silicona estanco. Con un uso urbano normal (armado diario durante la jornada laboral y sin disparos continuos de sirena), la autonomía real ronda los 4 a 6 meses por carga. Cuando baja del 20 %, la aplicación avisa para que lo conectes a un cargador o powerbank durante un par de horas sin siquiera desmontarlo del patinete.",
+        "Su sellado IP66 garantiza protección total frente a polvo fino y chorros de agua a presión desde cualquier ángulo. Esto es crítico en un patinete eléctrico, donde las salpicaduras de la rueda delantera o la lluvia lateral golpean directamente el mástil. Eso sí, asegúrate siempre de presionar bien la solapa de goma del puerto USB-C tras cada recarga y no uses hidrolimpiadoras de gasolinera directamente sobre la junta."
+      ]
+    },
+    {
+      "id": "limitaciones-aviso-antiascoso-y-candado",
+      "heading": "Limitaciones reales: el aviso anti-rastreo de Apple y por qué no sustituye al candado",
+      "level": 2,
+      "paragraphs": [
+        "Conviene conocer una limitación de privacidad impuesta por Apple y Google desde 2023–2024: si un ladrón roba tu patinete y lleva un iPhone (o Android moderno) encima, el sistema operativo detectará tras un tiempo desplazándose contigo que hay un rastreador ajeno en movimiento y le mostrará una alerta de 'Accesorio Find My detectado cerca de ti', permitiéndole incluso hacerlo sonar para localizarlo y arrancarlo.",
+        "Por esa razón, ningún localizador —ni el Knog Scout, ni el AirTag, ni un GPS— sustituye a un candado físico de acero cementado en U o plegable de nivel alto. El papel del Knog Scout es actuar como segunda capa de seguridad: primero frena al oportunista con los 85 dB cuando intenta forzar el candado en U; y segundo, si logran cortarlo con una radial, te ofrece una ventana de tiempo valiosa para rastrear el patinete antes de que el ladrón descubra el dispositivo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué localizador elegir según tu móvil y dónde aparcas",
+    "paragraphs": [
+      "La elección entre Knog Scout, Apple AirTag oculto o Invoxia GPS depende de dos factores objetivos: el teléfono que llevas en el bolsillo y el entorno donde dejas el patinete. Si usas iPhone y sueles aparcar el patinete candado en la puerta de comercios, universidades o terrazas de ciudad, el Knog Scout es la compra más completa porque suma la alarma de 85 dB y las notificaciones de movimiento en el momento exacto en que alguien toca el vehículo.",
+      "Si utilizas iPhone pero prefieres un montaje completamente invisible dentro de un reflector o bajo la tija sin preocuparte de recargar cada seis meses, un AirTag en soporte antirrobo oculto cumple perfectamente como seguro pasivo de recuperación. Por último, si eres usuario de Android o aparcas en zonas poco concurridas donde apenas pasan peatones con iPhone, invierte en un Invoxia GPS para tener seguimiento autónomo real sin depender de teléfonos ajenos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Knog Scout funciona con teléfonos Android?",
+      "answer": "No. El Knog Scout está certificado exclusivamente para la red Apple Find My y la aplicación de Knog solo está disponible para iOS (iPhone/iPad). Si tienes móvil Android, debes optar por un rastreador GPS celular como Invoxia o alternativas compatibles con la red Encontrar mi dispositivo de Google."
+    },
+    {
+      "question": "¿Se puede poner el Knog Scout en un Xiaomi o Segway sin tornillos de portabidón?",
+      "answer": "Sí. Aunque trae tornillos para roscas estándar de bicicleta (64 mm), puedes fijarlo en el mástil de cualquier patinete usando una abrazadera adaptadora de aluminio para tija con distancia de 64 mm, o bridas metálicas antivandálicas con base de goma para no rayar la pintura."
+    },
+    {
+      "question": "¿El Knog Scout me avisa al móvil si mueven el patinete cuando estoy lejos?",
+      "answer": "La alerta sonora de 85 dB salta siempre de forma local en el patinete, pero la notificación instantánea de movimiento en tu iPhone funciona por conexión Bluetooth directa (hasta unos 20–30 metros en exterior). Si estás a kilómetros de distancia, verás la ubicación actualizada vía red Find My, pero no recibirás el aviso de vibración al instante."
+    },
+    {
+      "question": "¿Cuánto dura la batería del Knog Scout y cómo se carga?",
+      "answer": "Su batería de polímero de litio dura hasta 6 meses en condiciones urbanas normales y se recarga mediante un cable USB-C estándar sin necesidad de quitar el localizador del patinete si acercas una batería portátil (powerbank)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-antirrobo-patinete-electrico",
+    "alarma-antirrobo-wsdcam-113-db",
+    "candado-u-lock-rockbros-acero",
+    "candado-abus-bordo-granit-6500",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

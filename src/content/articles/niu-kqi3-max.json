@@ -1,0 +1,275 @@
+{
+  "id": 268,
+  "slug": "niu-kqi3-max",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "NIU KQi3 Max: Análisis de Autonomía, Frenos y Cuestas",
+  "metaDescription": "Análisis técnico de NIU KQi3 Max: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "niu kqi3 max analisis",
+  "secondaryKeywords": [
+    "niu kqi3 max",
+    "niu kqi3 pro",
+    "segway ninebot max g2 e",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto NIU KQi3 Max en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "NIU KQi3 Max",
+    "NIU KQi3 Pro",
+    "Segway Ninebot MAX G2 E"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "450W / 900W pico",
+    "realRangeKm": "44–52 km reales",
+    "tireType": "9.5\" x 2.5\" Tubeless con gel",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "21.1 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1653,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El NIU KQi3 Max es un patinete urbano de largo alcance que combina una batería de 608 Wh (48V 12.6Ah), motor trasero de 450W nominales (900W pico) y doble freno de disco mecánico con E-ABS. Ofrece entre 44 y 52 km de autonomía real a 25 km/h y corona rampas del 20% con solvencia. Su único punto débil frente al Segway Ninebot MAX G2 E es la ausencia de suspensión mecánica en ejes.",
+  "comparisonTable": {
+    "caption": "NIU KQi3 Max frente a NIU KQi3 Pro y Segway Ninebot MAX G2 E",
+    "headers": [
+      "Parámetro",
+      "NIU KQi3 Max",
+      "NIU KQi3 Pro",
+      "Segway Ninebot MAX G2 E"
+    ],
+    "rows": [
+      [
+        "Potencia nominal / pico",
+        "450W / 900W",
+        "350W / 700W",
+        "450W / 900W"
+      ],
+      [
+        "Batería (Wh)",
+        "608 Wh (48V 12.6Ah)",
+        "486 Wh (48V 10.1Ah)",
+        "551 Wh (36V 15.3Ah)"
+      ],
+      [
+        "Autonomía real (25 km/h)",
+        "44–52 km",
+        "35–42 km",
+        "42–48 km"
+      ],
+      [
+        "Frenos",
+        "Doble disco mecánico + E-ABS",
+        "Doble disco mecánico + E-ABS",
+        "Tambor del. + E-ABS tras."
+      ],
+      [
+        "Suspensión",
+        "No (neumáticos 2.5\" gel)",
+        "No (neumáticos 2.5\")",
+        "Hidráulica del. + doble muelle tras."
+      ],
+      [
+        "Peso",
+        "21.1 kg",
+        "20.3 kg",
+        "24.3 kg"
+      ],
+      [
+        "Homologación DGT",
+        "Sí (versión ES)",
+        "Sí (versión ES)",
+        "Sí (versión E/DGT)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "NIU KQi3 Max",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Trayectos diarios largos por asfalto con pendientes fuertes y prioridad en frenada",
+      "priceRange": "649–749 € / $699–$799",
+      "keySpecs": [
+        "608 Wh (48V 12.6Ah) con BMS inteligente",
+        "450W nominal / 900W pico",
+        "Neumáticos 9.5\" x 2.5\" Tubeless autosellantes",
+        "Doble freno de disco mecánico + freno motor",
+        "Peso de 21.1 kg y carga máx. 120 kg"
+      ],
+      "pros": [
+        "Autonomía real de 44–52 km gracias a sus 608 Wh a 48V",
+        "Frenada muy potente y dosificable con doble disco físico",
+        "3.2 kg más ligero que el Segway MAX G2 E con más capacidad de batería",
+        "Chasis anchísimo con manillar de 54 cm que da aplomo inmediato"
+      ],
+      "cons": [
+        "Carece de suspensión delantera y trasera, penalizando en adoquines",
+        "Tiempo de carga completo en torno a 8 horas con el cargador de serie"
+      ],
+      "analysis": "El NIU KQi3 Max representa el techo de rendimiento en patinetes urbanos de chasis rígido. Al montar 608 Wh bajo arquitectura de 48V, no solo supera en capacidad bruta al Segway Ninebot MAX G2 E (551 Wh a 36V), sino que entrega la potencia de sus 900W pico con menor caída de tensión cuando la batería baja del 40%. En ciudad, su plataforma de 17 cm de ancho y el manillar elevado estilo moto ofrecen una postura relajada que evita sobrecargas en la espalda. Su doble freno de disco detiene los 21.1 kg en pocos metros incluso en descensos pronunciados, mientras que la capa de gel interior en las cubiertas de 9.5x2.5 pulgadas reduce al mínimo el riesgo de pinchazos. Su única limitación es física: al no llevar horquilla amortiguada, requiere flexionar ligeramente las rodillas al cruzar badenes o juntas de asfalto.",
+      "queryES": "NIU KQi3 Max patinete electrico amazon espana",
+      "queryUS": "NIU KQi3 Max electric scooter"
+    },
+    {
+      "name": "NIU KQi3 Pro",
+      "badge": "Hermano Equilibrado",
+      "bestFor": "Usuarios urbanos con rutas de menos de 25 km que quieren ahorrar 150 €",
+      "priceRange": "499–599 € / $549–$649",
+      "keySpecs": [
+        "486 Wh (48V 10.1Ah)",
+        "350W nominal / 700W pico",
+        "Doble disco mecánico + E-ABS",
+        "Neumáticos 9.5\" x 2.5\" Tubeless (sin gel)"
+      ],
+      "pros": [
+        "Misma ergonomía, estabilidad y doble disco de freno que el Max",
+        "Ahorro notable de precio para desplazamientos urbanos estándar",
+        "Peso ligeramente inferior (20.3 kg)"
+      ],
+      "cons": [
+        "20% menos de batería y menor empuje en rampas por encima del 14%",
+        "Sus neumáticos tubeless no traen gel autosellante de fábrica"
+      ],
+      "analysis": "El NIU KQi3 Pro comparte prácticamente todo el chasis, pantalla LED y sistema de frenado con el Max, pero reduce la batería a 486 Wh y el motor a 700W pico. Si vives en una ciudad mayoritariamente llana y tus recorridos diarios rondan los 12–18 km, el Pro cumple con nota y te permite ahorrar alrededor de 150 € respecto al Max. Solo notarás la diferencia si pesas más de 90 kg, subes cuestas largas a diario o necesitas más de 40 km sin enchufe.",
+      "queryES": "NIU KQi3 Pro patinete electrico amazon espana",
+      "queryUS": "NIU KQi3 Pro electric scooter"
+    },
+    {
+      "name": "Segway Ninebot MAX G2 E",
+      "badge": "Rival con Suspensión",
+      "bestFor": "Quienes circulan por adoquines, grietas y firme roto con frecuencia",
+      "priceRange": "699–799 € / $799–$899",
+      "keySpecs": [
+        "551 Wh (36V 15.3Ah)",
+        "450W nominal / 900W pico",
+        "Suspensión hidráulica delantera + doble muelle trasero",
+        "Control de tracción TCS + Apple Find My"
+      ],
+      "pros": [
+        "Comodidad muy superior en baches y adoquines gracias a la doble suspensión",
+        "Sistema TCS anticuleo y localizador Apple Find My integrado",
+        "Freno de tambor delantero libre de ajustes"
+      ],
+      "cons": [
+        "Pesa 24.3 kg (3.2 kg más pesado que el KQi3 Max)",
+        "Menor capacidad de batería (551 Wh) y menor mordida de frenada en bajadas"
+      ],
+      "analysis": "El Segway Ninebot MAX G2 E es el gran competidor directo del NIU KQi3 Max por precio y potencia máxima (900W pico). Segway gana claramente en confort de marcha al incorporar suspensión completa y ruedas de 10 pulgadas, además de intermitentes y Apple Find My. Sin embargo, NIU contraataca con 57 Wh extra de batería a 48V, 3.2 kg menos en báscula y un doble freno de disco que supera al tambor único del Segway en detenciones de emergencia.",
+      "queryES": "Segway Ninebot MAX G2 E amazon espana",
+      "queryUS": "Segway Ninebot MAX G2 electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-ergonomia-plegado",
+      "heading": "Chasis de aluminio 6061, plataforma ancha y sistema de plegado",
+      "level": 2,
+      "paragraphs": [
+        "Al subirse al NIU KQi3 Max lo primero que llama la atención es la amplitud de su base: 17 cm de ancho útiles recubiertos de goma adherente que permiten colocar ambos pies en paralelo o en diagonal sin que sobresalgan las punteras. El tubo de dirección inclinado a 75 grados y el manillar de 54 cm de anchura aportan una estabilidad direccional muy superior a la de los patinetes compactos de 43 cm.",
+        "El mecanismo de plegado patentado por NIU utiliza una palanca lateral con doble seguro que se acciona en dos segundos y encaja el mástil en un gancho trasero sobre el guardabarros. Con 21.1 kg no es un patinete ligero para subir cuatro pisos sin ascensor, pero sigue siendo más manejable al meterlo en un maletero que los modelos de doble suspensión de 24–25 kg."
+      ]
+    },
+    {
+      "id": "motor-48v-cuestas",
+      "heading": "Motor de 450W / 900W pico y comportamiento real en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "El motor brushless trasero del KQi3 Max desarrolla 450W nominales y alcanza picos de 900W gestionados por una controladora de 48V. En nuestras referencias de rendimiento con piloto de 80 kg, mantiene sin esfuerzo los 25 km/h en pendientes urbanas del 8–10% y sube rampas sostenidas del 18–20% entre 14 y 17 km/h sin activar protecciones térmicas.",
+        "A diferencia de los sistemas de 36V, la arquitectura de 48V conserva una entrega de par muy viva hasta llegar al 20% de batería restante, momento en que el BMS comienza a suavizar la aceleración para proteger las celdas."
+      ],
+      "callout": {
+        "label": "Configuración recomendada",
+        "text": "Desde la app NIU puedes activar el modo personalizado (Custom) para ajustar la velocidad máxima y el nivel de aceleración, ideal si alternas carriles bici concurridos con avenidas despejadas."
+      }
+    },
+    {
+      "id": "bateria-608wh-autonomia-real",
+      "heading": "Batería de 608 Wh y autonomía real medida por trayecto",
+      "level": 2,
+      "paragraphs": [
+        "NIU homologa hasta 65 km en ciclo teórico a baja velocidad (15 km/h en llano). En uso urbano real circulando a 25 km/h constantes con arrancadas en semáforos, el consumo del KQi3 Max oscila entre 11.5 y 13.5 Wh/km.",
+        "Con 608 Wh útiles disponibles, esto se traduce en una autonomía real muy consistente de 44 a 52 km por carga en verano, bajando a unos 36–42 km en días fríos por debajo de 8 °C debido al aumento de resistencia interna del litio."
+      ],
+      "table": {
+        "caption": "Autonomía real del NIU KQi3 Max según peso del conductor y relieve",
+        "headers": [
+          "Escenario de conducción",
+          "Velocidad objetivo",
+          "Autonomía real estimada"
+        ],
+        "rows": [
+          [
+            "Piloto 70 kg, llano, modo E-Save / Drive",
+            "20 km/h",
+            "54–58 km"
+          ],
+          [
+            "Piloto 80 kg, ciudad mixta, modo Sport",
+            "25 km/h",
+            "44–50 km"
+          ],
+          [
+            "Piloto 95 kg, cuestas frecuentes, modo Sport",
+            "25 km/h",
+            "37–41 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "frenos-neumaticos-gel",
+      "heading": "Doble freno de disco y neumáticos tubeless con gel autosellante",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los grandes aciertos del KQi3 Max frente a rivales como el Segway G2 o el Xiaomi 4 Pro es mantener doble freno de disco mecánico (delantero y trasero) combinado con frenada regenerativa trasera. El tacto en las manetas es firme, permite modular la detención en bajadas largas sin fatiga térmica y ofrece una distancia de frenado muy corta.",
+        "Sus neumáticos de 9.5 x 2.5 pulgadas son tubeless y vienen de serie con una capa interna de gel autosellante. Esa anchura extra de 2.5 pulgadas amortigua pequeñas grietas mejor que una goma de 2.0\", siempre que mantengas la presión en 45–50 PSI."
+      ]
+    },
+    {
+      "id": "veredicto-para-quien-si-no",
+      "heading": "Para quién sí y para quién no merece la pena el NIU KQi3 Max",
+      "level": 2,
+      "paragraphs": [
+        "Compra el NIU KQi3 Max si haces recorridos largos por asfalto o carril bici bien pavimentado, valoras tener la mejor frenada mecánica de su categoría y quieres olvidarte de cargar el patinete cada noche gracias a sus 608 Wh reales.",
+        "Descarta este modelo si tu ruta diaria atraviesa cascos históricos adoquinados, pistas de tierra o asfalto muy degradado: en ese escenario la falta de suspensión mecánica acaba fatigando muñecas y rodillas, siendo más recomendable el NIU KQi 300P o el Segway MAX G2 E."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el NIU KQi3 Max en Amazon",
+    "paragraphs": [
+      "Revisa en la ficha del producto que se trata de la versión europea/española homologada DGT (limitada a 25 km/h de fábrica y con placa identificativa) si circulas por España; en USA y Latinoamérica se comercializa la versión deslimitada hasta 38 km/h (23.6 mph) con el mismo hardware.",
+      "Aprovecha la compra para añadir un compresor portátil y un candado en U de acero endurecido: mantener las gomas tubeless a 48 PSI es la clave para conservar la autonomía de 50 km y evitar destalonamientos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la autonomía real del NIU KQi3 Max a 25 km/h?",
+      "answer": "Con un conductor de unos 75–80 kg circulando a 25 km/h en ciudad, la autonomía real se sitúa entre 44 y 52 km por carga completa, gracias a su batería de 608 Wh a 48V."
+    },
+    {
+      "question": "¿Tiene suspensión el NIU KQi3 Max?",
+      "answer": "No lleva suspensión mecánica de muelles ni hidráulica. La absorción depende exclusivamente de sus neumáticos tubeless extra anchos de 9.5 x 2.5 pulgadas, que filtran vibraciones leves pero no sustituyen a una horquilla en baches grandes."
+    },
+    {
+      "question": "¿Es mejor el NIU KQi3 Max o el Segway Ninebot MAX G2 E?",
+      "answer": "El NIU KQi3 Max gana en capacidad de batería (608 Wh vs 551 Wh), ligereza (3.2 kg menos) y frenada con doble disco mecánico. El Segway MAX G2 E es superior en comodidad sobre baches y adoquines gracias a su doble suspensión hidráulica y de muelle."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": 88,
+  "slug": "como-saber-si-patinete-esta-homologado-dgt",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Cómo Saber si tu Patinete Eléctrico Está Certificado por la DGT",
+  "metaDescription": "Guía técnica en español sobre como saber si un patinete esta homologado dgt: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como saber si un patinete esta homologado dgt",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como saber si un patinete esta homologado dgt",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Límite 25 km/h DGT",
+    "realRangeKm": "Norma VMP España",
+    "tireType": "Placa metálica + QR",
+    "dgtStatus": "Verificación oficial",
+    "weightKg": "Máx 50 kg VMP"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1656,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber si un patinete eléctrico está certificado por la DGT debes comprobar dos elementos físicos e informáticos: primero, que lleve remachada en el chasis la placa de marcaje metálica única con el código de certificado VMP (formato tipo A1234 o B1234); segundo, que su marca y modelo exacto figuren en el listado oficial de VMP certificados publicado en la web de la DGT (dgt.es).",
+  "comparisonTable": {
+    "caption": "Diferencias legales y técnicas entre un patinete certificado DGT y un modelo sin certificar",
+    "headers": [
+      "Requisito técnico / legal",
+      "Patinete Certificado DGT (Manual VMP)",
+      "Patinete Sin Certificar (pre-2024 o ilegal)"
+    ],
+    "rows": [
+      [
+        "Placa de marcaje metálica",
+        "Obligatoria, remachada en chasis y con número único",
+        "Inexistente (solo pegatina CE o número de serie simple)"
+      ],
+      [
+        "Velocidad máxima asistida",
+        "Limitada por diseño y firmware a 25 km/h (tolerancia ±10%)",
+        "Puede venir limitada o deslimitable por menú oculto"
+      ],
+      [
+        "Sistema de frenado",
+        "Dos frenos independientes (delantero y trasero) + luz de freno",
+        "Muchos antiguos montan un solo freno trasero o sin luz activa"
+      ],
+      [
+        "Circulación en España",
+        "Permitida indefinidamente cumpliendo ordenanzas municipales",
+        "Los anteriores al 22/01/2024 solo pueden circular hasta el 22/01/2027"
+      ],
+      [
+        "Estabilidad y neumáticos",
+        "Diámetro mínimo 203,2 mm (8\") y superficie rugosa en cubierta",
+        "Incluye modelos con ruedas de 6,5\" o lisas no conformes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia Homologada DGT",
+      "bestFor": "Usuarios que buscan un patinete 100% certificado para circular sin restricciones",
+      "priceRange": "449–549 € / $499–$579",
+      "keySpecs": [
+        "Placa de marcaje oficial DGT remachada en el chasis",
+        "Motor de 400W nominales (1000W pico) limitado a 25 km/h",
+        "Batería de 468 Wh (48V) con sistema de gestión BMS inteligente",
+        "Neumáticos de 10 pulgadas tubeless e intermitentes integrados"
+      ],
+      "pros": [
+        "Cumple íntegramente el Manual de características de los VMP de la DGT",
+        "Doble freno independiente (tambor delantero + E-ABS trasero) e iluminación completa",
+        "Chasis de acero al carbono muy rígido con soporte para placa visible"
+      ],
+      "cons": [
+        "Sin suspensión mecánica delantera ni trasera; todo el filtrado recae en la goma",
+        "Peso de 19 kg algo exigente para subir escaleras a diario"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) ejemplifica cómo debe venir equipado de fábrica un patinete homologado en España tras la entrada en vigor del Manual VMP. Incorpora su placa metálica remachada en el lateral de la base con el número de certificado, código QR y datos de velocidad máxima, además de intermitentes homologados en los extremos del manillar, catadióptricos laterales y traseros reglamentarios, timbre y pata de cabra. Frente a modelos antiguos de la marca como el M365 o el Essential, aporta un sistema eléctrico de 48V más eficiente en pendientes y un doble circuito de frenado independiente que garantiza la detención segura incluso si falla el freno eléctrico.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen DGT amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Mantenimiento Esencial VMP",
+      "bestFor": "Mantener la presión reglamentaria y evitar pinchazos en ruedas de 8,5\" y 10\"",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión máxima de 150 PSI con lectura digital en PSI y Bar",
+        "Modo específico para patinete eléctrico y parada automática",
+        "Batería interna recargable por USB-C",
+        "Boquilla de conexión rápida compatible con válvulas Schrader cortas"
+      ],
+      "pros": [
+        "Evita la pérdida de aire al desconectar gracias al adaptador rápido",
+        "Tamaño compacto ideal para llevar en la mochila o bolsa de manillar"
+      ],
+      "cons": [
+        "El latiguillo se calienta tras inflar varias ruedas seguidas desde cero",
+        "No incluye bolsa rígida impermeable de serie"
+      ],
+      "analysis": "Tener un patinete certificado por la DGT implica mantener sus elementos de seguridad en condiciones óptimas, y la presión de los neumáticos es el punto más descuidado. El Manual VMP exige neumáticos con superficie rugosa y buen estado de rodadura, pero una rueda tubeless de 10 pulgadas pierde entre 3 y 5 PSI cada dos semanas. El Xiaomi Portable Electric Air Compressor 2 permite ajustar exactamente 45–50 PSI en cuestión de segundos sin pelearte con bombas manuales de gasolinera que vacían la cámara al retirar la boquilla.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "placa-marcaje-y-certificado-vmp",
+      "heading": "La placa de marcaje metálica: el primer filtro visual",
+      "level": 2,
+      "paragraphs": [
+        "Desde el 22 de enero de 2024, ningún fabricante ni tienda puede comercializar en España un patinete eléctrico nuevo para circular por la vía pública sin la certificación de la Dirección General de Tráfico recogida en la Resolución de 12 de enero de 2022. La prueba física más inmediata de que un vehículo ha pasado el ensayo de laboratorio se encuentra en su placa de marcaje única.",
+        "No debes confundir esta placa con una pegatina genérica del marcado CE europeo ni con el número de serie grabado bajo la batería. La placa de la DGT es metálica, va fijada mediante remaches permanentes en un lugar visible del chasis (normalmente en el lateral izquierdo de la plataforma o en la parte baja del mástil) e incluye cinco datos obligatorios: velocidad máxima (25 km/h), número de serie o identificación, número de certificado VMP, año de fabricación y marca/modelo."
+      ],
+      "bullets": [
+        "Formato del número de certificado: suele comenzar por una letra y cuatro dígitos (por ejemplo, A1001 o B1045) asignados por el laboratorio autorizado.",
+        "Si la placa está impresa en papel adhesivo fácil de despegar o falta el código de certificado VMP, el patinete no está homologado por la DGT."
+      ],
+      "callout": {
+        "label": "Atención en Compras Online",
+        "text": "Algunos vendedores internacionales anuncian 'certificado CE' o 'homologado Europa' en el título, pero eso no equivale al certificado VMP español de la DGT. Exige siempre el número de certificado exacto antes de pagar."
+      }
+    },
+    {
+      "id": "como-comprobar-listado-oficial-dgt",
+      "heading": "Cómo verificar paso a paso el modelo en el listado oficial de la DGT",
+      "level": 2,
+      "paragraphs": [
+        "La comprobación definitiva no se hace mirando la caja del producto, sino contrastando los datos en la sede electrónica oficial de Tráfico. La DGT mantiene actualizado un registro público con todas las marcas, modelos y variantes de patinetes eléctricos que han superado las pruebas en laboratorios acreditados como Applus IDIADA o TÜV Rheinland.",
+        "Para realizar la verificación entra en la sección de Vehículos de Movilidad Personal de dgt.es y busca el apartado 'Marcas y modelos certificados'. Introduce la marca exacta (por ejemplo, Xiaomi, Segway, NIU o SmartGyro) y comprueba que coincide la denominación comercial exacta, ya que variantes muy parecidas —como un modelo global frente a su versión específica 'E' o 'DGT'— pueden tener hardware distinto."
+      ],
+      "bullets": [
+        "Paso 1: Localiza la referencia exacta del modelo en la ficha técnica o en la placa del patinete.",
+        "Paso 2: Accede al buscador oficial de VMP certificados en dgt.es.",
+        "Paso 3: Verifica que coinciden marca, modelo exacto y número de certificado VMP.",
+        "Paso 4: Comprueba que el vendedor te entrega la ficha reducida o certificado de características junto con la factura."
+      ]
+    },
+    {
+      "id": "requisitos-tecnicos-manual-vmp",
+      "heading": "Requisitos técnicos obligatorios que exige el Manual VMP",
+      "level": 2,
+      "paragraphs": [
+        "Incluso antes de buscar en la web de la DGT, una inspección rápida de los componentes del patinete permite descartar modelos que jamás obtendrían la certificación. El Manual de características VMP impone unos mínimos mecánicos y eléctricos pensados para evitar fallos estructurales y mejorar la visibilidad en tráfico compartido.",
+        "Entre los puntos más relevantes destacan el límite estricto de velocidad máxima a 25 km/h con sistema antimanipulación en el firmware, la presencia de dos frenos independientes (por ejemplo, freno de tambor o disco en una rueda y freno eléctrico o mecánico en la otra) capaces de ofrecer una deceleración mínima de 3,5 m/s², y un sistema de doble seguridad en el cierre de plegado para que el mástil no pueda abrirse accidentalmente en marcha."
+      ],
+      "bullets": [
+        "Iluminación: luz delantera blanca, luz trasera roja fija y luz de freno diferenciada.",
+        "Reflectantes: catadióptricos blanco delantero, rojos traseros y amarillos o blancos en los laterales.",
+        "Avisador acústico: timbre o bocina mecánica/eléctrica audible y pata de cabra lateral o caballete.",
+        "Seguridad térmica de batería: protección BMS frente a sobrecargas, cortocircuitos y doble aislamiento."
+      ]
+    },
+    {
+      "id": "plazo-2027-patinetes-anteriores-2024",
+      "heading": "Qué ocurre con los patinetes comprados antes de 2024 y la fecha límite de 2027",
+      "level": 2,
+      "paragraphs": [
+        "Si adquiriste tu patinete antes del 22 de enero de 2024 y no cuenta con placa de marcaje DGT, la normativa estableció una moratoria transitoria para no dejar obsoletos millones de vehículos de golpe. Estos patinetes antiguos pueden seguir circulando legalmente por las vías autorizadas hasta el 22 de enero de 2027, siempre que cumplan las normas básicas de circulación, velocidad máxima de 25 km/h y ordenanzas de cada ayuntamiento.",
+        "A partir del 22 de enero de 2027, únicamente podrán circular por la vía pública en España los VMP que dispongan de su certificado y placa de marcaje DGT. Esto significa que comprar hoy un patinete nuevo o de segunda mano sin homologación supone adquirir un vehículo con fecha de caducidad legal muy cercana."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-segunda-mano-marketplaces",
+      "heading": "Errores frecuentes al comprar en marketplaces o de segunda mano",
+      "level": 2,
+      "paragraphs": [
+        "El mercado de segunda mano y ciertos vendedores externos en marketplaces concentran la mayoría de confusiones. Un caso muy habitual es encontrar modelos populares como el Ninebot MAX G30 o el Xiaomi Mi Electric Scooter Pro 2 anunciados como 'aptos para DGT'. Aunque son modelos excelentes, sus tiradas fabricadas antes de 2023 no llevan la placa remachada ni constan en el registro con certificado retroactivo, por lo que no son homologables a posteriori.",
+        "Tampoco conviene fiarse de anuncios que ofrecen 'pegatinas de placa DGT' por diez euros: circular con una placa falsificada o sin correspondencia con el número de bastidor y el registro del fabricante conlleva sanciones administrativas graves e inmovilización del vehículo en controles policiales."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo homologar por mi cuenta un patinete antiguo comprando una placa metálica?",
+      "answer": "No. La certificación VMP corresponde al fabricante o importador tras superar ensayos destructivos y de laboratorio sobre el modelo completo. No existe un trámite individual tipo ITV para homologar un patinete antiguo sin certificado de fábrica."
+    },
+    {
+      "question": "¿Un patinete homologado por la DGT necesita seguro obligatorio o matrícula?",
+      "answer": "La normativa estatal ha ido avanzando hacia la creación de un registro de VMP y la exigencia de seguro de responsabilidad civil en determinados supuestos y ordenanzas locales. Aunque la placa de marcaje DGT no es una matrícula de tráfico tradicional, es imprescindible conservar la factura y el número de certificado para cualquier trámite de registro o póliza."
+    },
+    {
+      "question": "¿Qué multa conlleva circular con un patinete nuevo sin certificar o deslimitado?",
+      "answer": "Circular con un VMP que supere los 25 km/h por construcción o manipulación se considera infracción grave (puede alcanzar los 500 € y la retirada o inmovilización del vehículo por considerarse un ciclomotor sin homologación, seguro ni permiso de conducción)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "normativa-dgt-patinetes-electricos-espana",
+    "diferencia-wh-ah-voltios-bateria-patinete",
+    "mejores-bolsas-soportes-movil-patinete",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}

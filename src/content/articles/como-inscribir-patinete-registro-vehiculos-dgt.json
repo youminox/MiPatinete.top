@@ -1,0 +1,204 @@
+{
+  "id": 160,
+  "slug": "como-inscribir-patinete-registro-vehiculos-dgt",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Cómo Inscribir tu Patinete Eléctrico en el Registro Oficial de la DGT",
+  "metaDescription": "Guía técnica en español sobre como registrar patinete electrico en la dgt: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como registrar patinete electrico en la dgt",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como registrar patinete electrico en la dgt",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Normativa VMP España",
+    "realRangeKm": "Límite 25 km/h DGT",
+    "tireType": "Placa de marcaje VMP",
+    "dgtStatus": "Registro DGT / Certificado",
+    "weightKg": "Documentación obligatoria"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1445,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para inscribir un patinete eléctrico en el Registro de Vehículos Personales Ligeros (VMP) de la DGT, el vehículo debe contar con certificado de circulación VMP, placa de marcaje metálica remachada y número de serie/certificado legible. El trámite se realiza a través de la Sede Electrónica de la DGT con Cl@ve, certificado digital o DNIe (o mediante gestoría), aportando los datos técnicos del fabricante y obteniendo el identificador registral necesario para contratar el seguro obligatorio y portar la etiqueta identificativa.",
+  "comparisonTable": {
+    "caption": "Requisitos documentales y técnicos según la antigüedad y homologación del patinete en España",
+    "headers": [
+      "Situación del Patinete",
+      "Certificado VMP y Placa",
+      "Inscripción Registro DGT",
+      "Fecha Límite / Vigencia Legal",
+      "Qué Hacer"
+    ],
+    "rows": [
+      [
+        "Comprado nuevo desde enero de 2024",
+        "Obligatorio de fábrica (placa remachada + QR/código)",
+        "Directa con el número de certificado VMP",
+        "Obligatorio para circular y asegurar",
+        "Conservar ficha técnica y completar alta en Sede DGT"
+      ],
+      [
+        "Comprado antes de enero de 2024 (sin placa VMP)",
+        "Sin certificado oficial DGT",
+        "Régimen transitorio específico según normativa",
+        "Moratoria máxima hasta el 22 de enero de 2027",
+        "Verificar si el fabricante emite certificado o renovar por VMP homologado"
+      ],
+      [
+        "Patinete deslimitado o >25 km/h / con sillín >54 cm",
+        "No catalogado como VMP (es ciclomotor L1e-B)",
+        "No inscribible como VMP",
+        "Prohibido circular sin matrícula, permiso y seguro de ciclomotor",
+        "No usar en vía pública como patinete"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "100% Homologado DGT de Fábrica",
+      "bestFor": "Quienes necesitan renovar un patinete antiguo sin certificado antes del fin de la moratoria",
+      "priceRange": "479–549 € / $549–$599",
+      "keySpecs": [
+        "Certificado VMP DGT y placa metálica remachada",
+        "Velocidad limitada por software a 25 km/h",
+        "Batería 468 Wh y ruedas 10\" Tubeless",
+        "Intermitentes y catadióptricos homologados"
+      ],
+      "pros": [
+        "Incluye toda la documentación oficial y placa VMP para registro y seguro sin trámites extra",
+        "Motor de 400W nominales / 1000W pico legal dentro de la normativa española",
+        "Sistema de iluminación, timbre y doble freno conforme al Manual VMP"
+      ],
+      "cons": [
+        "Mayor peso (19 kg) que modelos antiguos no homologados como el M365",
+        "No admite modificaciones de firmware sin perder la validez del certificado"
+      ],
+      "analysis": "Con la entrada en vigor del registro obligatorio y el final del periodo transitorio para patinetes antiguos en enero de 2027, el Xiaomi Electric Scooter 4 Pro (2nd Gen) es una de las opciones más seguras para evitar rechazos administrativos. Llega con placa de marcaje metálica remachada en el chasis, número de certificado oficial listado en la web de la DGT, intermitentes homologados y limitación estricta a 25 km/h.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Mantenimiento Legal de Neumáticos",
+      "bestFor": "Mantener el patinete homologado en condiciones técnicas óptimas",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión digital hasta 150 PSI",
+        "Corte automático de precisión",
+        "Batería recargable USB-C",
+        "Apto para válvulas de Xiaomi y Segway"
+      ],
+      "pros": [
+        "Asegura el correcto funcionamiento de los neumáticos tubeless homologados",
+        "Evita deformaciones de cubierta que aumentan la distancia de frenado",
+        "Compacto y rápido para revisiones semanales"
+      ],
+      "cons": [
+        "Accesorio de mantenimiento, no relacionado con trámites administrativos",
+        "Requiere carga ocasional por USB-C"
+      ],
+      "analysis": "Cumplir con la normativa DGT no se limita a tener la placa de marcaje y el registro en regla: el vehículo debe conservar sus condiciones de seguridad vial, incluyendo el correcto inflado de sus neumáticos para garantizar la distancia de frenado exigida en el Manual de Características VMP. El Xiaomi Portable Electric Air Compressor 2 permite mantener las ruedas exactamente a 45–50 PSI.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-registro-dgt-y-por-que-existe",
+      "heading": "Qué es el Registro de VMP de la DGT y para qué sirve",
+      "level": 2,
+      "paragraphs": [
+        "El Registro de Vehículos Personales Ligeros de la Dirección General de Tráfico (DGT) nace como desarrollo de la Ley sobre Responsabilidad Civil y Seguro en la Circulación de Vehículos a Motor y del Manual de Características de los VMP. Su objetivo es vincular cada patinete eléctrico circulante con un titular identificado, paso previo indispensable para contratar el seguro obligatorio de responsabilidad civil y colocar la etiqueta identificativa.",
+        "A diferencia de un coche o una motocicleta convencional, el patinete eléctrico no pasa ITV periódica ni recibe una matrícula metálica grande de cuatro dígitos y tres letras, sino un código de inscripción registral asociado al número de serie del bastidor y al número de certificado VMP del fabricante."
+      ],
+      "bullets": [
+        "Facilita la identificación del vehículo en caso de robo o accidente urbano.",
+        "Es requisito previo para emitir la póliza de seguro obligatorio de responsabilidad civil.",
+        "Permite a las policías locales comprobar al instante si el vehículo cumple la normativa."
+      ]
+    },
+    {
+      "id": "datos-necesarios-antes-de-entrar-sede",
+      "heading": "Documentación y datos que debes tener a mano antes de iniciar el trámite",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acceder a la Sede Electrónica de la DGT, localiza la placa de marcaje metálica de tu patinete (habitualmente remachada en el lateral de la plataforma o en el tubo de dirección) y la ficha técnica en papel o PDF que venía en la caja. Sin el número de certificado VMP y el número de serie exacto, el formulario telemático no te dejará avanzar.",
+        "También necesitarás un método de identificación digital válido en España: Cl@ve PIN, Cl@ve Permanente, Certificado Digital de la FNMT o DNI electrónico con lector. Si no dispones de firma electrónica, el trámite puede delegarse en un gestor administrativo colegiado o realizarse de forma presencial solicitando cita previa en una Jefatura Provincial de Tráfico."
+      ],
+      "callout": {
+        "label": "Dónde mirar los códigos",
+        "text": "En la placa metálica de un patinete homologado verás el número de certificado (formato tipo A1001 o similar según marca), la marca, el modelo, el año de fabricación, la velocidad máxima (25 km/h) y el número de serie único."
+      }
+    },
+    {
+      "id": "pasos-inscripcion-sede-electronica",
+      "heading": "Paso a paso para inscribir el patinete en la Sede Electrónica de la DGT",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento digital está diseñado para completarse en menos de diez minutos si toda la documentación coincide con la base de datos de modelos homologados por la DGT. Una vez dentro del portal oficial (sede.dgt.gob.es), accede al apartado de Vehículos y selecciona el trámite de registro de Vehículos de Movilidad Personal.",
+        "Tras introducir tus datos personales como titular (o los del menor junto a su tutor legal si procede), el sistema solicitará el número de certificado VMP y el número de serie del bastidor, validando automáticamente la marca y el modelo. Al finalizar el pago de la tasa administrativa correspondiente (cuando aplique), podrás descargar el certificado de inscripción en PDF con el número registral asignado."
+      ],
+      "bullets": [
+        "1. Entra en sede.dgt.gob.es y autentícate con Cl@ve o Certificado Digital.",
+        "2. Introduce el número de certificado VMP y el número de serie grabado en el chasis.",
+        "3. Verifica que marca, modelo y titularidad son correctos y firma la solicitud.",
+        "4. Descarga el justificante registral y contrata el seguro obligatorio con ese código."
+      ]
+    },
+    {
+      "id": "que-pasa-con-patinetes-sin-certificado",
+      "heading": "Qué ocurre con los patinetes antiguos sin placa VMP tras enero de 2027",
+      "level": 2,
+      "paragraphs": [
+        "Todos los patinetes eléctricos comercializados en España antes del 22 de enero de 2024 pudieron circular bajo un periodo transitorio hasta el 22 de enero de 2027, aunque carecieran de certificado VMP. A partir de esa fecha límite, solo pueden circular por vías públicas los VMP debidamente certificados y con su placa de marcaje correspondiente.",
+        "Es importante recordar que ningún taller ni tienda puede 'homologar a posteriori' un patinete antiguo por su cuenta: la certificación VMP la obtiene el fabricante o importador ante un laboratorio autorizado para toda una serie de modelos. Si tu patinete de 2020–2023 no tiene certificado, la única vía legal para seguir circulando tras el fin de la moratoria es adquirir un modelo certificado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar o registrar un patinete este año",
+    "paragraphs": [
+      "Si vas a comprar un patinete en Amazon o en tienda física en España, comprueba siempre el listado oficial de marcas y modelos certificados en la web de la DGT (dgt.es/vmp) antes de pagar. Asegúrate de que el vendedor entrega el vehículo con la placa metálica remachada y no como un adhesivo suelto.",
+      "Una vez registrado, guarda una copia digital del certificado de inscripción y de la póliza de seguro en el móvil: en caso de control de la Policía Local o Guardia Civil, agilizarás la verificación al instante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo registrar un patinete eléctrico en la DGT si no tiene placa de marcaje VMP?",
+      "answer": "No con carácter definitivo como VMP certificado. Para la inscripción ordinaria se exige que el modelo cuente con certificado de circulación VMP emitido por el fabricante y su placa remachada. Los patinetes anteriores a 2024 sin certificado solo pudieron circular durante el periodo transitorio hasta enero de 2027."
+    },
+    {
+      "question": "¿El registro en la DGT sustituye al seguro obligatorio del patinete?",
+      "answer": "No, son trámites complementarios. Primero inscribes el patinete en el registro de la DGT para obtener su número identificador y, con ese identificador y el certificado VMP, contratas la póliza de seguro de responsabilidad civil obligatorio."
+    },
+    {
+      "question": "¿Dónde encuentro el número de serie y el certificado VMP de mi patinete?",
+      "answer": "Ambos figuran grabados en la placa metálica remachada en el lateral de la plataforma o en el tubo inferior del chasis, así como en la etiqueta de la caja original y en el certificado de conformidad que acompaña al manual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "que-hacer-en-caso-de-accidente-patinete-electrico",
+    "ahorro-anual-patinete-electrico-vs-coche-transporte",
+    "trucar-deslimitar-patinete-electrico-riesgos-multa",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 296,
+  "slug": "que-es-freno-regenerativo-kers-cuanto-recupera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Qué Es el Freno Regenerativo (KERS) y Cuánta Batería Recupera Realmente",
+  "metaDescription": "Guía técnica en español sobre que es kers freno regenerativo patinete: datos verificados, tabla práctica, mantenimiento y consejos reales en MiPatinete.top.",
+  "primaryKeyword": "que es kers freno regenerativo patinete",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre que es kers freno regenerativo patinete",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "350W–500W (con KERS / E-ABS)",
+    "realRangeKm": "+3% a +8% autonomía real",
+    "tireType": "10\" Tubeless (45–50 PSI)",
+    "dgtStatus": "Compatible con freno independiente VMP",
+    "weightKg": "16–22 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1308,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El freno regenerativo o KERS (Kinetic Energy Recovery System) aprovecha el motor brushless del patinete eléctrico como generador cuando sueltas el acelerador o accionas la maneta de freno, convirtiendo parte de la energía cinética de la marcha en electricidad que vuelve a la batería. En uso urbano real, el KERS recupera entre un 3% y un 8% de batería (1,5 a 3 km extra por carga), siendo más útil para ahorrar pastillas de freno y retener en bajadas que para multiplicar la autonomía.",
+  "comparisonTable": {
+    "caption": "Nivel de KERS y recuperación real de energía según escenario de uso",
+    "headers": [
+      "Configuración KERS (App)",
+      "Retención al soltar acelerador",
+      "Energía recuperada estimada",
+      "Cuándo usarla"
+    ],
+    "rows": [
+      [
+        "Bajo (Suave)",
+        "Mínima: el patinete planea por inercia",
+        "1% – 2%",
+        "Avenidas llanas para aprovechar la inercia sin perder velocidad"
+      ],
+      [
+        "Medio (Equilibrado)",
+        "Moderada: frenado progresivo suave",
+        "3% – 5%",
+        "Tráfico urbano con semáforos frecuentes"
+      ],
+      [
+        "Alto (Fuerte)",
+        "Intensa: permite conducir casi a un dedo",
+        "5% – 8% (hasta 10% en bajadas)",
+        "Ciudades con pendientes largas descendentes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "KERS Configurable en App",
+      "bestFor": "Usuarios que quieren ajustar la retención regenerativa desde Xiaomi Home",
+      "priceRange": "479–549 € / $519–$599",
+      "keySpecs": [
+        "KERS regulable (Bajo/Medio/Alto)",
+        "Freno tambor + E-ABS trasero",
+        "Batería 468 Wh (48V)",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Transición muy suave del freno eléctrico trasero sin tirones bruscos",
+        "Alarga la vida del freno de tambor delantero al asumir gran parte de la retención",
+        "Configuración rápida en tres niveles desde la aplicación oficial"
+      ],
+      "cons": [
+        "En nivel Alto frena bastante al soltar gas, reduciendo la inercia en llano",
+        "No sustituye al freno mecánico en paradas de emergencia"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) permite experimentar con precisión cómo funciona el KERS en un sistema moderno de 48V. Al llevar el motor en la rueda trasera y un freno de tambor delante, la frenada regenerativa actúa sobre el eje posterior de forma progresiva y estable. Configurado en nivel Medio o Alto en ciudad, reduce drásticamente el uso de la maneta mecánica en semáforos y aprovecha cada desaceleración para devolver unos vatios-hora extra al pack de 468 Wh.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Más Autonomía que el KERS",
+      "bestFor": "Ganar hasta un 10–15% de autonomía real manteniendo la presión correcta",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Control digital hasta 150 PSI",
+        "Batería USB-C",
+        "Boquilla rápida",
+        "Ideal para 45–50 PSI"
+      ],
+      "pros": [
+        "Recupera más autonomía real evitando rozamientos que cualquier sistema KERS",
+        "Previene pinchazos por pellizco en baches",
+        "Comprobación exacta en menos de un minuto"
+      ],
+      "cons": [
+        "No genera electricidad, solo evita desperdiciarla",
+        "Requiere revisión cada 10–15 días"
+      ],
+      "analysis": "Un dato curioso que pocos conductores conocen: circular con las ruedas 12 PSI por debajo de su presión recomendada desperdicia más energía por rozamiento de la que el KERS es capaz de recuperar en todo un trayecto. Si quieres exprimir la autonomía real de tu patinete, combinar un ajuste suave del KERS con la presión clavada a 45–50 PSI mediante el Xiaomi Air Compressor 2 te dará mejores resultados que forzar el freno regenerativo al máximo.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-kers-electrico",
+      "heading": "Cómo convierte el motor la frenada en electricidad",
+      "level": 2,
+      "paragraphs": [
+        "Un motor eléctrico brushless y un generador eléctrico son físicamente la misma máquina funcionando en sentido inverso. Cuando aceleras, la batería envía corriente alterna trifásica (modulada por la controladora) hacia las bobinas del estator para hacer girar los imanes de la rueda.",
+        "Cuando sueltas el acelerador por encima de cierta velocidad o aprietas la maneta de freno, la controladora invierte el flujo mediante sus MOSFET: el movimiento de la rueda induce corriente en las bobinas de cobre, generando una resistencia electromagnética que frena el patinete y enviando esa energía rectificada de vuelta hacia el BMS de la batería."
+      ]
+    },
+    {
+      "id": "cuanta-bateria-recupera-realmente",
+      "heading": "Por qué el KERS solo recupera entre un 3% y un 8% de autonomía",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores esperan que bajar una cuesta de 2 kilómetros recargue la batería un 20% o un 30%, pero la física impone límites estrictos. En un vehículo ligero como un patinete (80–100 kg en total frente a los 1.600 kg de un coche eléctrico), la energía cinética acumulada es relativamente pequeña y gran parte se pierde en resistencia aerodinámica y rodadura.",
+        "Además, las celdas de litio 18650 o 21700 admiten una corriente de carga limitada (especialmente si están frías). Si el BMS aceptara picos de 25 o 30 amperios durante una frenada brusca, degradaría los ánodos de grafito, por lo que la controladora limita la intensidad de regeneración a valores seguros."
+      ],
+      "bullets": [
+        "En terreno completamente llano, poner el KERS al máximo puede incluso gastar más batería si te obliga a volver a acelerar tras cada microcorte.",
+        "La máxima eficiencia del KERS se obtiene dejando rodar por inercia (nivel Bajo) y frenando suavemente con la maneta.",
+        "El beneficio más tangible a fin de año es el ahorro en pastillas y discos de freno."
+      ]
+    },
+    {
+      "id": "riesgo-bateria-al-100-por-ciento",
+      "heading": "Precaución crítica: qué pasa si usas KERS fuerte con la batería al 100%",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en lo alto de una colina, cargas el patinete al 100% (42V en un 36V, o 54.6V en un 48V) y sales inmediatamente cuesta abajo con el KERS activado al máximo, el freno regenerativo intentará inyectar corriente en una batería que ya está llena.",
+        "En modelos modernos, el BMS detecta la sobretensión y corta de golpe el freno regenerativo para proteger las celdas, dejándote sin retención eléctrica de forma repentina (y en casos antiguos, quemando algún MOSFET de la controladora). Si empiezas tu ruta en bajada, carga la batería al 90% o selecciona el KERS en nivel Bajo."
+      ],
+      "callout": {
+        "label": "Aviso de Seguridad",
+        "text": "Nunca confíes tu frenada de bajada únicamente al freno regenerativo tras desconectar el cargador al 100%. Usa siempre el freno mecánico de forma progresiva hasta que la batería baje al menos al 95%."
+      }
+    },
+    {
+      "id": "kers-nivel-bajo-vs-alto",
+      "heading": "Qué nivel de KERS conviene configurar en la app (Bajo, Medio o Alto)",
+      "level": 2,
+      "paragraphs": [
+        "El nivel Bajo (o desactivado al soltar gas, actuando solo al tocar la maneta de freno) es el más eficiente en recorridos llanos con pocos semáforos, porque permite aprovechar el planeo por inercia sin frenar el patinete cada vez que relajas el pulgar.",
+        "El nivel Medio o Alto resulta muy cómodo en entornos urbanos densos con paradas continuas o bajadas prolongadas, ya que te permite regular la velocidad prácticamente soltando el acelerador sin desgastar el freno mecánico."
+      ]
+    },
+    {
+      "id": "diferencia-kers-y-freno-motor",
+      "heading": "Diferencia entre freno regenerativo (KERS) y freno eléctrico convencional",
+      "level": 2,
+      "paragraphs": [
+        "Aunque casi todos los patinetes modernos llaman KERS a su freno eléctrico, conviene distinguir entre el frenado regenerativo puro (que devuelve energía a la batería) y el frenado electromagnético por cortocircuito de fases (que simplemente opone resistencia disipando la energía en calor en las bobinas).",
+        "Los sistemas actuales de Xiaomi, Segway o NIU combinan regeneración real a velocidades medias-altas con modulación electrónica E-ABS a baja velocidad para detener el patinete con suavidad sin bloquear la rueda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo sacar el máximo partido al KERS en tu día a día",
+    "paragraphs": [
+      "Configura el KERS en nivel Bajo si tu ruta es llana y busca anticipar los semáforos dejando que el patinete ruede por inercia; pasa a nivel Medio o Alto si circulas por zonas con desniveles descendentes frecuentes para evitar fatigar los frenos de disco o tambor. Y recuerda que mantener la presión de tus ruedas entre 45 y 50 PSI ahorra mucha más energía que cualquier ajuste regenerativo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El freno regenerativo KERS puede estropear la batería del patinete?",
+      "answer": "En condiciones normales no, porque el BMS regula la corriente de entrada. El único escenario de riesgo es bajar una cuesta larga con la batería recién cargada al 100%, donde el exceso de voltaje puede obligar al BMS a cortar la regeneración de golpe."
+    },
+    {
+      "question": "¿Por qué parece que gasto menos batería con el KERS en nivel Bajo?",
+      "answer": "Porque en llano es más eficiente aprovechar la inercia del patinete rodando libre que frenar cada vez que sueltas el acelerador y tener que volver a gastar energía eléctrica para recuperar los 25 km/h."
+    },
+    {
+      "question": "¿Todos los patinetes eléctricos tienen freno regenerativo?",
+      "answer": "La gran mayoría de patinetes urbanos con freno eléctrico o E-ABS incorporan algún grado de regeneración al frenar, aunque solo marcas como Xiaomi, Segway-Ninebot o NIU permiten ajustar la intensidad de retención desde su aplicación móvil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

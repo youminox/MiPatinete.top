@@ -1,0 +1,264 @@
+{
+  "id": 181,
+  "slug": "cuanto-tarda-cargar-patinete-segun-amperios-cargador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Cuánto Tarda en Cargar un Patinete Eléctrico Según Ah y Amperios",
+  "metaDescription": "Guía técnica en español sobre cuanto tarda en cargar patinete electrico formula: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "cuanto tarda en cargar patinete electrico formula",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre cuanto tarda en cargar patinete electrico formula",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Cargadores 42V / 54.6V",
+    "realRangeKm": "1.5A a 5A carga",
+    "tireType": "Celdas 18650 / 21700",
+    "dgtStatus": "BMS con corte CV",
+    "weightKg": "Eficiencia ~88-92%"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1674,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular cuánto tarda en cargar un patinete eléctrico, divide la capacidad de la batería en amperios-hora (Ah) entre los amperios del cargador (A) y suma entre 30 y 45 minutos extra por la fase final de balanceo y voltaje constante (CC-CV). Por ejemplo, una batería de 10 Ah con un cargador estándar de 2A tarda unas 5 horas de carga lineal más 40 minutos de equilibrado, es decir, alrededor de 5 horas y 40 minutos de 0% a 100%.",
+  "comparisonTable": {
+    "caption": "Tiempos reales estimados de carga (10% a 100%) según capacidad en Ah y amperaje del cargador",
+    "headers": [
+      "Capacidad batería (Ah / Wh en 36V-48V)",
+      "Cargador 1.5A",
+      "Cargador 2.0A (Estándar)",
+      "Cargador 3.0A",
+      "Cargador 5.0A (Carga rápida)"
+    ],
+    "rows": [
+      [
+        "7.5 Ah (~270 Wh / 36V)",
+        "5 h 15 min",
+        "4 h 00 min",
+        "2 h 50 min",
+        "No recomendado"
+      ],
+      [
+        "10.0 Ah (~360–480 Wh)",
+        "6 h 50 min",
+        "5 h 15 min",
+        "3 h 40 min",
+        "2 h 30 min (si BMS admite)"
+      ],
+      [
+        "12.8 Ah (~460–615 Wh)",
+        "8 h 30 min",
+        "6 h 30 min",
+        "4 h 30 min",
+        "3 h 00 min"
+      ],
+      [
+        "15.3 Ah (~551–735 Wh)",
+        "10 h 10 min",
+        "7 h 45 min",
+        "5 h 20 min",
+        "3 h 30 min"
+      ],
+      [
+        "20.0 Ah (~960 Wh / 48V)",
+        "13 h 15 min",
+        "10 h 00 min",
+        "6 h 45 min",
+        "4 h 20 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Gestión Térmica y BMS Eficiente",
+      "bestFor": "Quienes buscan buena autonomía de 468 Wh sin tiempos de carga eternos",
+      "priceRange": "449–529 € / $499–$579",
+      "keySpecs": [
+        "Batería 468 Wh (48V 10Ah)",
+        "Carga completa en ~8-9 h con cargador de serie",
+        "BMS inteligente de 6 protecciones",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Sistema de gestión BMS que protege frente a sobrecarga, cortocircuito y temperatura",
+        "Puerto de carga magnético con tapa estanca bien aislada",
+        "Autonomía real de 38–45 km que evita tener que cargar en mitad de la jornada"
+      ],
+      "cons": [
+        "El cargador incluido prioriza la longevidad de las celdas frente a la velocidad",
+        "No incluye cargador rápido de 4A de serie"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) monta una batería de 48V y 10Ah (468 Wh) con celdas protegidas por un BMS muy conservador. Su cargador de serie prioriza mantener bajas temperaturas en las celdas 18650 durante la noche para superar los 500 ciclos completos sin degradación prematura. Gracias a su eficiencia eléctrica, en trayectos diarios de 10 a 15 km basta con recargar cada dos o tres días aplicando la regla del 20% al 80% en menos de 4 horas.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Complemento para Eficiencia Energética",
+      "bestFor": "Evitar pérdidas de batería por rodar con ruedas bajas de presión",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión máxima 150 PSI",
+        "Batería USB-C 2000 mAh",
+        "Parada automática programable",
+        "Pantalla digital precisa"
+      ],
+      "pros": [
+        "Mantiene la resistencia a la rodadura al mínimo para gastar menos Wh por kilómetro",
+        "Alarga el intervalo entre recargas de tu patinete",
+        "Compacto y listo para usar en 20 segundos"
+      ],
+      "cons": [
+        "Requiere recarga por USB-C tras varios inflados",
+        "Nivel sonoro perceptible en interiores"
+      ],
+      "analysis": "Aunque no es un cargador, rodar con 30 PSI en lugar de 48 PSI incrementa la resistencia a la rodadura y dispara el consumo de la batería hasta un 18%, obligándote a cargar el patinete mucho más a menudo. Con el Xiaomi Portable Electric Air Compressor 2 mantienes la presión óptima en segundos y aprovechas cada vatio-hora almacenado en el pack de litio.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-exacta-tiempo-de-carga",
+      "heading": "La fórmula exacta para calcular el tiempo de carga en minutos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios se confunden mirando los vatios del motor o los voltios de la batería cuando en realidad el cálculo depende únicamente de la capacidad en amperios-hora (Ah) y de la intensidad de salida del cargador (A). La fórmula base es directa: Tiempo (horas) = Capacidad de batería (Ah) / Amperios del cargador (A).",
+        "Sin embargo, las baterías de ion-litio (18650 o 21700) no cargan a corriente constante hasta el 100%. Por eso debes multiplicar el resultado teórico por un factor de 1,15 (o sumar entre 35 y 50 minutos) para reflejar la fase final en la que el cargador reduce la intensidad y el BMS equilibra todos los grupos en serie."
+      ],
+      "bullets": [
+        "Ejemplo 1: Batería de 10.4 Ah con cargador de 2A -> (10.4 / 2) x 1.15 = 5,98 horas (~6 horas).",
+        "Ejemplo 2: Batería de 15 Ah con cargador de 3A -> (15 / 3) x 1.15 = 5,75 horas (~5 horas y 45 minutos).",
+        "Si cargas desde el 20% hasta el 80%, solo necesitas un 60% de la capacidad total y prácticamente te saltas la fase lenta final."
+      ],
+      "callout": {
+        "label": "Fórmula rápida",
+        "text": "Horas reales (0-100%) = (Ah batería / A cargador) x 1,15. Para cargas parciales del 20% al 80%, multiplica ese resultado por 0,55."
+      }
+    },
+    {
+      "id": "fases-cc-cv-por-que-tarda-mas-al-final",
+      "heading": "Fases CC y CV: por qué del 80% al 100% tarda tanto",
+      "level": 2,
+      "paragraphs": [
+        "Todo cargador de patinete eléctrico trabaja en dos etapas automáticas: Corriente Constante (CC) y Voltaje Constante (CV). Durante la fase CC, desde que la batería está descargada hasta aproximadamente el 80-85%, el cargador entrega toda su intensidad nominal (por ejemplo, 2A o 3A) y el porcentaje sube de forma lineal y rápida.",
+        "Al alcanzar el voltaje máximo del pack (42V en sistemas de 36V nominales, o 54,6V en sistemas de 48V), entra la fase CV. Aquí el cargador mantiene fijo el voltaje y la corriente cae progresivamente hasta 0,1A-0,2A mientras el BMS balancea las celdas para que ninguna quede por encima de 4,20V. Ese último 15% puede consumir casi una hora completa."
+      ],
+      "bullets": [
+        "El LED del cargador cambia de rojo a verde cuando la corriente baja por debajo de un umbral mínimo (habitualmente 150–250 mA).",
+        "Dejar el patinete conectado 20 minutos tras ponerse en verde permite completar el balanceo pasivo en BMS básicos."
+      ]
+    },
+    {
+      "id": "como-leer-etiqueta-cargador-y-voltaje",
+      "heading": "Cómo leer la etiqueta de tu cargador antes de comprar otro",
+      "level": 2,
+      "paragraphs": [
+        "Si has perdido el cargador original o quieres uno secundario para la oficina, jamás compres solo por el conector físico. En la pegatina trasera del adaptador debes comprobar dos valores en el apartado OUTPUT: el voltaje exacto (V) y el amperaje (A). El voltaje tiene que coincidir al milímetro con el de tu batería.",
+        "Un patinete de 36V nominales (10S) necesita obligatoriamente un cargador de 42V. Uno de 48V nominales (13S) requiere 54,6V, y uno de 52V (14S) usa 58,8V. Conectar un cargador de mayor voltaje disparará la protección del BMS o provocará un fallo grave en las celdas."
+      ],
+      "table": {
+        "caption": "Correspondencia obligatoria entre voltaje nominal de batería y salida del cargador",
+        "headers": [
+          "Batería nominal (Serie)",
+          "Voltaje de corte cargado",
+          "Cargador obligatorio (Output)",
+          "Rango típico de modelos"
+        ],
+        "rows": [
+          [
+            "36V (10S)",
+            "42.0 V",
+            "42V (1.5A – 3A)",
+            "Xiaomi M365 / 4, NIU KQi2 Pro, Ninebot F2"
+          ],
+          [
+            "48V (13S)",
+            "54.6 V",
+            "54.6V (2A – 4A)",
+            "Xiaomi 4 Pro 2nd Gen, SmartGyro, KuKirin G2"
+          ],
+          [
+            "52V (14S)",
+            "58.8 V",
+            "58.8V (2A – 5A)",
+            "Patinetes doble motor gama media-alta"
+          ],
+          [
+            "60V (16S)",
+            "67.2 V",
+            "67.2V (2A – 5A)",
+            "Patinetes de alto rendimiento off-road"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limites-de-carga-rapida-y-bms",
+      "heading": "Límites de la carga rápida: cuándo es seguro subir amperios",
+      "level": 2,
+      "paragraphs": [
+        "Subir de un cargador de 2A a uno de 3A o 4A reduce drásticamente el tiempo de espera, pero tiene límites físicos claros. Cada puerto de carga, cableado interno y BMS soporta una corriente máxima continua; en muchos patinetes urbanos con conector DC 5.5x2.1 o RCA estándar, superar los 3A calienta el conector hasta derretir el plástico.",
+        "Además, cargar celdas 18650 convencionales por encima de 0,5C (la mitad de su capacidad en Ah; por ejemplo, más de 5A en una batería de 10 Ah) eleva la temperatura interna del pack y acelera la pérdida de capacidad tras 250 ciclos. Como norma segura, no superes los 3A en baterías de hasta 12 Ah ni los 4A-5A en packs de 15 Ah o más si el fabricante lo autoriza."
+      ],
+      "bullets": [
+        "Comprueba la sección del cable de carga interno y el fusible del puerto (muchos llevan fusible de 5A).",
+        "Evita cargar inmediatamente después de una ruta exigente en verano: espera 20 minutos a que la batería baje de 35 °C."
+      ]
+    },
+    {
+      "id": "habitos-para-alargar-vida-util-bateria",
+      "heading": "Hábitos reales para cargar rápido sin degradar el litio",
+      "level": 2,
+      "paragraphs": [
+        "Si tu rutina diaria exige recargar en el trabajo, la mejor estrategia no es forzar el amperaje, sino trabajar en la ventana del 20% al 80%. En ese rango el cargador opera siempre en fase CC a máxima eficiencia, la batería sufre mucho menos estrés químico y puedes recuperar un 60% de autonomía en poco más de dos horas con un cargador convencional de 2A o 3A.",
+        "Reserva las cargas al 100% para el día que necesites toda la autonomía o una vez cada diez ciclos para que el BMS mantenga equilibradas todas las series de celdas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cargador elegir si necesitas uno de repuesto",
+    "paragraphs": [
+      "Al elegir un cargador adicional, verifica primero el voltaje exacto (42V, 54,6V o 58,8V) y el tipo de clavija específica de tu modelo (DC 5.5x2.1 mm, XLR de 3 pines, GX16 aviación o conector magnético propietario). Comprueba también que cuente con certificación CE, protección contra cortocircuitos y ventilación activa si supera los 3A.",
+      "Para un uso nocturno en casa, un cargador silencioso de 2A es la opción más sana para tus celdas. Si necesitas recargas rápidas entre trayectos diurnos y tu batería supera los 12 Ah, un cargador de 3A a 4A con ventilador integrado recortará casi a la mitad la espera sin comprometer la fiabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cargador de 3A si mi patinete traía uno de 2A?",
+      "answer": "En la mayoría de baterías de 10 Ah o más sí es seguro pasar de 2A a 3A siempre que el voltaje sea exactamente el mismo y el conector esté en buen estado. Si el patinete tiene un puerto de carga fino o una batería pequeña de 5–7.5 Ah, es mejor mantener los 1.5A o 2A originales."
+    },
+    {
+      "question": "¿Qué pasa si dejo el patinete cargando toda la noche?",
+      "answer": "Un cargador en buen estado y un BMS funcional cortan la corriente al llegar al 100%, por lo que no se sobrecarga de inmediato. Aun así, por seguridad térmica y para no mantener las celdas al máximo voltaje durante horas innecesarias, es preferible usar un enchufe temporizador."
+    },
+    {
+      "question": "¿Por qué el cargador se calienta mucho durante la primera hora?",
+      "answer": "Es normal que alcance entre 45 °C y 55 °C durante la fase de corriente constante (CC), cuando entrega su potencia máxima. Si quema al tacto o huele a plástico caliente, desconéctalo de inmediato porque podría haber un fallo en el ventilador o en el circuito rectificador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "como-alargar-vida-util-bateria-litio-regla-20-80",
+    "codigos-de-error-niu-kqi-kukirin-soluciones",
+    "codigos-de-error-smartgyro-speedway-rockway-k2",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

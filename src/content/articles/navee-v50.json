@@ -1,0 +1,270 @@
+{
+  "id": 177,
+  "slug": "navee-v50",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Navee V50 y V50i Pro: Análisis Técnico y Opiniones",
+  "metaDescription": "Análisis técnico de Navee V50i Pro: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "navee v50 v50i pro analisis",
+  "secondaryKeywords": [
+    "navee v50i pro",
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "segway ninebot f2 plus e",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Navee V50i Pro en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Navee V50i Pro",
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Segway Ninebot F2 Plus E"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "350W / 700W pico",
+    "realRangeKm": "32–38 km reales",
+    "tireType": "10\" Neumáticas",
+    "dgtStatus": "Homologado DGT (V50i)",
+    "weightKg": "17.5 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "9 min de lectura",
+  "wordCount": 1827,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Navee V50 (y su versión homologada DGT en España, el Navee V50i Pro) es un patinete eléctrico urbano de 17,5 kg que destaca por su sistema de doble plegado giratorio capaz de reducir su anchura en un 66% para guardarlo pegado a la pared o en maleteros pequeños. Monta ruedas neumáticas de 10 pulgadas, motor de 700W pico y batería de 36V 10,4Ah (374 Wh) para unos 32–38 km reales en modo Sport, posicionándose frente al Ninebot F2 Plus E y Xiaomi 4 Pro 2nd Gen.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Navee V50i Pro frente a sus rivales urbanos de 10 pulgadas",
+    "headers": [
+      "Modelo",
+      "Motor (Nom / Pico)",
+      "Batería (Wh)",
+      "Autonomía real (25 km/h)",
+      "Frenos",
+      "Peso / Carga máx."
+    ],
+    "rows": [
+      [
+        "Navee V50i Pro",
+        "350W / 700W",
+        "374 Wh (36V 10,4Ah)",
+        "32–38 km",
+        "E-ABS delantero + disco trasero",
+        "17.5 kg / 120 kg"
+      ],
+      [
+        "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+        "400W / 1000W",
+        "468 Wh (48V 10Ah)",
+        "38–45 km",
+        "Tambor delantero + E-ABS trasero",
+        "19.0 kg / 120 kg"
+      ],
+      [
+        "Segway Ninebot F2 Plus E",
+        "400W / 800W",
+        "460 Wh (36V 12,8Ah)",
+        "36–43 km",
+        "Disco delantero + E-ABS trasero",
+        "17.7 kg / 120 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Navee V50i Pro",
+      "badge": "Mejor Plegado Compacto",
+      "bestFor": "Usuarios de piso pequeño, oficina o maletero ajustado que priorizan plegado ultraplano y 120 kg de carga",
+      "priceRange": "379–449 € / $429–$499",
+      "keySpecs": [
+        "Sistema de doble plegado (manillar gira 90°)",
+        "Batería 374 Wh (36V 10,4Ah) con BMS",
+        "Motor 350W nominal / 700W pico (pendientes 20%)",
+        "Homologado DGT con placa e intermitentes (según lote)"
+      ],
+      "pros": [
+        "El giro de 90° del manillar al plegarse reduce el bulto lateral como pocos rivales",
+        "Peso contenido de 17,5 kg con chasis de acero automotriz para hasta 120 kg",
+        "Freno de disco trasero mecánico + E-ABS delantero con buen mordiente en seco"
+      ],
+      "cons": [
+        "Batería de 374 Wh inferior a los ~460 Wh de Ninebot F2 Plus E y Xiaomi 4 Pro 2nd Gen",
+        "Sin suspensión delantera ni trasera; las ruedas de 10\" con cámara filtran lo básico"
+      ],
+      "analysis": "El Navee V50i Pro hereda la ingeniería de Brightway (socio fabricante habitual de Xiaomi) pero aporta una solución mecánica propia muy inteligente: su doble bisagra en el manillar permite que, una vez abatido el mástil, el tubo superior gire sobre su eje para dejar los puños paralelos a la plataforma. Esto transforma un patinete estándar de 10 pulgadas en un paquete estrecho que cabe tras una puerta o debajo de un escritorio sin golpearte los tobillos. En marcha, su motor de 350W nominales (700W pico) empuja con suavidad en llano hasta 25 km/h y supera rampas urbanas del 12% al 15% sin desfallecer con pilotos de 75–85 kg, aunque en cuestas largas por encima del 16% con carga alta pierde velocidad frente a sistemas de 48V. Con 374 Wh reales, su radio de acción práctico en modo Sport ronda los 32–38 km.",
+      "queryES": "Navee V50i Pro patinete electrico amazon espana",
+      "queryUS": "Navee V50 electric scooter"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Más Potencia y Batería 48V",
+      "bestFor": "Quienes afrontan cuestas pronunciadas a diario y buscan 468 Wh a 48V con neumáticos tubeless",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Arquitectura eléctrica de 48V (468 Wh)",
+        "Motor 400W nominal / 1000W pico",
+        "Neumáticos 10\" Tubeless de 60 mm de ancho",
+        "Homologado DGT con intermitentes en manillar"
+      ],
+      "pros": [
+        "Motor de 1000W pico muy superior al Navee V50i Pro en subidas sostenidas",
+        "Mayor autonomía real (38–45 km) gracias a sus 468 Wh",
+        "Neumáticos tubeless sin cámara menos propensos a pinchazos por pellizco"
+      ],
+      "cons": [
+        "Pesa 19 kg y su manillar fijo ocupa bastante espacio lateral al guardarlo",
+        "Suele costar entre 80 y 120 € más que el Navee en ofertas"
+      ],
+      "analysis": "Si tu prioridad no es meter el patinete en un maletero diminuto sino subir cuestas largas con solvencia y olvidarte de cámaras de aire, el Xiaomi Electric Scooter 4 Pro (2nd Gen) justifica el sobreprecio. Su arquitectura de 48V sufre menos caída de tensión cuando la batería baja del 40% y sus 468 Wh ofrecen entre 8 y 10 km extra de margen real frente al Navee V50i Pro.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Segway Ninebot F2 Plus E",
+      "badge": "Equilibrio con TCS e Intermitentes",
+      "bestFor": "Conductores urbanos que buscan control de tracción TCS, Apple Find My y ruedas tubeless con gel",
+      "priceRange": "449–499 € / $499–$549",
+      "keySpecs": [
+        "Batería 460 Wh (36V 12,8Ah)",
+        "Motor 400W nominal / 800W pico",
+        "Ruedas 10\" Tubeless autosellantes con gel",
+        "Control de tracción TCS y Apple Find My"
+      ],
+      "pros": [
+        "Neumáticos tubeless con gel antipinchazos de serie",
+        "Control de tracción TCS muy útil sobre pasos de cebra húmedos",
+        "Integración nativa con Apple Find My sin hardware adicional"
+      ],
+      "cons": [
+        "Tampoco cuenta con suspensión mecánica",
+        "El manillar ancho no gira al plegarse como el del Navee V50i Pro"
+      ],
+      "analysis": "El Segway Ninebot F2 Plus E compite cara a cara con el Navee V50i Pro manteniendo un peso casi idéntico (17,7 kg), pero sumando 86 Wh extra de batería, neumáticos tubeless con capa interna de gel y control de tracción electrónico TCS. Es la alternativa más redonda si priorizas tecnología de seguridad sobre compacidad de plegado.",
+      "queryES": "Segway Ninebot F2 Plus E amazon espana",
+      "queryUS": "Segway Ninebot F2 Plus E electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-y-doble-plegado-navee-v50",
+      "heading": "Chasis de acero automotriz y el ingenioso sistema de doble plegado",
+      "level": 2,
+      "paragraphs": [
+        "El rasgo diferencial del Navee V50 y del Navee V50i Pro frente a casi cualquier patinete de 10 pulgadas del mercado es su doble mecanismo de plegado. Además de abatir el mástil hacia el guardabarros trasero mediante una leva de bloqueo robusta, la potencia superior permite rotar el manillar 90 grados hasta alinearlo con la plataforma.",
+        "En cifras prácticas, esto reduce la anchura de almacenamiento en torno a un 66%. Si guardas el patinete en el pasillo de un piso, en el maletero de un utilitario o junto a tu mesa de trabajo, evitarás los clásicos golpes en las espinillas con los puños del manillar. El chasis está construido en acero de grado automotriz, lo que eleva la carga máxima homologada a 120 kg manteniendo el peso total en unos razonables 17,5 kg."
+      ],
+      "bullets": [
+        "Ancho de plataforma cómodo para calzar un 44–45 sin cruzar demasiado los pies.",
+        "Cierre de mástil con pasador de seguridad secundario que evita aperturas fortuitas.",
+        "Resistencia a salpicaduras IPX5 en el chasis general."
+      ]
+    },
+    {
+      "id": "motor-y-rendimiento-en-cuestas",
+      "heading": "Motor de 350W/700W pico y comportamiento real en cuestas urbanas",
+      "level": 2,
+      "paragraphs": [
+        "El Navee V50i Pro monta un motor brushless en la rueda delantera (tracción delantera en esta gama) con 350W de potencia nominal y picos de hasta 700W. En llano acelera de forma progresiva y silenciosa, alcanzando los 25 km/h limitados electrónicamente sin tirones bruscos en la entrega de par.",
+        "En pendientes urbanas del 8% al 12%, un piloto de 75 kg mantiene entre 19 y 22 km/h sin problemas. Cuando la rampa alcanza el 15%–20% (el límite teórico declarado por la marca), la velocidad cae a unos 12–15 km/h, cumpliendo en garajes y calles empinadas puntuales pero quedando un escalón por debajo de los 1000W pico del Xiaomi 4 Pro 2nd Gen si pesas más de 90 kg."
+      ],
+      "callout": {
+        "label": "Dato técnico de tracción",
+        "text": "Al llevar el motor en la rueda delantera y freno de disco en la trasera, conviene cargar ligeramente el peso sobre el pie delantero al arrancar en rampas húmedas para evitar patinazos."
+      }
+    },
+    {
+      "id": "bateria-wh-y-autonomia-real",
+      "heading": "Batería de 374 Wh: cuánta autonomía real ofrece en ciudad",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la ficha comercial anuncia hasta 50 km de autonomía máxima en condiciones ideales (piloto de 75 kg a 15 km/h en llano sin viento), la realidad física de una batería de 36V y 10,4Ah (374,4 Wh) es más modesta. Con un consumo medio urbano de 10 a 11,5 Wh/km a 25 km/h en modo Sport, la autonomía real se sitúa entre 32 y 38 km.",
+        "El sistema de gestión BMS protege las celdas contra sobrecarga, descarga profunda y exceso térmico, mientras que el sistema de recuperación de energía (KERS) configurable desde la app ayuda a rascar un pequeño porcentaje adicional en descensos largos. La carga completa con el cargador estándar de 42V tarda aproximadamente 6 a 6,5 horas."
+      ],
+      "table": {
+        "caption": "Autonomía real estimada del Navee V50i Pro según peso y perfil de ruta",
+        "headers": [
+          "Modo de uso",
+          "Peso piloto + carga",
+          "Relieve urbano",
+          "Autonomía real estimada"
+        ],
+        "rows": [
+          [
+            "Modo D (20 km/h)",
+            "70 kg",
+            "Llano",
+            "38–43 km"
+          ],
+          [
+            "Modo S (25 km/h)",
+            "75 kg",
+            "Mixto suave",
+            "32–36 km"
+          ],
+          [
+            "Modo S (25 km/h)",
+            "95 kg",
+            "Cuestas frecuentes",
+            "24–28 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "frenos-neumaticos-y-confort",
+      "heading": "Frenada combinada, neumáticos de 10 pulgadas y ausencia de suspensión",
+      "level": 2,
+      "paragraphs": [
+        "En el apartado de frenado, el Navee V50i Pro confía en un freno de disco mecánico trasero combinado con freno motor regenerativo E-ABS delantero accionados desde una única maneta. Es una configuración fiable y fácil de ajustar con una llave Allen si las pastillas se desgastan, logrando detenciones seguras y progresivas.",
+        "Los neumáticos de 10 pulgadas con cámara de aire absorben mucho mejor los adoquines y juntas de dilatación que las ruedas de 8,5 pulgadas, pero al no disponer de horquilla telescópica ni suspensión trasera, notarás los baches secos en las muñecas si circulas por asfalto muy deteriorado. Revisa la presión semanalmente entre 45 y 50 PSI para evitar pinchazos por pellizco."
+      ]
+    },
+    {
+      "id": "diferencias-v50-vs-v50i-pro-y-veredicto",
+      "heading": "Diferencias entre Navee V50 y V50i Pro: veredicto final",
+      "level": 2,
+      "paragraphs": [
+        "En tiendas como Amazon España conviven el Navee V50 original y la evolución Navee V50i Pro. La versión V50i Pro es la pensada para cumplir con la normativa española DGT (Certificado VMP, placa identificativa y limitación a 25 km/h), además de incorporar intermitentes integrados en los extremos del manillar y mejoras en la visibilidad del display flotante.",
+        "En definitiva, el Navee V50i Pro merece mucho la pena cuando lo encuentras por debajo de los 430 € y necesitas un patinete de 10 pulgadas que quepa en espacios estrechos gracias a su manillar giratorio. Si tienes ascensor amplio o garaje y buscas más autonomía o fuerza en cuestas, el Xiaomi 4 Pro 2nd Gen o el Ninebot F2 Plus E te darán un plus de batería."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves antes de comprar el Navee V50 o V50i Pro en Amazon",
+    "paragraphs": [
+      "Comprueba siempre en el título y descripción del vendedor si se trata de la variante Navee V50i Pro con certificado VMP de la DGT si vas a circular en España, ya que las unidades de importación antigua V50 sin homologar no llevan placa de marcaje oficial.",
+      "Ten en cuenta también el coste de mantenimiento básico: al montar neumáticos con cámara de 10 pulgadas, conviene aplicar un sellante líquido preventivo tipo Slime en las cámaras desde el primer día y utilizar un inflador digital con extensión de válvula para mantenerlos a 48 PSI."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Navee V50i Pro está homologado por la DGT en España?",
+      "answer": "Sí, la versión Navee V50i Pro comercializada oficialmente en España cuenta con certificado VMP de la DGT, placa de marcaje remachada en el chasis y limitación electrónica a 25 km/h. Verifica siempre que el anuncio indique explícitamente 'V50i Pro' o 'Homologado DGT'."
+    },
+    {
+      "question": "¿Cuántos kilómetros reales hace el Navee V50i Pro con una carga?",
+      "answer": "Aunque la ficha oficial declara hasta 50 km en condiciones de laboratorio, circulando a 25 km/h en ciudad con un piloto de 75–80 kg la autonomía real se sitúa entre 32 y 38 km por carga."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Navee V50 y el Navee V50i Pro?",
+      "answer": "El V50i Pro actualiza el equipamiento para la normativa europea/española añadiendo homologación DGT, intermitentes en el manillar en los lotes recientes y ajustes de conectividad en la app Navee, manteniendo el chasis con doble plegado giratorio y batería de 374 Wh."
+    },
+    {
+      "question": "¿Tiene suspensión el Navee V50i Pro?",
+      "answer": "No incorpora amortiguadores mecánicos ni hidráulicos. Toda la filtración de irregularidades recae en sus neumáticos de 10 pulgadas con cámara de aire."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

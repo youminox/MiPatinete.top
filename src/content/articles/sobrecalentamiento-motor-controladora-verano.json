@@ -1,0 +1,208 @@
+{
+  "id": 114,
+  "slug": "sobrecalentamiento-motor-controladora-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Sobrecalentamiento de Motor y Controladora en Verano: Cómo Evitarlo",
+  "metaDescription": "Guía técnica en español sobre sobrecalentamiento motor controladora patinete verano: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "sobrecalentamiento motor controladora patinete verano",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre sobrecalentamiento motor controladora patinete verano",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W–1000W+",
+    "realRangeKm": "35–60 km reales",
+    "tireType": "10\" Tubeless a presión óptima",
+    "dgtStatus": "Protección térmica BMS",
+    "weightKg": "18–26 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1558,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sobrecalentamiento de motor y controladora en verano ocurre cuando la temperatura ambiente de 35–42 °C se suma a subidas prolongadas, ruedas bajas de presión o exceso de peso, superando los 75–85 °C en los MOSFET de la controladora o los 110 °C en los bobinados del motor. Para evitar cortes de potencia y averías, mantén los neumáticos entre 45 y 50 PSI, modera el modo Sport en rampas largas y nunca cargues la batería inmediatamente al llegar con el patinete caliente.",
+  "comparisonTable": {
+    "caption": "Umbrales térmicos críticos de motor, controladora y batería en patinetes eléctricos",
+    "headers": [
+      "Componente",
+      "Rango de trabajo normal",
+      "Umbral de alerta / recorte",
+      "Consecuencia si se supera"
+    ],
+    "rows": [
+      [
+        "Controladora (MOSFETs)",
+        "35 °C – 65 °C",
+        "75 °C – 85 °C (throttling)",
+        "Corte de potencia, error térmico o MOSFET quemado"
+      ],
+      [
+        "Motor Brushless (bobinado)",
+        "40 °C – 80 °C",
+        "100 °C – 115 °C",
+        "Pérdida de par, desmagnetización de imanes de neodimio"
+      ],
+      [
+        "Batería (celdas 18650/21700)",
+        "15 °C – 40 °C",
+        "45 °C – 55 °C (corte BMS)",
+        "Degradación acelerada, bloqueo de carga hasta enfriar"
+      ],
+      [
+        "Asfalto en verano (España/Latam)",
+        "45 °C – 60 °C al sol",
+        "Irradia calor directo al deck",
+        "Aumenta +10 °C la base del chasis de aluminio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Arquitectura 48V Más Fresca",
+      "bestFor": "Trayectos urbanos en climas cálidos con cuestas moderadas sin forzar amperaje",
+      "priceRange": "499–549 € / $529–$579",
+      "keySpecs": [
+        "Sistema de 48V (menor corriente para la misma potencia)",
+        "400W nominales / 1000W pico",
+        "Chasis de acero al carbono y plataforma ventilada",
+        "Sensores térmicos en BMS y controladora"
+      ],
+      "pros": [
+        "Trabajar a 48V reduce las pérdidas por efecto Joule (I²R) frente a modelos de 36V",
+        "Corte térmico preventivo limpio antes de dañar la electrónica",
+        "Homologado DGT con batería de 468 Wh"
+      ],
+      "cons": [
+        "En subidas extremas con +40 °C de ambiente conviene alternar modo D y S",
+        "No incluye pantalla de temperatura de motor en tiempo real"
+      ],
+      "analysis": "Desde el punto de vista eléctrico, los patinetes de 48V como el Xiaomi Electric Scooter 4 Pro (2nd Gen) disipan menos calor que un sistema equivalente de 36V al entregar la misma potencia en vatios, porque requieren menos amperios circulando por los cables de fase y los MOSFET de la controladora. Eso se traduce en mayor margen térmico durante los meses de julio y agosto en ciudades calurosas.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Prevención Térmica Nº1",
+      "bestFor": "Evitar que una rueda blanda dispare el consumo eléctrico y caliente motor y controladora",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Manómetro digital preciso hasta 150 PSI",
+        "Corte automático al alcanzar la presión fijada",
+        "Batería interna recargable USB-C",
+        "Boquilla de conexión rápida sin fugas"
+      ],
+      "pros": [
+        "Reduce hasta un 25% la resistencia a la rodadura frente a ruedas a 25 PSI",
+        "Previene el sobrecalentamiento por esfuerzo extra del motor en verano",
+        "Cabe en cualquier mochila o guantera"
+      ],
+      "cons": [
+        "Necesita recarga cada 8–10 inflados completos",
+        "El latiguillo se calienta tras inflar varias ruedas seguidas"
+      ],
+      "analysis": "Pocas averías de verano tienen un origen tan simple como rodar con 25 PSI en lugar de 48 PSI. Una cubierta blanda multiplica la superficie de contacto contra el asfalto caliente y obliga al motor a demandar picos continuos de corriente. Llevar el Xiaomi Portable Electric Air Compressor 2 para revisar presiones cada semana mantiene el consumo eléctrico bajo control.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-calientan-motor-y-controladora",
+      "heading": "Física del sobrecalentamiento: qué ocurre dentro del motor y la controladora",
+      "level": 2,
+      "paragraphs": [
+        "En un patinete eléctrico, el calor nace principalmente de la resistencia eléctrica al paso de la corriente (efecto Joule: P = I² × R). Cuando subes una cuesta al 15% con 90 kg de carga, la controladora puede enviar entre 20 y 35 amperios hacia las tres fases del motor brushless. Tanto los transistores MOSFET de la placa como los bobinados de cobre del estátor transforman parte de esa energía en calor.",
+        "En invierno, el aire a 10 °C y el chasis de aluminio 6061 disipan ese exceso térmico sin dificultad. En pleno verano, con aire a 38 °C y el asfalto irradiando a 55 °C justo debajo de la plataforma, el gradiente térmico cae a la mitad. La controladora, encerrada en un compartimento estanco IPX4/IPX5 sin ventilador activo, alcanza rápidamente los 75–85 °C y activa el recorte de potencia (throttling) o un código de error térmico."
+      ],
+      "bullets": [
+        "Los códigos de error más habituales por calor muestran iconos de termómetro o errores tipo E14/E15/E40 según fabricante.",
+        "Superar los 115 °C en el motor puede degradar el barniz aislante del cobre y debilitar los imanes de neodimio de forma irreversible."
+      ]
+    },
+    {
+      "id": "errores-que-disparan-la-temperatura-en-verano",
+      "heading": "5 factores que disparan la temperatura en julio y agosto",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la temperatura exterior, casi todos los fallos térmicos en verano se deben a hábitos evitables que multiplican los amperios demandados al sistema:",
+        "1) Presión baja en los neumáticos: bajar de 45 PSI a 25 PSI aumenta drásticamente la resistencia a la rodadura y el consumo en amperios. 2) Ir a fondo en modo Sport en pendientes largas: el motor gira por debajo de su régimen óptimo de eficiencia (eficiencia cae del 82% al 55%) y convierte casi la mitad de la batería en calor. 3) Carga excesiva o llevar mochila pesada en cuestas pronunciadas. 4) Frenado regenerativo KERS al máximo bajando puertos largos con la batería al 100%, lo que recalienta controladora y BMS. 5) Dejar el patinete aparcado al sol directo antes de iniciar la marcha."
+      ]
+    },
+    {
+      "id": "como-evitar-el-sobrecalentamiento-paso-a-paso",
+      "heading": "Protocolo práctico para proteger tu patinete en olas de calor",
+      "level": 2,
+      "paragraphs": [
+        "Si circulas habitualmente con más de 35 °C de ambiente, ajusta tres parámetros sencillos. Primero, infla las ruedas de 8.5 o 10 pulgadas entre 45 y 50 PSI (3.1 a 3.4 Bar) según tu peso; el patinete rodará más suelto y la controladora trabajará mucho más fresca.",
+        "Segundo, en rampas largas superiores al 10%, ayuda con un par de impulsos con el pie al arrancar y regula el gatillo al 70–80% o cambia a modo Drive si notas que el motor pierde ritmo. Tercero, configura el freno regenerativo (KERS) en nivel bajo o medio durante el verano para no someter a los MOSFET a corrientes inversas continuas en cada semáforo."
+      ],
+      "callout": {
+        "label": "Regla de Oro Post-Ruta",
+        "text": "Nunca conectes el cargador nada más llegar a casa en verano. Deja reposar el patinete entre 30 y 45 minutos a la sombra para que la batería y la controladora bajen por debajo de 35 °C antes de iniciar la carga."
+      }
+    },
+    {
+      "id": "que-hacer-si-salta-alerta-termica",
+      "heading": "Qué hacer si el patinete corta potencia o marca error térmico en marcha",
+      "level": 2,
+      "paragraphs": [
+        "Si notas pérdida súbita de aceleración, tirones o aparece una alerta de temperatura en el display, detente en una zona segura a la sombra y apaga el patinete durante 15 o 20 minutos. No intentes forzar reinicios continuos para subir la cuesta restante, porque podrías fundir una pista de la controladora o derretir los conectores de fase tipo bullet/MT60.",
+        "Toca con precaución la tapa lateral del motor o la base inferior del deck: si quema al contacto (más de 60–65 °C externos), espera a que temple. En modelos con pasta o almohadillas térmicas (thermal pads) entre la caja de la controladora y el chasis, revisar y renovar esa almohadilla cada dos años mejora notablemente la transferencia de calor hacia el aluminio."
+      ]
+    },
+    {
+      "id": "diferencias-36v-48v-y-doble-motor",
+      "heading": "Por qué los sistemas de 48V, 52V y doble motor soportan mejor el calor",
+      "level": 2,
+      "paragraphs": [
+        "Para entregar 800W reales en una subida, un sistema de 36V necesita extraer unos 22.2 amperios, mientras que un patinete de 48V solo necesita 16.6 amperios y uno de 52V baja a 15.3 amperios. Como el calor generado crece con el cuadrado de la corriente (I²), reducir un 25% los amperios disminuye casi un 44% el calentamiento resistivo en cables y controladora.",
+        "En usuarios de más de 85 kg que viven en ciudades con cuestas fuertes y veranos extremos (Madrid, Sevilla, Zaragoza, Ciudad de México o Santiago), elegir un modelo de 48V o doble motor reparte la carga térmica y evita cortes prematuros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir patinete si vives en una zona muy calurosa y con pendientes",
+    "paragraphs": [
+      "Si estás valorando comprar patinete y en tu ciudad se superan los 36 °C durante varios meses al año, prioriza arquitecturas de 48V o superiores frente a los clásicos 36V de entrada, especialmente si pesas más de 80 kg o tienes rampas de garaje y avenidas en cuesta. Revisa también que el chasis sea de aluminio 6061 con buena masa metálica en contacto con la controladora.",
+      "Evita los neumáticos macizos tipo honeycomb en motores muy exigidos: transmiten más vibración y ofrecen menor absorción, aunque tampoco pinchan. Un neumático tubeless de 10 pulgadas a 48 PSI ofrece la menor resistencia a la rodadura y ayuda directamente a mantener fresca toda la electrónica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es normal que el motor del patinete queme al tacto en verano?",
+      "answer": "Es habitual que la carcasa exterior alcance entre 50 °C y 65 °C tras subir cuestas con 35–40 °C de ambiente. Si puedes mantener la mano 2 o 3 segundos sin quemarte está dentro de lo normal; si quema al instante y el patinete pierde fuerza, debes detenerte a enfriar."
+    },
+    {
+      "question": "¿Puedo echar agua fría al motor para enfriarlo más rápido?",
+      "answer": "No lo hagas nunca. Un choque térmico brusco con agua fría sobre un motor a 70–80 °C genera condensación interna por diferencia de presión y puede dañar los rodamientos sellados, los sensores Hall o provocar cortocircuitos aunque tenga certificación IPX4/IPX5."
+    },
+    {
+      "question": "¿Por qué no me deja cargar el patinete al llegar en verano?",
+      "answer": "La mayoría de BMS modernos incorporan un sensor NTC que bloquea la carga cuando las celdas superan los 45 °C para evitar degradación química o riesgo de incendio. Espera entre 30 y 45 minutos a la sombra y volverá a cargar con normalidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

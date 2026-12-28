@@ -1,0 +1,229 @@
+{
+  "id": 40,
+  "slug": "como-afecta-frio-invierno-bateria-patinete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Cómo Afecta el Frío del Invierno a la Batería de tu Patinete Eléctrico",
+  "metaDescription": "Guía técnica en español sobre frio invierno bateria patinete electrico autonomia: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "frio invierno bateria patinete electrico autonomia",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre frio invierno bateria patinete electrico autonomia",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Pérdida 15%–30% bajo 5 °C",
+    "realRangeKm": "Recuperable al subir a 20 °C",
+    "tireType": "Compensar +3 PSI en invierno",
+    "dgtStatus": "Carga segura solo > 5 °C",
+    "weightKg": "Almacenar al 50–60% SOC"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1653,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El frío invernal por debajo de los 5 °C reduce temporalmente la autonomía de un patinete eléctrico entre un 15% y un 30% debido al aumento de la resistencia interna del electrolito en las celdas de litio. No es un daño permanente si cuidas la carga: el verdadero peligro es enchufar el cargador con la batería helada (por debajo de 0 °C), ya que provoca recubrimiento de litio metálico (lithium plating) irreversible. Deja aclimatar el patinete 30 minutos en casa antes de cargarlo.",
+  "comparisonTable": {
+    "caption": "Comportamiento de una batería de ion-litio (18650/21700) según la temperatura ambiente",
+    "headers": [
+      "Temperatura ambiente",
+      "Capacidad útil disponible",
+      "Caída de voltaje (Voltage Sag)",
+      "¿Es seguro cargar?",
+      "Recomendación operativa"
+    ],
+    "rows": [
+      [
+        "20 °C – 25 °C (óptima)",
+        "100% (referencia)",
+        "Mínima",
+        "Sí, carga estándar",
+        "Rendimiento nominal completo"
+      ],
+      [
+        "10 °C – 15 °C (otoño)",
+        "90% – 94%",
+        "Leve (-0,5V en pico)",
+        "Sí, sin restricciones",
+        "Revisar presión de ruedas (+1,5 PSI)"
+      ],
+      [
+        "0 °C – 5 °C (invierno frío)",
+        "75% – 82%",
+        "Moderada-alta",
+        "Esperar 20–30 min en interior",
+        "Evitar aceleraciones bruscas en frío"
+      ],
+      [
+        "-5 °C – 0 °C (helada)",
+        "65% – 72%",
+        "Severa (riesgo corte BMS)",
+        "PROHIBIDO cargar directo",
+        "Aclimatar 45–60 min antes de enchufar"
+      ],
+      [
+        "Bajo -10 °C",
+        "50% – 60%",
+        "Crítica (potencia limitada)",
+        "PROHIBIDO cargar",
+        "No guardar el patinete en exterior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "BMS Térmico Fiable",
+      "bestFor": "Desplazamientos diarios en invierno con buena reserva de Wh",
+      "priceRange": "449–529 € / $499–$579",
+      "keySpecs": [
+        "Batería 468 Wh (48V) con protección térmica de carga",
+        "Resistencia IPX4 frente a salpicaduras y humedad invernal",
+        "Neumáticos 10\" Tubeless de buen agarre en asfalto frío",
+        "Motor 400W / 1000W pico con entrega progresiva"
+      ],
+      "pros": [
+        "Colchón de 468 Wh que permite superar los 28–32 km incluso en días de 2 °C",
+        "BMS inteligente que bloquea la carga si detecta celdas por debajo de su umbral seguro",
+        "Sistema de 48V menos propenso a cortes prematuros por voltage sag"
+      ],
+      "cons": [
+        "La certificación IPX4 protege de lluvia ligera, no de charcos profundos o lavado a presión",
+        "Las gomas de serie requieren bajar ligeramente la velocidad en pasos de cebra mojados"
+      ],
+      "analysis": "En invierno, partir de una batería pequeña de 275 Wh suele traducirse en quedarse sin asistencia antes de volver a casa. El Xiaomi Electric Scooter 4 Pro (2nd Gen) parte con 468 Wh a 48V, una reserva lo bastante holgada como para absorber una caída térmica del 20% sin comprometer trayectos urbanos de 20–25 km. Además, su BMS integra sensores NTC que monitorizan la temperatura del pack y cortan la entrada de corriente si detectan condiciones térmicas anómalas, protegiendo las celdas frente a cargas descuidadas tras aparcar en la calle.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Ajuste Invernal de PSI",
+      "bestFor": "Compensar la caída de presión térmica en neumáticos cada semana",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Lectura digital precisa de 3 a 150 PSI",
+        "Compensa la ley de gases ideales en días fríos",
+        "Batería interna recargable por USB-C",
+        "Luz LED integrada para revisar válvulas de noche"
+      ],
+      "pros": [
+        "Evita rodar con ruedas blandas cuando la temperatura cae de 20 °C a 2 °C",
+        "Reduce la resistencia a la rodadura justo cuando la batería rinde menos",
+        "Cabe en cualquier mochila o bolsa de manillar"
+      ],
+      "cons": [
+        "Con frío extremo su batería interna también pierde algo de autonomía",
+        "Hay que limpiar el barro de la válvula antes de roscar la boquilla"
+      ],
+      "analysis": "Pocas guías mencionan que el frío no solo castiga la química del litio: por física básica de los gases, cada 10 °C que baja la temperatura ambiente, la presión de tus ruedas cae entre 1,5 y 2 PSI. Si inflaste a 45 PSI en octubre a 22 °C, en enero a 2 °C estarás rodando a 41 PSI o menos, sumando rozamiento extra a una batería ya mermada. El Xiaomi Portable Electric Air Compressor 2 te permite verificar y reponer esos PSI en 20 segundos antes de salir, recuperando varios kilómetros de alcance real.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "electroquimica-frio-celdas-litio",
+      "heading": "Qué ocurre dentro de las celdas 18650 y 21700 cuando baja el termómetro",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías de ion-litio dependen del movimiento de iones entre el ánodo de grafito y el cátodo a través de un electrolito líquido. Cuando la temperatura desciende por debajo de los 10 °C, la viscosidad de ese electrolito aumenta notablemente y la movilidad iónica se ralentiza. El efecto inmediato es un incremento brusco de la resistencia interna de cada celda.",
+        "Al acelerar en un día de 0 °C, esa resistencia interna extra provoca una caída de tensión instantánea (voltage sag). Puedes ver cómo el indicador del manillar pasa de tres rayas a una sola al subir una rampa, para luego volver a subir cuando dejas de acelerar. No es que la energía haya desaparecido: está temporalmente bloqueada por la lentitud química."
+      ],
+      "bullets": [
+        "A 0 °C la resistencia interna puede duplicarse respecto a 25 °C.",
+        "En cuanto la batería vuelve a 20 °C en interior, recupera prácticamente el 100% de su capacidad disponible."
+      ]
+    },
+    {
+      "id": "peligro-real-cargar-en-frio",
+      "heading": "El error irreversible: enchufar el cargador con la batería helada",
+      "level": 2,
+      "paragraphs": [
+        "Circular con frío reduce la autonomía de forma temporal, pero cargar el patinete por debajo de 0 °C a 5 °C destruye la batería de forma permanente. Cuando el ánodo de grafito está frío, no puede intercalar los iones de litio al ritmo que los envía el cargador de 42V o 54,6V.",
+        "En lugar de integrarse en el grafito, el litio se deposita en la superficie formando litio metálico (lithium plating) y dendritas. Este fenómeno reduce para siempre la capacidad útil en Wh, eleva el riesgo de cortocircuito interno y degrada el pack en cuestión de pocas semanas."
+      ],
+      "callout": {
+        "label": "Protocolo obligatorio tras llegar de la calle",
+        "text": "Si has rodado por debajo de 5 °C o el patinete ha dormido en un garaje sin calefacción, espera entre 30 y 45 minutos dentro de casa antes de conectar el cargador para que el núcleo del pack alcance al menos 10–15 °C."
+      }
+    },
+    {
+      "id": "frio-presion-ruedas-y-agarre",
+      "heading": "El doble castigo: menor presión de aire y asfalto frío",
+      "level": 2,
+      "paragraphs": [
+        "La pérdida de autonomía en invierno no es culpa exclusiva de la batería. El aire frío es más denso y ocupa menos volumen, lo que reduce la presión de tus neumáticos entre 1,5 y 2 PSI por cada 10 °C de descenso térmico. Circular con ruedas blandas aumenta la huella de contacto y dispara el consumo del motor.",
+        "Además, el caucho de las cubiertas se endurece con el frío, perdiendo agarre sobre pintura vial, adoquines húmedos o tapas de alcantarilla. En invierno conviene revisar la presión semanalmente en frío y no apurar las inclinaciones en rotondas."
+      ]
+    },
+    {
+      "id": "almacenamiento-invernal-sin-uso",
+      "heading": "Cómo guardar el patinete si no lo vas a usar durante semanas",
+      "level": 2,
+      "paragraphs": [
+        "Si las lluvias o el frío te obligan a dejar el patinete aparcado un par de meses, el peor error es guardarlo al 100% de carga o completamente vacío. Al 100%, el voltaje elevado (4,2V por celda) acelera la oxidación del electrolito; por debajo del 10%, la autodescarga del BMS puede llevar las celdas por debajo de 2,5V y bloquear el pack para siempre.",
+        "El punto óptimo de almacenamiento invernal es entre el 50% y el 60% de carga (unos 3,8V por celda), en un lugar seco entre 12 °C y 20 °C. Revisa el porcentaje una vez al mes y da un breve toque de carga si baja del 35%."
+      ],
+      "bullets": [
+        "Nivel ideal de guardado: 50% – 60% de batería.",
+        "Desconecta accesorios USB o localizadores conectados directamente a la línea principal si consumen en reposo.",
+        "Limpia restos de sal de carretera de los bajos del deck para evitar corrosión en tornillería y tapa de batería."
+      ]
+    },
+    {
+      "id": "consejos-practicos-invierno",
+      "heading": "Trucos sencillos para perder menos kilómetros en días helados",
+      "level": 2,
+      "paragraphs": [
+        "Guardar el patinete dentro de casa en lugar de en un trastero exterior te da una ventaja enorme: sales a rodar con el pack a 20 °C. Durante los primeros 10–15 minutos, la propia descarga de corriente genera calor interno suficiente para mantener las celdas templadas incluso si fuera hace 3 °C.",
+        "Evita acelerar a fondo en los primeros metros cuando el patinete lleva rato parado en la calle y limita el uso del freno regenerativo al máximo si sales con la batería recién cargada al 100%, ya que las celdas frías aceptan muy mal la corriente de regeneración."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo preparar tu equipo de movilidad para el invierno",
+    "paragraphs": [
+      "Si vives en zonas donde las mañanas bajan de 5 °C, calcula tu compra con un margen de seguridad del 25% sobre tu trayecto diario real. Si necesitas hacer 20 km al día, elige un patinete capaz de ofrecer al menos 28–30 km reales en verano (generalmente baterías de 450 Wh a 550 Wh).",
+      "Acompaña el patinete con un compresor portátil digital para mantener los 48–50 PSI pese al frío, y prioriza modelos con protección IPX4 o IPX5 real en la bandeja inferior y guardabarros largos para proteger la electrónica de la humedad constante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El frío estropea la batería para siempre o solo baja la autonomía en ese momento?",
+      "answer": "Circular con frío solo reduce la autonomía de manera temporal porque ralentiza la química interna; cuando la batería vuelve a temperatura ambiente, recupera su capacidad. Lo que sí daña la batería de forma irreversible es cargarla estando por debajo de 0 °C a 5 °C."
+    },
+    {
+      "question": "¿Puedo usar una funda de neopreno para abrigar la batería del patinete?",
+      "answer": "En la mayoría de patinetes la batería va sellada dentro de la base de aluminio, por lo que una funda exterior apenas cambia la temperatura del núcleo durante un trayecto corto. Es mucho más efectivo guardar el patinete dentro de casa a 20 °C antes de salir a rodar."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar antes de cargar el patinete si vengo de la calle con 2 °C?",
+      "answer": "Lo recomendable es esperar entre 30 y 45 minutos en una habitación a temperatura ambiente (18–22 °C) para que el interior del pack de celdas se temple por encima de los 10 °C antes de conectar el cargador."
+    },
+    {
+      "question": "¿Por qué baja tan rápido la primera raya de batería en invierno?",
+      "answer": "El marcador de barras calcula el porcentaje leyendo el voltaje en tiempo real. Con frío, la resistencia interna aumenta y el voltaje cae más rápido bajo carga, haciendo que la pantalla muestre menos batería de la que realmente queda en reposo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "mejores-bolsas-soportes-movil-patinete",
+    "bolsa-manillar-eva-wild-man-3l",
+    "soporte-movil-aluminio-grefay-lamicall",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}

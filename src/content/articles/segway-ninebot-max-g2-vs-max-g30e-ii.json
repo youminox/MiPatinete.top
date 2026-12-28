@@ -1,0 +1,225 @@
+{
+  "id": 301,
+  "slug": "segway-ninebot-max-g2-vs-max-g30e-ii",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Segway Ninebot MAX G2 E vs MAX G30E II: ¿Merece el Salto?",
+  "metaDescription": "Comparativa directa Segway Ninebot MAX G2 E y Segway Ninebot MAX G30E II: autonomía real, subida de cuestas, suspensión, peso y cuál comprar en Amazon.",
+  "primaryKeyword": "segway max g2 vs max g30",
+  "secondaryKeywords": [
+    "segway ninebot max g2 e",
+    "segway ninebot max g30e ii",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Segway Ninebot MAX G2 E y Segway Ninebot MAX G30E II en Amazon",
+  "amazonBrandsModels": [
+    "Segway Ninebot MAX G2 E",
+    "Segway Ninebot MAX G30E II"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "450W / 900W vs 350W / 700W",
+    "realRangeKm": "45–55 km reales",
+    "tireType": "10\" Tubeless con gel",
+    "dgtStatus": "MAX G2 E Homologado DGT",
+    "weightKg": "24.3 kg vs 19.9 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1520,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Segway Ninebot MAX G2 E merece claramente el salto frente al veterano MAX G30E II si buscas comodidad en asfalto irregular, potencia real en cuestas y homologación DGT nativa. El MAX G2 E añade doble suspensión (horquilla hidráulica delantera y doble muelle trasero), motor de 450W/900W pico, control de tracción TCS, intermitentes y Apple Find My. El G30E II solo compensa si encuentras una oferta muy agresiva y necesitas bajar de 20 kg de peso.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Segway Ninebot MAX G2 E vs MAX G30E II",
+    "headers": [
+      "Especificación",
+      "Segway Ninebot MAX G2 E",
+      "Segway Ninebot MAX G30E II"
+    ],
+    "rows": [
+      [
+        "Potencia nominal / pico",
+        "450W nominal / 900W pico (48V/36V optimizado)",
+        "350W nominal / 700W pico (36V)"
+      ],
+      [
+        "Batería",
+        "551 Wh (36V 15.3Ah)",
+        "551 Wh (36V 15.3Ah)"
+      ],
+      [
+        "Autonomía real (25 km/h)",
+        "45–52 km",
+        "44–50 km"
+      ],
+      [
+        "Suspensión",
+        "Horquilla hidráulica delantera + doble muelle trasero",
+        "Sin suspensión mecánica (chasis rígido)"
+      ],
+      [
+        "Neumáticos",
+        "10\" Tubeless autorreparables con gel",
+        "10\" Tubeless autorreparables con gel"
+      ],
+      [
+        "Frenos",
+        "Tambor delantero + E-ABS trasero",
+        "Tambor delantero + E-ABS trasero"
+      ],
+      [
+        "Extras y seguridad",
+        "Intermitentes, bocina electrónica, TCS, Apple Find My",
+        "Timbre mecánico, sin intermitentes ni Find My"
+      ],
+      [
+        "Peso y DGT",
+        "24.3 kg / Homologado DGT",
+        "19.9 kg / Modelo anterior (revisar placa)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Segway Ninebot MAX G2 E",
+      "badge": "Ganador Global y Homologado DGT",
+      "bestFor": "Quienes buscan el patinete urbano más completo en confort, seguridad, cuestas y normativa",
+      "priceRange": "699–799 € / $799–$899",
+      "keySpecs": [
+        "551 Wh (15.3Ah) con cargador interno integrado",
+        "450W nominal / 900W pico (pendientes hasta 22%)",
+        "Doble suspensión: hidráulica delantera + muelle trasero",
+        "Ruedas 10\" Tubeless RideyLONG con gel",
+        "Homologado DGT + Apple Find My + TCS"
+      ],
+      "pros": [
+        "Salto abismal en comodidad gracias a su doble suspensión real",
+        "Subida de cuestas mucho más solvente (900W pico frente a 700W)",
+        "Intermitentes integrados en el manillar, bocina potente y rastreo Apple Find My"
+      ],
+      "cons": [
+        "Pesa 24.3 kg (4.4 kg más que el G30E II), duro para subir escaleras",
+        "Precio habitualmente 150–250 € superior al G30E II en oferta"
+      ],
+      "analysis": "El Segway Ninebot MAX G2 E toma todo lo que hizo legendario al G30 —su chasis indestructible, el cargador integrado que solo requiere un cable fino de corriente y los neumáticos tubeless de 10 pulgadas con gel antipinchazos— y corrige sus dos únicas carencias históricas: la falta de suspensión y la potencia justa en rampas largas. La horquilla hidráulica delantera y los amortiguadores traseros ajustables transforman por completo el paso por adoquines y juntas de asfalto, mientras que el motor de 450W/900W pico con control de tracción TCS sube cuestas del 15–20% con autoridad y sin patinar en mojado. Además, cumple de serie con la homologación DGT.",
+      "queryES": "Segway Ninebot MAX G2 E homologado DGT amazon espana",
+      "queryUS": "Segway Ninebot MAX G2 electric scooter"
+    },
+    {
+      "name": "Segway Ninebot MAX G30E II",
+      "badge": "Clásico Más Ligero",
+      "bestFor": "Usuarios en zonas llanas que necesitan bajar de 20 kg y priorizan fiabilidad mecánica simple",
+      "priceRange": "549–649 € / $599–$699",
+      "keySpecs": [
+        "551 Wh (36V 15.3Ah) con cargador interno",
+        "350W nominal / 700W pico",
+        "Ruedas 10\" Tubeless con gel antipinchazos",
+        "Chasis rígido sin suspensión",
+        "19.9 kg de peso"
+      ],
+      "pros": [
+        "4.4 kg más ligero y algo más compacto que el MAX G2 E",
+        "Cero mantenimiento de suspensiones ni holguras de basculante",
+        "Misma batería de 551 Wh y misma fiabilidad de neumáticos tubeless con gel"
+      ],
+      "cons": [
+        "Sin suspensión: transmite vibraciones en adoquines y baches",
+        "Sin intermitentes ni Apple Find My, y muchas unidades en stock no llevan placa DGT"
+      ],
+      "analysis": "El Segway Ninebot MAX G30E II sigue siendo sinónimo de durabilidad extrema en flotas y uso particular, pero el paso del tiempo se nota frente al G2 E. Su motor de 350W nominales cumple en llano y pendientes suaves, aunque pierde velocidad con conductores de más de 85 kg en cuestas pronunciadas. Al carecer de suspensión mecánica, toda la absorción recae en sus neumáticos de 10 pulgadas, suficientes en carril bici liso pero cansados en pavimento roto. Su gran baza frente al G2 E es pesar 19.9 kg en lugar de 24.3 kg y requerir prácticamente cero mantenimiento.",
+      "queryES": "Segway Ninebot MAX G30E II amazon espana",
+      "queryUS": "Segway Ninebot MAX G30P electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "suspension-y-confort",
+      "heading": "Suspensión y confort: el cambio más grande del G30E II al MAX G2 E",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia que notarás en los primeros 50 metros sobre ambos patinetes es la amortiguación. El MAX G30E II es completamente rígido: aunque sus ruedas tubeless de 10 pulgadas amortiguan mejor que las de 8.5 pulgadas, cada bache seco, alcantarilla o paso elevado golpea directamente en las muñecas y rodillas.",
+        "El MAX G2 E incorpora una horquilla hidráulica delantera de buen recorrido y doble amortiguador trasero regulable en precarga. No es un patinete de descenso extremo, pero en ciudad filtra con enorme eficacia los adoquines, las juntas de dilatación y los bordillos rebajados, reduciendo drásticamente la fatiga en trayectos de más de 20 minutos."
+      ]
+    },
+    {
+      "id": "motor-cuestas-y-tcs",
+      "heading": "Potencia en cuestas y control de tracción TCS",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos montan una batería de 551 Wh (15.3Ah), pero la gestión electrónica y el motor del MAX G2 E están un peldaño por encima. Frente a los 350W nominales y 700W pico del G30E II, el G2 E entrega 450W nominales y 900W de pico.",
+        "En llano ambos alcanzan los 25 km/h legales con facilidad, pero en una rampa sostenida del 12% con un conductor de 80 kg, el G30E II suele caer a 15–17 km/h mientras el MAX G2 E mantiene 21–23 km/h. Además, el G2 E estrena el sistema TCS (Traction Control System) de Segway, que evita que la rueda trasera patine al acelerar sobre pasos de cebra mojados o grava."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Tanto el MAX G2 E como el G30E II mantienen el cargador rápido integrado dentro de la base: solo necesitas llevar un cable C5 ligero (tipo ordenador) de 150 gramos en lugar de un ladrillo externo pesado."
+      }
+    },
+    {
+      "id": "peso-portabilidad-dimensiones",
+      "heading": "Peso y portabilidad: 24.3 kg frente a 19.9 kg",
+      "level": 2,
+      "paragraphs": [
+        "Toda la mejora de chasis, suspensión y manillar más ancho del MAX G2 E pasa factura en la báscula: sube hasta los 24.3 kg frente a los 19.9 kg del G30E II. Aunque 4.4 kg parezcan pocos sobre el papel, al subir dos pisos por escaleras o meter el patinete en el maletero de un coche compacto la diferencia se siente mucho.",
+        "Además, el manillar del MAX G2 E es más ancho (57 cm frente a 47 cm) para alojar los intermitentes y mejorar el control direccional, lo que también ocupa algo más de espacio en pasillos estrechos o transporte público."
+      ]
+    },
+    {
+      "id": "seguridad-iluminacion-find-my",
+      "heading": "Seguridad activa: intermitentes, bocina y Apple Find My",
+      "level": 2,
+      "paragraphs": [
+        "En equipamiento de seguridad, el MAX G2 E juega en otra liga. Integra intermitentes de alta visibilidad en los extremos del manillar accionables con el pulgar izquierdo, una bocina electrónica potente (muy superior al timbre mecánico del G30E II) y compatibilidad nativa con Apple Find My para localizar el patinete desde un iPhone mediante la red de dispositivos Apple cercanos.",
+        "En frenada, ambos confían en la combinación más fiable para uso diario bajo cualquier clima: freno de tambor delantero sellado (libre de roces y chirridos) y freno electrónico trasero E-ABS."
+      ]
+    },
+    {
+      "id": "normativa-dgt-cual-comprar",
+      "heading": "Homologación DGT en España y relación calidad-precio actual",
+      "level": 2,
+      "paragraphs": [
+        "Si compras en España, este factor puede decidir la comparativa por sí solo: el Segway Ninebot MAX G2 E cuenta con certificación VMP de la DGT y placa identificativa de fábrica. Por el contrario, muchas unidades en circulación del MAX G30E II corresponden a lotes anteriores a 2024 sin placa DGT (solo válidas hasta enero de 2027).",
+        "Por ello, salvo que encuentres un MAX G30E II homologado con un descuento muy agresivo por debajo de 500 € y tu prioridad absoluta sea bajar de 20 kg en terreno llano, el MAX G2 E es una compra mucho más longeva y segura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo elegir MAX G2 E y cuándo G30E II",
+    "paragraphs": [
+      "Elige el Segway Ninebot MAX G2 E si dispones de ascensor o garaje, recorres más de 10 km diarios, tienes adoquines o cuestas en tu ruta y quieres un patinete homologado DGT con suspensión hidráulica, intermitentes y Apple Find My. Es una inversión que amortizas en confort y seguridad desde el primer día.",
+      "Quédate con el Segway Ninebot MAX G30E II únicamente si vives en una ciudad plana, necesitas subir tramos de escaleras donde cada kilo cuenta y encuentras una oferta claramente inferior al precio del G2 E."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál tiene más autonomía real: MAX G2 E o MAX G30E II?",
+      "answer": "Ambos montan la misma batería de 551 Wh (15.3Ah). En llano a 25 km/h logran cifras muy parecidas (45–52 km reales), aunque los neumáticos RideyLONG y la gestión del G2 E le dan una ligera ventaja de 2–3 km si no se abusa de subidas a máxima potencia."
+    },
+    {
+      "question": "¿Merece la pena pagar la diferencia por el MAX G2 E?",
+      "answer": "Sí, en la mayoría de casos. La doble suspensión, el motor de 900W pico, los intermitentes, el control de tracción TCS, Apple Find My y la homologación DGT justifican sobradamente la diferencia de precio frente al G30E II."
+    },
+    {
+      "question": "¿El Segway MAX G2 E cabe bien en el maletero de un coche?",
+      "answer": "Cabe en la mayoría de maleteros medianos y familiares, pero recuerda que mide 121 cm de largo, tiene un manillar de 57 cm y pesa 24.3 kg, por lo que es más voluminoso y pesado de levantar que un patinete urbano ligero."
+    },
+    {
+      "question": "¿Los dos llevan el cargador integrado sin transformador externo?",
+      "answer": "Sí, tanto el MAX G2 E como el MAX G30E II integran la fuente de alimentación dentro de la base y se cargan conectando un simple cable de alimentación C5 directamente al chasis."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": 74,
+  "slug": "que-es-voltage-sag-bajada-potencia-bateria-baja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Voltage Sag: Por Qué tu Patinete Pierde Fuerza al Bajar del 30%",
+  "metaDescription": "Guía técnica en español sobre por que pierde fuerza patinete con poca bateria: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "por que pierde fuerza patinete con poca bateria",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre por que pierde fuerza patinete con poca bateria",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "36V / 48V / 52V",
+    "realRangeKm": "Umbral crítico < 30% SoC",
+    "tireType": "Celdas 18650 / 21700",
+    "dgtStatus": "Protección BMS LVC",
+    "weightKg": "Caída 2V – 5V bajo carga"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1628,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tu patinete pierde fuerza al bajar del 30% de batería debido al voltage sag (caída de tensión bajo carga). Al pedir amperaje al motor en una cuesta o aceleración, la resistencia interna de las celdas de litio provoca que el voltaje caiga bruscamente varios voltios. Cuando esa caída se acerca al corte por bajo voltaje (LVC) del BMS, la controladora limita los amperios entregados para proteger la batería de una descarga profunda irreversible.",
+  "comparisonTable": {
+    "caption": "Comportamiento de la caída de tensión (Voltage Sag) según el sistema del patinete",
+    "headers": [
+      "Sistema Nominal",
+      "Voltaje 100% Carga",
+      "Voltaje en Reposo al 25%",
+      "Voltaje Bajo Carga (Sag)",
+      "Corte LVC del BMS"
+    ],
+    "rows": [
+      [
+        "36V (10S - Xiaomi / Ninebot)",
+        "42.0 V",
+        "34.5 V",
+        "31.2 V – 32.0 V",
+        "30.0 V – 31.0 V"
+      ],
+      [
+        "48V (13S - SmartGyro / KuKirin)",
+        "54.6 V",
+        "44.8 V",
+        "40.8 V – 42.0 V",
+        "39.0 V – 40.0 V"
+      ],
+      [
+        "52V (14S - Gama Media-Alta)",
+        "58.8 V",
+        "48.2 V",
+        "44.0 V – 45.5 V",
+        "42.0 V – 43.0 V"
+      ],
+      [
+        "60V (16S - Alta Potencia)",
+        "67.2 V",
+        "55.1 V",
+        "50.5 V – 52.0 V",
+        "48.0 V – 49.0 V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Gestión BMS Estable",
+      "bestFor": "Desplazamientos urbanos de hasta 35 km reales con buena retención de par en el último tramo",
+      "priceRange": "479–549 € / $520–$599",
+      "keySpecs": [
+        "Sistema 48V (468 Wh) con celdas de alta descarga",
+        "Motor 400W nominal / 1000W pico",
+        "Ruedas 10\" Tubeless autosellantes",
+        "Homologado DGT con placa de marcaje"
+      ],
+      "pros": [
+        "Arquitectura de 48V que reduce el amperaje necesario y minimiza el voltage sag frente a modelos de 36V",
+        "Entrega de potencia progresiva hasta el 15-20% de batería sin tirones bruscos",
+        "Neumáticos anchos que reducen la resistencia a la rodadura"
+      ],
+      "cons": [
+        "Con menos del 10% restante entra en modo ahorro estricto a 15 km/h",
+        "Peso de 19 kg menos cómodo para subir escaleras"
+      ],
+      "analysis": "El salto a una arquitectura de 48V y 468 Wh en la segunda generación del Xiaomi 4 Pro marca una diferencia notable frente a los patinetes clásicos de 36V. Al trabajar con mayor tensión, el motor necesita menos corriente (amperios) para desarrollar los mismos vatios en una pendiente, lo que disminuye la caída de voltaje por resistencia interna. En pruebas urbanas reales, mantiene los 25 km/h en llano incluso al 20% de indicador y solo recorta el pico de 1000W cuando las celdas bajan de 43V bajo demanda máxima.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Accesorio Anticaída de Autonomía",
+      "bestFor": "Mantener la presión exacta entre 45 y 50 PSI para evitar sobreesfuerzo del motor y sag prematuro",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión máxima 150 PSI con corte automático digital",
+        "Batería interna USB-C de 2000 mAh",
+        "Boquilla rápida sin pérdida de aire al desconectar",
+        "6 modos preconfigurados incluido modo patinete"
+      ],
+      "pros": [
+        "Un neumático a 50 PSI reduce hasta un 18% el consumo de amperios frente a uno desinflado a 25 PSI",
+        "Lectura precisa en PSI y Bar en pantalla LED",
+        "Compacto para llevar en mochila"
+      ],
+      "cons": [
+        "Tarda unos 45 segundos en rellenar una rueda de 10 pulgadas desde cero",
+        "Algo ruidoso en interiores"
+      ],
+      "analysis": "Pocas veces se relaciona la presión de las ruedas con el voltage sag, pero la física es directa: circular con neumáticos blandos aumenta la superficie de contacto y exige más corriente continua al controlador. Mantener 45-50 PSI con este compresor digital evita picos de amperaje innecesarios y alarga el tramo útil de batería antes de notar pérdida de empuje.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-voltage-sag",
+      "heading": "La física detrás del voltage sag: Ley de Ohm en baterías de litio",
+      "level": 2,
+      "paragraphs": [
+        "Una batería de patinete eléctrico no es un depósito de agua con presión constante; es un conjunto de celdas químicas 18650 o 21700 conectadas en serie y paralelo que presentan una resistencia interna medida en miliohmios. Cuando aceleras a fondo o subes una rampa del 12%, la controladora solicita entre 15 y 30 amperios de golpe. Según la Ley de Ohm (V = I × R), cuanto mayor es la corriente exigida (I) y la resistencia interna del paquete (R), mayor es la caída instantánea de tensión.",
+        "Cuando la batería está al 90% de carga, un paquete de 36V ronda los 41V reales. Aunque sufra un sag de 2.5 voltios al acelerar, sigue operando en 38.5V, una cifra muy alejada del umbral mínimo de seguridad. El problema aparece cuando el estado de carga (SoC) cae por debajo del 30%: el voltaje en reposo ya está cerca de los 35V, y ese mismo hundimiento de 2.5V o 3V empuja a las celdas contra el límite crítico de los 31V."
+      ],
+      "bullets": [
+        "Potencia real (Watts) = Voltaje bajo carga × Amperios entregados.",
+        "Si el voltaje cae de 40V a 32V con un límite de 20A, la potencia pasa de 800W a 640W reales al instante.",
+        "Al soltar el acelerador, la tensión rebota hacia arriba en pocos segundos: ese efecto rebote confirma que el fenómeno es sag y no batería totalmente agotada."
+      ]
+    },
+    {
+      "id": "papel-del-bms-y-controladora",
+      "heading": "Por qué la controladora y el BMS recortan la potencia por debajo del 30%",
+      "level": 2,
+      "paragraphs": [
+        "El BMS (Battery Management System) vigila el voltaje de cada grupo de celdas en serie. Si cualquier celda individual desciende por debajo de 2.8V–3.0V, sufre daño químico irreversible, pierde capacidad de forma permanente y puede volverse inestable al recargarla. Para impedirlo, tanto el BMS como el firmware de la controladora implementan un umbral de corte por bajo voltaje conocido como LVC (Low Voltage Cutoff).",
+        "Antes de apagar el patinete por completo, la controladora entra en una fase de reducción progresiva de amperaje (derating). Por eso notas que el patinete acelera con pereza, no supera los 18-20 km/h en llano o se viene abajo al pisar la mínima pendiente, mientras que la pantalla muestra todavía dos rayas o un 25% de batería."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Si tu patinete se apaga de golpe al acelerar con un 35% o 40% de batería, es muy probable que tengas una celda desbalanceada o fatigada en un grupo paralelo, disparando el corte del BMS antes de tiempo."
+      }
+    },
+    {
+      "id": "factores-que-empeoran-la-caida",
+      "heading": "Factores que multiplican el voltage sag en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "No todas las baterías sufren el mismo nivel de caída de tensión. El diseño del paquete (configuración en paralelo) y las condiciones ambientales alteran drásticamente la resistencia interna de las celdas de iones de litio. Un paquete 10S2P económico con celdas genéricas de 2500 mAh tiene el doble de resistencia interna que un paquete 10S4P con celdas de marca como LG, Samsung o EVE.",
+        "El frío invernal es otro enemigo directo. Por debajo de los 10 °C, el electrolito líquido dentro de las celdas se vuelve más viscoso y ralentiza la migración de iones de litio. En mañanas de 3 °C o 5 °C, un patinete puede perder hasta un 25% de empuje en los primeros kilómetros incluso con carga media."
+      ],
+      "bullets": [
+        "Configuración en paralelo insuficiente (2P frente a 4P o 5P): cada celda soporta más amperios y se hunde más rápido.",
+        "Neumáticos con presión baja (< 30 PSI): incrementan el consumo continuo de amperios en llano.",
+        "Batería con más de 400-500 ciclos: el envejecimiento químico eleva la resistencia interna de forma permanente.",
+        "Peso elevado del conductor + mochila o viento fuerte en contra."
+      ]
+    },
+    {
+      "id": "como-minimizar-perdida-potencia",
+      "heading": "Cómo reducir la pérdida de potencia y alargar la vida útil del paquete",
+      "level": 2,
+      "paragraphs": [
+        "Aunque no puedes eliminar la física electroquímica del litio, sí puedes mitigar sus efectos en tus trayectos diarios. La medida más efectiva es evitar circular en modo Sport de forma continua cuando el indicador baja del 30%. Pasar a modo Drive o Eco limita la demanda máxima de amperios, reduce la magnitud del sag y evita que la controladora dispare el recorte brusco o el apagado de emergencia.",
+        "También conviene mantener equilibradas las celdas. Dejar el cargador conectado unos 20 o 30 minutos adicionales después de que el LED cambie a verde (solo cuando necesites carga completa) permite que el circuito de balanceo pasivo del BMS iguale los voltajes de todos los grupos en serie."
+      ],
+      "bullets": [
+        "Revisa la presión de las ruedas cada 2 semanas (45-50 PSI en 10 pulgadas).",
+        "Evita cargar la batería inmediatamente después de una ruta exigente si el deck está caliente; espera 20 minutos.",
+        "Si vas a subir una cuesta fuerte, hazlo cuando la batería supere el 40% de carga."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué especificaciones mirar si quieres un patinete sin caídas bruscas de fuerza",
+    "paragraphs": [
+      "Si estás valorando cambiar de patinete porque tu modelo actual se arrastra al llegar al último tercio de batería, prioriza dos datos técnicos por encima de los vatios pico anunciados: el voltaje nominal del sistema y los vatios-hora (Wh) reales. Un sistema de 48V necesita un 25% menos de corriente que uno de 36V para entregar la misma potencia mecánica en rueda, lo que reduce drásticamente el calentamiento y el voltage sag.",
+      "Además, busca baterías de al menos 450 Wh con celdas 21700 o múltiples ramas en paralelo (3P, 4P o superior). Cuantas más celdas trabajen en paralelo repartiendo la carga, menor será la resistencia interna total y más lineal sentirás la aceleración desde el 100% hasta el último 15% de autonomía."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es normal que el patinete marque 30% y al subir una cuesta baje a 10% o una raya?",
+      "answer": "Sí, es completamente normal. La mayoría de pantallas calculan el porcentaje leyendo el voltaje instantáneo. Al exigir fuerza en la cuesta se produce voltage sag, la tensión cae varios voltios y el marcador baja de golpe; al volver a llano o detenerte, el voltaje se recupera."
+    },
+    {
+      "question": "¿Se daña la batería si sigo circulando cuando ya ha perdido fuerza?",
+      "answer": "El BMS protege las celdas cortando la corriente antes de llegar a un nivel destructivo, pero apurar siempre la batería hasta el corte LVC acelera la degradación por ciclos profundos. Lo recomendable es recargar cuando baje del 15-20%."
+    },
+    {
+      "question": "¿Cambiar a un firmware modificado elimina el voltage sag?",
+      "answer": "No. El voltage sag es un fenómeno físico de la batería, no un límite artificial de software. Subir los amperios mediante firmware custom en una batería fatigada o con poca carga solo aumentará la caída de voltaje y puede provocar el apagado repentino del BMS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

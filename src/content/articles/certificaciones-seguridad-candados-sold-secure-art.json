@@ -1,0 +1,237 @@
+{
+  "id": 183,
+  "slug": "certificaciones-seguridad-candados-sold-secure-art",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-antirrobo-seguridad",
+  "title": "Certificaciones Sold Secure Gold/Diamond y ART en Candados Antirrobo",
+  "metaDescription": "Guía técnica en español sobre que es sold secure gold diamond candados: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "que es sold secure gold diamond candados",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre que es sold secure gold diamond candados",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Acero endurecido 12-18 mm",
+    "realRangeKm": "Sold Secure Gold/Diamond",
+    "tireType": "ART 2★ / 3★ / 4★",
+    "dgtStatus": "Apto seguros VMP",
+    "weightKg": "1.2 – 2.4 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1624,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sold Secure y ART son certificaciones independientes de laboratorio que miden cuánto tiempo y qué herramientas soporta un candado antirrobo antes de ceder. Para un patinete eléctrico en ciudad, busca como mínimo Sold Secure Pedal Cycle Gold o ART 2 estrellas, que resisten ataques con cizalla de mano y palanca durante varios minutos. Si aparcas en zonas de alto riesgo frente a radiales portátiles, necesitas Sold Secure Powered Cycle Diamond (o Pedal Cycle Diamond), que exige acero de 14–18 mm o capas compuestas anti-radial.",
+  "comparisonTable": {
+    "caption": "Equivalencia práctica entre niveles Sold Secure, ART y resistencia real ante herramientas de robo",
+    "headers": [
+      "Certificación",
+      "Herramientas de prueba en laboratorio",
+      "Tiempo de resistencia mínimo",
+      "Uso recomendado en patinete eléctrico"
+    ],
+    "rows": [
+      [
+        "Sold Secure Bronze / ART 1★",
+        "Alicates, destornilladores, cizalla pequeña",
+        "1 minuto (oportunistas)",
+        "Solo paradas de 5 min a la vista"
+      ],
+      [
+        "Sold Secure Silver / ART 2★",
+        "Cizalla mediana, sierra de arco, palanca",
+        "3 minutos",
+        "Zonas de riesgo bajo-medio (patinetes < 400 €)"
+      ],
+      [
+        "Sold Secure Gold / ART 3★",
+        "Cizalla de 90 cm, taladro, golpeo en frío",
+        "5 minutos (ataque decidido)",
+        "Estándar mínimo recomendado para ciudad (400–800 €)"
+      ],
+      [
+        "Sold Secure Diamond / ART 4★-5★",
+        "Amoladora angular (radial) y herramientas pesadas",
+        "Resistencia extendida + doble corte",
+        "Patinetes > 800 € o aparcamiento nocturno/riesgo alto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kryptonite Evolution Mini-7 (con cable)",
+      "badge": "Sold Secure Gold Real",
+      "bestFor": "Asegurar patinetes urbanos de gama media con arco de acero endurecido de 13 mm",
+      "priceRange": "59–79 € / $65–$85",
+      "keySpecs": [
+        "Certificación Sold Secure Gold",
+        "Arco de acero Max-Performance 13 mm",
+        "Doble cerrojo Deadbolt anti-torsión",
+        "Cilindro de disco resistente a ganzúa"
+      ],
+      "pros": [
+        "Requiere dos cortes de radial para liberar el arco gracias al doble cierre",
+        "Tamaño compacto ideal para abrazar el mástil o el cuello del chasis sin holgura",
+        "Incluye soporte para transportar o llevar en mochila sin ruidos"
+      ],
+      "cons": [
+        "El cable trenzado incluido es solo para disuasión secundaria, no resiste cizalla",
+        "Peso cercano a 1,6 kg con el cable"
+      ],
+      "analysis": "El Kryptonite Evolution Mini-7 ejemplifica por qué la certificación Sold Secure Gold importa tanto frente a candados genéricos sin sello. Su arco de 13 mm y su doble cerrojo impiden que un ladrón abra el candado con un solo corte o haciendo palanca con un gato hidráulico. Además, su formato estrecho reduce el espacio interno libre, dificultando el uso de barras de palanca.",
+      "queryES": "Kryptonite Evolution Mini 7 amazon espana",
+      "queryUS": "Kryptonite Evolution Mini 7 U-Lock"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Chasis Preparado para U-Lock",
+      "bestFor": "Quienes buscan un patinete DGT con tubo diagonal robusto donde anclar un candado Gold",
+      "priceRange": "449–529 € / $499–$579",
+      "keySpecs": [
+        "Cuello de chasis de acero al carbono",
+        "468 Wh de batería protegida en base sellada",
+        "Bloqueo por app + anclaje físico obligado",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "El triángulo frontal entre base y mástil permite pasar un U-Lock sin que resbale",
+        "La app Mi Home añade bloqueo electrónico complementario",
+        "Chasis rígido que no se deforma al ajustar un candado de horquilla"
+      ],
+      "cons": [
+        "Sus 19 kg invitan a dejarlo atado en aparcamientos exteriores con buen candado",
+        "El bloqueo electrónico por sí solo no impide que se lo lleven a pulso"
+      ],
+      "analysis": "En modelos muy demandados en ciudad como el Xiaomi Electric Scooter 4 Pro (2nd Gen), el bloqueo por Bluetooth de la app nunca sustituye a un candado certificado. Su cuello de dirección reforzado ofrece un punto de anclaje cerrado perfecto para pasar un candado en U con certificación Sold Secure Gold o Diamond.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-basta-el-nivel-de-marca",
+      "heading": "Por qué las escalas propias (8/10 o 15/15) de las marcas engañan",
+      "level": 2,
+      "paragraphs": [
+        "Casi cualquier candado de 15 euros en Amazon presume de un nivel de seguridad 8 sobre 10 o incluso 10 sobre 10 según el propio fabricante. Esas escalas internas no siguen ningún estándar legal ni ensayo reproducible: comparan el candado únicamente con los modelos más baratos de la misma marca, por lo que un cable de acero fino puede llevar una etiqueta dorada de máxima seguridad.",
+        "Las certificaciones independientes como Sold Secure (Reino Unido, avalada por aseguradoras) y Stichting ART (Países Bajos) nacieron precisamente para eliminar ese marketing opaco. En sus laboratorios, técnicos expertos atacan muestras reales con herramientas cronometradas y otorgan el sello solo si el candado supera un tiempo mínimo de resistencia."
+      ],
+      "bullets": [
+        "Sold Secure evalúa tanto la resistencia al corte como el ataque a la cerradura (ganzuado, taladrado y congelación).",
+        "ART clasifica de 1 a 5 estrellas, siendo 2★ el mínimo para bicicletas urbanas y 4★-5★ el estándar para motos."
+      ],
+      "callout": {
+        "label": "Ojo con los seguros VMP",
+        "text": "Si contratas un seguro de robo para tu patinete eléctrico, la póliza suele exigir en la letra pequeña factura de un candado con sello Sold Secure Gold/Diamond o ART 2★/3★."
+      }
+    },
+    {
+      "id": "diferencia-sold-secure-gold-vs-diamond",
+      "heading": "Sold Secure Gold vs Diamond: el salto frente a la radial portátil",
+      "level": 2,
+      "paragraphs": [
+        "Hasta hace pocos años, un candado Sold Secure Gold con arco de acero al boro de 13 o 14 mm era casi inexpugnable en la calle porque resistía cizallas gigantes de 90 centímetros. Sin embargo, la popularización de las amoladoras angulares (radiales) a batería de 18V cambió las reglas: una radial corta un arco estándar de 14 mm en menos de 25 segundos.",
+        "Por eso Sold Secure creó la categoría Diamond (tanto en Pedal Cycle como en Powered Cycle). Para obtener el sello Diamond, el candado debe resistir ataques con radial portátil durante un tiempo significativamente mayor o incorporar recubrimientos cerámicos, carburo de tungsteno o compuestos abrasivos que destruyen varios discos de corte seguidos antes de abrirse."
+      ],
+      "bullets": [
+        "Los candados Diamond clásicos (como Kryptonite New York Fahgettaboudit 18 mm) pesan más de 2 kg por puro grosor de acero.",
+        "Los nuevos Diamond anti-radial (Hiplok D1000, Litelok X1/X3) usan materiales compuestos que desgastan los discos en segundos."
+      ]
+    },
+    {
+      "id": "como-funciona-la-certificacion-art",
+      "heading": "Cómo interpretar las estrellas de la certificación holandesa ART",
+      "level": 2,
+      "paragraphs": [
+        "La fundación ART de Países Bajos es la referencia europea junto a Sold Secure, y verás su logotipo (un candado con estrellas del 1 al 5) en marcas como ABUS, AXA, Kryptonite o Trelock. En pruebas ART no solo se mide el grosor de la cadena o la U, sino también la resistencia del cilindro a la tracción y la corrosión salina tras meses de lluvia.",
+        "Para patinetes eléctricos urbanos, ART 2 estrellas equivale aproximadamente a un Sold Secure Silver alto o Gold ligero (cadenas de 8-9 mm o plegables robustos). ART 3 estrellas equivale a un Gold sólido o Diamond compacto, mientras que ART 4 y 5 estrellas se reservan para cadenas cementadas de 12 a 16 mm pensadas para dejar el vehículo fijo en un punto."
+      ]
+    },
+    {
+      "id": "donde-enganchar-un-candado-certificado-en-patinete",
+      "heading": "El punto débil no es el candado: dónde anclarlo en un patinete",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve comprar un candado Sold Secure Diamond de 150 euros si lo pasas únicamente por encima del manillar o por un radio fino de la rueda. Muchos patinetes permiten soltar cuatro tornillos Allen del manillar en 30 segundos y deslizar el candado por arriba sin tocarlo.",
+        "El anclaje correcto debe rodear una estructura cerrada del chasis: el cuello triangular que une la base con la columna de dirección, el hueco cerrado de la horquilla delantera o un anclaje específico soldado al deck. Además, procura que el candado quede suspendido en el aire y no apoyado en el suelo, para impedir que el ladrón golpee la cerradura con un martillo contra el pavimento."
+      ],
+      "table": {
+        "caption": "Errores frecuentes al asegurar un patinete con candado certificado",
+        "headers": [
+          "Práctica incorrecta",
+          "Riesgo real",
+          "Solución técnica"
+        ],
+        "rows": [
+          [
+            "Pasar la U solo por el mástil recto",
+            "Se desliza tras soltar el manillar (4 tornillos)",
+            "Abrazar el cuello cerrado del chasis o doble tubo"
+          ],
+          [
+            "Dejar el candado tocando el suelo",
+            "Facilita golpeo con maza o palanca",
+            "Colocar la U a media altura lo más ajustada posible"
+          ],
+          [
+            "Confiar en candado de disco de freno",
+            "Se llevan el patinete a pulso (15-20 kg)",
+            "Fijar siempre a un aparcabicis o mobiliario anclado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "elegir-tipo-candado-segun-peso-y-riesgo",
+      "heading": "U-Lock, plegable o cadena: cuál mantiene la certificación sin lastrarte",
+      "level": 2,
+      "paragraphs": [
+        "A igualdad de certificación Gold, un candado en U (U-Lock) es siempre más ligero y barato que una cadena del mismo nivel de seguridad. Un U-Lock Gold ronda los 1,3 a 1,6 kg, mientras que una cadena Gold de 10 mm supera fácilmente los 2,5 a 3 kg.",
+        "Los candados plegables de láminas (como ABUS Bordo Granit) son muy cómodos de llevar en el mástil, pero sus remaches de unión son ligeramente más vulnerables a la torsión que un arco macizo de una sola pieza. Por eso, si tu patinete permite abrazar el cuello con un U-Lock compacto, esa sigue siendo la relación peso-seguridad más eficiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar un candado certificado para tu patinete",
+    "paragraphs": [
+      "Verifica siempre el sello exacto en la web oficial de Sold Secure o Stichting ART, porque algunas marcas venden versiones parecidas del mismo candado donde la versión corta tiene sello Gold y la larga baja a Silver. Comprueba el diámetro interno útil del arco (en patinetes suele bastar con 85 x 140 mm si anclas al cuello del chasis) para evitar que sobre espacio para meter una palanca.",
+      "Si tu patinete cuesta menos de 500 euros y solo lo atas 20 minutos en zonas comerciales concurridas, un U-Lock Sold Secure Gold o ART 3★ es la compra ideal. Si supera los 800 euros o duerme en la calle o frente a estaciones de tren, invierte en un candado Sold Secure Diamond anti-radial."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué es mejor: Sold Secure Gold o ART 3 estrellas?",
+      "answer": "Son niveles muy equivalentes en resistencia frente a cizallas manuales, sierras y ataques a la cerradura. Un candado que cuente con cualquiera de los dos sellos ofrece una protección sólida para paradas urbanas diurnas en zonas de riesgo medio."
+    },
+    {
+      "question": "¿Un candado Sold Secure Diamond es imposible de cortar?",
+      "answer": "Ningún candado es indestructible, pero los modelos Diamond (especialmente los de nueva generación con compuestos cerámicos) obligan a usar varios discos de radial, generan mucho ruido y chispas durante varios minutos y suelen disuadir al ladrón antes de lograr el corte."
+    },
+    {
+      "question": "¿Sirven los candados de esposas para patinete con sello Sold Secure?",
+      "answer": "Depende del modelo. Algunos candados tipo esposas de gama alta (como Master Lock Street Cuff de acero laminado) tienen certificación Sold Secure Gold o Silver, pero los modelos genéricos baratos sin sello ceden con un cortapernos básico o atacando la cadena intermedia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-antirrobo-patinete-electrico",
+    "como-esconder-airtag-o-gps-en-patinete-electrico",
+    "sirve-bloqueo-bluetooth-app-contra-robos",
+    "candado-u-lock-vs-plegable-vs-esposas-vs-cadena",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

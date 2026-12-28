@@ -1,0 +1,219 @@
+{
+  "id": 262,
+  "slug": "como-comprobar-voltaje-bateria-cargador-multimetro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Cómo Comprobar Voltaje de Batería y Cargador con Multímetro",
+  "metaDescription": "Guía técnica en español sobre como medir voltaje bateria cargador patinete multimetro: datos verificados, tabla práctica, mantenimiento y consejos reales.",
+  "primaryKeyword": "como medir voltaje bateria cargador patinete multimetro",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como medir voltaje bateria cargador patinete multimetro",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Sistemas 36V / 48V / 52V / 60V",
+    "realRangeKm": "Diagnóstico carga 0%–100%",
+    "tireType": "Medición DCV en multímetro",
+    "dgtStatus": "Guía taller y seguridad eléctrica",
+    "weightKg": "Sin desmontar celdas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1521,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar si falla el cargador o la batería de tu patinete eléctrico, coloca el multímetro en corriente continua (V⎓ / DCV) en la escala de 200V. Mide primero la punta del cargador: un cargador de patinete de 36V debe marcar exactamente 42.0V (±0.3V) y uno de 48V debe dar 54.6V. Si el cargador marca bien pero el patinete no carga, abre la tapa inferior y mide el conector principal de descarga XT60 de la batería: por debajo de 30V (en 36V) o 39V (en 48V) el BMS ha bloqueado el paquete por sobredescarga.",
+  "comparisonTable": {
+    "caption": "Tabla de voltajes reales (en vacío) para baterías y cargadores de litio VMP",
+    "headers": [
+      "Sistema Nominal",
+      "Configuración Celdas",
+      "Cargador 100% (DCV)",
+      "Batería 50% Carga",
+      "Corte Mínimo BMS (0%)",
+      "Voltaje Crítico (Peligro)"
+    ],
+    "rows": [
+      [
+        "36V",
+        "10S (10 celdas en serie)",
+        "42.0 V",
+        "37.5–38.2 V",
+        "30.0–31.5 V",
+        "< 26.0 V"
+      ],
+      [
+        "48V",
+        "13S (13 celdas en serie)",
+        "54.6 V",
+        "48.5–49.5 V",
+        "39.0–41.0 V",
+        "< 34.0 V"
+      ],
+      [
+        "52V",
+        "14S (14 celdas en serie)",
+        "58.8 V",
+        "52.2–53.3 V",
+        "42.0–44.0 V",
+        "< 37.0 V"
+      ],
+      [
+        "60V",
+        "16S (16 celdas en serie)",
+        "67.2 V",
+        "59.5–61.0 V",
+        "48.0–50.0 V",
+        "< 42.0 V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Arquitectura 48V Estable",
+      "bestFor": "Referencia de patinete con BMS protegido y cargador de 54.6V fiable",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Batería de 468 Wh a 48V con BMS inteligente de 6 protecciones",
+        "Cargador magnético/pin protegido contra inversión de polaridad",
+        "Motor de 400W nominal / 1.000W pico en rueda trasera",
+        "Homologado DGT con chasis de acero al carbono"
+      ],
+      "pros": [
+        "El BMS monitoriza la temperatura y voltaje de cada grupo de celdas en tiempo real",
+        "Desde la app Xiaomi Home puedes ver el voltaje exacto sin abrir la tapa",
+        "Menor caída de tensión en subidas gracias a trabajar a 48V"
+      ],
+      "cons": [
+        "Sustituir la batería oficial fuera de garantía tiene un coste elevado",
+        "Peso de 19 kg algo superior al de modelos básicos de 36V"
+      ],
+      "analysis": "Para quienes prefieren evitar diagnósticos manuales con polímetro, modelos modernos de 48V como el Xiaomi Electric Scooter 4 Pro (2nd Gen) integran telemetría directa en el BMS accesible desde el móvil. Aun así, conocer el voltaje nominal de su cargador (54.6V) y de su puerto de salida es clave para detectar a tiempo si un fallo de carga proviene del transformador externo o de la electrónica interna del patinete.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Mantenimiento Preventivo",
+      "bestFor": "Evitar sobreesfuerzos térmicos de la batería manteniendo la presión óptima",
+      "priceRange": "42–52 € / $45–$55",
+      "keySpecs": [
+        "Control digital de presión hasta 150 PSI",
+        "Batería interna recargable USB-C de 2.000 mAh",
+        "Parada automática programable y luz LED integrada",
+        "Modo VMP calibrado para ruedas de 8.5\" y 10\""
+      ],
+      "pros": [
+        "Reduce la resistencia a la rodadura y el consumo eléctrico de la batería principal",
+        "Evita picos de amperaje en el controlador por circular deshinchado",
+        "Tamaño portátil para llevar en mochila"
+      ],
+      "cons": [
+        "No sustituye a un cargador ni a un multímetro eléctrico",
+        "La manguera es corta (requiere apoyar el inflador cerca de la válvula)"
+      ],
+      "analysis": "Aunque parezca un accesorio puramente mecánico, mantener los neumáticos a 45–50 PSI con el Xiaomi Portable Electric Air Compressor 2 protege directamente la salud de tu batería. Rodar con ruedas blandas dispara el consumo en amperios continuos, calienta las celdas 18650 o 21700 y acelera el desequilibrio de voltaje entre bloques.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparar-multimetro-escala-dcv",
+      "heading": "Cómo configurar el multímetro antes de tocar nada",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar las puntas de prueba a cualquier conector del patinete, asegúrate de configurar correctamente el polímetro o multímetro digital para evitar cortocircuitos o lecturas erróneas. Conecta el cable negro en el borne COM (negativo) y el cable rojo en el borne marcado con VΩmA (positivo).",
+        "Gira la ruleta selectora hasta la zona de corriente continua, representada por una V acompañada de una línea recta y tres puntos debajo (V⎓ o DCV). No uses nunca la escala de corriente alterna (V~ / ACV), ya que esa es la del enchufe de pared. Selecciona el rango de 200V (si tu multímetro no es auto-rango), porque tanto los cargadores como las baterías de patinete superan el límite de la escala de 20V."
+      ],
+      "bullets": [
+        "Cable negro: siempre en COM.",
+        "Cable rojo: siempre en VΩmA (nunca en el puerto de 10A para medir voltaje).",
+        "Escala: 200V DC (corriente continua)."
+      ]
+    },
+    {
+      "id": "comprobar-cargador-patinete",
+      "heading": "Paso 1: Cómo medir el voltaje de salida del cargador",
+      "level": 2,
+      "paragraphs": [
+        "La causa más habitual de que un patinete deje de cargar no es la batería, sino un cargador averiado tras una caída o una subida de tensión. Enchufa el cargador a la corriente sin conectarlo al patinete: el LED del transformador debería encenderse en color verde.",
+        "Con extremo cuidado de que las puntas metálicas del multímetro no se toquen entre sí, introduce la punta roja en el pin positivo central (o revisa el diagrama de polaridad impreso en la etiqueta del cargador) y apoya la punta negra en el anillo exterior o pin negativo. En conectores tipo GX16 de 3 pines (habituales en 48V y 52V), el pin 1 suele ser positivo (+) y el pin 3 negativo (-)."
+      ],
+      "callout": {
+        "label": "Precaución Antocorto",
+        "text": "Si las puntas del multímetro se rozan mientras tocas los pines del cargador provocarás un chispazo que puede quemar el fusible interno del transformador. Sujeta cada punta con una mano firme y apoya solo la punta extrema."
+      }
+    },
+    {
+      "id": "interpretar-lectura-cargador",
+      "heading": "Qué debe marcar el cargador según tu batería (42V, 54.6V, 58.8V)",
+      "level": 2,
+      "paragraphs": [
+        "Un cargador de litio en buen estado siempre entrega un voltaje superior al voltaje nominal de la batería. Por ejemplo, una batería etiquetada como '36V' alcanza su 100 % real a 42.0V (4.20V por cada una de sus 10 celdas en serie). Por tanto, su cargador debe marcar en el multímetro entre 41.7V y 42.2V.",
+        "Si el cargador marca 0V, un voltaje oscilante o muy por debajo de su cifra nominal (por ejemplo 28V en un cargador de 42V), el transformador está dañado y debes sustituirlo. Si marca correctamente su tensión máxima pero el LED nunca cambia a rojo al enchufarlo al patinete, el problema está en el puerto de carga, en el fusible de carga o en el BMS de la batería."
+      ]
+    },
+    {
+      "id": "medir-bateria-directamente-xt60",
+      "heading": "Paso 2: Medir el voltaje real de la batería en el conector principal",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar la salud real del paquete de baterías, apaga el patinete, retira la tapa inferior de la plataforma y localiza el conector grueso de descarga que va hacia la controladora (normalmente un conector amarillo XT60 o rojo T-Dean). Desenchúfalo con suavidad tirando del plástico, nunca de los cables.",
+        "Coloca la punta roja en el lado del cable rojo (+) del conector que viene de la batería y la negra en el cable negro (-). Compara la lectura con la tabla de referencia superior. Si una batería de 36V marca 39V–41V pero el patinete no enciende, el fallo está en la controladora o en el display. Si marca por debajo de 26V, alguna serie de celdas se ha degradado o el BMS ha cortado por sobredescarga profunda."
+      ]
+    },
+    {
+      "id": "por-que-puerto-carga-marca-menos",
+      "heading": "Por qué el puerto de carga a veces marca un voltaje distinto al de descarga",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios se alarman al medir directamente en el puerto de carga del patinete y ver 0V o apenas 15V en lugar de 40V. Esto es completamente normal en baterías con BMS de puerto separado que incorporan diodos antirretorno o MOSFETs de protección en la línea de carga.",
+        "Por eso, para conocer el voltaje real del paquete de litio siempre debes medir en el conector grueso de salida (descarga hacia la controladora) y nunca fiarte de la lectura tomada desde el enchufe exterior de carga."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo reparar el cargador y cuándo acudir a un taller especializado",
+    "paragraphs": [
+      "Si el diagnóstico con multímetro confirma que el cargador entrega 0V o un voltaje inestable, la solución es sencilla y económica: compra un cargador de repuesto con exactamente el mismo voltaje de salida (42.0V para 36V o 54.6V para 48V), mismo amperaje (habitualmente 2A) y el mismo tipo de conector y polaridad.",
+      "En cambio, si la batería presenta un voltaje muy bajo (menos de 28V en sistemas de 36V o menos de 35V en sistemas de 48V) o notas olor dulce/químico o abultamiento en el envoltorio termo-retráctil azul, no intentes forzar la carga ni abrir las celdas en casa. Lleva el paquete a un taller especializado en baterías de litio para que comprueben cada serie de celdas con seguridad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto debe marcar una batería de patinete de 36V cuando está al 100 %?",
+      "answer": "Una batería nominal de 36V (compuesta por 10 grupos de celdas en serie, 10S) alcanza exactamente 42.0V cuando está cargada al 100 %. Al 50 % de carga suele marcar alrededor de 37.8V y al llegar al corte mínimo del BMS ronda los 30.5V–31.5V."
+    },
+    {
+      "question": "¿Puedo usar un cargador de 48V (54.6V) en un patinete de 36V?",
+      "answer": "Rotundamente no. Conectar un cargador de 54.6V en una batería de 36V provocará un corte inmediato del BMS en el mejor de los casos o una sobrecarga peligrosa con riesgo de incendio en las celdas de litio."
+    },
+    {
+      "question": "¿Por qué el LED del cargador se queda siempre en verde al enchufarlo al patinete?",
+      "answer": "Si el cargador marca su voltaje correcto en el multímetro (por ejemplo 42.0V) pero el LED no pasa a rojo al conectarlo, puede deberse a que la batería ya está al 100 %, a un cable roto en el conector de carga del patinete, a un fusible de carga fundido o a un bloqueo de seguridad del BMS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "calendario-mantenimiento-preventivo-500-1500-3000-km",
+    "que-hacer-si-patinete-se-ha-mojado-agua-dentro",
+    "que-lubricante-usar-patinete-por-que-no-wd40-discos",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

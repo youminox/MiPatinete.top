@@ -1,0 +1,224 @@
+{
+  "id": 168,
+  "slug": "como-leer-ficha-tecnica-patinete-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Cómo Leer e Interpretar la Ficha Técnica Real de un Patinete Eléctrico",
+  "metaDescription": "Guía técnica en español sobre como leer ficha tecnica patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como leer ficha tecnica patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como leer ficha tecnica patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "38–45 km reales",
+    "tireType": "10\" Tubeless con gel",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1861,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para leer la ficha técnica de un patinete eléctrico sin caer en marketing, ignora la autonomía máxima de laboratorio y multiplica los voltios (V) por los amperios-hora (Ah) para obtener los vatios-hora (Wh) reales de batería; divide esa cifra entre 12 o 15 Wh/km según tu peso. Prioriza la potencia nominal y pico del motor frente a la velocidad punta limitada a 25 km/h, revisa el tipo de neumático (10 pulgadas tubeless mejor que 8.5 macizas) y exige siempre el certificado VMP con placa de marcaje DGT.",
+  "comparisonTable": {
+    "caption": "Guía rápida de interpretación de especificaciones técnicas VMP",
+    "headers": [
+      "Parámetro en ficha",
+      "Dato comercial típico",
+      "Cómo interpretarlo en uso real",
+      "Mínimo recomendado ciudad"
+    ],
+    "rows": [
+      [
+        "Batería (Wh = V × Ah)",
+        "Hasta 60 km de autonomía",
+        "Divide Wh entre 13 Wh/km (75 kg) o 16 Wh/km (95 kg)",
+        "360 Wh (10 Ah a 36V) o 468 Wh (48V)"
+      ],
+      [
+        "Potencia Nominal / Pico",
+        "Motor de 1000W máx.",
+        "La nominal marca el empuje continuo; la pico las rampas",
+        "350W–400W nominal / 700W+ pico"
+      ],
+      [
+        "Neumáticos",
+        "Ruedas antipinchazos",
+        "Tubeless con gel absorben baches; macizas transmiten vibración",
+        "10 pulgadas tubeless con gel"
+      ],
+      [
+        "Frenado",
+        "Doble freno eléctrico",
+        "El E-ABS sin freno mecánico pierde eficacia en bajadas largas",
+        "Tambor o disco + E-ABS regenerativo"
+      ],
+      [
+        "Protección IP",
+        "Resistente al agua IPX4",
+        "IPX4 aguanta salpicaduras leves; IP55 tolera lluvia moderada",
+        "IPX5 o IP55 en chasis y batería"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia Ficha Equilibrada",
+      "bestFor": "Desplazamientos diarios de 15 a 35 km con cuestas moderadas",
+      "priceRange": "479–549 € / $520–$599",
+      "keySpecs": [
+        "468 Wh (48V 9.75Ah / 10Ah)",
+        "400W nominal / 1000W pico",
+        "Ruedas 10\" Tubeless 60 mm",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Arquitectura de 48V que reduce la caída de tensión en pendientes",
+        "Neumáticos anchos de 60 mm con gran estabilidad lateral",
+        "Chasis de acero al carbono robusto con intermitentes integrados"
+      ],
+      "cons": [
+        "Peso de 19 kg algo exigente para subir escaleras sin ascensor",
+        "Carece de suspensión física delantera o trasera"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) ilustra muy bien por qué conviene leer más allá de los titulares comerciales. Aunque su potencia nominal es de 400W, el salto a una batería de 48V y 468 Wh le permite entregar picos de hasta 1000W sin calentar en exceso el controlador ni sufrir caídas bruscas de rendimiento cuando queda un 30% de carga. En la práctica, sus 60 km teóricos se traducen en unos 38–44 km reales a 25 km/h para un conductor de 75–80 kg, cumpliendo con creces en entornos urbanos con pendientes del 15% al 20% y homologación oficial DGT.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Accesorio Imprescindible",
+      "bestFor": "Mantener la presión exacta en PSI/Bar y evitar llantazos",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI (10.3 Bar)",
+        "Boquilla rápida antirretorno",
+        "Batería interna 2000 mAh USB-C",
+        "Corte automático por presión"
+      ],
+      "pros": [
+        "Evita perder aire al desconectar gracias a su adaptador rápido",
+        "Pantalla digital precisa para ajustar entre 40 y 50 PSI",
+        "Tamaño compacto para llevar en mochila o bolsa de manillar"
+      ],
+      "cons": [
+        "Algo ruidoso durante el inflado en interiores",
+        "En válvulas cortas muy embutidas puede requerir alargador"
+      ],
+      "analysis": "Ninguna ficha técnica advierte que rodar con 15 PSI menos de lo debido recorta la autonomía hasta un 20% y multiplica el riesgo de pinchazo por pellizco. El Xiaomi Portable Electric Air Compressor 2 resuelve este problema gracias a su conector rápido y su manómetro digital con parada automática. Permite clavar la presión recomendada (habitualmente entre 45 y 50 PSI en ruedas de 10 pulgadas) en menos de treinta segundos sin fugas al desenroscar.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bateria-wh-y-autonomia-real",
+      "heading": "Vatios-hora (Wh), voltaje y por qué la autonomía oficial siempre miente",
+      "level": 2,
+      "paragraphs": [
+        "El dato más manipulado en cualquier ficha comercial de un VMP es la autonomía máxima. Los fabricantes calculan esa cifra en pistas completamente llanas, sin viento, con un piloto de 70 a 75 kg, temperatura ambiente de 25 °C y rodando en modo Eco a 15 km/h constantes. En tráfico urbano real, con semáforos, aceleraciones y velocidad máxima de 25 km/h, la autonomía efectiva cae entre un 30% y un 45%.",
+        "Para calcular el alcance real antes de comprar, busca siempre la capacidad energética en vatios-hora (Wh). Si la ficha solo muestra el voltaje (36V o 48V) y los amperios-hora (Ah), multiplícalos: por ejemplo, 36V × 10.4Ah equivalen a 374.4 Wh. Un patinete urbano consume entre 12 y 15 Wh por kilómetro recorrido a ritmo vivo. Además, un sistema de 48V entrega la misma potencia con menos intensidad de corriente (amperios) que uno de 36V, reduciendo pérdidas térmicas en las celdas 18650 o 21700 y manteniendo mejor la fuerza cuando la batería baja del 40%."
+      ],
+      "bullets": [
+        "Batería de 275 Wh (36V 7.65Ah): 18–23 km reales en ciudad.",
+        "Batería de 367 Wh (36V 10.2Ah): 25–32 km reales en ciudad.",
+        "Batería de 468 Wh a 551 Wh: 38–48 km reales con margen para cuestas."
+      ],
+      "callout": {
+        "label": "Regla de cálculo rápido",
+        "text": "Divide los Wh totales entre 14 para obtener una estimación realista de kilómetros en modo Sport a 25 km/h si pesas entre 75 y 85 kg."
+      }
+    },
+    {
+      "id": "potencia-nominal-pico-y-pendientes",
+      "heading": "Potencia nominal vs potencia pico: la clave para subir cuestas sin quedarte parado",
+      "level": 2,
+      "paragraphs": [
+        "Muchas tiendas destacan en letras enormes cifras como 800W o 1000W, ocultando que se trata de la potencia pico momentánea y no de la potencia nominal continua. La potencia nominal (250W, 350W, 400W o 500W) indica cuánta energía puede disipar el motor de forma sostenida sin sobrecalentarse. La potencia pico es el máximo instantáneo que la controladora (ESC) envía durante unos segundos al arrancar o atacar una rampa pronunciada.",
+        "Si pesas más de 85 kg o tu ruta incluye pendientes superiores al 12%, un motor de 250W nominales sufrirá caídas de velocidad por debajo de los 12 km/h y someterá al BMS a picos de descarga agresivos. Busca al menos 350W–400W nominales con picos de 700W a 1000W. También conviene revisar el diámetro de la rueda y el par motor (Nm): un motor de 400W en llanta de 10 pulgadas bien gestionado por la controladora puede trepar mejor que un 500W mal calibrado."
+      ]
+    },
+    {
+      "id": "neumaticos-tubeless-camara-y-macizas",
+      "heading": "Neumáticos: 8.5 vs 10 pulgadas, cámara, tubeless con gel y macizas honeycomb",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas son el único punto de contacto con el asfalto y determinan tanto la seguridad en mojado como la salud mecánica del chasis. Las ruedas de 8.5 pulgadas con cámara de aire fueron el estándar de entrada durante años, pero son propensas a pinchazos por pellizco si no se vigila la presión semanalmente. Las macizas tipo honeycomb eliminan los pinchazos, pero reducen el agarre sobre pintura vial húmeda y transmiten vibraciones secas que acaban aflojando tornillería y soldaduras del mástil.",
+        "El estándar actual más equilibrado son los neumáticos tubeless (sin cámara) de 10 pulgadas con capa interior de gel autosellante. Al no llevar cámara, el riesgo de reventón súbito desaparece y los pequeños clavos o cristales quedan sellados automáticamente. Además, una goma de 10 pulgadas absorbe juntas de dilatación, adoquines y alcantarillas con mucha mayor solvencia."
+      ]
+    },
+    {
+      "id": "frenos-chasis-peso-y-proteccion-ip",
+      "heading": "Frenos, materiales del chasis, peso real y grados de protección IP",
+      "level": 2,
+      "paragraphs": [
+        "Un buen patinete no solo acelera; debe detenerse en pocos metros sin bloquear la rueda trasera. Desconfía de los modelos que únicamente montan freno eléctrico regenerativo E-ABS combinado con un freno de pie en el guardabarros: si la batería está al 100% de carga, el freno regenerativo reduce su potencia para no sobrecargar las celdas. Lo ideal es combinar E-ABS con un freno mecánico real, ya sea de tambor delantero (prácticamente libre de mantenimiento y sellado frente al agua) o de disco ventilado.",
+        "En cuanto al chasis, el aluminio 6061 aeronáutico ofrece la mejor relación entre rigidez y peso, mientras que algunos modelos económicos recurren al acero al carbono, más pesado pero económico. Comprueba el peso total declarado: entre 14 y 17 kg es manejable para subir tramos cortos de escaleras o meterlo en el maletero; a partir de 21 kg resulta incómodo si no dispones de ascensor amplio. Por último, la certificación IPX4 solo protege frente a salpicaduras ligeras; si circulas bajo lluvia fina habitual, exige IPX5 o IP55."
+      ]
+    },
+    {
+      "id": "certificado-dgt-y-normativa-vmp",
+      "heading": "Homologación VMP, placa de marcaje DGT y trampas habituales",
+      "level": 2,
+      "paragraphs": [
+        "En España, desde enero de 2024 todo patinete nuevo comercializado debe contar con el certificado VMP expedido por la DGT y llevar remachada de forma visible su placa de marcaje metálica con el número de serie y código de homologación. Comprar un modelo sin esta placa en liquidación implica que no podrá circular legalmente tras el fin del periodo transitorio en enero de 2027.",
+        "Verifica también que la ficha especifique la limitación electrónica a 25 km/h de fábrica, doble sistema de frenado independiente, catadióptricos homologados y luz de freno trasera. En países de Latinoamérica o en Estados Unidos, donde la regulación varía según municipio o estado, estos mismos requisitos siguen siendo una garantía directa de calidad constructiva y seguridad activa."
+      ],
+      "bullets": [
+        "Comprueba el código de certificado VMP en el listado oficial de la DGT antes de pagar.",
+        "Exige placa de marcaje metálica remachada, nunca una pegatina adhesiva.",
+        "Confirma la presencia de doble sistema de cierre en el mecanismo de plegado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo cruzar los datos de la ficha técnica con tu trayecto diario",
+    "paragraphs": [
+      "Antes de decidirte por un modelo, anota tres cifras personales: kilómetros diarios ida y vuelta, desnivel máximo de tu ruta y si debes cargar el patinete a pulso por escaleras. Si recorres menos de 12 km diarios en llano y subes dos pisos sin ascensor, prioriza un chasis de menos de 16 kg con 275–360 Wh antes que un modelo pesado de gran batería.",
+      "Si tu trayecto supera los 20 km diarios o incluye rampas del 15%, da prioridad absoluta a baterías de 468 Wh o más (preferiblemente a 48V), ruedas tubeless de 10 pulgadas y un mínimo de 400W nominales. Invertir en estas tres especificaciones te ahorrará pinchazos, falta de fuerza en invierno y degradación prematura de las celdas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos Wh necesito para hacer 25 km reales en patinete eléctrico?",
+      "answer": "Para recorrer 25 km reales a 25 km/h con seguridad y sin agotar la batería hasta el 0%, necesitas al menos entre 360 Wh y 450 Wh. Si pesas más de 90 kg o tu ciudad tiene muchas cuestas y viento en contra, conviene subir a 468 Wh o 550 Wh para no quedarte sin asistencia en el tramo final."
+    },
+    {
+      "question": "¿Es mejor un motor de 36V o de 48V con los mismos vatios?",
+      "answer": "Un sistema de 48V es técnicamente superior a uno de 36V para la misma potencia de salida, porque necesita menos amperaje para entregar los mismos vatios. Esto se traduce en menor calentamiento de cables, controladora y batería, mejor respuesta en cuestas cuando la carga baja del 50% y mayor eficiencia energética global."
+    },
+    {
+      "question": "¿Qué significa exactamente que un patinete tenga certificación VMP de la DGT?",
+      "answer": "Significa que el fabricante ha superado ensayos técnicos de laboratorio acreditados en España que verifican frenada, estabilidad estructural, integridad de la batería, limitación de velocidad a 25 km/h, iluminación y sistema de doble seguridad en el plegado. Incluye una placa metálica identificativa obligatoria en el chasis."
+    },
+    {
+      "question": "¿Por qué la ficha técnica indica un peso máximo de 100 o 120 kg?",
+      "answer": "Ese límite marca la carga estructural máxima que soportan el mástil, la plataforma y la tornillería del plegado sin fatiga prematura ante baches. Rodar cerca del límite máximo también reduce la autonomía real entre un 20% y un 30% y exige subir la presión de los neumáticos hasta el máximo indicado en el flanco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "como-inscribir-patinete-registro-vehiculos-dgt",
+    "que-hacer-en-caso-de-accidente-patinete-electrico",
+    "ahorro-anual-patinete-electrico-vs-coche-transporte",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}

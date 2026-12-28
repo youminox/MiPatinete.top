@@ -1,0 +1,200 @@
+{
+  "id": 270,
+  "slug": "como-almacenar-patinete-vacaciones-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Cómo Almacenar el Patinete en Invierno o Vacaciones sin Dañar Celdas",
+  "metaDescription": "Guía técnica en español sobre como guardar patinete electrico mucho tiempo: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como guardar patinete electrico mucho tiempo",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como guardar patinete electrico mucho tiempo",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Carga ideal: 50–60% (3.80V/celda)",
+    "realRangeKm": "Revisión cada 45–60 días",
+    "tireType": "Elevar ruedas / 35 PSI reposo",
+    "dgtStatus": "Conservación segura litio",
+    "weightKg": "Temperatura óptima 10–22 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1354,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para guardar un patinete eléctrico durante varias semanas o todo el invierno sin degradar la batería, déjalo cargado entre el 50% y el 60% (unos 38V en sistemas de 36V o 49V en sistemas de 48V), desconecta el cargador y guárdalo en un lugar seco entre 10 °C y 22 °C. Nunca lo almacenes al 100% ni por debajo del 15%, y revisa el nivel de carga cada 45–60 días para evitar una sobredescarga irreversible.",
+  "comparisonTable": {
+    "caption": "Guía rápida de parámetros ideales para almacenar el patinete eléctrico a largo plazo",
+    "headers": [
+      "Variable de almacenamiento",
+      "Valor recomendado",
+      "Qué ocurre si se incumple"
+    ],
+    "rows": [
+      [
+        "Nivel de batería (SoC)",
+        "50% – 60%",
+        "Al 100% oxida el electrolito; al 0% bloquea el BMS"
+      ],
+      [
+        "Temperatura ambiente",
+        "10 °C – 22 °C",
+        "Bajo 0 °C o sobre 35 °C acelera pérdida de capacidad"
+      ],
+      [
+        "Humedad relativa",
+        "< 60% (lugar seco)",
+        "Corrosión en pines del puerto de carga y tornillería"
+      ],
+      [
+        "Frecuencia de revisión",
+        "Cada 45–60 días",
+        "El consumo residual del BMS puede agotar las celdas"
+      ],
+      [
+        "Presión neumáticos",
+        "30–35 PSI + elevar base",
+        "Deformación plana (flat spot) en la goma si apoya meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "BMS con Modo Sueño Eficiente",
+      "bestFor": "Quienes buscan un patinete con baja autodescarga en períodos sin uso",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Batería 48V 10Ah (468 Wh) con protección BMS",
+        "Modo reposo de ultrabajo consumo tras inactividad",
+        "Neumáticos 10\" Tubeless resistentes",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Gestión electrónica que reduce el consumo parásito del Bluetooth en reposo",
+        "Puerto de carga bien sellado frente a polvo y humedad en trasteros",
+        "Fácil comprobación del porcentaje exacto desde la app Mi Home"
+      ],
+      "cons": [
+        "Requiere igualmente recarga de mantenimiento si supera los 3 meses parado",
+        "No incluye caballete central para elevar las ruedas"
+      ],
+      "analysis": "Los patinetes de nueva generación como el Xiaomi Electric Scooter 4 Pro (2nd Gen) incorporan placas BMS más avanzadas que entran en estado de bajo consumo cuando el vehículo lleva varios días apagado. Esto reduce el riesgo de que la placa electrónica drene la batería en unas pocas semanas de vacaciones. Aun así, respetar el almacenamiento al 55% y realizar una comprobación cada dos meses sigue siendo obligatorio para conservar las celdas 18650 o 21700 en perfecto estado.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Imprescindible Tras el Invierno",
+      "bestFor": "Recuperar la presión exacta de las ruedas antes de volver a circular",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "150 PSI con parada automática",
+        "Boquilla rápida sin pérdida de aire",
+        "Batería USB-C",
+        "Lectura digital en PSI y bar"
+      ],
+      "pros": [
+        "Permite ajustar la presión exacta al sacar el patinete del trastero",
+        "Evita pinchazos en el primer trayecto tras meses de inactividad",
+        "Compacto y listo para guardar en la misma caja que el cargador"
+      ],
+      "cons": [
+        "También conviene dejar el compresor al 60% si no se usa en meses",
+        "Genera algo de ruido al inflar en interiores"
+      ],
+      "analysis": "Tras dos o tres meses parado en invierno, cualquier neumático de patinete habrá perdido entre 10 y 20 PSI por permeabilidad natural de la goma y cambios de temperatura. Salir a rodar con las ruedas medio desinfladas el primer día de primavera es la causa número uno de pinchazos por pellizco. Tener a mano el Xiaomi Portable Electric Air Compressor 2 te permite dejar ambas ruedas exactamente a 48–50 PSI en menos de un minuto antes de volver a la calle.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-50-60-por-ciento",
+      "heading": "Por qué el 50–60% es el punto químico óptimo para las celdas de litio",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías de iones de litio utilizadas en patinetes eléctricos (celdas 18650 o 21700 de química NMC o LFP) sufren estrés electroquímico en ambos extremos de carga. Si guardas el patinete al 100% durante dos o tres meses, cada celda permanece a 4.20V constantes, lo que acelera la oxidación del electrolito y la formación de capas pasivas en el ánodo, traduciéndose en una pérdida permanente de autonomía.",
+        "En el extremo opuesto, dejarlo por debajo del 15% es todavía más peligroso: debido a la autodescarga natural y al pequeño consumo residual del BMS y del módulo Bluetooth, el voltaje puede caer por debajo de 2.5V por celda. Cuando esto ocurre, el circuito de protección bloquea la carga por seguridad (muerte súbita del pack) o provoca crecimiento de dendritas internas de cobre."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Si vuelves de ruta con el patinete al 95%, date una vuelta corta de 10–15 minutos antes de guardarlo para bajarlo al 55–60%; si está por debajo del 30%, cárgalo unos 90 minutos y desconéctalo al llegar a la mitad."
+      }
+    },
+    {
+      "id": "donde-guardar-temperatura-humedad",
+      "heading": "Dónde guardarlo: el peligro de balcones, garajes helados y trasteros húmedos",
+      "level": 2,
+      "paragraphs": [
+        "El lugar donde dejas el patinete durante el invierno importa tanto como el nivel de carga. Nunca lo almacenes a la intemperie, en balcones acristalados expuestos al sol directo ni en garajes metálicos donde la temperatura baje de 0 °C o supere los 35 °C. Las heladas espesan el electrolito y dañan los separadores internos si intentas cargarlo en frío.",
+        "Un armario interior, pasillo o trastero seco ventilado (entre 10 °C y 22 °C) es el entorno ideal. Asegúrate de limpiar previamente el barro o la humedad de los bajos con un paño seco y dejar bien encajado el tapón de goma del puerto de carga para evitar sulfataciones."
+      ]
+    },
+    {
+      "id": "cuidado-neumaticos-frenos-reposo",
+      "heading": "Cómo proteger neumáticos, rodamientos y frenos durante meses",
+      "level": 2,
+      "paragraphs": [
+        "Dejar un patinete de 20 a 25 kg apoyado siempre sobre el mismo punto de unos neumáticos blandos durante cuatro meses puede deformar la carcasa de goma, provocando vibraciones rítmicas al volver a rodar. La solución más sencilla es apoyar la plataforma central sobre una caja de madera resistente o dos tacos para que ambas ruedas queden ligeramente en el aire.",
+        "Si no puedes elevarlo, infla las ruedas a unos 35–40 PSI y mueve el patinete medio metro cada mes para cambiar el punto de apoyo. En frenos de disco mecánicos, evita dejar la maneta bloqueada con gomas o bridas y aplica una gota de lubricante seco de PTFE en los pivotes de plegado."
+      ],
+      "bullets": [
+        "Limpia discos de freno con alcohol isopropílico antes de guardar si rodaste bajo lluvia con sal en la calzada.",
+        "Nunca dejes el cargador enchufado a la pared ni conectado al patinete durante semanas.",
+        "Anota un recordatorio en el móvil cada 45 días para encender el patinete 30 segundos y comprobar la carga."
+      ]
+    },
+    {
+      "id": "protocolo-puesta-a-punto-primavera",
+      "heading": "Protocolo paso a paso al volver a usarlo tras vacaciones o invierno",
+      "level": 2,
+      "paragraphs": [
+        "Cuando vayas a retomar tus desplazamientos, no salgas directamente a la calle sin una revisión de tres minutos. Primero, atempera el patinete si estaba en un garaje frío y realiza una carga completa hasta que el LED del cargador pase a verde fijo (dejándolo 20 minutos extra para que el BMS equilibre las series de celdas).",
+        "Segundo, ajusta la presión de ambos neumáticos a 45–50 PSI con un compresor digital. Tercero, comprueba el apriete de los tornillos de la potencia del manillar, el cierre del mástil y el tacto de ambos frenos realizando una prueba de detención suave a baja velocidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios económicos que alargan la vida del patinete parado",
+    "paragraphs": [
+      "Invertir en dos accesorios sencillos evita el 90% de los problemas tras el invierno: un compresor portátil USB-C para recuperar la presión exacta el primer día y un enchufe temporizador o medidor sencillo si sueles olvidar desconectar el cargador durante las recargas de mantenimiento.",
+      "Si el patinete es antiguo y notas que tras dos meses parado pierde más de un 25% de batería por sí solo, es señal de que el BMS tiene consumo parásito alto o alguna celda está empezando a autodescargarse rápido; en ese caso revisa la carga cada 30 días."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dejar el patinete eléctrico enchufado todo el invierno para que no se descargue?",
+      "answer": "No, nunca debes hacerlo. Mantener la batería conectada al 100% de forma continua degrada las celdas rápidamente y supone un riesgo innecesario ante picos de tensión eléctrica en el hogar."
+    },
+    {
+      "question": "¿Qué pasa si dejé el patinete 6 meses guardado y ahora no enciende?",
+      "answer": "Es muy probable que la batería haya entrado en sobredescarga profunda y el BMS haya bloqueado el paso de corriente. No intentes cargarlo a la fuerza con cargadores de mayor voltaje; llévalo a un taller especializado en baterías VMP para comprobar si las celdas aún son recuperables."
+    },
+    {
+      "question": "¿Es mejor guardar el patinete plegado o desplegado?",
+      "answer": "Es indiferente para la batería, pero si lo guardas plegado evita apoyar peso encima del mástil o forzar los cables de freno y acelerador en ángulos cerrados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "senales-bateria-degradada-vs-fallo-cargador",
+    "como-comprobar-voltaje-bateria-cargador-multimetro",
+    "calendario-mantenimiento-preventivo-500-1500-3000-km",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

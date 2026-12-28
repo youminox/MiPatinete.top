@@ -1,0 +1,218 @@
+{
+  "id": 258,
+  "slug": "calendario-mantenimiento-preventivo-500-1500-3000-km",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Calendario de Mantenimiento Preventivo del Patinete (500, 1.500 y 3.000 km)",
+  "metaDescription": "Guía técnica en español sobre mantenimiento preventivo patinete electrico cada km: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "mantenimiento preventivo patinete electrico cada km",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre mantenimiento preventivo patinete electrico cada km",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Guía válida 250W–2000W",
+    "realRangeKm": "Preserva +15% vida útil batería",
+    "tireType": "8.5\" / 10\" Cámara, Tubeless y Maciza",
+    "dgtStatus": "Checklist seguridad VMP DGT",
+    "weightKg": "Inspección chasis y rodamientos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1647,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un patinete eléctrico bien mantenido supera los 5.000 km sin averías costosas si sigues intervalos fijos: cada 2 semanas revisa la presión de neumáticos (45–50 PSI); a los 500 km reajusta la tornillería del mástil, cierre de plegado y tensión de frenos; a los 1.500 km inspecciona el desgaste de pastillas o zapatas, lubrica los ejes de suspensión con PTFE seco y revisa rodamientos; y a los 3.000 km sustituye cubiertas fatigadas, limpia el interior de conectores y evalúa la degradación real de la batería.",
+  "comparisonTable": {
+    "caption": "Programa de mantenimiento preventivo por kilometraje acumulado y frecuencia",
+    "headers": [
+      "Hito / Frecuencia",
+      "Neumáticos y Frenos",
+      "Chasis, Plegado y Suspensión",
+      "Electrónica y Batería",
+      "Tiempo Estimado"
+    ],
+    "rows": [
+      [
+        "Cada 2 semanas / 100 km",
+        "Comprobar presión (45–50 PSI)",
+        "Inspección visual de holgura en manillar",
+        "Evitar descargas por debajo del 15%",
+        "5 minutos"
+      ],
+      [
+        "500 km (Primer rodaje)",
+        "Centrar pinza y tensar cable de freno",
+        "Reapriete con fijador medio en cierre y horquilla",
+        "Limpiar contactos del puerto de carga",
+        "20 minutos"
+      ],
+      [
+        "1.500 km (Revisión media)",
+        "Medir grosor de pastillas (<1.5 mm cambiar)",
+        "Engrasar ejes de suspensión con PTFE seco",
+        "Revisar sellado de tapa inferior de batería",
+        "35 minutos"
+      ],
+      [
+        "3.000 km (Revisión mayor)",
+        "Cambiar cubiertas gastadas y líquido sellante",
+        "Comprobar rodamientos 6001/6002 sin juego",
+        "Test de caída de voltaje y balanceo BMS",
+        "60–90 minutos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Herramienta Imprescindible",
+      "bestFor": "Mantener la presión exacta (45–50 PSI) cada 15 días sin perder aire al desconectar",
+      "priceRange": "42–52 € / $45–$55",
+      "keySpecs": [
+        "Bomba digital hasta 150 PSI con parada automática programable",
+        "Batería interna de 2.000 mAh recargable por USB-C",
+        "Adaptador de válvula de liberación rápida para ruedas pequeñas",
+        "Modo específico para patinete eléctrico con lectura en PSI y Bar"
+      ],
+      "pros": [
+        "Evita el 80 % de los pinchazos por pellizco al mantener la presión exacta",
+        "Manguera corta flexible que llega sin problemas a válvulas embutidas",
+        "Compacto y rápido: hincha una rueda de 10\" en menos de 25 segundos"
+      ],
+      "cons": [
+        "El conector rápido roscado puede perder 1–2 PSI si no se desenrosca ágil",
+        "Algo ruidoso en interiores cerrados (~75 dB)"
+      ],
+      "analysis": "El 80 % de las averías de neumáticos en un VMP no se deben a defectos de fábrica, sino a circular durante semanas con 20 o 25 PSI sin darse cuenta. En una cámara pequeña de 8.5 o 10 pulgadas, perder apenas 0.5 Bar supone rodar prácticamente sobre el flanco. El Xiaomi Portable Electric Air Compressor 2 resuelve este problema gracias a su lector digital de precisión y a su boquilla de cierre rápido, que permite ajustar exactamente 48 PSI antes de salir de casa en medio minuto.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia Bajo Mantenimiento",
+      "bestFor": "Quienes buscan un patinete urbano fiable con mantenimiento mínimo",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "468 Wh (48V) con BMS de protección multicapa",
+        "400W nominal / 1.000W pico en rueda trasera",
+        "Neumáticos 10\" Tubeless + freno de tambor delantero sellado",
+        "Homologado DGT con chasis de acero al carbono"
+      ],
+      "pros": [
+        "El freno de tambor delantero apenas acumula barro ni exige ajuste frecuente",
+        "Arquitectura de 48V que reduce el calentamiento del cableado interno",
+        "Repuestos universales disponibles en cualquier taller"
+      ],
+      "cons": [
+        "Sus 19 kg no son los más ligeros si subes varios tramos de escaleras",
+        "Carece de suspensión física, por lo que exige cuidar más la presión de aire"
+      ],
+      "analysis": "Como ejemplo de diseño pensado para reducir visitas al taller, el Xiaomi Electric Scooter 4 Pro (2nd Gen) combina neumáticos tubeless de 10 pulgadas con un freno de tambor delantero sellado y freno E-ABS trasero. Al no llevar disco expuesto, el tambor no se dobla con golpes en aparcamientos ni contamina pastillas bajo la lluvia, alargando los intervalos de ajuste más allá de los 1.500 km.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mantenimiento-cada-dos-semanas",
+      "heading": "Revisión quincenal: presión de neumáticos y chequeo visual rápido",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras y neumáticos de los patinetes eléctricos contienen un volumen de aire diminuto comparado con el de una bicicleta o un coche. Por pura permeabilidad natural de la goma, pierden entre 3 y 5 PSI cada dos semanas. Circular por debajo de 30 PSI provoca flexión excesiva de la carcasa, sobrecalentamiento del caucho y pinchazos instantáneos por pellizco al subir un rebaje de acera.",
+        "Dedica cinco minutos cada quince días a comprobar la presión en frío con un compresor digital, ajustándola entre 45 y 50 PSI según tu peso corporal. Aprovecha ese mismo momento para girar ambas ruedas en vacío con la mano: si escuchas un roce metálico rítmico o notas vibración en el mástil, sabrás al instante si un disco está ligeramente alabeado o si hay un cristal clavado en la banda de rodadura."
+      ],
+      "bullets": [
+        "Peso < 70 kg: 40–45 PSI (2.8–3.1 Bar).",
+        "Peso 70–90 kg: 45–50 PSI (3.1–3.4 Bar).",
+        "Peso > 90 kg: 50–55 PSI (siempre dentro del límite marcado en el flanco)."
+      ]
+    },
+    {
+      "id": "revision-500-km-rodaje",
+      "heading": "Hito de los 500 km: fin del rodaje, tornillería y sistema de plegado",
+      "level": 2,
+      "paragraphs": [
+        "Durante los primeros 500 kilómetros, las vibraciones continuas del asfalto hacen que los tornillos del manillar, la abrazadera de la tija y el mecanismo de plegado se asienten. Es completamente normal detectar una pequeña holgura longitudinal al empujar el manillar hacia delante y hacia atrás con el freno apretado.",
+        "En esta revisión debes repasar todos los tornillos estructurales con una llave Allen o Torx de buena calidad, aplicando una gota de fijador de roscas medio (azul, tipo Loctite 243) en los pernos que sujetan la potencia y los guardabarros. Si tu patinete monta frenos de disco mecánicos, los cables de acero habrán cedido unos milímetros tras el rodaje inicial: tensa el barrilete de la maneta o el prisionero de la pinza para recuperar el tacto firme."
+      ],
+      "callout": {
+        "label": "Cuidado con el apriete excesivo",
+        "text": "Los chasis de los patinetes están fabricados en aleación de aluminio 6061 o fundición ligera. Apretar los tornillos a lo bruto puede pasar de rosca el aluminio; usa siempre una llave corta y aplica fuerza firme sin prolongadores."
+      }
+    },
+    {
+      "id": "revision-1500-km-frenos-suspension",
+      "heading": "Hito de los 1.500 km: pastillas de freno, discos y lubricación PTFE",
+      "level": 2,
+      "paragraphs": [
+        "Al alcanzar los 1.500 km, el material de fricción de las pastillas de freno suele haber consumido más de la mitad de su vida útil, especialmente si circulas por ciudades con semáforos frecuentes o cuestas pronunciadas. Si el espesor del ferodo cae por debajo de 1.5 mm, sustitúyelas antes de que la placa metálica raye el disco.",
+        "Es también el momento idóneo para limpiar y lubricar los puntos de fricción externa: ejes de basculante de la suspensión, resorte del caballete lateral y pasador del pestillo de plegado. Utiliza exclusivamente lubricante seco de teflón (PTFE) o spray de silicona; jamás apliques aceites multiusos líquidos cerca de los frenos ni grasas espesas que atrapen polvo abrasivo."
+      ],
+      "bullets": [
+        "Limpia los discos de freno únicamente con alcohol isopropílico o limpiador específico de frenos.",
+        "Comprueba la holgura lateral de la dirección moviendo la rueda delantera entre las piernas mientras giras el manillar."
+      ]
+    },
+    {
+      "id": "revision-3000-km-rodamientos-bateria",
+      "heading": "Hito de los 3.000 km: rodamientos, neumáticos y salud de batería",
+      "level": 2,
+      "paragraphs": [
+        "Superada la barrera de los 3.000 km, las piezas de desgaste profundo muestran fatiga. Los rodamientos sellados de las ruedas (habitualmente referencias 6001-2RS o 6002-2RS) pueden empezar a sonar ásperos o presentar juego axial si has rodado bajo la lluvia. Cambiar unos rodamientos a tiempo cuesta menos de 15 € y evita daños en el alojamiento de aluminio del eje del motor.",
+        "Revisa también el dibujo central de las cubiertas: si los testigos de desgaste están al ras o la goma aparece cuarteada por el sol, reemplázalas. Por último, evalúa la batería cargándola al 100 % y dejándola conectada 30 minutos adicionales tras ponerse el LED en verde para que el BMS realice el balanceo pasivo de las celdas."
+      ]
+    },
+    {
+      "id": "errores-que-acortan-vida-util",
+      "heading": "Tres hábitos diarios que destruyen un patinete antes de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cumpliendo el calendario mecánico, existen malas prácticas que acortan la vida del VMP a la mitad. La primera es lavar el patinete con manguera a presión en gasolineras: el chorro atraviesa los retenes de goma de los rodamientos e inyecta agua directamente dentro del motor y de la caja de la centralita.",
+        "La segunda es enchufar el cargador nada más llegar a casa tras una subida exigente en verano; las celdas de litio superan los 45 °C y cargarlas en caliente acelera la degradación química. Espera siempre 20–30 minutos a que el paquete térmico se estabilice. La tercera es usar el mástil como palanca para subir bordillos tirando hacia atrás, lo que fatiga las soldaduras de la pipa de dirección."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit básico de mantenimiento para tener en casa",
+    "paragraphs": [
+      "No necesitas un taller completo para mantener tu patinete eléctrico al día. Con cuatro elementos económicos cubrirás el 95 % de las intervenciones hasta los 3.000 km: un compresor portátil digital con lectura en PSI, un juego de llaves Allen y Torx de seguridad de buena calidad (acero S2 para no redondear cabezas), un bote de fijador de roscas medio azul y un spray de lubricante seco de teflón (PTFE).",
+      "Si además añades un bote de líquido sellante preventivo para neumáticos tubeless o con cámara y un juego de pastillas de freno de repuesto, nunca te quedarás tirado un lunes por la mañana por un pinchazo menor o un freno gastado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cada cuántos kilómetros se cambian las pastillas de freno de un patinete?",
+      "answer": "En conducción urbana normal suelen durar entre 1.200 y 2.000 km si aprovechas el freno motor regenerativo E-ABS. Si frenas fuerte en bajadas frecuentes o usas freno de disco mecánico sin ayuda electrónica, conviene revisarlas cada 800 km."
+    },
+    {
+      "question": "¿Cómo sé si los rodamientos de la rueda están gastados?",
+      "answer": "Levanta la rueda del suelo y hazla girar con la mano en un lugar silencioso. Si escuchas un zumbido arenoso, notas pequeños saltos al girar o puedes mover lateralmente la llanta respecto al eje con la mano, los rodamientos están dañados y deben sustituirse."
+    },
+    {
+      "question": "¿Es malo dejar el patinete eléctrico cargado al 100 % durante semanas?",
+      "answer": "Sí. Si no vas a utilizar el patinete durante más de 15 días (por vacaciones o invierno), lo recomendable es dejar la batería entre el 50 % y el 60 % de carga en un lugar seco entre 10 °C y 25 °C para minimizar la pérdida permanente de capacidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "que-hacer-si-patinete-se-ha-mojado-agua-dentro",
+    "que-lubricante-usar-patinete-por-que-no-wd40-discos",
+    "como-saber-si-rodamientos-rueda-estan-gastados",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

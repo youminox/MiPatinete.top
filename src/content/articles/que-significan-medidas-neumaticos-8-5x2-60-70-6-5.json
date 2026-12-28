@@ -1,0 +1,223 @@
+{
+  "id": 76,
+  "slug": "que-significan-medidas-neumaticos-8-5x2-60-70-6-5",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neumaticos-camaras-antipinchazos",
+  "title": "Qué Significan las Medidas 8.5x2, 10x2.50 y 60/70-6.5 en Patinetes",
+  "metaDescription": "Guía técnica en español sobre medidas neumaticos patinete 8.5x2 60 70 6.5: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "medidas neumaticos patinete 8.5x2 60 70 6.5",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre medidas neumaticos patinete 8.5x2 60 70 6.5",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Imperial vs Métrico",
+    "realRangeKm": "8.5\" / 9.5\" / 10\" / 11\"",
+    "tireType": "Cámara, Tubeless y Maciza",
+    "dgtStatus": "Compatible VMP",
+    "weightKg": "40–55 PSI recomendados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1468,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las medidas de neumáticos de patinete usan dos sistemas: imperial en pulgadas (como 8.5×2 o 10×2.50, que indican diámetro exterior × ancho) y métrico (como 60/70-6.5, donde 60 es el ancho en mm, 70 el porcentaje de perfil o altura respecto al ancho y 6.5 el diámetro de la llanta en pulgadas). Conocer el diámetro de llanta exacto es obligatorio para que la cubierta no baile ni roce con el guardabarros.",
+  "comparisonTable": {
+    "caption": "Equivalencias y características de las medidas más comunes en patinetes eléctricos",
+    "headers": [
+      "Nomenclatura",
+      "Sistema",
+      "Diámetro Ext. Aprox.",
+      "Ancho",
+      "Diámetro Llanta",
+      "Modelos Habituales"
+    ],
+    "rows": [
+      [
+        "8.5 × 2 (50/75-6.1)",
+        "Imperial / Métrico",
+        "8.5\" (216 mm)",
+        "2.0\" (50 mm)",
+        "6.1\" (156 mm)",
+        "Xiaomi M365, 1S, Essential, Pro 2"
+      ],
+      [
+        "60/70-6.5 (10 × 2.5)",
+        "Métrico / Imperial",
+        "10.0\" (254 mm)",
+        "2.36\" (60 mm)",
+        "6.5\" (165 mm)",
+        "Ninebot Max G30, Max G2, Xiaomi 4 Pro"
+      ],
+      [
+        "10 × 2.50",
+        "Imperial",
+        "10.0\" (254 mm)",
+        "2.5\" (63.5 mm)",
+        "6.0\" – 6.5\"",
+        "SmartGyro Speedway, Rockway, KuKirin G2"
+      ],
+      [
+        "10 × 2.125",
+        "Imperial",
+        "10.0\" (254 mm)",
+        "2.125\" (54 mm)",
+        "6.1\" (156 mm)",
+        "Conversión a 10\" en Xiaomi clásicos"
+      ],
+      [
+        "80/65-6 (10 × 3.0)",
+        "Métrico / Imperial",
+        "10.0\" (254 mm)",
+        "3.15\" (80 mm)",
+        "6.0\" (152 mm)",
+        "Dualtron, KuKirin G2 Max, VSETT"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia en 10\" Tubeless",
+      "bestFor": "Conductores urbanos que quieren olvidarse de los pinchazos de las antiguas ruedas 8.5×2 con cámara",
+      "priceRange": "479–549 € / $520–$599",
+      "keySpecs": [
+        "Neumáticos 60/70-6.5 (10\") Tubeless con capa autosellante",
+        "Ancho de 60 mm para mayor superficie de apoyo en curva",
+        "Motor 400W / 1000W pico",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "El perfil 70 sobre llanta de 6.5\" absorbe baches mucho mejor que un 8.5×2",
+        "Gel interno sellante que tapa pinchazos pequeños al instante",
+        "Menor riesgo de pellizco de cámara al no llevar cámara interior"
+      ],
+      "cons": [
+        "Cambiar una cubierta tubeless en casa requiere desmontables largos y compresor",
+        "Repuesto ligeramente más caro que una rueda de 8.5 pulgadas"
+      ],
+      "analysis": "El paso del estándar 8.5×2 con cámara al 60/70-6.5 tubeless en el Xiaomi 4 Pro (2nd Gen) elimina el punto débil histórico de los patinetes urbanos: el pinchazo por pellizco. Con 60 mm de huella y mayor volumen de aire, filtra juntas de asfalto y ofrece una frenada más estable en mojado.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Imprescindible para Medidas 8.5\" y 10\"",
+      "bestFor": "Ajustar exactamente entre 45 y 55 PSI según el peso del usuario y evitar reventones o desgaste irregular",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Lectura digital en tiempo real (PSI y Bar)",
+        "Cabezal rápido que evita perder 5 PSI al desenroscar",
+        "Batería recargable por USB-C",
+        "Válido para válvulas Schrader de patinete"
+      ],
+      "pros": [
+        "Evita el subinflado en ruedas pequeñas de 8.5×2 que tienen muy poco volumen de aire",
+        "Corte automático exacto al alcanzar la presión elegida",
+        "Incluye adaptador rápido muy útil en motores traseros con válvula hundida"
+      ],
+      "cons": [
+        "En llantas con válvula muy corta conviene usar un extensor metálico",
+        "Peso cercano a 490 g"
+      ],
+      "analysis": "En un neumático 8.5×2 o 60/70-6.5 el volumen interno de aire es diminuto comparado con una bicicleta o coche: perder apenas medio bar supone circular casi plano y destrozar la cámara en pocos kilómetros. Este compresor digital con acople rápido permite mantener la presión clavada cada dos semanas.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-medida-imperial",
+      "heading": "Cómo leer las medidas imperiales: 8.5×2, 10×2.50 y 10×3.0",
+      "level": 2,
+      "paragraphs": [
+        "El formato imperial es el más antiguo en patinetes ligeros y todoterreno. Se expresa con dos números separados por una equis (por ejemplo, 8.5×2 o 10×2.50). El primer número indica el diámetro total exterior del neumático inflado medido en pulgadas; el segundo número indica el ancho de la sección de la goma también en pulgadas.",
+        "El problema de este sistema es que oculta el dato más importante para la compatibilidad mecánica: el diámetro de la llanta. Por ejemplo, una cubierta 10×2.125 pensada para convertir un Xiaomi antiguo monta sobre una llanta de 6.1 pulgadas, mientras que una cubierta 10×2.50 de un patinete con suspensión suele montar sobre llanta de 6.0 o 6.5 pulgadas. Si compras solo guiándote por el '10', la cubierta puede quedar suelta o no entrar en la llanta."
+      ],
+      "bullets": [
+        "8.5 × 2: 216 mm de alto total y ~50 mm de ancho.",
+        "10 × 2.125: 254 mm de alto y ~54 mm de ancho (típica en kits de conversión de 8.5\" a 10\").",
+        "10 × 2.50: 254 mm de alto y ~63.5 mm de ancho (mayor balón y comodidad)."
+      ]
+    },
+    {
+      "id": "como-leer-medida-metrica",
+      "heading": "Cómo leer las medidas métricas europeas: 60/70-6.5 y 50/75-6.1",
+      "level": 2,
+      "paragraphs": [
+        "El sistema métrico (como 60/70-6.5 o 80/65-6) es mucho más preciso porque desglosa las tres dimensiones clave del neumático. El primer número está en milímetros y representa el ancho de banda; el segundo número es la relación de aspecto o perfil (un porcentaje del ancho); y el tercer número, tras el guion, indica el diámetro exacto de la llanta en pulgadas.",
+        "Tomando como ejemplo el popular 60/70-6.5 de Ninebot Max y Xiaomi 4 Pro: el neumático mide 60 mm de ancho, su flanco tiene una altura equivalente al 70% de esos 60 mm (42 mm de perfil por cada lado), y encaja exactamente en una llanta de 6.5 pulgadas. Con esa fórmula puedes calcular el diámetro exterior real: 165.1 mm (llanta) + 42 mm + 42 mm = 249.1 mm, es decir, prácticamente 10 pulgadas."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca montes una cubierta 60/70-6.5 en una llanta de 6.1 pulgadas (como la de un Xiaomi M365 o Pro 2). Al ser 0.4 pulgadas mayor el asiento, el neumático no talona y puede salirse en marcha."
+      }
+    },
+    {
+      "id": "diferencia-tubeless-camara-maciza",
+      "heading": "Neumático con cámara, tubeless o macizo: qué cambia al elegir medida",
+      "level": 2,
+      "paragraphs": [
+        "Además de las dimensiones, en el flanco de la cubierta verás las siglas 'Tube Type' (TT, requiere cámara de aire) o 'Tubeless' (TL, sin cámara, sellado directo contra la llanta). Las llantas diseñadas para tubeless tienen un canal central específico y una válvula atornillada directamente al aro metálico.",
+        "Si vas a instalar una rueda maciza tipo honeycomb (panal de abeja) en sustitución de una neumática de 8.5×2 o 10×2.50, notarás que la medida real de la goma maciza sin montar es ligeramente más pequeña (por ejemplo, 8.2 pulgadas de diámetro interior). Esto es intencionado para que entre a presión tras calentarla en agua hirviendo y no patine sobre la llanta al frenar."
+      ],
+      "bullets": [
+        "Tube Type (con cámara): más fácil de montar en casa, pero vulnerable a pinchazos por baja presión.",
+        "Tubeless (con o sin gel): mayor seguridad ante pinchazos, requiere compresor potente para talonar.",
+        "Maciza / Honeycomb: cero pinchazos, pero reduce entre un 10% y 15% el agarre en mojado y transmite más vibraciones."
+      ]
+    },
+    {
+      "id": "subir-de-8-5-a-10-pulgadas",
+      "heading": "Cambiar de 8.5×2 a 10 pulgadas: qué debes comprobar antes",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de 8.5×2 a 10×2.125 es una de las mejoras más populares en patinetes urbanos clásicos porque suaviza los baches y reduce la frecuencia de pinchazos. Sin embargo, aumentar el diámetro exterior casi 4 centímetros altera la geometría: el guardabarros trasero quedará más cerca de la goma y la pata de cabra resultará más corta.",
+        "Antes de comprar el kit, verifica que incluya suplementos de elevación para el guardabarros trasero, un espaciador para la pata de cabra y, en modelos con freno de disco trasero, un cable o adaptador que evite que el neumático más ancho roce con la pinza o con el cable de la luz trasera que pasa por debajo del guardabarros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar neumáticos o cámaras de repuesto en Amazon",
+    "paragraphs": [
+      "Lo primero es mirar el flanco lateral de tu neumático actual con buena luz: allí está grabada la medida exacta (por ejemplo 8.5×2 o 60/70-6.5) junto al sentido de rotación (flecha 'Rotation') y la presión máxima en PSI. Si vas a comprar cámaras de repuesto, fíjate también en la orientación de la válvula: recta (0°) o acodada (90°), ya que en motores traseros cerrados una válvula recta puede chocar contra la horquilla.",
+      "Por último, si circulas por ciudad con asfalto irregular, prioriza siempre neumáticos con aire (especialmente tubeless con gel autosellante si tu llanta es compatible) y acompáñalos de un inflador digital fiable. Mantener 45 PSI en un conductor de 70 kg o 50 PSI por encima de 85 kg es la forma más barata de evitar el 80% de los pinchazos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una cámara de 8.5×2 en un neumático de 10×2.125?",
+      "answer": "En emergencias muchos usuarios estiran cámaras de 8.5 pulgadas para cubiertas de 10 pulgadas, pero no es lo ideal porque la goma queda más fina y propensa a reventar. Lo recomendable es comprar cámaras específicas 10×2 o 10×2.125 con válvula adecuada."
+    },
+    {
+      "question": "¿Qué presión debo llevar en ruedas 8.5×2 y en ruedas 60/70-6.5?",
+      "answer": "Como norma general, entre 45 y 50 PSI (3.1 a 3.4 Bar) para conductores de entre 65 y 85 kg. Si pesas más de 85 kg, sube a 50–55 PSI siempre respetando el límite máximo grabado en el flanco de la cubierta."
+    },
+    {
+      "question": "¿Son compatibles las cubiertas 10×2.50 con llantas de 60/70-6.5?",
+      "answer": "Solo si el fabricante especifica que la llanta interna es de 6.5 pulgadas. Muchas cubiertas 10×2.50 genéricas están fabricadas para llantas de 6.0 pulgadas (como en patinetes KuKirin o SmartGyro) y no encajarán en una llanta de 6.5 pulgadas de Ninebot."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neumaticos-ruedas-antipinchazos-patinete",
+    "mejores-infladores-compresores-portatiles-patinete",
+    "como-aplicar-liquido-antipinchazos-dosis-correcta",
+    "xiaomi-portable-electric-air-compressor-2",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

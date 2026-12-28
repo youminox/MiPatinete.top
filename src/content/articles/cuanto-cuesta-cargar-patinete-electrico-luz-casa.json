@@ -1,0 +1,228 @@
+{
+  "id": 38,
+  "slug": "cuanto-cuesta-cargar-patinete-electrico-luz-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Cuánto Cuesta Cargar un Patinete Eléctrico en Casa (kWh y Euros)",
+  "metaDescription": "Guía técnica en español sobre cuanto cuesta cargar un patinete electrico en casa: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "cuanto cuesta cargar un patinete electrico en casa",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre cuanto cuesta cargar un patinete electrico en casa",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Cargador 42V / 54.6V (70W–120W)",
+    "realRangeKm": "0.06 € – 0.14 € por carga completa",
+    "tireType": "Eficiencia de carga ~85 %",
+    "dgtStatus": "Ahorro VMP vs coche/transporte",
+    "weightKg": "Baterías 275 Wh – 700 Wh"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1630,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cargar un patinete eléctrico completo en casa cuesta entre 0,06 € y 0,14 € por recarga (entre $0.08 y $0.20 USD en Latinoamérica y EE. UU.), considerando una batería estándar de 360 a 550 Wh, un 15 % de pérdidas térmicas del cargador y una tarifa doméstica media de 0,15 €/kWh. Si lo cargas tres veces por semana, el gasto anual en tu factura eléctrica apenas ronda los 12 a 18 euros.",
+  "comparisonTable": {
+    "caption": "Coste real de cargar un patinete eléctrico en casa según capacidad de batería (tarifa ejemplo 0,15 €/kWh con +15 % pérdidas)",
+    "headers": [
+      "Tipo de patinete",
+      "Capacidad batería (Wh)",
+      "Consumo real enchufe (kWh)",
+      "Coste 1 carga (0 a 100 %)",
+      "Gasto anual (150 cargas)"
+    ],
+    "rows": [
+      [
+        "Ligero urbano (ej. Xiaomi 4 Lite)",
+        "275–300 Wh",
+        "~0.33 kWh",
+        "0,05 €",
+        "7,50 € / año"
+      ],
+      [
+        "Estándar gama media (ej. Xiaomi 4 Pro 2nd Gen)",
+        "468 Wh",
+        "~0.54 kWh",
+        "0,08 €",
+        "12,00 € / año"
+      ],
+      [
+        "Larga autonomía (ej. Segway Max G2)",
+        "551 Wh",
+        "~0.63 kWh",
+        "0,09 €",
+        "14,20 € / año"
+      ],
+      [
+        "Doble motor / Off-road (ej. KuKirin G2 Max)",
+        "960 Wh",
+        "~1.10 kWh",
+        "0,17 €",
+        "24,75 € / año"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia Eficiencia",
+      "bestFor": "Desplazamientos diarios eficientes con batería de 468 Wh y bajo coste por kilómetro",
+      "priceRange": "479–549 € / $529–$599",
+      "keySpecs": [
+        "Batería de 468 Wh (48V 10Ah) con BMS inteligente",
+        "Motor 400W nominal / 1000W pico",
+        "Neumáticos de 10\" sin cámara con baja resistencia",
+        "Homologado DGT con placa identificativa"
+      ],
+      "pros": [
+        "Coste de recarga completo inferior a 9 céntimos de euro en tarifa media",
+        "Arquitectura de 48V que reduce pérdidas térmicas frente a sistemas de 36V",
+        "Hasta 50–55 km de autonomía real por menos de 0,10 € de electricidad"
+      ],
+      "cons": [
+        "Cargador de serie lento (~9 horas de carga completa desde cero)",
+        "Peso de 19 kg si necesitas subirlo a un piso sin ascensor"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) ejemplifica a la perfección por qué el VMP es el vehículo motorizado más barato de mantener. Su batería de 468 Wh necesita aproximadamente 0.54 kWh medidos en el enchufe para completarse de 0 a 100 %, lo que supone unos 8 céntimos de euro con una tarifa doméstica media de 0,15 €/kWh. Con esa única carga puedes recorrer entre 45 y 52 km reales en ciudad, logrando un coste energético aproximado de 0,16 € por cada 100 kilómetros recorridos.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Ahorro Indirecto",
+      "bestFor": "Mantener la presión exacta de las ruedas para no desperdiciar batería ni kWh",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión máxima 150 PSI (±1 PSI)",
+        "Modo Patinete preconfigurado con parada automática",
+        "Adaptador rápido sin fuga de aire",
+        "Carga USB-C"
+      ],
+      "pros": [
+        "Evita pérdidas de autonomía de hasta el 15 % por rodar con ruedas blandas",
+        "Reduce el consumo del motor en cuestas y alarga la vida de la batería",
+        "Previene pinchazos por pellizco en cámaras de 8.5 y 10 pulgadas"
+      ],
+      "cons": [
+        "No sirve para patinetes con ruedas macizas honeycomb",
+        "Algo ruidoso en interiores"
+      ],
+      "analysis": "Aunque parezca un accesorio ajeno al consumo eléctrico, llevar las ruedas a 30 PSI en lugar de a 50 PSI dispara la resistencia a la rodadura y obliga al motor y al BMS a entregar más amperios. Revisar la presión semanalmente con el Xiaomi Portable Electric Air Compressor 2 mantiene la eficiencia energética del patinete en su punto óptimo.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-calcular-coste-carga",
+      "heading": "Fórmula exacta para calcular cuánto gasta tu patinete en la factura de la luz",
+      "level": 2,
+      "paragraphs": [
+        "Calcular el coste exacto de cargar cualquier patinete eléctrico es muy sencillo si conoces la capacidad de su batería en vatios-hora (Wh). Si tu ficha técnica solo muestra el voltaje (V) y los amperios-hora (Ah), basta con multiplicar ambos números: por ejemplo, una batería de 36 V y 10 Ah equivale a 360 Wh (0,36 kWh).",
+        "Sin embargo, de la pared no sale exactamente la energía que entra en las celdas. Entre la fuente de alimentación del cargador (que se calienta durante el proceso) y la resistencia interna del BMS y las celdas 18650 o 21700, existe una pérdida térmica aproximada del 12 % al 18 %. Multiplicando los kWh nominales por 1,15 obtendrás el consumo real que registra tu contador eléctrico."
+      ],
+      "bullets": [
+        "Paso 1: Wh totales = Voltaje (V) × Amperios-hora (Ah). Ejemplo: 48 V × 10 Ah = 480 Wh.",
+        "Paso 2: Pasar a kWh reales con pérdidas = (Wh / 1000) × 1,15. Ejemplo: 0,48 × 1,15 = 0,552 kWh.",
+        "Paso 3: Multiplicar por el precio de tu tarifa eléctrica (€/kWh o $/kWh)."
+      ],
+      "callout": {
+        "label": "Dato verificable",
+        "text": "Un cargador estándar de 42V 2A consume unos 84W en la fase de corriente constante. Eso equivale a tener encendida una bombilla halógena antigua o un ordenador portátil trabajando, pero solo durante unas 4 a 6 horas."
+      }
+    },
+    {
+      "id": "coste-espana-latam-tarifas",
+      "heading": "Precio por carga según tarifa eléctrica en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En España, con tarifas del mercado libre estables alrededor de 0,13 a 0,16 €/kWh (o en horas valle de la tarifa regulada PVPC, donde el kWh suele bajar de 0,10 €/kWh), cargar un patinete de gama media de 468 Wh cuesta entre 0,05 € y 0,09 €. Incluso en horas punta caras (0,25 €/kWh), una recarga completa de cero a cien no llega a los 14 céntimos.",
+        "En Latinoamérica y Estados Unidos el resultado es igual de favorable. Con tarifas residenciales medias de $0.14 a $0.18 USD/kWh en países como México, Chile o Colombia (dependiendo del estrato o subsidio) y Estados Unidos, una recarga completa de 0,55 kWh supone entre $0.08 y $0.10 USD."
+      ],
+      "bullets": [
+        "Tarifa valle nocturna (0,09 €/kWh): ~0,05 € por carga completa de 500 Wh.",
+        "Tarifa fija estándar (0,15 €/kWh): ~0,08 € por carga completa de 500 Wh.",
+        "Tarifa punta cara (0,25 €/kWh): ~0,14 € por carga completa de 500 Wh."
+      ]
+    },
+    {
+      "id": "comparativa-patinete-vs-coche-transporte",
+      "heading": "Comparativa de gasto por cada 100 km: patinete frente a coche y abono transporte",
+      "level": 2,
+      "paragraphs": [
+        "Para poner en perspectiva lo insignificante que resulta el consumo eléctrico de un VMP, conviene traducirlo a coste por cada 100 kilómetros recorridos. Con una batería de 468 Wh que rinde unos 45 km reales y cuesta 0,08 € llenar, recorrer 100 km en patinete eléctrico cuesta aproximadamente 0,18 € en electricidad.",
+        "Un coche urbano de gasolina que consuma 6,5 litros cada 100 km a 1,60 €/litro gasta 10,40 € en el mismo trayecto (casi 58 veces más, sin contar seguro, aparcamiento ni mantenimiento). Incluso frente a un abono mensual de transporte público de 25 a 55 €, amortizar el gasto eléctrico del patinete es prácticamente inmediato."
+      ]
+    },
+    {
+      "id": "cargador-enchufado-consumo-fantasma",
+      "heading": "¿Gasta electricidad dejar el cargador enchufado cuando ya está verde?",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el LED del cargador cambia de rojo a verde, el sistema de gestión BMS corta la corriente principal hacia las celdas de litio, pero la fuente de alimentación sigue conectada a la red eléctrica y mantiene un consumo residual (standby) de entre 1 y 3 vatios.",
+        "Aunque ese consumo fantasma apenas suma 1 o 2 euros al año en la factura, desconectar el cargador una vez completada la carga —o usar un enchufe inteligente programable— es muy recomendable por seguridad eléctrica y para evitar que la fuente de alimentación sufra picos de tensión innecesarios durante la noche."
+      ]
+    },
+    {
+      "id": "consejos-optimizar-carga-bateria",
+      "heading": "Cómo cargar el patinete para gastar menos y alargar la vida de la batería",
+      "level": 2,
+      "paragraphs": [
+        "Una batería de iones de litio suele soportar entre 500 y 800 ciclos completos antes de bajar del 80 % de su capacidad original. Cuidar cómo y cuándo cargas influye mucho más en tu bolsillo que el precio del kWh, ya que sustituir un pack de batería cuesta entre 150 y 300 euros.",
+        "Evita conectar el cargador nada más llegar de un trayecto largo en verano: deja reposar el patinete 20 o 30 minutos para que las celdas bajen de temperatura. Asimismo, mantener la presión correcta de los neumáticos (45–55 PSI) reduce el esfuerzo del motor y evita recargas innecesarias."
+      ],
+      "bullets": [
+        "Espera 20–30 minutos tras rodar antes de enchufar el cargador para proteger la química del litio.",
+        "Programa un enchufe temporizador en tarifa valle nocturna si tienes discriminación horaria.",
+        "No dejes el patinete guardado al 0 % durante semanas; almacénalo entre el 50 % y el 70 %."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para controlar el gasto eléctrico de tu patinete",
+    "paragraphs": [
+      "Si quieres medir al céntimo lo que consume tu modelo concreto con tu cargador original o con un cargador rápido opcional, puedes conectar un enchufe medidor de consumo (vatímetro) entre la pared y el transformador durante una carga completa de 0 a 100 %.",
+      "Verás que, incluso en patinetes potentes de 48V o 52V, el impacto mensual en el recibo de la luz rara vez supera los 1,50 € o 2,00 € al mes con un uso diario laboral. El verdadero ahorro está en mantener el patinete a punto —presión de aire correcta, frenos sin roce y carga sin sobrecalentamientos— para exprimir cada ciclo de batería."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos vatios consume el cargador de un patinete eléctrico por hora?",
+      "answer": "Un cargador estándar de 42V y 2A (habitual en patinetes de 36V como Xiaomi o Segway) consume entre 75W y 90W por hora durante la fase principal de carga. En modelos de 48V con cargador de 2A el consumo sube a unos 110W–120W por hora."
+    },
+    {
+      "question": "¿Cuánto sube la factura de la luz al mes por cargar un patinete todos los días?",
+      "answer": "Si cargas un patinete estándar de unos 450 Wh cinco días a la semana (20 cargas al mes) con una tarifa de 0,15 €/kWh, tu factura eléctrica subirá aproximadamente entre 1,50 € y 1,80 € al mes."
+    },
+    {
+      "question": "¿Es más barato cargar el patinete eléctrico por la noche?",
+      "answer": "Sí, si tienes contratada una tarifa con discriminación horaria (como la PVPC o planes nocturnos), cargar entre las 00:00 y las 08:00 puede reducir el coste por carga a unos 0,04–0,05 €. Aun así, el ahorro anual frente a cargar de día es de apenas 5 a 8 euros."
+    },
+    {
+      "question": "¿Consume electricidad el cargador si lo dejo enchufado toda la noche?",
+      "answer": "Sí, aunque muy poca: una vez que la luz se pone en verde, el transformador sigue consumiendo entre 1W y 3W en espera. Por seguridad y cuidado de la electrónica, conviene desenchufarlo o usar un temporizador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "mejores-bolsas-soportes-movil-patinete",
+    "bolsa-manillar-eva-wild-man-3l",
+    "soporte-movil-aluminio-grefay-lamicall",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}

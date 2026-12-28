@@ -1,0 +1,241 @@
+{
+  "id": 188,
+  "slug": "reparar-llanta-doblada-patinete-cuando-sustituir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neumaticos-camaras-antipinchazos",
+  "title": "Llanta Golpeada o Doblada en Patinete: Cuándo Reparar y Cuándo Cambiar",
+  "metaDescription": "Guía técnica en español sobre llanta doblada patinete electrico pierde aire: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "llanta doblada patinete electrico pierde aire",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre llanta doblada patinete electrico pierde aire",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Llanta aluminio fundido",
+    "realRangeKm": "Fuga talón tubeless",
+    "tireType": "45–50 PSI prevención",
+    "dgtStatus": "Seguridad estructural",
+    "weightKg": "Repuesto 25–90 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1604,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si la llanta de tu patinete eléctrico pierde aire tras un golpe seco contra un bordillo o bache, revisa primero el labio donde asienta el talón del neumático. Una abolladura leve y sin fisuras en una llanta trasera libre puede enderezarse con precaución para recuperar el sellado, pero si existe cualquier grieta en el aluminio fundido, deformación en el disco de freno o el golpe afecta a la carcasa del motor, debes sustituir la llanta o la tapa del motor de inmediato por seguridad.",
+  "comparisonTable": {
+    "caption": "Diagnóstico técnico: cuándo es viable reparar una llanta doblada y cuándo hay que sustituirla",
+    "headers": [
+      "Tipo de daño en la llanta",
+      "Síntoma principal",
+      "¿Se puede reparar?",
+      "Acción técnica recomendada"
+    ],
+    "rows": [
+      [
+        "Labio doblado leve (< 2 mm) sin grietas",
+        "Pérdida lenta de aire en cubierta tubeless",
+        "Sí (con tacto)",
+        "Enderezar suavemente protegiendo el aluminio + sellante de talón"
+      ],
+      [
+        "Alabeo lateral / llanta descentrada",
+        "Vibración en el manillar y roce intermitente en freno",
+        "No recomendable",
+        "Sustituir llanta completa o rueda trasera"
+      ],
+      [
+        "Fisura o grieta en el aluminio fundido",
+        "Fuga instantánea de aire y ruido metálico",
+        "Nunca (peligro de rotura)",
+        "Sustitución obligatoria inmediata"
+      ],
+      [
+        "Golpe en llanta del motor con rozamiento interno",
+        "Rueda frenada o error de sensor Hall",
+        "No enderezar en caliente",
+        "Cambiar carcasa del motor o conjunto motor completo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Prevención #1 de Llantazos",
+      "bestFor": "Mantener 45–50 PSI y evitar que un bache aplaste el neumático contra la llanta",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión digital exacta hasta 150 PSI",
+        "Batería interna 2000 mAh USB-C",
+        "Válvula de conexión rápida",
+        "Corte automático al llegar al PSI elegido"
+      ],
+      "pros": [
+        "Evita el 90% de las llantas dobladas al impedir rodar con baja presión",
+        "Permite talonar cubiertas tubeless tras una reparación gracias a su caudal continuo",
+        "Lectura precisa en PSI y Bar en segundos"
+      ],
+      "cons": [
+        "En cubiertas tubeless muy rebeldes puede requerir cincha alrededor de la goma para talonar",
+        "Ruido moderado durante los 20-30 segundos de inflado"
+      ],
+      "analysis": "Casi todas las llantas dobladas en patinetes eléctricos tienen el mismo origen: golpear un bache o subir un bordillo rodando con 20 o 25 PSI en lugar de los 45–50 PSI recomendados. Con el Xiaomi Portable Electric Air Compressor 2 revisas la presión en segundos y evitas que el perfil del neumático colapse hasta chocar el metal contra el asfalto.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Neumáticos 10\" Anchos Protectores",
+      "bestFor": "Usuarios que buscan mayor balón de aire (60 mm) para proteger las llantas en asfalto roto",
+      "priceRange": "449–529 € / $499–$579",
+      "keySpecs": [
+        "Ruedas 10\" x 60 mm Tubeless autosellantes",
+        "Llantas reforzadas para uso urbano",
+        "400W / 1000W pico + 468 Wh",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "El mayor volumen de aire de las gomas de 60 mm amortigua golpes antes de llegar a la llanta",
+        "Gel interno que sella pequeños poros en la banda de rodadura",
+        "Amplia disponibilidad de repuestos oficiales y compatibles"
+      ],
+      "cons": [
+        "Si golpeas un bordillo sin aire sigue pudiendo marcar el labio de la llanta",
+        "El cambio de cubierta tubeless requiere desmontables firmes"
+      ],
+      "analysis": "El paso a neumáticos de 10 pulgadas y 60 mm de ancho en modelos como el Xiaomi Electric Scooter 4 Pro (2nd Gen) reduce drásticamente el riesgo de doblar una llanta respecto a las antiguas ruedas estrechas de 8,5 pulgadas. Cuanto mayor es la altura del flanco de goma, más energía absorbe antes de que el impacto alcance el aro de aluminio.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-dobla-la-llanta-y-pierde-aire",
+      "heading": "Por qué se dobla una llanta de patinete y empieza a perder aire",
+      "level": 2,
+      "paragraphs": [
+        "Las llantas de los patinetes eléctricos urbanos están fabricadas mayoritariamente en aleación de aluminio fundido a presión, un material ligero y rígido, pero menos maleable que el acero. Cuando pasas por una junta de acera afilada o un bache profundo con el neumático bajo de presión, la goma se aplasta por completo y el borde exterior de la llanta (el labio) recibe el impacto directo contra el asfalto.",
+        "En neumáticos con cámara, ese golpe suele provocar además un pinchazo por mordedura de serpiente (dos agujeros paralelos en la cámara). En neumáticos tubeless sin cámara, la pérdida de aire se produce porque el labio doblado deja un hueco milimétrico por el que escapa el aire entre el aro y el talón de la cubierta."
+      ],
+      "bullets": [
+        "Rodar por debajo de 35 PSI triplica el riesgo de llantazo al bajar o subir un rebaje.",
+        "Las ruedas de 8,5 pulgadas tienen menos flanco de goma y protegen peor la llanta que las de 10 pulgadas."
+      ],
+      "callout": {
+        "label": "Prueba rápida de fuga",
+        "text": "Mezcla agua con unas gotas de lavavajillas y aplícala con un pulverizador alrededor del borde de la llanta y la válvula PVR50: las burbujas te indicarán al instante el punto exacto donde falla el sellado."
+      }
+    },
+    {
+      "id": "evaluar-si-es-seguro-enderezar-aluminio",
+      "heading": "Cómo evaluar si el aluminio admite un enderezado leve o está fisurado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la llanta con ninguna herramienta, desinfla por completo el neumático, destalona esa zona con cuidado y limpia el borde de aluminio. Observa con buena luz —y si es posible con la cámara del móvil en modo macro— si existe alguna microfisura blanca o grieta que nazca en el doblez.",
+        "El aluminio fundido tiene muy poca tolerancia a doblarse y volver a su sitio: si la deformación es muy aguda (en forma de V cerrada) o ya hay una grieta, intentar enderezarlo partirá el trozo de llanta. Únicamente en abolladuras suaves y redondeadas de menos de 2 milímetros sin grietas es viable devolver el labio a su línea original."
+      ]
+    },
+    {
+      "id": "metodo-seguro-para-corregir-labio-leve",
+      "heading": "Cómo corregir una abolladura leve sin marcar el metal",
+      "level": 2,
+      "paragraphs": [
+        "Si el daño es un aplastamiento suave en una llanta libre (sin motor), nunca golpees directamente con un martillo de hierro sobre el aluminio. Utiliza una llave inglesa de boca lisa protegida con un trozo de cuero o plástico duro, o un taco de madera dura apoyado sobre el borde y golpes muy suaves y progresivos con maza de nailon.",
+        "El objetivo es recuperar la redondez justa para que el talón de la cubierta vuelva a apoyar plano. Tras corregir el borde, aplica una capa fina de pasta de montaje o líquido sellante específico de talón (bead sealer), infla a 50 PSI y comprueba con agua jabonosa durante 24 horas que no queda ninguna microfuga."
+      ],
+      "bullets": [
+        "Si la fuga persiste de forma mínima en una llanta tubeless sin grietas, una solución de emergencia válida es montar una cámara interior compatible del tamaño de la rueda.",
+        "Nunca calientes la llanta con soplete: alterarías el temple del aluminio y debilitarías toda la rueda."
+      ]
+    },
+    {
+      "id": "cuando-es-obligatorio-sustituir-llanta-o-motor",
+      "heading": "Cuándo es obligatorio sustituir la llanta o la carcasa del motor",
+      "level": 2,
+      "paragraphs": [
+        "Hay cuatro escenarios donde reparar no es una opción y debes cambiar la pieza: grietas visibles en el labio o en los radios de la llanta, deformación lateral que hace oscilar la rueda al girar (alabeo), soporte del disco de freno torcido o golpe que ha desplazado la tapa del motor brushless.",
+        "En patinetes populares como Xiaomi, Ninebot o NIU, una llanta trasera completa ronda los 25 a 45 euros, un precio muy bajo comparado con el riesgo de que la cubierta destalone en plena frenada a 25 km/h. Si el daño está en la rueda motriz, en muchos modelos puedes sustituir únicamente la carcasa o tapa exterior sin cambiar el estátor ni los imanes internos."
+      ],
+      "table": {
+        "caption": "Coste orientativo de reparación frente a sustitución de llanta",
+        "headers": [
+          "Componente afectado",
+          "Coste aproximado del repuesto",
+          "Tiempo de taller / bricolaje",
+          "Fiabilidad tras la intervención"
+        ],
+        "rows": [
+          [
+            "Montar cámara interior en llanta tubeless levemente marcada",
+            "8 – 15 €",
+            "30 – 45 min",
+            "Alta (si no hay bordes cortantes)"
+          ],
+          [
+            "Llanta trasera libre nueva (sin motor)",
+            "25 – 45 €",
+            "20 – 30 min",
+            "100% original"
+          ],
+          [
+            "Rueda motor completa nueva",
+            "65 – 120 €",
+            "35 – 50 min",
+            "100% original"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prevencion-presion-y-tecnica-de-conduccion",
+      "heading": "Cómo evitar doblar otra llanta: presión, postura y trazada",
+      "level": 2,
+      "paragraphs": [
+        "La combinación de presión correcta y lectura del asfalto elimina casi por completo los llantazos. Revisa tus neumáticos cada 10 o 15 días y mantenlos entre 45 y 50 PSI (o hasta 55 PSI en rueda trasera si pesas más de 90 kg).",
+        "Al acercarte a un rebaje de acera o junta pronunciada, flexiona ligeramente las rodillas y descarga peso hacia atrás justo cuando pase la rueda delantera, y hacia delante cuando pase la trasera. Pasar un escalón rígido con los brazos bloqueados multiplica la fuerza del impacto sobre la llanta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar si necesitas comprar una llanta de repuesto",
+    "paragraphs": [
+      "Antes de pedir una llanta nueva en Amazon o tienda de recambios, verifica exactamente el diámetro (8.5\", 9\" o 10\"), la anchura del eje, el tipo de rodamientos (por ejemplo 6001RS o 608ZZ) y el patrón de agujeros del disco de freno (5 o 6 tornillos, distancia estándar). Una variación de 2 milímetros en los espaciadores del eje hará que el disco roce contra la pinza.",
+      "Si el golpe se produjo en una rueda con neumático estrecho de 8.5 pulgadas, aprovecha si tu chasis y horquilla lo admiten para valorar un kit de paso a 10 pulgadas: ganarás altura libre, comodidad y mucha más protección frente a futuros baches."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una cámara interior si mi llanta tubeless pierde aire por un golpe?",
+      "answer": "Sí, es un recurso técnico válido cuando la abolladura es leve, no hay grietas estructurales ni bordes metálicos afilados que puedan cortar la goma y la rueda gira centrada. Retira la válvula tubeless PVR50, lima cualquier rebaba suave y monta una cámara de la medida exacta."
+    },
+    {
+      "question": "¿Es peligroso circular con la llanta ligeramente doblada?",
+      "answer": "Sí. Aunque no pierda aire de golpe, una llanta doblada provoca vibraciones en el freno, fatiga el aluminio con cada giro y puede provocar que el neumático tubeless destalone bruscamente al tomar una curva o frenar fuerte."
+    },
+    {
+      "question": "¿Por qué se doblan tanto las llantas de los patinetes eléctricos?",
+      "answer": "Porque tienen ruedas pequeñas (8,5 a 10 pulgadas) con poco volumen de aire y llantas de aluminio fundido. Si circulas con la presión baja por debajo de 35 PSI, cualquier bache o bordillo aplasta la goma y golpea el metal directo contra el suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neumaticos-ruedas-antipinchazos-patinete",
+    "mejores-infladores-compresores-portatiles-patinete",
+    "ruido-vibraciones-ruedas-macizas-tornilleria-bateria",
+    "agarre-ruedas-lisas-vs-mixtas-vs-tacos-mojado",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

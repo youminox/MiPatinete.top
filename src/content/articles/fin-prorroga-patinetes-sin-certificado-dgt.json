@@ -1,0 +1,209 @@
+{
+  "id": 96,
+  "slug": "fin-prorroga-patinetes-sin-certificado-dgt",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Fin de la Prórroga DGT para Patinetes sin Certificado: Qué Hacer",
+  "metaDescription": "Guía técnica en español sobre patinetes sin certificado dgt prorroga legal: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "patinetes sin certificado dgt prorroga legal",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre patinetes sin certificado dgt prorroga legal",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Fecha límite: 22 enero 2027",
+    "realRangeKm": "Exige placa de marcaje VMP",
+    "tireType": "Velocidad máx. 25 km/h",
+    "dgtStatus": "Obligatorio Certificado DGT",
+    "weightKg": "Sin homologación retroactiva"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "9 min de lectura",
+  "wordCount": 1840,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La prórroga transitoria de la DGT que permitía circular a los patinetes eléctricos comprados antes del 22 de enero de 2024 sin certificado oficial finaliza el 22 de enero de 2027. A partir de esa fecha, ningún VMP sin certificado de circulación ni placa de marcaje remachada podrá circular legalmente por vías públicas en España, independientemente de su fecha de compra o de si cumple los 25 km/h. Tampoco es posible homologar a posteriori un patinete antiguo de forma individual mediante ITV.",
+  "comparisonTable": {
+    "caption": "Calendario legal y situación de los patinetes eléctricos en España según fecha y certificación",
+    "headers": [
+      "Situación del patinete",
+      "Fecha de compra",
+      "¿Puede circular tras el 22/01/2027?",
+      "Requisitos exigidos y sanciones"
+    ],
+    "rows": [
+      [
+        "Con Certificado VMP DGT y placa de marcaje",
+        "Cualquier fecha (desde 2023/2024)",
+        "Sí, 100 % legal",
+        "Cumplir 25 km/h, luces, timbre, casco según municipio y registro/seguro vigente"
+      ],
+      [
+        "Sin certificado DGT (ej. Xiaomi M365, Pro 2 antiguos)",
+        "Antes del 22 de enero de 2024",
+        "No, tras el 22/01/2027",
+        "Solo válido en recintos privados; multa e inmovilización en vía pública"
+      ],
+      [
+        "Sin certificado DGT comprado nuevo",
+        "Después del 22 de enero de 2024",
+        "No (ya era ilegal su venta/uso)",
+        "Prohibida su comercialización como VMP y circulación en vía pública"
+      ],
+      [
+        "Patinete > 25 km/h o > 1000W / con sillín alto",
+        "Cualquier fecha",
+        "No como VMP",
+        "Considerado ciclomotor sin matricular (multas de hasta 500–1.000 €)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Relevo Homologado DGT",
+      "bestFor": "Quienes deben jubilar un Xiaomi M365, Essential o Pro 2 antiguo antes del fin de la prórroga",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Certificado oficial VMP DGT con placa metálica de marcaje remachada en el chasis",
+        "Motor 400W nominales / 1000W pico (48V 10Ah / 468 Wh) limitado a 25 km/h",
+        "Intermitentes integrados, doble sistema de frenado (tambor + E-ABS) y ruedas 10\" Tubeless",
+        "Chasis de acero al carbono reforzado con mecanismo de plegado de seguridad"
+      ],
+      "pros": [
+        "Cumple al 100 % el Manual de Características VMP de la DGT sin adaptaciones",
+        "Salto enorme en potencia en cuestas y confort frente a modelos antiguos de 36V y 8,5\"",
+        "Neumáticos sin cámara con gel antipinchazos que reducen el mantenimiento diario"
+      ],
+      "cons": [
+        "Pesa 19 kg frente a los 12,5–14 kg de los antiguos M365 o Pro 2",
+        "No permite modificaciones de firmware para desbloquear velocidad"
+      ],
+      "analysis": "Para miles de usuarios que compraron un Xiaomi M365, 1S o Pro 2 antes de 2024, el Xiaomi Electric Scooter 4 Pro (2nd Gen) es el sustituto natural al finalizar la prórroga DGT. No solo incorpora la placa identificativa oficial y el número de certificado exigido por tráfico, sino que corrige todas las carencias técnicas de aquella generación: pasa de 36V a arquitectura de 48V con 1000W de pico real en subidas, sustituye las frágiles cámaras de 8,5 pulgadas por cubiertas Tubeless de 10 pulgadas con gel autosellante y añade intermitentes homologados en el manillar. Es la forma más directa de renovar vehículo ganando seguridad legal y mecánica.",
+      "queryES": "xiaomi electric scooter 4 pro 2nd gen homologado dgt amazon espana",
+      "queryUS": "xiaomi electric scooter 4 pro 2nd gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Mantenimiento Imprescindible VMP",
+      "bestFor": "Cuidar los neumáticos Tubeless de tu patinete homologado o preparar tu antiguo VMP",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Inflado digital automático con parada al alcanzar los PSI programados (hasta 150 PSI)",
+        "Batería interna recargable por USB-C con autonomía para más de 10 inflados de VMP",
+        "Compatible con válvulas Schrader de patinetes, bicicletas y coches",
+        "Boquilla de acoplamiento rápido que evita pérdida de aire al desenroscar"
+      ],
+      "pros": [
+        "Evita que un neumático Tubeless desllante o pierda estanqueidad por ir bajo de presión",
+        "Aumenta la autonomía real entre un 8 % y un 12 % manteniendo 45–50 PSI",
+        "Tamaño compacto para llevar en mochila o guardar en el maletero"
+      ],
+      "cons": [
+        "Algunas válvulas muy cortas en ruedas motrices traseras requieren prolongador adicional",
+        "El nivel sonoro durante el inflado ronda los 80 dB"
+      ],
+      "analysis": "Si das el salto a un patinete certificado DGT con neumáticos Tubeless de 10 pulgadas, mantener la presión exacta deja de ser una recomendación para convertirse en algo obligatorio: rodar por debajo de 35 PSI con una cubierta sin cámara puede destalonar el neumático en un giro cerrado. El Xiaomi Portable Electric Air Compressor 2 permite programar 45 o 50 PSI y desconectarse automáticamente sin perder aire al retirar la boquilla, alargando la vida del motor, la batería y las cubiertas.",
+      "queryES": "xiaomi portable electric air compressor 2 amazon espana",
+      "queryUS": "xiaomi portable electric air compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-dice-manual-vmp-prorroga-2027",
+      "heading": "Qué establece la Resolución VMP de la DGT y cuándo termina exactamente",
+      "level": 2,
+      "paragraphs": [
+        "La Resolución de 12 de enero de 2022 de la Dirección General de Tráfico aprobó el Manual de características de los vehículos de movilidad personal. En ella se fijó un calendario en dos fases: desde el 22 de enero de 2024 quedó prohibida la venta de patinetes eléctricos nuevos sin certificado DGT, mientras que los patinetes ya vendidos antes de esa fecha recibieron un periodo de gracia de tres años para seguir circulando.",
+        "Ese periodo transitorio expira definitivamente el 22 de enero de 2027. A partir de esa fecha, cualquier patinete eléctrico que circule por las vías públicas urbanas españolas debe estar incluido en el listado oficial de marcas y modelos certificados por la DGT y portar de forma visible y permanente su placa de marcaje metálica remachada en el chasis (junto al número de certificado, marca, modelo, velocidad máxima y año de fabricación)."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Tener factura de compra anterior a enero de 2024 solo te cubría durante la prórroga hasta el 22 de enero de 2027. Una vez vencida esa fecha, la antigüedad de la factura ya no habilita para circular por vía pública sin certificado."
+      }
+    },
+    {
+      "id": "por-que-no-se-puede-homologar-a-posteriori",
+      "heading": "Por qué no puedes homologar un patinete antiguo mediante ITV o placa",
+      "level": 2,
+      "paragraphs": [
+        "Una de las dudas más repetidas entre propietarios de modelos icónicos como el Xiaomi M365, Pro 2, Ninebot Max G30 antiguos o SmartGyro previos a 2023 es si pueden pagar una tasa en una ITV o comprar una placa grabada para legalizar su unidad. La respuesta técnica y legal es no: la certificación VMP de la DGT se concede únicamente al fabricante o importador autorizado tras superar ensayos destructivos y de laboratorio sobre lotes completos de producción.",
+        "Estos ensayos incluyen pruebas de fatiga estructural del mástil y chasis, doble sistema de frenado independiente con deceleración mínima certificada, limitación antimanipulación de velocidad a 25 km/h, sistemas de plegado con doble bloqueo, catadióptricos homologados, avisador acústico y gestión térmica segura de la batería (BMS). Un usuario particular no puede obtener un número de certificado VMP individual para un chasis antiguo ni comprar placas legales sueltas."
+      ],
+      "bullets": [
+        "Desconfía de anuncios que venden 'placas DGT universales' o pegatinas: falsificar una placa de marcaje constituye una infracción grave.",
+        "Aunque instales intermitentes o espejos a un patinete antiguo, el número de serie del chasis seguirá sin constar en el registro de modelos certificados de la DGT.",
+        "La única excepción legal para un patinete sin certificado a partir de 2027 es su uso exclusivo en recintos cerrados o fincas privadas."
+      ]
+    },
+    {
+      "id": "consecuencias-multas-seguro-obligatorio",
+      "heading": "Multas, inmovilización y su impacto en el registro y seguro obligatorio",
+      "level": 2,
+      "paragraphs": [
+        "Circular con un patinete sin certificado VMP una vez concluida la prórroga expone al conductor a sanciones administrativas por circular con un vehículo que no reúne las condiciones técnicas reglamentarias, con multas habituales de 200 euros (y hasta 500 euros si además presenta alteraciones técnicas de potencia o velocidad) además de la posible inmovilización y retirada del patinete al depósito municipal.",
+        "Además, el fin de la prórroga coincide con el despliegue del registro de vehículos personales ligeros y la obligatoriedad del seguro de responsabilidad civil. Para dar de alta un patinete en el registro y vincularle una póliza válida sin problemas de cobertura, las aseguradoras y la propia administración solicitan el número de certificado VMP o los datos identificativos de la ficha técnica del vehículo homologado. En caso de accidente con un VMP no apto para circular, el seguro podría rechazar la cobertura o reclamar al conductor."
+      ]
+    },
+    {
+      "id": "como-comprobar-si-tu-patinete-esta-certificado",
+      "heading": "Cómo comprobar hoy mismo si tu patinete actual está certificado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar por perdido tu patinete, verifica físicamente el chasis. Busca en el lateral de la base (deck), bajo el tubo diagonal o en la parte trasera del mástil una placa metálica remachada —nunca una simple pegatina de papel— donde figuren el número de certificado (con formato similar a A1001 o B1002 según el laboratorio acreditado), el año de fabricación, la marca, el modelo y la velocidad máxima de 25 km/h.",
+        "Si tu patinete fue fabricado entre finales de 2023 y 2024 y lleva esa placa, puedes comprobar la coincidencia exacta en la web oficial de la DGT dentro de la sección de 'Marcas y modelos certificados'. Si en lugar de esa placa solo ves el sello europeo CE genérico de fabricación y un número de serie estándar sin código de certificado VMP, tu unidad pertenece al parque previo a la homologación."
+      ]
+    },
+    {
+      "id": "que-hacer-con-patinete-sin-certificado",
+      "heading": "Opciones prácticas si tu patinete no tiene certificado DGT",
+      "level": 2,
+      "paragraphs": [
+        "Si confirmas que tu patinete carece de certificado VMP, tienes tres salidas realistas y ordenadas por sentido económico. La primera es aprovechar programas de plan renove o recompra que ofrecen algunas marcas y grandes superficies al adquirir un modelo nuevo homologado. La segunda es venderlo en el mercado de segunda mano siendo transparente sobre su situación para compradores que lo quieran para recintos privados, campings o como fuente de repuestos (batería, motor y controladora).",
+        "La tercera opción, si la batería y el motor siguen en perfecto estado y dispones de espacio, es conservarlo para desplazamientos dentro de urbanizaciones cerradas o propiedades privadas y adquirir un patinete certificado de nueva generación (con arquitectura de 48V, ruedas de 10 pulgadas Tubeless e intermitentes integrados) para tus trayectos diarios por ciudad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué exigir al comprar tu próximo patinete homologado DGT",
+    "paragraphs": [
+      "Al elegir el reemplazo para un patinete sin certificado, no te fijes únicamente en que incluya la placa de la DGT: asegúrate de que el número de certificado aparece en el listado oficial publicado por Tráfico y exige que la factura refleje el número de serie del chasis. Aprovecha el cambio obligatorio para dar un salto técnico real respecto a los modelos antiguos de 36V.",
+      "Para un uso urbano diario de 10 a 25 km, prioriza modelos homologados con batería de al menos 450 Wh (idealmente en arquitectura de 48V si tienes cuestas), neumáticos de 10 pulgadas Tubeless con gel antipinchazos para olvidarte de las cámaras y doble sistema de freno (tambor + E-ABS o disco + E-ABS) con intermitentes de serie en el manillar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo seguir circulando en 2027 si compré mi patinete en 2021 y tengo la factura?",
+      "answer": "No por vía pública tras el 22 de enero de 2027. La factura anterior al 22 de enero de 2024 únicamente permitía acogerse a la prórroga transitoria hasta enero de 2027. A partir de esa fecha, solo pueden circular los VMP con certificado y placa de marcaje DGT."
+    },
+    {
+      "question": "¿Se puede comprar una placa DGT por internet y remacharla en un Xiaomi M365?",
+      "answer": "No, es ilegal y no sirve para legalizar el patinete. Cada placa corresponde a un número de certificado concedido a un modelo concreto y un número de serie específico registrado por el fabricante. Alterar o colocar una placa falsa acarrea sanciones graves."
+    },
+    {
+      "question": "¿Los patinetes certificados DGT pueden superar los 25 km/h?",
+      "answer": "No. Uno de los requisitos obligatorios del Manual VMP es que la velocidad máxima por construcción esté limitada a 25 km/h con sistemas antimanipulación que impidan deslimitar el firmware fácilmente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "como-saber-si-patinete-esta-homologado-dgt",
+    "normativa-dgt-patinetes-electricos-espana",
+    "diferencia-wh-ah-voltios-bateria-patinete",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}

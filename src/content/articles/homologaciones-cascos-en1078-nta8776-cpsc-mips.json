@@ -1,0 +1,216 @@
+{
+  "id": 46,
+  "slug": "homologaciones-cascos-en1078-nta8776-cpsc-mips",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-protecciones-visibilidad",
+  "title": "Certificaciones EN 1078, NTA 8776, CPSC y Sistema MIPS Explicados",
+  "metaDescription": "Guía técnica en español sobre certificacion casco en 1078 nta 8776 mips: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "certificacion casco en 1078 nta 8776 mips",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre certificacion casco en 1078 nta 8776 mips",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Normas Impacto",
+    "realRangeKm": "20–45 km/h test",
+    "tireType": "EPS + MIPS",
+    "dgtStatus": "CE EN 1078",
+    "weightKg": "Certificación"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1591,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La certificación EN 1078 es el estándar legal obligatorio en Europa para cascos de bicicleta y patinete eléctrico hasta 25 km/h; la norma NTA 8776 eleva las pruebas de impacto hasta 45 km/h (ideal para e-bikes S-Pedelec y VMP potentes); la CPSC equivale al estándar obligatorio de Estados Unidos; y MIPS no es una homologación legal, sino un sistema interno adicional que reduce fuerzas rotacionales en impactos oblicuos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de certificaciones de seguridad y sistemas rotacionales",
+    "headers": [
+      "Norma / Tecnología",
+      "Ámbito",
+      "Velocidad de ensayo aprox.",
+      "Qué evalúa principalmente"
+    ],
+    "rows": [
+      [
+        "CE EN 1078",
+        "Unión Europea (Obligatoria)",
+        "19,5 km/h (yunque plano)",
+        "Impacto lineal, retención de correas y campo visual"
+      ],
+      [
+        "NTA 8776",
+        "Países Bajos / UE (Speed Pedelec)",
+        "Hasta 45 km/h en vía",
+        "Mayor absorción de energía (+40 %) y cobertura en sienes/nuca"
+      ],
+      [
+        "CPSC 1203",
+        "Estados Unidos (Obligatoria)",
+        "~22,3 km/h (yunque plano)",
+        "Impactos más severos en yunque plano que EN 1078"
+      ],
+      [
+        "MIPS (Multi-directional)",
+        "Tecnología voluntaria global",
+        "Impacto oblicuo a 45°",
+        "Deslizamiento de 10–15 mm para reducir fuerza rotacional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lumos Ultra MIPS Casco Urbano",
+      "badge": "EN 1078 + CPSC + MIPS",
+      "bestFor": "Usuarios urbanos que buscan doble certificación legal y protección rotacional MIPS",
+      "priceRange": "125–155 € / $129–$159",
+      "keySpecs": [
+        "Certificación CE EN 1078 y CPSC",
+        "Sistema MIPS Evolve integrado",
+        "Luces LED e intermitentes traseros",
+        "Batería recargable USB-C"
+      ],
+      "pros": [
+        "Combina homologación europea y estadounidense con capa MIPS",
+        "Alta visibilidad nocturna a 360 grados",
+        "Buena ventilación sin sacrificar cobertura occipital"
+      ],
+      "cons": [
+        "Precio superior frente a modelos sin luces ni MIPS",
+        "Exige recordar la carga de la batería LED"
+      ],
+      "analysis": "El Lumos Ultra en su versión MIPS reúne en un solo casco tres elementos clave para circular en patinete eléctrico: cumple la norma obligatoria EN 1078 en España, supera los ensayos de la CPSC norteamericana e incorpora una lámina de baja fricción MIPS. En una caída típica de VMP, donde la rueda delantera patina sobre pintura vial o baches y la cabeza golpea el suelo en ángulo oblicuo, esa capa de deslizamiento de 10 a 15 mm ayuda a disipar la aceleración rotacional transmitida al cerebro.",
+      "queryES": "Lumos Ultra MIPS casco amazon espana",
+      "queryUS": "Lumos Ultra MIPS helmet"
+    },
+    {
+      "name": "Giro Fixture MIPS II",
+      "badge": "MIPS Accesible",
+      "bestFor": "Protección ligera y muy ventilada con tecnología MIPS a precio contenido",
+      "priceRange": "65–85 € / $69–$79",
+      "keySpecs": [
+        "Certificación CE EN 1078 y CPSC",
+        "Sistema MIPS integrado",
+        "Construcción In-Mold con EPS",
+        "Peso aproximado de 330 g"
+      ],
+      "pros": [
+        "Excelente relación entre protección rotacional y precio",
+        "Muy ligero y fresco para trayectos en verano",
+        "Visera frontal desmontable útil contra el sol bajo"
+      ],
+      "cons": [
+        "No incluye luz trasera integrada de serie",
+        "Estética más deportiva que urbana"
+      ],
+      "analysis": "Si priorizas la seguridad certificada y el sistema MIPS por encima de las luces integradas o la carcasa rígida tipo skate, el Giro Fixture MIPS II es una referencia muy equilibrada. Su construcción In-Mold fusiona la capa exterior de policarbonato con el núcleo de poliestireno expandido (EPS), logrando un conjunto ligero de unos 330 gramos que no fatiga el cuello en trayectos diarios. Añadiendo una luz trasera recargable independiente, ofrece un nivel de protección muy superior al de cualquier casco básico sin MIPS.",
+      "queryES": "Giro Fixture MIPS II casco amazon espana",
+      "queryUS": "Giro Fixture MIPS II helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-exige-la-norma-en-1078",
+      "heading": "Qué es la certificación CE EN 1078 y qué pruebas supera",
+      "level": 2,
+      "paragraphs": [
+        "La norma europea EN 1078 es el estándar legal obligatorio para vender y utilizar cascos de bicicleta, monopatín y patinete eléctrico en España y en el resto de la Unión Europea. Para obtener el marcado CE, el casco debe superar ensayos de laboratorio independientes en absorción de impactos, resistencia del sistema de retención (correas y hebilla) y amplitud del campo visual.",
+        "En la prueba de impacto principal, una cabeza instrumentada dentro del casco cae contra un yunque plano a unos 5,42 m/s (equivalente a 19,5 km/h) y contra un yunque en forma de bordillo a 4,57 m/s (16,5 km/h). La aceleración máxima registrada no puede superar los 250 G. Es una base sólida, aunque conviene recordar que fue diseñada pensando en velocidades urbanas moderadas de hasta 25 km/h."
+      ],
+      "bullets": [
+        "Verifica siempre que la etiqueta blanca o plateada pegada en el interior del EPS incluya el código 'EN 1078' y el año de fabricación.",
+        "Desconfía de cascos vendidos en portales sin control que solo muestran el logo 'CE' sin referencia a la norma EN 1078."
+      ]
+    },
+    {
+      "id": "nta-8776-por-que-importa-en-patinetes",
+      "heading": "NTA 8776: el estándar holandés para velocidades de hasta 45 km/h",
+      "level": 2,
+      "paragraphs": [
+        "La certificación NTA 8776 nació en los Países Bajos específicamente para bicicletas eléctricas rápidas (Speed Pedelec de hasta 45 km/h). Aunque en España los VMP legales están limitados por construcción a 25 km/h, la NTA 8776 se ha convertido en un sello muy apreciado entre usuarios de patinetes eléctricos por dos motivos técnicos objetivos.",
+        "En primer lugar, los cascos NTA 8776 se someten a pruebas de caída a mayor velocidad (~23,4 km/h frente a los 19,5 km/h de EN 1078), lo que exige absorber aproximadamente un 40 % más de energía cinética. En segundo lugar, la norma obliga a extender la cobertura física del casco más abajo en la zona de las sienes y la nuca, dos áreas especialmente vulnerables al caer de pie desde un patinete."
+      ],
+      "callout": {
+        "label": "Nota Técnica",
+        "text": "Todo casco homologado bajo NTA 8776 cumple también con la base legal para circular en bicicleta o patinete en Europa, ofreciendo un margen extra de cobertura occipital."
+      }
+    },
+    {
+      "id": "cpsc-y-diferencias-con-europa",
+      "heading": "Certificación CPSC: por qué aparece en tantos cascos vendidos en España",
+      "level": 2,
+      "paragraphs": [
+        "La norma CPSC 16 CFR Part 1203 es la homologación obligatoria de la Comisión de Seguridad de Productos del Consumidor en Estados Unidos. Muchos fabricantes globales como Giro, Bell, Specialized, Thousand o Lumos diseñan un único molde reforzado para cumplir simultáneamente la norma europea EN 1078 y la estadounidense CPSC.",
+        "Desde el punto de vista de ingeniería, la prueba CPSC sobre yunque plano deja caer el casco desde una altura mayor (~2 metros, unos 22,3 km/h) que la EN 1078 (~1,5 metros). Por ello, un casco con doble certificación EN 1078 + CPSC suele incorporar un EPS ligeramente más denso o grueso, manteniendo un peso contenido sin perder protección."
+      ]
+    },
+    {
+      "id": "como-funciona-el-sistema-mips",
+      "heading": "Qué es el sistema MIPS y por qué no es una homologación",
+      "level": 2,
+      "paragraphs": [
+        "MIPS son las siglas de Multi-directional Impact Protection System (Sistema de Protección contra Impactos Multidireccionales). A diferencia de EN 1078 o NTA 8776, MIPS no es una normativa gubernamental obligatoria, sino una tecnología patentada que se integra dentro del casco para complementar la absorción lineal del poliestireno expandido.",
+        "En la vida real, casi nadie cae completamente en vertical sobre el asfalto: al perder el equilibrio en un patinete a 20 o 25 km/h, la cabeza golpea el suelo en ángulo oblicuo. Ese impacto angular genera fuerzas rotacionales que hacen girar el cerebro dentro del cráneo. La lámina amarilla (o negra en versiones Evolve/Air Node) del sistema MIPS permite que la calota del casco se deslice entre 10 y 15 milímetros respecto a la cabeza durante los primeros milisegundos del golpe, redirigiendo parte de esa energía rotacional."
+      ],
+      "bullets": [
+        "La lámina MIPS no sustituye al casco bien abrochado: si las correas están flojas, el sistema pierde eficacia.",
+        "Existen alternativas equivalentes de otras marcas, como WaveCel (Bontrager), Koroyd o SPIN/KinetiCore (Lazer), con el mismo objetivo rotacional."
+      ]
+    },
+    {
+      "id": "como-comprobar-que-no-es-una-falsificacion",
+      "heading": "Cómo verificar que la homologación de tu casco es auténtica",
+      "level": 2,
+      "paragraphs": [
+        "En comercios electrónicos de terceros proliferan cascos estéticamente atractivos con pegatinas falsas. Para comprobar si un casco es auténtico, revisa en primer lugar la etiqueta interior adherida al EPS: debe indicar claramente el nombre del fabricante o importador europeo, la norma exacta (EN 1078:2012+A1:2012), la talla en centímetros, el peso en gramos y el mes o año de fabricación.",
+        "Además, inspecciona la calidad de las terminaciones: un casco certificado con construcción In-Mold presenta una unión limpia entre la lámina exterior de policarbonato y la espuma interna de EPS, mientras que en muchos modelos no homologados la carcasa es un plástico fino sujeto con simple cinta adhesiva que se desprende al primer roce."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué combinación de certificaciones elegir según tu uso diario",
+    "paragraphs": [
+      "Para trayectos urbanos diarios en patinete limitado a 25 km/h, el requisito mínimo irrenunciable es la etiqueta CE EN 1078 auténtica. Si buscas dar un salto real en seguridad sin gastar una fortuna, prioriza un modelo que sume EN 1078 + sistema MIPS (o equivalente rotacional), disponible hoy desde unos 55–75 euros.",
+      "Si recorres avenidas rápidas, tramos interurbanos con tráfico o utilizas modelos con mucha aceleración, un casco con certificación NTA 8776 o doble certificación EN 1078 + CPSC con cobertura trasera baja te aportará un extra de absorción en impactos laterales y occipitales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es legal circular en España con un casco que solo tiene certificación CPSC?",
+      "answer": "En la Unión Europea, los equipos de protección individual comercializados legalmente deben contar con marcado CE y norma EN 1078. Aunque CPSC es muy exigente en pruebas de impacto, para evitar problemas con seguros o controles en España conviene elegir siempre un casco que muestre explícitamente CE EN 1078 en su etiqueta interior."
+    },
+    {
+      "question": "¿Merece la pena pagar más por un casco con MIPS para patinete eléctrico?",
+      "answer": "Sí. En un patinete eléctrico con ruedas pequeñas de 8,5 o 10 pulgadas, la mayoría de las caídas se producen por resbalones, baches o alcantarillas que proyectan al conductor hacia delante en ángulo oblicuo. El sobrecoste de MIPS suele ser de 15 a 30 euros y aporta protección frente a fuerzas rotacionales que el EPS estándar no disipa."
+    },
+    {
+      "question": "¿Un casco NTA 8776 es obligatorio para patinetes eléctricos en España?",
+      "answer": "No, la norma NTA 8776 no es obligatoria para VMP en España (la referencia europea general es EN 1078). Sin embargo, es una excelente opción voluntaria porque soporta mayor energía de impacto y protege más abajo en la nuca y las sienes."
+    },
+    {
+      "question": "¿El sistema MIPS caduca o requiere mantenimiento?",
+      "answer": "No requiere mantenimiento especial, salvo limpiar las almohadillas con agua tibia y jabón neutro sin desmontar ni forzar los elastómeros de anclaje. Como cualquier casco, debe sustituirse si recibe un impacto o al cumplir su vida útil de unos 5 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-patinete-electrico-homologados",
+    "mejores-luces-guantes-visibilidad-patinete",
+    "casco-abus-hyban-2-0-led",
+    "casco-lumos-ultra-intermitentes",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

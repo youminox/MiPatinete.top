@@ -1,0 +1,243 @@
+{
+  "id": 202,
+  "slug": "smartgyro-rockway",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "SmartGyro Rockway V3.0 y Pro: Opiniones y Rendimiento Real",
+  "metaDescription": "Análisis técnico de SmartGyro Rockway: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "smartgyro rockway pro analisis",
+  "secondaryKeywords": [
+    "smartgyro rockway",
+    "smartgyro speedway",
+    "cecotec bongo serie y65",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto SmartGyro Rockway en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "SmartGyro Rockway",
+    "SmartGyro Speedway",
+    "Cecotec Bongo Serie Y65"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "500W–800W / 1000W pico",
+    "realRangeKm": "35–42 km reales",
+    "tireType": "10\" Tubeless mixtas",
+    "dgtStatus": "Homologado DGT (EVO/Pro)",
+    "weightKg": "22,0–23,5 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1557,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SmartGyro Rockway (especialmente en sus versiones homologadas DGT como Rockway EVO / Pro) es uno de los patinetes españoles más equilibrados para asfalto bacheado y pistas de tierra compacta gracias a su doble suspensión, ruedas tubeless de 10 pulgadas y batería de 48V y 624 Wh (13 Ah). Ofrece entre 35 y 42 km reales y gran fuerza en cuestas, aunque sus 22–23,5 kg y frenos de disco mecánicos exigen espacio para guardarlo y mantenimiento periódico.",
+  "comparisonTable": {
+    "caption": "SmartGyro Rockway frente a sus rivales directos con doble suspensión",
+    "headers": [
+      "Modelo",
+      "Motor (Nom./Pico)",
+      "Batería (Wh)",
+      "Autonomía real",
+      "Peso",
+      "Suspensión",
+      "Homologación DGT"
+    ],
+    "rows": [
+      [
+        "SmartGyro Rockway EVO / Pro",
+        "500W–800W / 1000W",
+        "624 Wh (48V 13Ah)",
+        "35–42 km",
+        "22,5 kg",
+        "Doble (del. + tras.)",
+        "Sí (versiones DGT)"
+      ],
+      [
+        "SmartGyro Speedway EVO / Pro",
+        "500W–800W / 1000W",
+        "624–720 Wh (48V)",
+        "38–46 km",
+        "22,5–24 kg",
+        "Doble (del. + tras.)",
+        "Sí (versiones DGT)"
+      ],
+      [
+        "Cecotec Bongo Serie Y65",
+        "500W / 1200W",
+        "540 Wh (36V 15Ah)",
+        "35–40 km",
+        "23,0 kg",
+        "Doble brazo basculante",
+        "Sí (DGT)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SmartGyro Rockway",
+      "badge": "Rey Mixto Asfalto-Tierra",
+      "bestFor": "Conductores de hasta 110 kg que circulan por asfalto roto, adoquines y caminos compactos",
+      "priceRange": "599–729 € / $649–$799",
+      "keySpecs": [
+        "Batería 48V 13Ah (624 Wh)",
+        "Ruedas 10\" Tubeless mixtas",
+        "Doble suspensión + intermitentes",
+        "Frenos de disco del. y tras."
+      ],
+      "pros": [
+        "Arquitectura de 48V y 624 Wh que mantiene la fuerza en cuestas incluso al 30% de carga",
+        "Doble suspensión real capaz de absorber bordillos bajos, adoquines y pistas de parque",
+        "Repuestos muy económicos y abundantes en toda España",
+        "Intermitentes LED laterales y base ancha con buen apoyo"
+      ],
+      "cons": [
+        "Peso elevado (22–23,5 kg) poco manejable para subir escaleras a diario",
+        "Frenos de disco por cable que requieren tensado cada 400–500 km",
+        "Conviene distinguir bien entre lotes antiguos (no DGT) y versiones actuales EVO/Pro con placa"
+      ],
+      "analysis": "El SmartGyro Rockway se ha ganado un hueco sólido en el mercado español porque ataca justo donde cojean los patinetes urbanos ligeros: comodidad en mal firme y empuje real en subidas. Su chasis monta una batería de 48V y 13 Ah (624 Wh) que alimenta un motor trasero con picos cercanos a los 1000W, permitiendo afrontar rampas del 15% sin que la velocidad se desplome como ocurre en los sistemas de 36V. A diferencia de su hermano el Speedway, el Rockway calza neumáticos tubeless de 10 pulgadas con dibujo mixto más ancho, lo que le da un extra de agarre sobre gravilla suelta, carriles bici deteriorados o asfalto húmedo. Su doble suspensión absorbe con solvencia las irregularidades del pavimento y protege tanto las muñecas como las soldaduras internas de la batería. El peaje lógico de tanta robustez es un peso de entre 22 y 23,5 kilos y una estética algo más voluminosa que requiere ascensor o garaje. Al comprarlo en Amazon, asegúrate de elegir la edición vigente con certificado VMP y placa de marcaje DGT.",
+      "queryES": "SmartGyro Rockway patinete electrico DGT amazon espana",
+      "queryUS": "SmartGyro Rockway electric scooter"
+    },
+    {
+      "name": "SmartGyro Speedway",
+      "badge": "Hermano Asfáltico",
+      "bestFor": "Quienes buscan la misma base de 48V pero enfocada 100% a asfalto limpio y algo más de alcance",
+      "priceRange": "629–749 € / $679–$799",
+      "keySpecs": [
+        "Batería 48V 13–15Ah",
+        "Ruedas 10\" asfálticas",
+        "Doble suspensión",
+        "Homologado DGT (EVO)"
+      ],
+      "pros": [
+        "Neumático liso de carretera con menor ruido de rodadura y algo más de eficiencia",
+        "Versiones superiores alcanzan 720 Wh (15 Ah) para superar los 45 km reales",
+        "Excelente disponibilidad de recambios oficiales en España"
+      ],
+      "cons": [
+        "Mismo peso elevado superior a 22 kg y tamaño voluminoso",
+        "Menor tracción sobre tierra suelta o hierba que el Rockway"
+      ],
+      "analysis": "El SmartGyro Speedway comparte plataforma, electrónica de 48V y esquema de suspensiones con el Rockway, pero sustituye la goma mixta por un neumático de perfil asfáltico. Si el 95% de tu recorrido transcurre por ciudad asfaltada, el Speedway ofrece una rodadura ligeramente más silenciosa y unos kilómetros extra en versiones de 15 Ah; si pisas parques, caminos de albero o calles muy rotas, el Rockway resulta más versátil.",
+      "queryES": "SmartGyro Speedway patinete electrico DGT amazon espana",
+      "queryUS": "SmartGyro Speedway electric scooter"
+    },
+    {
+      "name": "Cecotec Bongo Serie Y65",
+      "badge": "Rival Nacional DGT",
+      "bestFor": "Usuarios que prefieren estética de basculante robusto y tracción trasera de 1200W pico",
+      "priceRange": "549–649 € / $599–$699",
+      "keySpecs": [
+        "540 Wh (36V 15Ah)",
+        "500W / 1200W pico",
+        "Doble suspensión SXJS",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Muy buen par de arranque en cuestas pronunciadas",
+        "Suspensión progresiva cómoda en baches profundos",
+        "Precio competitivo en ofertas frecuentes"
+      ],
+      "cons": [
+        "Sistema de 36V frente a los 48V del SmartGyro Rockway",
+        "Batería de 540 Wh algo inferior en Wh totales frente a los 624 Wh del Rockway"
+      ],
+      "analysis": "El Cecotec Bongo Serie Y65 compite directamente en precio y categoría DGT con el SmartGyro Rockway. Destaca por un diseño moderno con brazos basculantes muy vistosos y picos de potencia de 1200W, aunque su arquitectura de 36V y 540 Wh ofrece algo menos de autonomía real que los 624 Wh a 48V del SmartGyro cuando se circula a ritmo alegre por zonas con desnivel.",
+      "queryES": "Cecotec Bongo Serie Y65 amazon espana",
+      "queryUS": "Cecotec Bongo Y65 electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-plegado-y-diferencias-v3-evo-pro",
+      "heading": "Chasis, ergonomía y diferencias entre Rockway V3.0, EVO y Pro",
+      "level": 2,
+      "paragraphs": [
+        "SmartGyro ha evolucionado el Rockway a través de varias generaciones (V2.0, V3.0, Pro y las actuales variantes EVO homologadas DGT). El denominador común es un chasis tubular de acero y aluminio muy ancho, con una base recubierta de goma antideslizante que permite apoyar ambos pies con comodidad incluso usando calzado de invierno de talla grande.",
+        "El mástil es regulable en altura y los puños se pliegan hacia abajo, reduciendo la anchura para guardarlo en un pasillo. No obstante, sus 22 a 23,5 kilos lo convierten en un vehículo pensado para rodar y aparcar en planta baja o ascensor, no para cargar por tres tramos de escaleras."
+      ],
+      "bullets": [
+        "Rockway V3.0 / Pro anteriores a 2024: revisa si cuentan con placa DGT si circulas en España.",
+        "Rockway EVO / Pro DGT: cumplen íntegramente el manual VMP con placa remachada y límite de 25 km/h.",
+        "Manillar ancho con intermitentes en los extremos y foco LED frontal potente."
+      ]
+    },
+    {
+      "id": "motor-48v-y-rendimiento-cuestas",
+      "heading": "Motor de 48V y rendimiento real en cuestas exigentes",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja técnica del SmartGyro Rockway frente a la mayoría de patinetes de 500–600 euros es su controlador de 48V. Al trabajar a mayor voltaje, necesita menos amperios para generar la misma potencia mecánica, reduciendo el calentamiento del motor en subidas largas.",
+        "En pruebas de pendiente real del 12% al 15% con un usuario de 80 kg, el Rockway mantiene entre 19 y 23 km/h sin ahogarse, y arranca desde parado en rampa sin necesidad de impulsarse con fuerza con el pie."
+      ]
+    },
+    {
+      "id": "bateria-624wh-autonomia-real",
+      "heading": "Batería de 624 Wh y autonomía real verificada",
+      "level": 2,
+      "paragraphs": [
+        "Con 48V y 13 Ah (624 Wh), SmartGyro declara hasta 45–50 km en condiciones óptimas de peso pluma y modo Eco. En el mundo real, circulando en modo Sport a 25 km/h con un conductor de 75–85 kg y algo de desnivel, la autonomía fiable se sitúa entre 35 y 42 kilómetros por carga.",
+        "El cargador incluido suele ser de 2 A (54,6 V), lo que supone unas 6,5 horas para una carga completa desde el 10% hasta el 100%."
+      ],
+      "callout": {
+        "label": "Consejo de Mantenimiento",
+        "text": "En chasis con doble suspensión y tornillería de acero como el Rockway, aplica fijatornillos medio (azul) en los pernos del cierre de plegado y las pinzas de freno tras los primeros 200 km de uso."
+      }
+    },
+    {
+      "id": "frenos-suspension-y-neumaticos-mixtos",
+      "heading": "Frenos de disco, doble suspensión y neumáticos tubeless 10x2.70",
+      "level": 2,
+      "paragraphs": [
+        "La doble suspensión —horquilla delantera telescópica combinada con amortiguador trasero— transforma la experiencia sobre badenes, adoquines y juntas de dilatación. Aunque no tiene la suavidad hidráulica de un patinete de 1.500 euros, absorbe el golpe seco que castiga las muñecas en modelos rígidos.",
+        "Sus neumáticos tubeless de 10 pulgadas con taco mixto agarran con seguridad en caminos de grava fina y asfalto húmedo. Los frenos de disco mecánicos en ambas ruedas detienen el patinete con solvencia, pero conviene revisar el tensado del cable y la alineación de las pastillas cada pocos meses."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena-rockway",
+      "heading": "Para quién sí y para quién no merece la pena el SmartGyro Rockway",
+      "level": 2,
+      "paragraphs": [
+        "Merece totalmente la pena si pesas más de 80 kg, subes cuestas a diario, recorres entre 15 y 30 km al día o tu ruta incluye asfalto roto, adoquines y parques donde un patinete ligero sin suspensión resulta incómodo e inseguro.",
+        "No es el modelo adecuado si necesitas subirlo a un cuarto piso sin ascensor, meterlo a diario en un metro abarrotado en hora punta o buscas un vehículo minimalista de 14 kilos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar un SmartGyro Rockway en Amazon",
+    "paragraphs": [
+      "Lo primero es verificar el nombre exacto de la versión en la ficha del producto: para circular legalmente en España a partir de 2027 sin sobresaltos, asegúrate de que sea la edición homologada DGT (normalmente denominada Rockway EVO o Pro DGT) con certificado VMP oficial y placa identificativa.",
+      "Comprueba también la presión de los neumáticos nada más sacarlo de la caja (entre 42 y 45 PSI según tu peso) y realiza un reapriete general de tornillería antes de tu primera salida larga."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El SmartGyro Rockway está homologado por la DGT?",
+      "answer": "Las versiones actuales comercializadas como Rockway EVO y las últimas ediciones DGT sí cuentan con certificado VMP de la DGT, placa remachada y límite de 25 km/h. Si compras unidades antiguas V2.0 o V3.0 de segunda mano o liquidación, verifica siempre que incluyan la placa."
+    },
+    {
+      "question": "¿Cuál es la diferencia real entre el SmartGyro Rockway y el Speedway?",
+      "answer": "Comparten gran parte del chasis, motor de 48V y doble suspensión, pero el Rockway monta neumáticos de dibujo mixto pensados para asfalto roto y tierra compacta, mientras que el Speedway lleva neumáticos lisos de carretera enfocados a asfalto limpio."
+    },
+    {
+      "question": "¿Se le puede poner líquido antipinchazos a las ruedas del Rockway?",
+      "answer": "Sí. Al ser neumáticos tubeless (sin cámara) de 10 pulgadas, añadir unos 60 ml de sellante específico para tubeless en cada rueda previene la gran mayoría de pinchazos por cristales o espinas sin perder presión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": 52,
+  "slug": "error-11-12-13-18-motor-sensores-hall-patinete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Errores 11, 12, 13 y 18 en Patinete Eléctrico: Fases y Sensores Hall",
+  "metaDescription": "Guía técnica en español sobre error 11 12 13 18 patinete electrico motor: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "error 11 12 13 18 patinete electrico motor",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre error 11 12 13 18 patinete electrico motor",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "45–55 km reales",
+    "tireType": "10\" Tubeless con gel",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1629,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los errores 11, 12 y 13 señalan un fallo de corriente en las fases A, B o C del motor, habitualmente por MOSFET quemados en la controladora o cables de fase fundidos. El Error 18 indica un fallo en los sensores Hall del motor que leen la posición del rotor. Antes de cambiar el motor, mide continuidad entre fases y revisa el mazo de 5 cables finos que sale del eje de la rueda.",
+  "comparisonTable": {
+    "caption": "Mapa de diagnóstico para errores 11, 12, 13 y 18 en motor y controladora",
+    "headers": [
+      "Código",
+      "Pitidos",
+      "Circuito afectado",
+      "Prueba rápida con la mano",
+      "Origen más probable"
+    ],
+    "rows": [
+      [
+        "Error 11",
+        "1L + 1C",
+        "Fase A (habitualmente cable azul)",
+        "Rueda dura al girar incluso apagado",
+        "MOSFET en corto en controladora o fase pegada"
+      ],
+      [
+        "Error 12",
+        "1L + 2C",
+        "Fase B (habitualmente cable verde)",
+        "Rueda frenada o resistencia a golpes",
+        "MOSFET perforado o conector quemado"
+      ],
+      [
+        "Error 13",
+        "1L + 3C",
+        "Fase C (habitualmente cable amarillo)",
+        "Rueda dura o sin tracción",
+        "Controladora dañada o derivación a masa"
+      ],
+      [
+        "Error 18",
+        "1L + 8C",
+        "Sensores Hall del estator (5 pines)",
+        "Rueda gira libre con la mano, no arranca",
+        "Cable Hall cortado en el eje o sensor quemado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Motor 48V Más Desahogado",
+      "bestFor": "Quienes queman controladoras por subir cuestas exigentes con patinetes de 36V antiguos",
+      "priceRange": "499–549 € / $529–$579",
+      "keySpecs": [
+        "468 Wh (48V 10Ah)",
+        "400W / 1000W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Sistema de 48V que reduce el amperaje necesario para lograr la misma potencia",
+        "Menor estrés térmico en MOSFET y cables de fase en pendientes",
+        "Homologación DGT y ruedas tubeless de 10 pulgadas"
+      ],
+      "cons": [
+        "Peso de 19 kg menos ágil para transportar",
+        "Repuestos específicos de serie 4 menos universales que los de M365"
+      ],
+      "analysis": "Gran parte de los errores 11, 12 y 13 se producen en patinetes de 36V sometidos a cuestas largas donde la controladora dispara la corriente por encima de 25–30A y funde los MOSFET. Al trabajar a 48V, el Xiaomi Electric Scooter 4 Pro (2nd Gen) entrega 1000W pico con menor intensidad de corriente, protegiendo tanto las fases del motor como la electrónica de potencia.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Prevención de Carga",
+      "bestFor": "Evitar sobrecalentamientos del motor provocados por rodar con neumáticos desinflados",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI (10.3 Bar)",
+        "Batería 2000 mAh",
+        "Parada automática",
+        "USB-C"
+      ],
+      "pros": [
+        "Mantiene la presión ideal para que el motor trabaje con menor consumo",
+        "Boquilla rápida muy cómoda en válvulas cortas",
+        "Lectura digital fiable"
+      ],
+      "cons": [
+        "No incluye funda rígida",
+        "Algo ruidoso en espacios cerrados"
+      ],
+      "analysis": "Un neumático con 20 PSI aumenta drásticamente la resistencia de rodadura, obligando al motor y a las tres fases de la controladora a trabajar al límite en cada cuesta. Verificar la presión cada dos semanas con el Xiaomi Portable Electric Air Compressor 2 reduce el calentamiento del estator y previene averías eléctricas costosas.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-mecanica-rueda-dura-o-libre",
+      "heading": "La prueba de la mano: cómo diferenciar fallo de ESC vs motor",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la tapa inferior o sacar herramientas de medición, gira la rueda motriz con la mano estando el patinete apagado. Esta comprobación sencilla aporta una pista inmediata: si la rueda gira totalmente suave y libre, las fases del motor y los MOSFET de la controladora probablemente no están en cortocircuito directo.",
+        "En cambio, si notas que la rueda ofrece una resistencia magnética muy dura, como si frenara a saltos constantes, existe un cortocircuito entre dos o las tres fases. Desconecta los tres cables gruesos del motor (azul, verde, amarillo) de la controladora y vuelve a girar la rueda: si se libera al instante, el cortocircuito está en los MOSFET de la controladora (Error 11/12/13); si sigue frenada, el corto está dentro del cableado o bobinado del propio motor."
+      ],
+      "bullets": [
+        "Rueda frenada con motor conectado y libre al desconectarlo = controladora (ESC) quemada.",
+        "Rueda frenada incluso desconectada = cables de fase pelados y pegados en el eje del motor.",
+        "Rueda libre con Error 18 = problema en el mazo fino de 5 hilos o en los sensores Hall internos."
+      ]
+    },
+    {
+      "id": "errores-11-12-13-fases-y-mosfet",
+      "heading": "Por qué saltan los errores 11, 12 y 13 en las fases del motor",
+      "level": 2,
+      "paragraphs": [
+        "El motor brushless de un patinete eléctrico funciona con corriente alterna trifásica generada por seis transistores MOSFET dispuestos en tres ramas (dos por fase) dentro de la controladora. Cada vez que frenas con el freno regenerativo (KERS) bajando una cuesta con la batería al 100 % o fuerzas el patinete a baja velocidad con mucho peso, esos transistores soportan picos térmicos muy altos.",
+        "Cuando un MOSFET entra en cortocircuito, la placa detecta una lectura de corriente imposible en el shunt de esa fase y muestra Error 11 (fase A), 12 (fase B) o 13 (fase C). Otra causa habitual es que los conectores tipo bala de los cables de fase se aflojen, generen resistencia de contacto y terminen derritiendo su funda aislante."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si usas freno regenerativo KERS en modo Fuerte y vives en lo alto de una cuesta, sal siempre con la batería al 85–90 % como máximo; regenerar con el pack al 100 % dispara la tensión y puede quemar la ESC."
+      }
+    },
+    {
+      "id": "error-18-sensores-hall-del-motor",
+      "heading": "Error 18: diagnóstico de los 5 cables y sensores Hall del motor",
+      "level": 2,
+      "paragraphs": [
+        "El Error 18 aparece cuando la controladora no recibe la secuencia de pulsos de los tres sensores Hall alojados entre las bobinas del motor. Estos sensores son alimentados a 5V mediante un cable rojo y uno negro, y devuelven señales cuadradas por tres hilos finos (amarillo, verde y azul) cada vez que pasan los imanes de la llanta.",
+        "En la mayoría de casos de Error 18, los sensores del estator están sanos y el fallo se localiza en el punto donde el mazo de cables sale por el eje hueco del motor o en el conector blanco de 5/6 pines junto a la controladora. Un llantazo, un cambio de neumático forzando el cable o la humedad acumulada en la tapa del motor rompen uno de esos hilos finos."
+      ],
+      "table": {
+        "caption": "Comprobación eléctrica de los sensores Hall con multímetro",
+        "headers": [
+          "Puntas del multímetro (DC 20V)",
+          "Condición",
+          "Valor correcto",
+          "Si falla indica..."
+        ],
+        "rows": [
+          [
+            "Negro en GND / Rojo en +5V (conector Hall)",
+            "Patinete encendido",
+            "4.8V – 5.2V constantes",
+            "Cable cortado o regulador 5V de ESC dañado"
+          ],
+          [
+            "Negro en GND / Rojo en Hall A (amarillo)",
+            "Girando rueda despacio a mano",
+            "Alterna entre 0V y ~4.8V",
+            "Sensor Hall A quemado o cable amarillo roto"
+          ],
+          [
+            "Negro en GND / Rojo en Hall B (verde)",
+            "Girando rueda despacio a mano",
+            "Alterna entre 0V y ~4.8V",
+            "Sensor Hall B quemado o cable verde roto"
+          ],
+          [
+            "Negro en GND / Rojo en Hall C (azul)",
+            "Girando rueda despacio a mano",
+            "Alterna entre 0V y ~4.8V",
+            "Sensor Hall C quemado o cable azul roto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reparacion-controladora-o-cambio-sensores",
+      "heading": "Reparar la controladora o sustituir sensores Hall: qué merece la pena",
+      "level": 2,
+      "paragraphs": [
+        "Si el diagnóstico confirma que la controladora tiene un MOSFET en corto (errores 11, 12 o 13), la reparación para un usuario sin estación de soldadura pasa por sustituir la placa ESC completa (entre 35 € y 65 € según modelo). Aprovecha el cambio para revisar que los tres cables del motor no tengan el aislante quemado.",
+        "En el Error 18, si el cable está partido por fuera del eje, basta con sanear, soldar y proteger con funda termorretráctil con adhesivo. Si uno de los tres sensores internos del estator dejó de conmutar entre 0V y 5V, habrá que abrir la tapa lateral del motor, extraer el rotor con cuidado por la fuerza magnética y sustituir el sensor (habitualmente SS41F o equivalente) por apenas 2 € en componentes."
+      ],
+      "bullets": [
+        "Al abrir un motor brushless, marca con rotulador la posición de la tapa para cerrarlo igual.",
+        "Limpia el barniz viejo y pega los sensores Hall nuevos con resina epoxi resistente al calor.",
+        "Sella la entrada del cable al eje con silicona neutra para evitar futuras entradas de agua."
+      ]
+    },
+    {
+      "id": "consejos-para-no-volver-a-quemar-fases",
+      "heading": "Cómo proteger motor y controladora a largo plazo",
+      "level": 2,
+      "paragraphs": [
+        "La combinación de firmware modificado con límites de amperaje agresivos, neumáticos desinflados y cuestas largas es la receta segura para volver a sufrir errores 11, 12 o 13. Mantén potencias conservadoras acordes al voltaje de tu batería y evita arrancar en parado en pendientes muy empinadas sin impulsar primero con el pie.",
+        "Si cambias una cubierta o cámara en la rueda motriz, nunca tires del cable del motor ni apoyes todo el peso de la llanta sobre el mazo de hilos; proteger esa salida del eje evita la mayoría de los errores 18."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Elegir bien entre repuesto de ESC, motor o patinete nuevo",
+    "paragraphs": [
+      "Un conector derretido o un cable Hall seccionado en el exterior se reparan por muy poco dinero. Cambiar una controladora estándar también es muy rentable si la batería conserva buena autonomía y el chasis no tiene holguras.",
+      "Solo cuando coinciden un motor con bobinado quemado y una controladora averiada —una factura conjunta de 140 € a 190 € en piezas— conviene valorar si el patinete ya amortizó su vida útil y compensa pasar a un modelo de 48V homologado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué la rueda delantera se queda bloqueada al empujar el patinete con Error 11, 12 o 13?",
+      "answer": "Porque uno o varios MOSFET de la controladora han quedado en cortocircuito interno y unen dos fases del motor entre sí. Al girar la rueda a mano, el motor actúa como un generador en corto y frena el avance. Al desconectar los cables del motor en la base, la rueda vuelve a girar libre."
+    },
+    {
+      "question": "¿Se puede circular sin sensores Hall si tengo Error 18?",
+      "answer": "Las controladoras originales de Xiaomi y Ninebot no admiten modo sensorless y bloquean el patinete por completo cuando falta la señal de un sensor Hall. Es imprescindible reparar el cableado o sustituir el sensor dañado para que el motor vuelva a traccionar."
+    },
+    {
+      "question": "¿Qué sensor Hall llevan los motores de patinete Xiaomi y Ninebot?",
+      "answer": "La mayoría utilizan sensores Hall bipolares de conmutación rápida tipo 41F (SS41F o OH41F). Es importante no confundirlos con los sensores lineales 49E que se montan en el acelerador y en la maneta de freno, ya que funcionan de forma distinta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "mejores-frenos-hidraulicos-pastillas-patinete",
+    "freno-hidraulico-xtech-hb-100-zoom",
+    "cargador-42v-2a-xiaomi-ninebot",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

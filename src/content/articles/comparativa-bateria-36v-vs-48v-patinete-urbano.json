@@ -1,0 +1,214 @@
+{
+  "id": 318,
+  "slug": "comparativa-bateria-36v-vs-48v-patinete-urbano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Sistemas de 36V vs 48V en Patinetes: Diferencias en Cuestas y Consumo",
+  "metaDescription": "Guía técnica en español sobre bateria 36v vs 48v patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en MiPatinete.top.",
+  "primaryKeyword": "bateria 36v vs 48v patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre bateria 36v vs 48v patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "42–50 km reales",
+    "tireType": "10\" Tubeless con gel",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1581,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia práctica entre una batería de 36V y una de 48V en un patinete eléctrico está en la eficiencia térmica y el empuje en cuestas: para entregar los mismos 800W de potencia pico, un sistema de 48V necesita un 25 % menos de amperios que uno de 36V. Esto reduce el calentamiento del motor y la controladora, evita caídas bruscas de velocidad cuando la batería baja del 40 % y mantiene mejor el ritmo en pendientes urbanas sin aumentar la velocidad máxima legal de 25 km/h.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre arquitectura eléctrica de 36V y 48V en patinetes urbanos",
+    "headers": [
+      "Parámetro eléctrico",
+      "Sistema 36V (10S)",
+      "Sistema 48V (13S)"
+    ],
+    "rows": [
+      [
+        "Voltaje nominal / carga completa",
+        "36V nominal / 42V al 100 %",
+        "48V nominal / 54,6V al 100 %"
+      ],
+      [
+        "Corriente necesaria para 800W",
+        "~22,2 Amperios",
+        "~16,6 Amperios (-25 %)"
+      ],
+      [
+        "Calentamiento en cuestas largas",
+        "Moderado-alto por mayor amperaje",
+        "Bajo-moderado, mayor eficiencia térmica"
+      ],
+      [
+        "Caída de rendimiento bajo el 35 %",
+        "Notable pérdida de fuerza en subidas",
+        "Entrega más estable hasta el 20 % final"
+      ],
+      [
+        "Peso habitual del patinete",
+        "14 a 17 kg (gama ligera urbana)",
+        "18,5 a 24 kg (gama media y alta)"
+      ],
+      [
+        "Velocidad máxima legal DGT",
+        "25 km/h",
+        "25 km/h (más rápido en alcanzarla)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Salto a 48V Equilibrado",
+      "bestFor": "Conductores diarios que quieren ventajas de 48V sin cargar un patinete de 24 kg",
+      "priceRange": "479–549 € / $520–$599",
+      "keySpecs": [
+        "468 Wh (48V 10Ah)",
+        "400W nominal / 1000W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Arquitectura de 48V que mejora la subida de rampas hasta el 22 % frente a modelos de 36V",
+        "Peso contenido de 19 kg para ser un patinete de 48V con 468 Wh reales",
+        "Menor caída de voltaje en aceleraciones repetidas en ciudad"
+      ],
+      "cons": [
+        "Tarda alrededor de 8-9 horas con el cargador incluido de serie",
+        "Sin suspensión dedicada para adoquines"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) ejemplifica a la perfección por qué los fabricantes están abandonando los 36V en la gama media urbana. Al pasar a un pack de 48V y 10Ah (468 Wh) con 1000W de pico, logra una respuesta mucho más viva al salir de los semáforos y mantiene la velocidad en cuestas donde los clásicos modelos de 36V y 350W se hunden por debajo de los 15 km/h. Además, mantiene un peso manejable de 19 kg, chasis rígido de acero al carbono y neumáticos tubeless de 10 pulgadas con homologación DGT completa.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Aliado de Eficiencia en Wh/km",
+      "bestFor": "Optimizar el consumo eléctrico de cualquier sistema 36V o 48V manteniendo presión exacta",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión digital hasta 150 PSI",
+        "Batería interna recargable USB-C",
+        "Corte automático de inflado",
+        "Válvula rápida antirretorno"
+      ],
+      "pros": [
+        "Reduce la resistencia a la rodadura para exprimir cada Wh de la batería",
+        "Evita sobrecargas innecesarias de amperaje en sistemas de 36V",
+        "Lectura precisa antes y después de inflar"
+      ],
+      "cons": [
+        "Requiere recarga periódica si se usa para coche además del patinete",
+        "Tamaño algo mayor que un bombín manual mínimo"
+      ],
+      "analysis": "De poco sirve invertir en una batería de 48V eficiente si las ruedas ruedan a 25 PSI en lugar de a 48 PSI. Una presión baja dispara la fricción del caucho contra el asfalto y obliga al motor a consumir hasta un 18 % más de vatios por kilómetro. El Xiaomi Portable Electric Air Compressor 2 permite ajustar la presión exacta en segundos gracias a su boquilla rápida, manteniendo la eficiencia energética del conjunto y evitando pinchazos por llantazo.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significan-36v-y-48v-en-una-bateria",
+      "heading": "Qué significan exactamente 36V y 48V dentro del patinete",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías de los patinetes eléctricos se construyen uniendo celdas de ion-litio (normalmente formato 18650 o 21700) en serie y en paralelo. Cada celda tiene un voltaje nominal de 3,6V o 3,7V y alcanza 4,2V cuando está cargada al 100 %. Una batería de 36V utiliza 10 grupos de celdas en serie (configuración 10S), entregando 42V a plena carga. Una batería de 48V emplea 13 grupos en serie (13S), llegando a 54,6V recién desconectada del cargador.",
+        "Ese salto de voltaje no implica por sí solo más capacidad energética —la energía total almacenada se mide en vatios-hora (Wh), multiplicando voltios por amperios-hora (Ah)—, pero sí cambia radicalmente cómo fluye la electricidad desde el BMS hasta la controladora y el motor brushless."
+      ]
+    },
+    {
+      "id": "por-que-48v-consume-menos-amperios-y-calienta-menos",
+      "heading": "Por qué un sistema de 48V sufre menos en cuestas y calienta menos",
+      "level": 2,
+      "paragraphs": [
+        "La potencia eléctrica responde a una fórmula sencilla: Vatios = Voltios × Amperios. Si estás subiendo una pendiente pronunciada y el motor demanda 800W reales para mantener el ritmo, un patinete de 36V debe extraer algo más de 22 amperios continuos de la batería. En cambio, un patinete de 48V logra exactamente esos mismos 800W extrayendo 16,6 amperios.",
+        "Reducir la intensidad en amperios disminuye las pérdidas por efecto Joule (calor disipado en cables, conectores, mosfets de la controladora y devanados del motor). Por eso los patinetes de 48V mantienen mejor la potencia en subidas largas de verano sin activar protecciones térmicas y sufren menor caída de tensión instantánea (voltage sag) al acelerar a fondo."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Wh",
+        "text": "Para comparar autonomía real entre un 36V y un 48V, ignora los Ah aislados y compara siempre los Wh: un 36V 15Ah tiene 540 Wh, mientras que un 48V 10Ah tiene 480 Wh. En llano recorrerá más distancia el primero, aunque el segundo suba cuestas con más fuerza."
+      }
+    },
+    {
+      "id": "diferencia-en-cuestas-y-velocidad-con-bateria-baja",
+      "heading": "Diferencias en cuestas y cuando la batería baja del 40 %",
+      "level": 2,
+      "paragraphs": [
+        "Donde más agradece el conductor un sistema de 48V es en el último tercio de la ruta. A medida que una batería de ion-litio se descarga, su voltaje cae de forma natural. Un patinete de 36V al 25 % de carga trabaja cerca de los 33-34V bajo esfuerzo, lo que limita el par disponible y hace que en llano cueste pasar de 20 km/h o que las rampas se vuelvan eternas.",
+        "En un sistema de 48V, incluso al 25 % de batería, el voltaje bajo carga se mantiene por encima de los 44V. Esa reserva eléctrica permite que la controladora siga alimentando el motor con solvencia hasta llegar a casa, evitando esa sensación de 'patinete perezoso' durante los últimos cinco kilómetros."
+      ],
+      "bullets": [
+        "En llano y con batería llena: la velocidad máxima está limitada a 25 km/h en ambos.",
+        "En rampas del 10-15 %: el 48V pierde mucha menos velocidad y recupera antes.",
+        "Por debajo del 30 % de carga: el 48V conserva aceleración utilizable; el 36V decae pronto."
+      ]
+    },
+    {
+      "id": "peso-precio-y-cuando-sigue-compensando-36v",
+      "heading": "Peso, precio y cuándo sigue compensando elegir 36V",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el 48V es técnicamente superior en rendimiento y eficiencia térmica, los sistemas de 36V siguen teniendo todo el sentido del mundo en un perfil concreto: la última milla combinada con transporte público. Añadir tres series más de celdas y una controladora preparada para 54,6V añade peso y volumen al chasis.",
+        "Si necesitas subir tres pisos sin ascensor cada día o meter el patinete en el tren en hora punta, un modelo de 36V entre 14 y 16 kg es mucho más práctico que un 48V de 19 a 23 kg. Además, en recorridos completamente llanos y distancias cortas de menos de 12 km diarios, un 36V moderno con buena relación de Wh cumple sin problemas y cuesta entre 100 y 200 € menos."
+      ]
+    },
+    {
+      "id": "como-afecta-el-voltaje-a-la-vida-util-de-la-bateria",
+      "heading": "Impacto del voltaje en la vida útil y los cargadores",
+      "level": 2,
+      "paragraphs": [
+        "Al trabajar con menor amperaje para entregar la misma potencia mecánica, las celdas de un pack de 48V sufren menos estrés químico en picos de aceleración. Esto suele traducirse en una ligera ventaja en longevidad si el conductor pesa más de 80 kg o vive en una ciudad con desniveles frecuentes.",
+        "Eso sí, nunca intercambies cargadores entre sistemas distintos: un cargador de 42V (36V) no cargará una batería de 48V, y enchufar un cargador de 54,6V (48V) en un patinete de 36V provocará un corte de protección en el BMS o una avería grave en las celdas. Comprueba siempre el voltaje de salida en la etiqueta antes de conectar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre 36V y 48V según tu ruta diaria",
+    "paragraphs": [
+      "Hazte tres preguntas rápidas antes de comprar: cuánto pesas, qué pendiente tienen tus calles y cuántas escaleras debes subir con el patinete en la mano. Si pesas más de 75-80 kg o tienes cuestas habituales superiores al 8 %, un sistema de 48V con 450 Wh o más te dará una experiencia mucho más fluida y evitará que el motor sufra en verano.",
+      "Si tu trayecto es llano, inferior a 10 km diarios y necesitas ligereza extrema por debajo de 16 kg para combinar con metro o autobús, un buen 36V homologado DGT con neumáticos de 10 pulgadas sigue siendo la opción más cómoda y económica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un patinete de 48V corre más rápido que uno de 36V en España?",
+      "answer": "No en velocidad punta legal: todos los patinetes homologados DGT están limitados electrónicamente a 25 km/h. La diferencia es que el de 48V alcanza esos 25 km/h en menos segundos y los mantiene mucho mejor cuando empieza una cuesta o hay viento en contra."
+    },
+    {
+      "question": "¿Gasta más electricidad de la red cargar una batería de 48V?",
+      "answer": "El coste en la factura eléctrica depende de los Wh totales, no del voltaje. Un patinete de 48V 10Ah (480 Wh) consume prácticamente lo mismo en una carga completa que uno de 36V 13Ah (468 Wh): menos de 0,10 € por carga completa en tarifa doméstica."
+    },
+    {
+      "question": "¿Se puede cambiar la batería de 36V de un patinete por una de 48V?",
+      "answer": "No de forma directa. Para pasar de 36V a 48V habría que sustituir también la controladora, la pantalla o dashboard y el cargador, además de perder la homologación VMP original del vehículo. Es mucho más seguro y rentable comprar directamente un modelo diseñado de fábrica a 48V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

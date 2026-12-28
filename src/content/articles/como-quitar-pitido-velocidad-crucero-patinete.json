@@ -1,0 +1,212 @@
+{
+  "id": 314,
+  "slug": "como-quitar-pitido-velocidad-crucero-patinete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Velocidad de Crucero en Patinetes Eléctricos: Legalidad y Cómo Usarla",
+  "metaDescription": "Guía técnica en español sobre como activar desactivar velocidad crucero patinete: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como activar desactivar velocidad crucero patinete",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como activar desactivar velocidad crucero patinete",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "40–48 km reales",
+    "tireType": "10\" Tubeless autosellantes",
+    "dgtStatus": "Homologado DGT (sin crucero)",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1600,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar el pitido de la velocidad de crucero en un patinete eléctrico debes desactivar la función 'Control de crucero' (Cruise Control) desde la aplicación oficial del fabricante —como Xiaomi Home o Segway-Ninebot— o ajustar el parámetro P correspondiente (habitualmente P16 o P17 en displays QS-S4/TF-100) a valor 0. Ten en cuenta que los patinetes homologados por la DGT en España desde 2024 eliminan esta función por normativa de seguridad.",
+  "comparisonTable": {
+    "caption": "Activación, desactivación y situación legal del control de crucero según marca",
+    "headers": [
+      "Marca / Sistema",
+      "Cómo activar o desactivar",
+      "Tiempo de activación",
+      "Estado en modelos DGT España"
+    ],
+    "rows": [
+      [
+        "Xiaomi (M365 / Pro 2 / 3 / 4)",
+        "App Xiaomi Home > Ajustes del patinete > Control de crucero",
+        "5 segundos a velocidad constante",
+        "Eliminado por firmware en modelos DGT (4 Pro 2nd Gen, 5 Pro)"
+      ],
+      [
+        "Segway-Ninebot (G30 / F2 / MAX G2)",
+        "App Segway-Ninebot > Ajustes > Control de crucero",
+        "5 segundos (emite pitido corto)",
+        "Deshabilitado en versiones E homologadas DGT"
+      ],
+      [
+        "Displays QS-S4 / LH-100 / TF-100",
+        "Menú oculto (Power + Mode) > Parámetro P16 o P17 (1=ON, 0=OFF)",
+        "5–6 segundos manteniendo gatillo",
+        "Presente solo en modelos sin homologación VMP"
+      ],
+      [
+        "SmartGyro / KuKirin recientes",
+        "Combinación de botones o menú P-Settings según display",
+        "5–8 segundos",
+        "Desactivado en lotes SmartGyro certificados DGT"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Cumplimiento DGT 100%",
+      "bestFor": "Conductores urbanos que necesitan un patinete homologado sin complicaciones legales y con gran ergonomía de acelerador",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "468 Wh (48V 9.75 Ah)",
+        "400W / 1000W pico",
+        "Acelerador ergonómico de bajo esfuerzo",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Gatillo de acelerador suave y progresivo que reduce la fatiga del pulgar sin necesitar control de crucero",
+        "Cumple íntegramente el Manual de Características VMP de la DGT con placa identificativa",
+        "Sistema de 48V que mantiene los 25 km/h estables incluso en pendientes moderadas"
+      ],
+      "cons": [
+        "No permite activar velocidad de crucero desde Xiaomi Home por restricción legal europea",
+        "Sin suspensión mecánica en ejes delantero o trasero"
+      ],
+      "analysis": "Al desaparecer el control de crucero en los modelos homologados por la DGT, la ergonomía del acelerador cobra mucha más importancia en trayectos largos. El Xiaomi Electric Scooter 4 Pro (2nd Gen) resuelve este punto con un gatillo de pulgar de recorrido amplio y muelle blando que no fatiga la mano tras 20 o 30 minutos de uso continuo. Su motor de 400W nominales (1.000W pico) a 48V mantiene la velocidad de 25 km/h de forma muy lineal sin tirones electrónicos, y al prescindir de la función de crucero automático garantiza que el patinete corte potencia en el instante exacto en que sueltas el acelerador.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Control de Presión y Eficiencia",
+      "bestFor": "Mantener la velocidad constante con menor consumo eléctrico gracias a una presión exacta en neumáticos",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión digital hasta 150 PSI",
+        "Batería 2.000 mAh recargable USB-C",
+        "Modo específico de patinete eléctrico",
+        "Boquilla de acoplamiento rápido"
+      ],
+      "pros": [
+        "Reduce la resistencia a la rodadura para que el motor mantenga los 25 km/h con menos esfuerzo",
+        "Parada automática exacta al alcanzar los PSI configurados",
+        "Evita el desgaste irregular y pinchazos por baja presión en rutas largas"
+      ],
+      "cons": [
+        "Peso cercano a 490 gramos si se lleva siempre en la mochila",
+        "Nivel sonoro alto en interiores"
+      ],
+      "analysis": "Aunque la velocidad de crucero busca comodidad en recta, gran parte de la pérdida de velocidad y los tirones del motor se deben a llevar las ruedas por debajo de su presión nominal. El Xiaomi Portable Electric Air Compressor 2 incluye un preajuste digital pensado para neumáticos pequeños de VMP y permite fijar exactamente 45 o 50 PSI antes de salir de casa, asegurando un rodar fluido y evitando sobrecargas en la controladora.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pita-patinete-crucero",
+      "heading": "Por qué pita el patinete a los 5 segundos y qué significa exactamente",
+      "level": 2,
+      "paragraphs": [
+        "El pitido agudo que emiten muchos patinetes Xiaomi, Segway-Ninebot o modelos genéricos tras mantener el acelerador en una misma posición durante unos 5 segundos no es un fallo técnico ni un aviso de batería baja. Es la señal acústica que confirma la activación del control de crucero automático.",
+        "Cuando suena ese pitido, la controladora memoriza la velocidad actual y mantiene la entrega de corriente al motor aunque levantes el pulgar del gatillo. El sistema se desactiva de inmediato en cuanto tocas cualquiera de las manetas de freno o vuelves a pulsar el acelerador a fondo. El problema para muchos usuarios urbanos es que en calles con semáforos o giros frecuentes el pitido se repite cada pocos metros y puede resultar molesto o sorprender a conductores novatos."
+      ],
+      "bullets": [
+        "Un solo pitido corto tras 5 segundos constantes: confirmación de entrada en modo crucero.",
+        "Pitidos intermitentes continuos con icono de llave roja o código numérico: avería de sensor Hall o acelerador, no tiene relación con el crucero."
+      ]
+    },
+    {
+      "id": "como-desactivar-pitido-por-marca",
+      "heading": "Cómo quitar el pitido y desactivar la velocidad de crucero paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "En patinetes con conectividad Bluetooth oficial como Xiaomi (M365, Essential, 1S, Pro 2, Mi Scooter 3) o Segway-Ninebot (G30, E25, E45, F30, F40), el procedimiento es sencillo y reversible desde el teléfono móvil.",
+        "Abre la aplicación Xiaomi Home o Segway-Ninebot, empareja el patinete por Bluetooth estando detenido, entra en el icono de ajustes (tres puntos o engranaje arriba a la derecha) y desmarca la casilla 'Control de crucero'. A partir de ese instante, el patinete dejará de pitar a los 5 segundos y cortará el empuje en cuanto sueltes el acelerador."
+      ],
+      "callout": {
+        "label": "Displays Genéricos QS-S4 y TF-100",
+        "text": "Si tu patinete no tiene app (modelos tipo KuKirin, SmartGyro antiguos o clones), mantén pulsados a la vez los botones Power y Mode durante 3 segundos para abrir el menú P. Navega hasta P16 (en QS-S4) o P17 (en algunos TF-100) y cámbialo de 1 a 0."
+      }
+    },
+    {
+      "id": "legalidad-dgt-velocidad-crucero",
+      "heading": "Legalidad en España: por qué los patinetes homologados DGT ya no traen crucero",
+      "level": 2,
+      "paragraphs": [
+        "El Manual de Características de los Vehículos de Movilidad Personal publicado por la DGT en el BOE prohíbe expresamente los sistemas que mantengan la velocidad de forma autónoma sin intervención continua del conductor. El motivo es estrictamente de seguridad vial: ante un imprevisto, un usuario asustado puede olvidar pulsar el freno o volver a tocar el gatillo, haciendo que el patinete siga empujando solo.",
+        "Por esta razón, todos los patinetes certificados DGT comercializados recientemente —como el Xiaomi Electric Scooter 4 Pro (2nd Gen), el Segway MAX G2 E o las gamas recientes de SmartGyro— eliminan la opción de control de crucero tanto en hardware como en sus aplicaciones móviles oficiales. Incluso si conectas la app, la casilla directamente no aparece en los modelos de versión española o europea."
+      ]
+    },
+    {
+      "id": "peligros-trucos-firmware-no-oficial",
+      "heading": "Riesgos de instalar firmwares modificados para forzar el control de crucero",
+      "level": 2,
+      "paragraphs": [
+        "Algunos usuarios buscan aplicaciones de terceros o firmwares modificados (CFW) para reactivar la velocidad de crucero en patinetes modernos. Desde un punto de vista técnico y legal, esta práctica conlleva riesgos serios en modelos posteriores a 2023.",
+        "En primer lugar, las controladoras recientes incorporan microcontroladores bloqueados contra flasheo por Bluetooth y protecciones de firma digital que pueden dejar la placa inutilizada ('brick'). En segundo lugar, alterar el firmware de un VMP homologado anula automáticamente la garantía del fabricante y puede invalidar la cobertura de un seguro de responsabilidad civil en caso de accidente."
+      ]
+    },
+    {
+      "id": "alternativas-comodidad-trayectos-largos",
+      "heading": "Alternativas ergonómicas para no cansar el pulgar sin control de crucero",
+      "level": 2,
+      "paragraphs": [
+        "Si realizas trayectos largos de 8 a 15 kilómetros diarios en un patinete sin velocidad de crucero, la fatiga en el tendón del pulgar derecho es habitual durante las primeras semanas. Existen soluciones mecánicas legales que mejoran mucho el confort sin tocar la electrónica.",
+        "La más sencilla consiste en girar ligeramente el conjunto del acelerador en el manillar unos 10 o 15 grados hacia abajo para que el pulgar descanse en ángulo natural y no en hiperextensión. También puedes añadir un extensor de gatillo ergonómico de silicona o goma antideslizante, que reparte la presión sobre una superficie mayor del dedo y permite usar la base del pulgar en rectas largas."
+      ],
+      "bullets": [
+        "Ajusta la inclinación de manetas y acelerador con una llave Allen de 3 mm o 4 mm.",
+        "Usa guantes finos de ciclismo con acolchado en la palma para absorber microvibraciones del manillar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tener en cuenta si valoras la comodidad en trayectos largos",
+    "paragraphs": [
+      "Si circulas por España en vía pública, asume que ningún patinete nuevo homologado DGT podrá mantener la velocidad sin pulsar el acelerador. En lugar de buscar atajos de software, prioriza modelos con buena ergonomía de puños, gatillo de muelle suave y ruedas de 10 pulgadas con suspensión, ya que la fatiga en mano y muñeca proviene más de las vibraciones del asfalto que de la presión del pulgar.",
+      "Si por el contrario utilizas un patinete anterior a la normativa actual en ciudad o un modelo potente en recinto privado y el pitido constante te resulta incómodo, desactivar el control de crucero en la app o en el parámetro P16/P17 mejora además tu tiempo de reacción ante frenadas imprevistas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no me aparece la opción de Control de Crucero en la app Xiaomi Home o Segway?",
+      "answer": "Porque tu patinete corresponde a una versión europea o homologada por la DGT cuyo firmware bloquea esta función por normativa de seguridad. No es un fallo de la aplicación ni de tu teléfono."
+    },
+    {
+      "question": "¿Es peligroso llevar activado el control de crucero en ciudad?",
+      "answer": "En tráfico urbano denso con peatones, pasos de cebra y cruces sí aumenta el riesgo, porque si sueltas el acelerador por instinto ante un susto el patinete seguirá avanzando a 25 km/h hasta que pulses el freno."
+    },
+    {
+      "question": "¿Puedo quitar solo el pitido pero dejar funcionando la velocidad de crucero?",
+      "answer": "En la gran mayoría de apps oficiales (Xiaomi Home y Segway-Ninebot) no existe un ajuste separado para silenciar únicamente el pitido de crucero; al desactivar la función desaparece el sonido. En algunos firmwares antiguos de terceros sí se podía silenciar el zumbador, pero hoy no es recomendable modificar placas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

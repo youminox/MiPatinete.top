@@ -1,0 +1,244 @@
+{
+  "id": 266,
+  "slug": "senales-bateria-degradada-vs-fallo-cargador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Cómo Saber si Falla la Batería, el Puerto de Carga o el Cargador",
+  "metaDescription": "Guía técnica en español sobre como saber si falla bateria o cargador patinete: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como saber si falla bateria o cargador patinete",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como saber si falla bateria o cargador patinete",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Sistemas 36V (42V) y 48V (54.6V)",
+    "realRangeKm": "Diagnóstico 500–800 ciclos",
+    "tireType": "BMS, puerto GX16 / magnético y celdas",
+    "dgtStatus": "Seguridad eléctrica VMP",
+    "weightKg": "Multímetro básico requerido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1541,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber si falla la batería o el cargador del patinete, observa el LED del cargador sin conectarlo al vehículo: debe lucir verde fijo y entregar 42.0V (sistemas 36V) o 54.6V (sistemas 48V) medidos con multímetro. Si al enchufarlo el LED permanece verde y no carga, suele fallar el puerto de carga, el fusible térmico o el BMS de la batería; si el patinete pierde autonomía de golpe o se apaga en cuestas, la batería está degradada.",
+  "comparisonTable": {
+    "caption": "Tabla de diagnóstico rápido: cargador, puerto de carga o batería degradada",
+    "headers": [
+      "Síntoma observado",
+      "Comportamiento LED cargador",
+      "Causa más probable",
+      "Solución técnica recomendada"
+    ],
+    "rows": [
+      [
+        "No enciende ningún LED en el cargador",
+        "Apagado",
+        "Cargador quemado o cable AC cortado",
+        "Medir salida en DC; sustituir cargador compatible"
+      ],
+      [
+        "No carga al enchufar al patinete",
+        "Verde fijo sin cambiar a rojo",
+        "Puerto de carga sucio/desoldado o BMS bloqueado",
+        "Limpiar pines, revisar continuidad del puerto y fusible"
+      ],
+      [
+        "Carga al 100% muy rápido y cae al 40% en 2 km",
+        "Pasa de rojo a verde en minutos",
+        "Celdas degradadas o grupo en paralelo desbalanceado",
+        "Comprobar voltaje por grupo en app/BMS; reparar o cambiar pack"
+      ],
+      [
+        "Se apaga de golpe al subir una cuesta",
+        "Carga normal en casa",
+        "Alta resistencia interna (voltage sag severo)",
+        "Sustitución de batería por desgaste de ciclos"
+      ],
+      [
+        "LED parpadea en rojo/verde alterno",
+        "Parpadeo intermitente",
+        "Cortocircuito en puerto o fallo interno del cargador",
+        "Desconectar de inmediato y revisar conector del patinete"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia en Gestión BMS",
+      "bestFor": "Usuarios que renuevan un patinete con batería agotada buscando sistema 48V fiable",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Batería 48V 10Ah (468 Wh) con BMS inteligente",
+        "Conector de carga magnético/protegido de fácil limpieza",
+        "Motor 400W nominal / 1000W pico",
+        "Homologado DGT 25 km/h"
+      ],
+      "pros": [
+        "BMS con monitorización de temperatura y equilibrio automático de celdas",
+        "Arquitectura de 48V que sufre menos caída de tensión en cuestas",
+        "Recambios originales y cargadores oficiales fáciles de encontrar en Amazon"
+      ],
+      "cons": [
+        "Sin suspensión mecánica en ejes",
+        "Si se daña el puerto propietario requiere repuesto específico"
+      ],
+      "analysis": "Cuando una batería antigua de 36V supera los 500–600 ciclos, el coste de un pack nuevo de calidad suele acercarse a la mitad del valor del patinete. En esos casos, dar el salto a un modelo moderno de 48V como el Xiaomi Electric Scooter 4 Pro (2nd Gen) resuelve el problema de raíz: su pack de 468 Wh incorpora protecciones térmicas avanzadas en el BMS y un puerto de carga bien sellado frente a humedad y polvo, reduciendo drásticamente las averías eléctricas habituales.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Imprescindible para Cuidar la Batería",
+      "bestFor": "Mantener la presión óptima y evitar sobreesfuerzos eléctricos en celdas",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Inflado de hasta 150 PSI con parada automática",
+        "Boquilla de acoplamiento rápido sin pérdida de aire",
+        "Batería USB-C de 2000 mAh",
+        "Compacto y fácil de llevar en mochila"
+      ],
+      "pros": [
+        "Evita rodar con ruedas blandas que disparan el consumo en Wh/km",
+        "Reduce el calentamiento de la batería en trayectos largos",
+        "Lectura digital precisa en PSI y bar"
+      ],
+      "cons": [
+        "La manguera es corta y requiere apoyar el compresor cerca de la válvula",
+        "Algo ruidoso en interiores cerrados"
+      ],
+      "analysis": "Poca gente relaciona la presión de las ruedas con la salud de la batería, pero rodar a 25 PSI en lugar de 48 PSI aumenta la resistencia a la rodadura hasta un 25%. Ese esfuerzo extra obliga al motor a pedir más amperios continuos, acelerando la degradación química de las celdas 18650 o 21700. El Xiaomi Portable Electric Air Compressor 2 permite ajustar la presión exacta en 30 segundos antes de salir, protegiendo tanto los neumáticos como la vida útil del pack.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-rapida-cargador",
+      "heading": "Paso 1: cómo comprobar el cargador antes de culpar a la batería",
+      "level": 2,
+      "paragraphs": [
+        "El cargador es el componente más económico y sencillo de verificar. Al enchufarlo únicamente a la toma de pared (sin conectarlo al patinete), el indicador LED debe encenderse en color verde fijo. Si permanece apagado, revisa primero el cable de alimentación AC (en modelos tipo trébol o figura 8 suele partirse cerca de la clavija) o el enchufe de casa.",
+        "Si el LED verde enciende, la única prueba definitiva es medir la salida con un multímetro en escala de corriente continua (200V DC). Un cargador de patinete de 36V nominales debe marcar entre 41.8V y 42.2V en vacío; uno de 48V debe situarse entre 54.4V y 54.8V. Si marca 0V o fluctúa por debajo de 35V teniendo el LED verde encendido, el puente rectificador o el regulador interno del cargador está averiado."
+      ],
+      "callout": {
+        "label": "Precaución eléctrica",
+        "text": "Nunca juntes las puntas del multímetro mientras mides el conector de carga del patinete ni introduzcas objetos metálicos en el puerto: provocarás un cortocircuito directo con las celdas de litio."
+      }
+    },
+    {
+      "id": "fallo-puerto-de-carga",
+      "heading": "Paso 2: señales de un puerto de carga dañado o sulfatado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el cargador entrega el voltaje correcto pero al conectarlo al patinete el LED sigue en verde y el porcentaje de carga no sube, el sospechoso número uno es el puerto de carga. Estos conectores (RCA, GX16 de 3 pines o magnéticos) están expuestos a vibraciones, tirones del cable y salpicaduras de agua si el tapón de goma queda mal cerrado.",
+        "Inspecciona el interior con una linterna: busca pines hundidos, restos verdosos de sulfatación o marcas negras de chispazo. También es muy común que uno de los dos cables finos soldados en la parte trasera del puerto se haya soltado por vibración o que el fusible en línea del cable de carga esté fundido."
+      ],
+      "bullets": [
+        "Chispazo fuerte al enchufar: indica polaridad invertida en un cargador genérico o condensador descargado.",
+        "Carga intermitente al mover la clavija: síntoma claro de soldadura fría o pin abierto en el conector del chasis.",
+        "Olor a plástico quemado en el puerto: desconecta de inmediato y sustituye el conector completo."
+      ]
+    },
+    {
+      "id": "senales-bateria-degradada",
+      "heading": "Paso 3: síntomas inequívocos de batería degradada o desbalanceada",
+      "level": 2,
+      "paragraphs": [
+        "Una batería de litio no suele morir de un día para otro salvo fallo brusco del BMS (Battery Management System) o entrada de agua. Su desgaste se manifiesta en dos fenómenos medibles: pérdida de capacidad real y aumento de la resistencia interna.",
+        "Si tu patinete antes hacía 35 km y ahora apenas alcanza 14 km pasando del 80% al 20% en pocos minutos, uno o varios grupos en paralelo (por ejemplo, en una configuración 10S3P) han perdido capacidad o se han desbalanceado. Como el BMS corta todo el sistema en cuanto el grupo más débil cae por debajo de 3.0V por celda, el patinete se apaga repentinamente al acelerar en cuesta aunque el marcador todavía indique 30% de batería."
+      ]
+    },
+    {
+      "id": "lectura-voltajes-bms-app",
+      "heading": "Cómo interpretar el voltaje real y el equilibrio de celdas",
+      "level": 2,
+      "paragraphs": [
+        "En patinetes compatibles con aplicaciones de diagnóstico (como M365 Tools, Niu App o Segway-Ninebot), puedes consultar el voltaje individual de cada serie de celdas. Con la batería cargada al 100% y en reposo, todas las series deben situarse entre 4.15V y 4.20V con una diferencia máxima entre la celda más alta y la más baja inferior a 0.03V (30 mV).",
+        "Si observas una serie en 3.75V mientras las demás marcan 4.18V, ese grupo está dañado o tiene una soldadura de níquel suelta, impidiendo que el pack alcance su voltaje nominal completo."
+      ],
+      "table": {
+        "caption": "Valores de referencia de voltaje según arquitectura de batería",
+        "headers": [
+          "Sistema nominal",
+          "Carga 100% (reposo)",
+          "50% aproximado",
+          "Corte mínimo BMS"
+        ],
+        "rows": [
+          [
+            "36V (10S)",
+            "41.5V – 42.0V",
+            "37.5V – 38.0V",
+            "30.0V – 31.5V"
+          ],
+          [
+            "48V (13S)",
+            "54.0V – 54.6V",
+            "48.5V – 49.2V",
+            "39.0V – 40.5V"
+          ],
+          [
+            "52V (14S)",
+            "58.2V – 58.8V",
+            "52.0V – 52.8V",
+            "42.0V – 43.5V"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-reparar-o-sustituir",
+      "heading": "Cuándo reparar el pack, cambiar cargador o renovar patinete",
+      "level": 2,
+      "paragraphs": [
+        "Si el fallo está en el cargador o en el puerto de carga, la reparación es económica (entre 15 y 45 €) y deja el patinete operativo al 100%. En cambio, si el diagnóstico confirma celdas degradadas tras más de 3 años o 5.000 km, desconfía de baterías genéricas excesivamente baratas en marketplaces: suelen montar celdas recicladas sin equilibrado real ni BMS con protección térmica fiable.",
+        "Valora si el chasis, frenos y neumáticos del patinete están en buen estado antes de invertir 180–280 € en una batería certificada, o si compensa destinar ese presupuesto a un modelo nuevo con garantía y homologación DGT."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al comprar un cargador o repuesto compatible",
+    "paragraphs": [
+      "Si confirmas que el problema es el cargador, comprueba tres datos impresos en la etiqueta trasera del original: voltaje exacto de salida (42V para baterías de 36V; 54.6V para baterías de 48V), amperaje máximo admitido por el BMS (habitualmente 1.5A a 2A) y tipo de conector físico.",
+      "Nunca conectes un cargador de 54.6V en un patinete de 36V: aunque algunos BMS cortan por sobretensión, puedes quemar los condensadores de entrada o provocar un fallo térmico grave."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué el cargador se queda en verde cuando lo enchufo al patinete?",
+      "answer": "Ocurre por tres motivos habituales: el cargador ya no entrega voltaje bajo carga, el puerto de carga o su fusible interno están cortados, o la batería está completamente cargada (o bloqueada por el BMS por baja tensión o exceso de temperatura)."
+    },
+    {
+      "question": "¿Es normal que el cargador se caliente bastante durante la carga?",
+      "answer": "Es normal que alcance entre 45 °C y 55 °C al tacto durante la fase de corriente constante. Si quema al tocarlo, huele a barniz o hace zumbidos eléctricos irregulares, sustitúyelo por seguridad."
+    },
+    {
+      "question": "¿Cuántos años dura la batería de un patinete eléctrico bien cuidada?",
+      "answer": "Entre 3 y 5 años (unos 500 a 800 ciclos completos) si se evita descargarla al 0% habitualmente, se mantiene la presión correcta en las ruedas y no se carga inmediatamente después de llegar muy caliente en verano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "como-comprobar-voltaje-bateria-cargador-multimetro",
+    "calendario-mantenimiento-preventivo-500-1500-3000-km",
+    "que-hacer-si-patinete-se-ha-mojado-agua-dentro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

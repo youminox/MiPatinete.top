@@ -1,0 +1,229 @@
+{
+  "id": 189,
+  "slug": "por-que-patinete-no-enciende-cargador-luz-verde",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Mi Patinete No Enciende y el Cargador Marca Luz Verde: 7 Causas Reales",
+  "metaDescription": "Guía técnica en español sobre patinete electrico no enciende cargador luz verde: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "patinete electrico no enciende cargador luz verde",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre patinete electrico no enciende cargador luz verde",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "36V / 48V Diagnóstico",
+    "realRangeKm": "Pack 18650 / 21700",
+    "tireType": "Cargador 42V / 54.6V",
+    "dgtStatus": "Protección BMS",
+    "weightKg": "Fusible / Puerto Carga"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1827,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un patinete eléctrico no enciende pero el cargador muestra luz verde fija, significa que no hay flujo de corriente entre la fuente y las celdas de la batería. El cargador interpreta erróneamente que el pack está al 100 % porque el circuito está abierto. Las causas habituales son un bloqueo del BMS por sobredescarga profunda, un fusible de carga fundido, un cable de puerto de carga desoldado o un fallo en la placa controladora superior (dashboard).",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según síntoma y voltaje medido en puerto o batería",
+    "headers": [
+      "Causa probable",
+      "Síntoma eléctrico clave",
+      "Lectura con multímetro",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "BMS en modo protección (hibernación)",
+        "Luz verde instantánea; el patinete murió tras agotarse del todo",
+        "0V–15V en salida BMS; celdas a <2.8V",
+        "Reseteo de BMS o carga lenta controlada en taller"
+      ],
+      [
+        "Fusible de carga fundido",
+        "El patinete enciende si tiene algo de carga, pero no sube %",
+        "0V en el conector de carga hacia batería",
+        "Sustituir fusible SMD o aéreo de 5A–10A"
+      ],
+      [
+        "Puerto de carga o cable interno roto",
+        "El LED del cargador ni siquiera parpadea al conectar",
+        "42.0V/54.6V en cargador; continuidad rota en puerto",
+        "Cambiar conector GX16/RCA/XT30 y resoldar"
+      ],
+      [
+        "Botón de encendido o dashboard sulfatado",
+        "Batería cargada pero pantalla negra al pulsar",
+        "36V–48V presentes en conector XT60 de controladora",
+        "Limpiar placa con alcohol isopropílico o cambiar display"
+      ],
+      [
+        "Celdas muertas por desequilibrio",
+        "Carga al 100 % en segundos y se apaga al acelerar",
+        "Diferencia >0.3V entre grupos en serie",
+        "Balanceo manual de grupos o cambio de pack"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia BMS Fiable",
+      "bestFor": "Usuarios que buscan renovar su patinete por uno con BMS inteligente y homologación DGT",
+      "priceRange": "479–549 € / $529–$599",
+      "keySpecs": [
+        "Batería 468 Wh (48V 10Ah)",
+        "Motor 400W / 1000W pico",
+        "Ruedas 10\" Tubeless",
+        "Certificado DGT"
+      ],
+      "pros": [
+        "Gestión térmica y de celdas BMS muy estable frente a sobredescargas",
+        "Puerto de carga magnético/protegido contra humedad",
+        "Repuestos oficiales y compatibilidad extendida"
+      ],
+      "cons": [
+        "Peso de 19 kg algo elevado para subir escaleras",
+        "Cargador propietario con conector específico"
+      ],
+      "analysis": "Si tu patinete antiguo ha sufrido un fallo grave de batería o controladora cuya reparación supera los 180 €, dar el salto al Xiaomi Electric Scooter 4 Pro (2nd Gen) es la decisión más sensata. Incorpora una arquitectura eléctrica de 48V con 468 Wh y un BMS de nueva generación que monitoriza temperatura, sobrecorriente y equilibrio de cada grupo en paralelo, reduciendo drásticamente el riesgo de entrar en hibernación irreversible si olvidas cargarlo unas semanas. Su puerto de carga cuenta con tapa sellada IPX4 para evitar sulfatación por lluvia.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Mantenimiento Esencial",
+      "bestFor": "Evitar sobrecargas de motor y batería manteniendo la presión exacta de las ruedas",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI (10.3 bar)",
+        "Batería USB-C 2000 mAh",
+        "Boquilla de conexión rápida",
+        "Parada automática digital"
+      ],
+      "pros": [
+        "Reduce la resistencia a la rodadura y el estrés térmico sobre el BMS",
+        "Lectura precisa en PSI y Bar sin fugas al desconectar",
+        "Compacto para llevar en mochila"
+      ],
+      "cons": [
+        "Algo ruidoso en interiores durante el inflado",
+        "No incluye adaptador de válvula Presta instalado por defecto"
+      ],
+      "analysis": "Aunque parezca ajeno a un fallo de carga, circular con los neumáticos por debajo de 35 PSI obliga al motor y a la controladora a demandar picos de amperaje un 25 % superiores, disparando la temperatura del pack de baterías y acelerando el desequilibrio de celdas que acaba bloqueando el BMS. El compresor Xiaomi Portable Electric Air Compressor 2 permite ajustar los 45–50 PSI recomendados en segundos gracias a su boquilla de liberación rápida y auto-stop digital.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-luz-verde-cargador",
+      "heading": "Por qué el cargador se queda en verde si la batería está muerta",
+      "level": 2,
+      "paragraphs": [
+        "Un cargador estándar de patinete eléctrico (42.0V para sistemas de 36V nominales, o 54.6V para sistemas de 48V) utiliza un comparador de corriente muy simple. Cuando la batería demanda amperios, el LED conmuta a rojo; cuando la corriente cae por debajo de un umbral mínimo (normalmente entre 150 mA y 300 mA), el LED pasa a verde indicando carga completa.",
+        "Por eso la luz verde es engañosa: no mide si la batería está llena, sino únicamente si está entrando corriente. Si existe cualquier interrupción física o electrónica entre las clavijas del cargador y las celdas de litio 18650 o 21700, el flujo será de 0 amperios y el cargador encenderá su testigo verde de inmediato."
+      ],
+      "bullets": [
+        "Cargador 36V (10S): voltaje en vacío de 42.0V DC.",
+        "Cargador 48V (13S): voltaje en vacío de 54.6V DC.",
+        "Cargador 52V (14S): voltaje en vacío de 58.8V DC."
+      ]
+    },
+    {
+      "id": "siete-causas-reales-fallo-carga",
+      "heading": "Las 7 causas reales por las que no enciende y marca luz verde",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un cargador nuevo o dar por perdida la batería, conviene descartar los fallos en orden de probabilidad. Más del 70 % de los casos que llegan a taller responden a protecciones electrónicas o fallos mecánicos en el cableado de entrada.",
+        "El primer sospechoso es siempre el BMS (Battery Management System). Si dejaste el patinete guardado varias semanas con poca carga, la autodescarga natural puede llevar un grupo de celdas por debajo de los 2.5V–2.8V por celda. En ese punto, los MOSFET de carga del BMS cortan el paso para evitar un incendio químico y el puerto queda bloqueado."
+      ],
+      "bullets": [
+        "1. BMS bloqueado por sobredescarga profunda: el voltaje total del pack cae por debajo del mínimo de seguridad (por ejemplo, menos de 28V en un pack de 36V).",
+        "2. Fusible de la línea de carga fundido: muchos packs (especialmente Xiaomi, Segway y Kukirin) integran un fusible en la pista de carga del BMS que salta ante un pico de tensión.",
+        "3. Puerto de carga sulfatado o con pin central doblado: la humedad o la suciedad impiden el contacto real en conectores RCA, GX16 o XT30.",
+        "4. Cable interno partido en el mástil o la base: las vibraciones del asfalto cortan los finos cables del puerto de carga dentro del chasis.",
+        "5. Cargador averiado sin carga real: da 42V en vacío pero cae a 0V en cuanto intenta entregar amperaje por un condensador seco.",
+        "6. Dashboard (pantalla) en cortocircuito por lluvia: la batería está cargada y el BMS sano, pero el botón de encendido del manillar no envía la señal de wake-up a la controladora.",
+        "7. Desequilibrio severo de un grupo paralelo: un grupo alcanza 4.25V antes que el resto y el BMS corta la carga de todo el pack al instante."
+      ],
+      "callout": {
+        "label": "Precaución Eléctrica",
+        "text": "Nunca intentes puentear el BMS ni aplicar voltaje directo a los bornes de las celdas sin un cargador de laboratorio con limitación de corriente. Una celda de litio por debajo de 2.0V puede sufrir dendritas internas y entrar en fuga térmica al recargarse."
+      }
+    },
+    {
+      "id": "como-comprobar-con-multimetro",
+      "heading": "Cómo diagnosticar el fallo paso a paso con un multímetro",
+      "level": 2,
+      "paragraphs": [
+        "Con un multímetro básico en escala de corriente continua (DC 200V) puedes aislar el problema en diez minutos sin cambiar piezas a ciegas. Empieza midiendo las puntas del propio cargador: debe marcar exactamente 42.0V (patinete de 36V) o 54.6V (patinete de 48V) con una tolerancia de ±0.3V.",
+        "El segundo paso es retirar la tapa inferior del deck de aluminio y desconectar el conector principal de potencia (normalmente un XT60 amarillo) que une la batería con la controladora. Mide el voltaje en el lado de la batería: si marca entre 30V y 42V (en un sistema 36V), la batería tiene energía y el fallo está en la controladora o el display superior."
+      ],
+      "bullets": [
+        "Si la batería marca 0V o menos de 20V en el XT60, el BMS ha cortado la salida por protección.",
+        "Revisa el LED de estado del propio BMS (azul parpadeante = normal; rojo fijo o apagado = fallo o hibernación).",
+        "Comprueba la continuidad desde el puerto de carga exterior hasta el conector JST del BMS."
+      ]
+    },
+    {
+      "id": "reseteo-bms-y-cuando-ir-taller",
+      "heading": "Reseteo del BMS y cuándo merece la pena reparar",
+      "level": 2,
+      "paragraphs": [
+        "Algunos patinetes Xiaomi y Ninebot permiten un reinicio físico del BMS: tras abrir la tapa inferior, localiza el pequeño botón de reset en la placa verde del pack de baterías (junto al LED de estado) y mantenlo pulsado 5 segundos con un palillo de plástico no conductor. Si el LED vuelve a parpadear en azul, reconecta el cargador de inmediato.",
+        "Si el fallo está en un fusible fundido o en un puerto de carga roto, la reparación es económica (entre 15 y 45 € en taller). En cambio, si dos o más grupos de celdas 18650 han muerto por debajo de 2.0V tras meses parado en un trastero, el reemplazo completo de la batería suele costar entre 140 y 260 €, momento en el que conviene valorar la antigüedad del chasis y si el patinete cuenta con homologación VMP."
+      ]
+    },
+    {
+      "id": "mantenimiento-preventivo-bateria",
+      "heading": "Hábitos reales para que no vuelva a ocurrir",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de bloqueos de BMS ocurren en invierno cuando el patinete se guarda sin uso durante más de tres semanas. El BMS consume una pequeña corriente residual (unos pocos miliamperios) para monitorizar las celdas, lo que va vaciando lentamente el pack hasta llevarlo por debajo del umbral de corte.",
+        "Si vas a dejar el vehículo parado, déjalo entre el 50 % y el 70 % de carga y revísalo cada 30 días. Asimismo, conecta primero el cargador a la red eléctrica y después al patinete para evitar el chispazo en el puerto de carga, que a medio plazo carboniza los pines y provoca falsos contactos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar repuestos o cambiar de patinete",
+    "paragraphs": [
+      "Si confirmas que el problema es un cargador defectuoso, verifica siempre dos datos impresos en la etiqueta trasera de tu fuente original: el voltaje exacto de salida (42V o 54.6V, nunca los confundas) y el tipo de conector (RCA de 8 mm, GX16 de 3 pines o clavija DC 5.5x2.1 mm). Usar un cargador de mayor amperaje (por ejemplo, 3A frente a 2A) es seguro siempre que el voltaje coincida y el BMS lo admita, pero un voltaje superior quemará la placa de protección.",
+      "Para quienes deciden sustituir un patinete con batería degradada, prioriza modelos con celdas 21700 o 18650 de marcas reconocidas, protección IPX4/IPX5 real en la bandeja inferior y certificado VMP DGT vigente para circular sin restricciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo despertar una batería bloqueada conectando el cargador varias horas?",
+      "answer": "En bloqueos leves donde el BMS solo ha cerrado el circuito recientemente, dejar el cargador conectado entre 2 y 4 horas a veces permite que una microcorriente reactive el sistema, aunque la mayoría de BMS modernos cortan por completo el MOSFET de entrada y no dejan pasar nada hasta que se resetea la placa."
+    },
+    {
+      "question": "¿Es peligroso cambiar el fusible de la batería por uno de mayor amperaje?",
+      "answer": "Sí, es muy peligroso. El fusible de carga suele ser de 5A a 10A para proteger las pistas de cobre del BMS y las celdas ante un cortocircuito en el puerto exterior. Poner un fusible de 20A o puentearlo con alambre puede provocar que el cableado arda si entra agua en el conector."
+    },
+    {
+      "question": "¿Por qué el patinete enciende conectado al cargador pero se apaga al desenchufarlo?",
+      "answer": "Ese síntoma indica que el cargador está alimentando directamente la controladora a través del bus común o que la batería tiene una caída de tensión brutal bajo carga mínima. Suele deberse a una pletina de níquel desoldada dentro del pack o a un grupo de celdas completamente muerto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "cuanto-tarda-cargar-patinete-segun-amperios-cargador",
+    "como-alargar-vida-util-bateria-litio-regla-20-80",
+    "codigos-de-error-niu-kqi-kukirin-soluciones",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

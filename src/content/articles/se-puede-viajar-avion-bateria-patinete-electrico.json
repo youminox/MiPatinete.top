@@ -1,0 +1,212 @@
+{
+  "id": 216,
+  "slug": "se-puede-viajar-avion-bateria-patinete-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Por Qué No Puedes Subir un Patinete Eléctrico al Avión (Límite 100 Wh)",
+  "metaDescription": "Guía técnica en español sobre llevar patinete electrico en avion limite wh: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "llevar patinete electrico en avion limite wh",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre llevar patinete electrico en avion limite wh",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Normativa IATA DGR",
+    "realRangeKm": "Límite máx. 100–160 Wh",
+    "tireType": "Baterías Li-Ion 36V/48V",
+    "dgtStatus": "Prohibido en bodega y cabina",
+    "weightKg": "Batería típica 275–600 Wh"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1451,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No puedes subir un patinete eléctrico a un avión comercial ni facturarlo en bodega porque la normativa internacional IATA prohíbe transportar baterías de iones de litio superiores a 160 Wh en vuelos de pasajeros. Incluso los patinetes urbanos más ligeros montan baterías de entre 187 Wh y 550 Wh, superando ampliamente el límite estándar de 100 Wh (y el excepcional de 160 Wh con permiso de la aerolínea).",
+  "comparisonTable": {
+    "caption": "Capacidad en Wh de patinetes populares frente al límite aeronáutico IATA",
+    "headers": [
+      "Modelo / Categoría",
+      "Voltaje y Ah",
+      "Energía total (Wh)",
+      "Límite IATA estándar",
+      "¿Apto para avión?"
+    ],
+    "rows": [
+      [
+        "Powerbank / Portátil típico",
+        "3.7V / 27 Ah",
+        "99.9 Wh",
+        "Hasta 100 Wh (libre)",
+        "Sí (en equipaje de mano)"
+      ],
+      [
+        "Patinete infantil básico",
+        "21.6V / 2.5 Ah",
+        "54 Wh",
+        "Hasta 100 Wh",
+        "Solo la batería (si la aerolínea aprueba)"
+      ],
+      [
+        "Xiaomi Scooter 4 Lite / Urbanos",
+        "36V / 5.2 Ah",
+        "187 Wh",
+        "Máx. 160 Wh",
+        "No (supera límite absoluto)"
+      ],
+      [
+        "Xiaomi Scooter 4 Pro (2nd Gen)",
+        "48V / 9.75 Ah",
+        "468 Wh",
+        "Máx. 160 Wh",
+        "No (prohibido)"
+      ],
+      [
+        "Segway Ninebot Max G2",
+        "36V / 15.3 Ah",
+        "551 Wh",
+        "Máx. 160 Wh",
+        "No (prohibido)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Ejemplo Batería 468 Wh",
+      "bestFor": "Desplazamientos diarios en destino o traslados en tren y coche",
+      "priceRange": "479–549 € / $529–$599",
+      "keySpecs": [
+        "Batería 468 Wh (48V 9.75Ah)",
+        "400W nominal / 1000W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Gran autonomía real gracias a sus 468 Wh, casi tres veces el tope aéreo",
+        "Plegado sencillo para meterlo en el maletero del coche o en trenes AVE/Renfe",
+        "Motor de 48V con excelente respuesta en pendientes urbanas"
+      ],
+      "cons": [
+        "Su batería integrada de 468 Wh impide embarcarlo en cualquier vuelo comercial",
+        "Con 19 kg resulta pesado para cargar escaleras en viajes"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) sirve como referencia perfecta para entender la barrera aeronáutica: ofrece 468 Wh de capacidad, una cifra ideal para recorrer hasta 40-45 km reales en ciudad, pero que triplica el límite máximo absoluto de 160 Wh permitido por la IATA en aviones de pasajeros. Si vas a viajar con él, las únicas alternativas legales son el coche particular, el autobús en bodega (según compañía) o el envío previo mediante mensajería terrestre especializada.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Apto para Equipaje de Mano",
+      "bestFor": "Inflar ruedas en destino si viajas en avión y alquilas VMP",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Batería 14.8 Wh (7.4V 2000 mAh)",
+        "Muy por debajo de 100 Wh",
+        "Presión hasta 150 PSI",
+        "Peso 490 gramos"
+      ],
+      "pros": [
+        "Cumple sin problemas la normativa IATA para viajar en cabina",
+        "Sirve para patinetes de alquiler, bicicletas o balones en vacaciones",
+        "Tamaño compacto que cabe en cualquier mochila de viaje"
+      ],
+      "cons": [
+        "No debe facturarse en la maleta de bodega; siempre debe ir en cabina contigo",
+        "Su uso en destino queda limitado a vehículos alquilados si viajas en avión"
+      ],
+      "analysis": "A diferencia del patinete completo, un inflador portátil como el Xiaomi Portable Electric Air Compressor 2 sí puede viajar contigo en avión. Su batería interna ronda los 14,8 Wh, siete veces por debajo del umbral de 100 Wh de la IATA. Eso sí, al contener celdas de litio recargables, todas las aerolíneas exigen llevarlo dentro del equipaje de mano en cabina y nunca en la maleta facturada.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-iata-limite-100-wh",
+      "heading": "Qué dice exactamente la normativa IATA sobre baterías de litio",
+      "level": 2,
+      "paragraphs": [
+        "La Asociación de Transporte Aéreo Internacional (IATA) regula a nivel mundial el transporte de mercancías peligrosas en aviación civil mediante el manual DGR (Dangerous Goods Regulations). Las baterías de iones de litio pertenecen a la Clase 9 por riesgo de embalamiento térmico: si una celda sufre un cortocircuito interno o un golpe severo, puede alcanzar más de 600 °C en segundos y liberar gases inflamables difíciles de extinguir en una bodega presurizada.",
+        "Por ese motivo, la regla general fija un tope de 100 Wh (vatios-hora) por batería para transporte libre en cabina. Entre 100 Wh y 160 Wh se requiere autorización expresa previa de la aerolínea (limitado habitualmente a dos baterías de repuesto). Por encima de 160 Wh, la prohibición es total en vuelos de pasajeros tanto en cabina como en equipaje facturado."
+      ],
+      "bullets": [
+        "Fórmula para calcular tus Wh: multiplica el voltaje nominal (V) por los amperios-hora (Ah). Ejemplo: 36 V × 10 Ah = 360 Wh.",
+        "Incluso desmontando la batería de un patinete urbano de 36V 7.8Ah (280 Wh), seguiría prohibida en el avión.",
+        "Iberia, Vueling, Ryanair, Air Europa y aerolíneas latinoamericanas aplican la prohibición sin excepciones para VMP."
+      ]
+    },
+    {
+      "id": "por-que-no-se-puede-facturar-sin-bateria",
+      "heading": "Qué ocurre si quitas la batería e intentas facturar solo el chasis",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios se plantean extraer la batería en casa y facturar únicamente la estructura metálica del patinete como equipaje deportivo o especial. En teoría, un chasis sin celdas de litio no supone un riesgo químico, pero en la práctica la mayoría de aerolíneas rechazan también el patinete en el mostrador de facturación.",
+        "Esto se debe a dos razones: primero, las políticas internas de muchas compañías vetan explícitamente cualquier dispositivo de movilidad personal motorizado (hoverboards, monociclos y patinetes eléctricos) por la dificultad del personal de rampa para verificar in situ que no queda ninguna batería oculta en el mástil. Segundo, aunque lograran facturar el chasis, seguirías sin tener forma de llevar la batería en el avión, obligándote a enviarla aparte por transporte terrestre."
+      ],
+      "callout": {
+        "label": "Excepción Sillas de Ruedas",
+        "text": "Las únicas ayudas de movilidad eléctrica que superan el límite de 160 Wh con permiso especial en vuelos comerciales son las sillas de ruedas y scooters médicos para personas con movilidad reducida, bajo protocolos estrictos de desconexión de bornes."
+      }
+    },
+    {
+      "id": "como-llevar-patinete-en-otros-transportes",
+      "heading": "Alternativas reales: envío terrestre, tren y autobús",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a mudarte temporalmente, estudiar fuera o pasar unas vacaciones largas en otra ciudad o país continental, tienes opciones legales para mover tu patinete sin pasar por el aeropuerto. La más directa dentro de la península o Europa continental es contratar una empresa de paquetería que acepte mercancía con baterías de litio por carretera (ADR), embalando el VMP en su caja original con protecciones de espuma.",
+        "Para desplazamientos nacionales en España en tren, ten en cuenta las restricciones vigentes desde finales de 2023: Renfe, Iryo y Ouigo mantienen prohibido el acceso de patinetes eléctricos a bordo de sus trenes por prevención ante incendios de baterías. En cambio, compañías de autobús de larga distancia como Alsa sí permiten llevarlo en la bodega siempre que vaya plegado, embalado en bolsa o funda y declarado al comprar el billete (o bajo sus condiciones de equipaje especial)."
+      ]
+    },
+    {
+      "id": "riesgos-de-ocultar-la-bateria",
+      "heading": "Qué pasa si intentas colar un patinete en la maleta facturada",
+      "level": 2,
+      "paragraphs": [
+        "Ocultar un patinete plegable o una batería suelta dentro de una maleta grande para facturarla en bodega es una mala idea por partida doble. Todos los equipajes pasan por escáneres de rayos X automatizados antes de subir a la aeronave; las celdas cilíndricas 18650 o 21700 agrupadas en un pack destacan de inmediato en pantalla por su densidad metálica.",
+        "Cuando el sistema detecta una batería prohibida, seguridad aeroportuaria retira la maleta del vuelo, la abre en presencia de testigos o policía, confisca el dispositivo y puede abrirte un expediente sancionador por infracción a la seguridad aérea, además de hacerte perder el equipaje hasta tu regreso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo resolver tu movilidad si viajas en avión",
+    "paragraphs": [
+      "Antes de comprar un patinete pensando en viajar con él en avión, descarta esa posibilidad salvo que hablemos de un patinete mecánico tradicional sin motor ni batería. Si necesitas moverte por tu ciudad de destino tras volar, la solución más económica y libre de trámites es recurrir a servicios de alquiler mensual o diario locales, o bien enviar tu propio patinete por mensajería terrestre puerta a puerta con al menos 5 días de antelación si la estancia supera el mes.",
+      "Para comprobar si algún accesorio electrónico (como un compresor de aire, una luz delantera potente o una batería externa) puede subir contigo a cabina, busca siempre la cifra en Wh impresa en la etiqueta trasera del aparato y asegúrate de que sea inferior a 100 Wh."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Existe algún patinete eléctrico homologado para subir al avión?",
+      "answer": "No para adultos. Incluso los modelos ultraligeros de fibra de carbono con autonomía mínima montan baterías de 150 a 200 Wh. Además, las aerolíneas prohíben de forma genérica los patinetes eléctricos como categoría de equipaje por normativa de seguridad interna."
+    },
+    {
+      "question": "¿Puedo facturar un patinete eléctrico en carga aérea (avión carguero)?",
+      "answer": "Sí, pero no como equipaje de pasajero. Debe enviarse a través de un transitario autorizado como mercancía peligrosa declarada (UN 3481, batería de ion-litio instalada en equipo), con embalaje certificado y documentación de seguridad, lo que suele costar más que el propio patinete."
+    },
+    {
+      "question": "¿Puedo llevar el cargador del patinete o el casco en el avión?",
+      "answer": "Sí. El cargador (transformador sin batería), el casco, los guantes y el candado no contienen celdas de litio, por lo que pueden viajar sin restricciones tanto en la maleta facturada como en el equipaje de mano, salvo candados muy pesados si superan el peso permitido en cabina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "edad-minima-conducir-patinete-electrico-espana",
+    "como-organizar-bolsa-manillar-sin-perder-estabilidad",
+    "diferencia-vmp-ciclo-motor-patinete-mas-25-kg",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": 63,
+  "slug": "cuanta-pendiente-porcentaje-sube-patinete-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Qué Porcentaje de Pendiente Sube Cada Motor (350W, 500W y Doble Motor)",
+  "metaDescription": "Guía técnica en español sobre cuanto desnivel porcentaje sube patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "cuanto desnivel porcentaje sube patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre cuanto desnivel porcentaje sube patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "40–50 km reales",
+    "tireType": "10\" Tubeless con gel",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un motor urbano de 350W (36V) sube con solvencia pendientes de hasta el 10–12 % con 75 kg de carga; un 400W–500W real de 48V (900–1100W pico) escala entre el 16 % y el 20 %; y un patinete de doble motor supera el 25–30 % sin perder ritmo. Recuerda que un 15 % de pendiente equivale a 8,5 grados, no a 15 grados.",
+  "comparisonTable": {
+    "caption": "Capacidad real de ascenso por motorización (conductor de 80 kg, batería >50%)",
+    "headers": [
+      "Motorización",
+      "Potencia pico típica",
+      "Pendiente máxima real",
+      "Velocidad en rampa 12%",
+      "Perfil de ciudad"
+    ],
+    "rows": [
+      [
+        "250W–300W (36V básico)",
+        "450–500 W",
+        "8 % – 10 %",
+        "Se queda por debajo de 10 km/h",
+        "Ciudades totalmente llanas"
+      ],
+      [
+        "350W (36V estándar)",
+        "550–650 W",
+        "12 % – 14 %",
+        "11–14 km/h",
+        "Falsos llanos y puentes suaves"
+      ],
+      [
+        "400W–500W (48V alto par)",
+        "900–1200 W",
+        "18 % – 22 %",
+        "18–22 km/h",
+        "Ciudades con cuestas medias-fuertes"
+      ],
+      [
+        "800W–1000W monomotor",
+        "1400–1600 W",
+        "22 % – 25 %",
+        "23–25 km/h",
+        "Usuarios >90 kg y desniveles exigentes"
+      ],
+      [
+        "Doble motor (2x500W o más)",
+        "2000–3200 W",
+        "28 % – 35 %",
+        "25 km/h constantes",
+        "Rampas de garaje extremas y montaña"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Equilibrio 48V para Cuestas Urbanas",
+      "bestFor": "Subir pendientes urbanas de hasta 18–20 % manteniendo certificación DGT",
+      "priceRange": "449–549 € / $499–$599",
+      "keySpecs": [
+        "Motor trasero 400W nominal / 1000W pico",
+        "Batería 48V 468 Wh",
+        "Pendiente declarada 22 %",
+        "Ruedas 10\" Tubeless"
+      ],
+      "pros": [
+        "Tracción trasera que evita derrapes en subidas húmedas",
+        "Arquitectura 48V capaz de sostener picos de 1000W sin corte inmediato",
+        "Chasis robusto y homologación VMP oficial"
+      ],
+      "cons": [
+        "A partir del 18 % con más de 95 kg la velocidad baja a 11–13 km/h",
+        "Sin suspensión para baches en subida"
+      ],
+      "analysis": "Con su motor trasero de 400W nominales y 1000W de pico alimentado a 48V, el Xiaomi Electric Scooter 4 Pro (2nd Gen) marca la frontera práctica entre los patinetes urbanos básicos de 36V y los modelos pesados de doble suspensión. En pruebas reales con 75–85 kg de carga, supera rampas del 15 % con holgura y corona tramos puntuales del 20 % sin necesidad de remar con el pie.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Mantenimiento de Tracción",
+      "bestFor": "Asegurar presión exacta para no perder velocidad en subidas",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "0,2 a 10,3 Bar (3 a 150 PSI)",
+        "Autostop digital",
+        "Batería interna recargable USB-C",
+        "Cabezal rápido"
+      ],
+      "pros": [
+        "Evita deformaciones excesivas del neumático que lastran la subida",
+        "Lectura precisa antes de rutas con desnivel",
+        "Compatible con válvulas Schrader y Presta"
+      ],
+      "cons": [
+        "Tiempo de inflado algo lento en ruedas de coche",
+        "Genera calor en la manguera tras varios usos seguidos"
+      ],
+      "analysis": "Subir una cuesta exige minimizar cualquier fricción parásita. Rodar con la rueda trasera a 28 PSI aumenta el área de contacto y frena el avance justo cuando el motor necesita entregar más par. Con el Xiaomi Portable Electric Air Compressor 2 mantienes tus cubiertas en su rango óptimo (42–48 PSI) en menos de un minuto antes de salir.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "porcentaje-vs-grados-pendiente",
+      "heading": "Porcentaje de pendiente vs grados: el error más común al leer fichas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comparar motores conviene aclarar qué significa un 20 % de inclinación en las señales de tráfico y en las fichas de patinetes. Un 20 % no equivale a 20 grados: significa que por cada 100 metros recorridos en horizontal, se ascienden 20 metros en vertical, lo que corresponde a un ángulo de 11,3 grados.",
+        "Esta distinción es clave porque muchas rampas de garaje subterráneo alcanzan entre el 18 % y el 24 % (10 a 13,5 grados), mientras que las calles empinadas de ciudades como Madrid, Vigo, Bilbao o San Francisco suelen moverse entre el 10 % y el 18 %."
+      ],
+      "bullets": [
+        "10 % de pendiente = 5,7 grados (cuesta urbana moderada).",
+        "15 % de pendiente = 8,5 grados (cuesta exigente para motores de 36V).",
+        "20 % de pendiente = 11,3 grados (límite real de los monomotores de 48V).",
+        "30 % de pendiente = 16,7 grados (territorio exclusivo de doble motor)."
+      ]
+    },
+    {
+      "id": "motores-350w-36v-ciudad-llana",
+      "heading": "Qué sube realmente un motor de 350W (36V)",
+      "level": 2,
+      "paragraphs": [
+        "Los patinetes urbanos clásicos de 350W nominales trabajan con baterías de 36V y picos de entre 550W y 650W. Con un conductor de 70–75 kg y la batería por encima del 60 %, suben sin problema pendientes del 8 % al 10 % manteniendo 16–19 km/h.",
+        "El problema surge cuando la rampa alcanza el 12 % o el 14 % y supera los 150 metros de longitud: la velocidad cae por debajo de 10 km/h, la eficiencia del motor brushless se desploma y el usuario termina ayudando con el pie para evitar que el sistema se detenga o active la protección térmica."
+      ]
+    },
+    {
+      "id": "motores-400w-500w-48v-salto-real",
+      "heading": "Motores de 400W a 500W en 48V: el estándar para cuestas urbanas",
+      "level": 2,
+      "paragraphs": [
+        "Dar el salto a un motor de 400W–500W nominales con sistema de 48V (y picos reales de 900W a 1200W) cambia por completo la experiencia en ciudad. Al trabajar con mayor voltaje, el motor conserva par suficiente entre 15 y 22 km/h en subidas del 12 % al 16 %.",
+        "Incluso con 85–95 kg encima, un buen monomotor trasero de 48V logra coronar rampas del 18 % al 20 %, siempre que no estén acompañadas de un firme muy bacheado que obligue a cortar gas. Además, en España muchos de estos modelos mantienen la homologación DGT al respetar la potencia nominal límite."
+      ],
+      "callout": {
+        "label": "Factor Batería",
+        "text": "Un patinete pierde entre un 15 % y un 25 % de capacidad de subida cuando su batería baja del 30 % de carga debido a la caída natural de voltaje bajo demanda."
+      }
+    },
+    {
+      "id": "doble-motor-pendientes-extremas",
+      "heading": "Doble motor: cuándo es imprescindible superar el 22 %",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tu ruta diaria incluye pendientes sostenidas por encima del 20 %, pesas más de 100 kg o sales por pistas de tierra con desnivel, un solo motor acaba sufriendo por temperatura y falta de tracción. Los patinetes dual motor reparten el esfuerzo entre ambas ruedas.",
+        "Al disponer de tracción integral, la rueda delantera ayuda a traccionar mientras la trasera empuja, superando rampas del 25 % al 35 % a velocidad constante y reduciendo a la mitad el calentamiento de cada estator."
+      ]
+    },
+    {
+      "id": "trucos-practicos-subir-cuestas",
+      "heading": "Técnica de conducción y ajustes para ganar margen en subida",
+      "level": 2,
+      "paragraphs": [
+        "La inercia inicial marca la diferencia: entrar a una rampa corta del 16 % a 25 km/h permite aprovechar la energía cinética durante los primeros 40 metros, mientras que arrancar desde cero en mitad de la pendiente multiplica el pico de amperaje.",
+        "Si montas un patinete con tracción trasera, flexiona ligeramente las rodillas y mantén el peso centrado sobre la plataforma para maximizar el agarre. Revisa también que los frenos de disco o tambor no rocen en vacío, ya que un roce leve roba decenas de vatios valiosos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular qué motor necesitas antes de comprar",
+    "paragraphs": [
+      "Mide la cuesta más dura de tu trayecto usando aplicaciones como Google Earth, Strava o Komoot para conocer su porcentaje exacto y su longitud en metros. Nunca te fíes solo de la percepción visual, ya que una calle de 300 metros al 14 % castiga mucho más la batería que un repecho de 20 metros al 18 %.",
+      "Una vez tengas el porcentaje real, suma tu peso vestido con mochila al límite de carga del fabricante y añade un margen de seguridad del 4 % de pendiente: si tu ruta tiene un 14 %, compra un patinete homologado para al menos un 18–20 %."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un patinete de 350W puede subir una cuesta del 15 %?",
+      "answer": "Solo de forma muy puntual si el conductor pesa menos de 65 kg, entra con inercia a 25 km/h y la rampa mide menos de 40 metros. En una subida larga al 15 %, un 350W de 36V perderá velocidad hasta casi detenerse."
+    },
+    {
+      "question": "¿Importa más que el motor sea delantero o trasero en cuestas?",
+      "answer": "La tracción trasera es muy superior en cuestas porque al subir se transfiere peso hacia el eje posterior, aumentando el agarre del neumático. Los motores delanteros tienden a patinar sobre asfalto mojado o pasos de cebra en pendiente."
+    },
+    {
+      "question": "¿Por qué mi patinete sube peor cuando hace frío o tiene poca batería?",
+      "answer": "Las celdas de ion-litio aumentan su resistencia interna por debajo de 10 °C y también reducen su voltaje cuando están por debajo del 30 % de carga. Al caer el voltaje bajo aceleración, la controladora no puede entregar el pico máximo de vatios y el par motor disminuye."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

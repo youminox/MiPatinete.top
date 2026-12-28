@@ -1,0 +1,221 @@
+{
+  "id": 72,
+  "slug": "diferencia-wh-ah-voltios-bateria-patinete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Qué Significan Wh, Ah y Voltios (36V vs 48V) en la Batería del Patinete",
+  "metaDescription": "Guía técnica en español sobre diferencia wh ah voltios bateria patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "diferencia wh ah voltios bateria patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre diferencia wh ah voltios bateria patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Fórmula: V × Ah = Wh",
+    "realRangeKm": "Consumo: 12–16 Wh/km",
+    "tireType": "Celdas 18650 / 21700",
+    "dgtStatus": "36V vs 48V / 52V",
+    "weightKg": "BMS inteligente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1603,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la batería de un patinete eléctrico, los Voltios (V) indican la tensión o fuerza eléctrica que determina la respuesta y capacidad en cuestas (36V frente a 48V), los Amperios-hora (Ah) miden la carga eléctrica almacenada a ese voltaje, y los Vatios-hora (Wh) son el resultado de multiplicar V × Ah y representan la energía total real del depósito. Para calcular la autonomía real aproximada, divide los Wh entre 13–15 Wh/km en uso urbano.",
+  "comparisonTable": {
+    "caption": "Equivalencia real entre Voltaje (V), Amperios-hora (Ah), Vatios-hora (Wh) y autonomía urbana real",
+    "headers": [
+      "Voltaje nominal",
+      "Capacidad (Ah)",
+      "Energía total (Wh)",
+      "Autonomía real (75 kg, 25 km/h)",
+      "Perfil de uso típico"
+    ],
+    "rows": [
+      [
+        "36V (10S)",
+        "5.2 Ah – 7.6 Ah",
+        "187 – 275 Wh",
+        "14 – 22 km reales",
+        "Última milla ligero, trayectos cortos planos"
+      ],
+      [
+        "36V (10S)",
+        "10.0 Ah – 12.4 Ah",
+        "360 – 446 Wh",
+        "26 – 35 km reales",
+        "Urbano diario estándar (Xiaomi 1S/Pro 2)"
+      ],
+      [
+        "36V (10S)",
+        "15.3 Ah",
+        "551 Wh",
+        "38 – 45 km reales",
+        "Urbano de largo alcance (Ninebot Max G30)"
+      ],
+      [
+        "48V (13S)",
+        "10.0 Ah – 13.0 Ah",
+        "468 – 624 Wh",
+        "35 – 48 km reales",
+        "Urbano con cuestas y gran aceleración (Xiaomi 4 Pro 2nd Gen)"
+      ],
+      [
+        "48V / 52V",
+        "18.0 Ah – 20.0 Ah",
+        "864 – 1.040 Wh",
+        "55 – 75 km reales",
+        "Rutas largas, doble motor o terreno exigente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Salto a 48V Real",
+      "bestFor": "Usuarios que quieren comprobar las ventajas de una arquitectura de 48V y 468 Wh en ciudad",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Batería 48V 10Ah (468 Wh reales)",
+        "Motor 400W nominal / 1000W pico",
+        "Autonomía real de 35–42 km a 25 km/h",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Arquitectura de 48V que mantiene el empuje en subidas incluso con la batería al 30%",
+        "468 Wh bien aprovechados gracias a una gestión electrónica BMS eficiente",
+        "Ruedas de 10\" tubeless anchas que reducen la resistencia a la rodadura"
+      ],
+      "cons": [
+        "Cargador de serie lento (alrededor de 9 horas para carga completa)",
+        "Peso de 19 kg menos ágil para transporte en mano"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) ilustra perfectamente por qué los voltios importan tanto como los vatios-hora. Mientras generaciones anteriores se quedaban en 36V, este modelo da el salto a una batería de 48V y 10Ah (468 Wh). Aunque 10Ah pueda parecer una cifra modesta frente a un patinete antiguo de 36V y 12.4Ah (446 Wh), en la práctica el sistema de 48V entrega los 1000W pico con mucha menos caída de tensión (voltage sag) y menor calentamiento del controlador en cuestas del 15% al 20%.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Ahorro de Wh",
+      "bestFor": "Evitar pérdidas de hasta un 20% de autonomía por rodar con neumáticos bajos de presión",
+      "priceRange": "39–49 € / $42–$52",
+      "keySpecs": [
+        "Sensor digital hasta 150 PSI",
+        "Parada automática exacta",
+        "Batería recargable USB-C",
+        "Compatible válvulas Schrader VMP"
+      ],
+      "pros": [
+        "Mantiene la resistencia a la rodadura al mínimo para exprimir cada Wh de la batería",
+        "Lectura digital rápida sin pérdida de aire al desconectar",
+        "Portátil para llevar en desplazamientos diarios"
+      ],
+      "cons": [
+        "Algo ruidoso durante el inflado",
+        "Requiere recarga periódica si se usa semanalmente"
+      ],
+      "analysis": "Muchos usuarios culpan a la batería de no alcanzar los kilómetros prometidos cuando el problema está en las ruedas. Circular a 25 PSI en lugar de 50 PSI aumenta la superficie de contacto del neumático y dispara el consumo eléctrico de 13 Wh/km a más de 17 Wh/km. Revisar la presión semanalmente con el Xiaomi Portable Electric Air Compressor 2 es la forma más barata de ganar entre 5 y 8 km de autonomía real sin cambiar de batería.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "analogia-del-deposito-agua-voltios-ah-wh",
+      "heading": "La regla de oro: Voltios (presión), Ah (volumen) y Wh (energía real)",
+      "level": 2,
+      "paragraphs": [
+        "Para entender sin fórmulas complicadas qué hace cada magnitud eléctrica en tu patinete, imagina el sistema como una manguera de agua. Los Voltios (V) equivalen a la presión con la que sale el chorro: a mayor voltaje (48V frente a 36V), el motor recibe la energía con más facilidad y necesita menos amperios para generar la misma potencia en vatios, reduciendo el calor en los cables y en la controladora.",
+        "Los Amperios-hora (Ah) representan el tamaño del depósito medido únicamente en carga eléctrica. Pero mirar solo los Ah es una trampa comercial muy frecuente: una batería de 36V y 10Ah NO tiene la misma energía que una de 48V y 10Ah. La única cifra que mide el tamaño real del depósito de combustible es el Vatio-hora (Wh), que resulta de multiplicar Voltios × Amperios-hora (36 × 10 = 360 Wh frente a 48 × 10 = 480 Wh)."
+      ],
+      "bullets": [
+        "Fórmula directa: Voltaje nominal (V) × Capacidad (Ah) = Energía total (Wh).",
+        "Un patinete de 48V 10Ah (480 Wh) tiene un 33% más de energía real que uno de 36V 10Ah (360 Wh).",
+        "Para comparar dos patinetes de distinta marca, compara SIEMPRE sus Wh, nunca sus Ah por separado."
+      ]
+    },
+    {
+      "id": "36v-vs-48v-en-cuestas-y-voltage-sag",
+      "heading": "36V vs. 48V en el mundo real: aceleración, cuestas y caída de tensión",
+      "level": 2,
+      "paragraphs": [
+        "En llano y a 25 km/h limitados por normativa, un buen patinete de 36V y uno de 48V mantienen la misma velocidad máxima. La diferencia brutal aparece en las arrancadas desde cero, con viento en contra y al subir pendientes superiores al 10%. Según la ley de Ohm (Potencia = Voltios × Amperios), para entregar 800W en una cuesta, un sistema de 36V tiene que exigir más de 22 amperios a las celdas, mientras que uno de 48V solo necesita 16.6 amperios.",
+        "Al exigir menos corriente, las celdas de litio de un paquete de 48V sufren mucha menos caída de tensión momentánea (voltage sag). En la práctica, esto significa que un patinete de 36V puede empezar a perder velocidad en cuestas cuando baja del 40% de batería, mientras que uno de 48V sigue subiendo con soltura hasta prácticamente el 15–20%."
+      ],
+      "callout": {
+        "label": "Dato Técnico BMS",
+        "text": "Una batería de '36V' en realidad oscila entre 42.0V recién cargada (100%) y unos 30.0V descargada (0%). Una de '48V' trabaja entre 54.6V (100%) y 39.0V (0%). Por eso los cargadores no son intercambiables: usar un cargador de 54.6V en una batería de 36V la destruiría o provocaría riesgo de incendio."
+      }
+    },
+    {
+      "id": "como-calcular-autonomia-real-desde-los-wh",
+      "heading": "Cómo calcular la autonomía real de cualquier patinete en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes miden la autonomía en laboratorio con un piloto de 65–70 kg, a 15 km/h constantes en modo Eco, sin viento y sobre pista plana. En uso urbano real a 20–25 km/h con semáforos y repechos, un patinete eléctrico estándar consume entre 12 y 16 Wh por cada kilómetro recorrido (dependiendo del peso del conductor y la presión de las ruedas).",
+        "Por tanto, basta una división rápida: toma los Wh totales del patinete y divídelos entre 14. Si un modelo anuncia 360 Wh, su autonomía real habitual será de unos 25 a 27 km (360 / 14 = 25.7 km), aunque la caja prometa 45 km. Si pesas más de 90 kg o tu ciudad tiene muchas cuestas, divide entre 16 o 17 Wh/km para obtener una estimación honesta."
+      ]
+    },
+    {
+      "id": "celdas-18650-vs-21700-y-carga-optima",
+      "heading": "Celdas 18650 vs. 21700 y cómo alargar la vida útil de la batería",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la carcasa sellada hay decenas de celdas cilíndricas de ion-litio conectadas en serie (S) y paralelo (P). Las clásicas 18650 (18 mm de diámetro × 65 mm de largo) ofrecen entre 2.500 y 3.200 mAh por celda, mientras que las modernas 21700 (21 × 70 mm) alcanzan hasta 5.000 mAh con menor resistencia interna, permitiendo paquetes más compactos y capaces de entregar picos de corriente más altos sin degradarse.",
+        "Para superar los 600–800 ciclos completos conservando más del 80% de capacidad:"
+      ],
+      "bullets": [
+        "Evita dejar el patinete descargado al 0% durante semanas; si no lo vas a usar en invierno, guárdalo entre el 50% y el 70% de carga.",
+        "No enchufes el cargador nada más llegar de una ruta exigente bajo el sol: espera 20–30 minutos a que las celdas bajen de temperatura.",
+        "Usa siempre el cargador original o uno certificado con el voltaje exacto de corte (42.0V para 36V; 54.6V para 48V)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué especificaciones de batería buscar según tu trayecto diario",
+    "paragraphs": [
+      "Suma los kilómetros de ida y vuelta de tu ruta habitual y multiplícalos por 1.5 para contar con margen de seguridad (viento, frío invernal o degradación tras dos años). Si recorres menos de 12 km al día en llano, una batería de 250–360 Wh (36V) será ligera y suficiente. Si haces entre 15 y 30 km diarios o afrontas pendientes pronunciadas, busca al menos 460–550 Wh y prioriza una arquitectura de 48V.",
+      "Desconfía de anuncios genéricos que prometen '60 km de autonomía' sin especificar los Wh exactos de la batería o que presumen de vatios pico irreales con baterías diminutas de 7.5Ah."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué es más importante en un patinete: los voltios (V) o los amperios (Ah)?",
+      "answer": "Ninguno por separado: lo determinante son los Vatios-hora (Wh = V × Ah) para saber cuánta energía total tienes. A igualdad de Wh, una batería de 48V ofrece mejor aceleración y respuesta en cuestas que una de 36V."
+    },
+    {
+      "question": "¿Cuántos kilómetros reales hace una batería de 36V 10Ah (360 Wh)?",
+      "answer": "En condiciones reales de ciudad a 25 km/h con un usuario de 75 kg, una batería de 360 Wh ofrece entre 23 y 28 kilómetros reales, independientemente de que el fabricante anuncie 40 o 45 km en modo Eco."
+    },
+    {
+      "question": "¿Puedo cargar un patinete de 36V con un cargador de 48V para que cargue más rápido?",
+      "answer": "No, bajo ningún concepto. El cargador de un patinete de 48V entrega 54.6V, lo que sobrecargaría las celdas de una batería de 36V (cuyo máximo es 42.0V), activando el corte del BMS o provocando un fallo grave de seguridad."
+    },
+    {
+      "question": "¿Cuántos Wh son necesarios para subir cuestas sin perder velocidad?",
+      "answer": "Para cuestas pronunciadas importa sobre todo el voltaje (48V mejor que 36V) y la potencia pico del motor/controladora, aunque contar con al menos 450–500 Wh evita que la batería se agote rápido en subidas largas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "mejores-bolsas-soportes-movil-patinete",
+    "bolsa-manillar-eva-wild-man-3l",
+    "soporte-movil-aluminio-grefay-lamicall",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}

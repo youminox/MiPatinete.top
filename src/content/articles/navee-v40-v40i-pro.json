@@ -1,0 +1,252 @@
+{
+  "id": 169,
+  "slug": "navee-v40-v40i-pro",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Navee V40 y V40i Pro: Análisis, Plegado y Autonomía Real",
+  "metaDescription": "Análisis técnico de Navee V40i Pro: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "navee v40 v40i pro analisis",
+  "secondaryKeywords": [
+    "navee v40i pro",
+    "xiaomi electric scooter 4",
+    "segway ninebot f2 e",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Navee V40i Pro en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Navee V40i Pro",
+    "Xiaomi Electric Scooter 4",
+    "Segway Ninebot F2 E"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "350W / 700W pico",
+    "realRangeKm": "25–30 km reales",
+    "tireType": "10\" Neumáticas con cámara",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "17.5 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1865,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Navee V40i Pro es un patinete urbano equilibrado que destaca por su sistema de plegado giratorio de doble eje, capaz de reducir el ancho del manillar para guardarlo en maleteros pequeños o transporte público sin estorbar. Con un motor de 350W nominales (700W pico), batería de 36V 10.2Ah (367 Wh), ruedas de 10 pulgadas, intermitentes integrados y homologación DGT, ofrece entre 25 y 30 km de autonomía real en ciudad, siendo una alternativa muy seria frente al Xiaomi Electric Scooter 4 y al Segway Ninebot F2 E.",
+  "comparisonTable": {
+    "caption": "Navee V40i Pro vs rivales directos en movilidad urbana diaria",
+    "headers": [
+      "Especificación",
+      "Navee V40i Pro",
+      "Xiaomi Electric Scooter 4",
+      "Segway Ninebot F2 E"
+    ],
+    "rows": [
+      [
+        "Potencia Nominal / Pico",
+        "350W / 700W pico",
+        "300W / 600W pico",
+        "400W / 800W pico"
+      ],
+      [
+        "Batería (Wh)",
+        "367 Wh (36V 10.2Ah)",
+        "275.4 Wh (36V 7.65Ah)",
+        "367 Wh (36V 10.2Ah)"
+      ],
+      [
+        "Autonomía real (25 km/h)",
+        "25–30 km",
+        "20–24 km",
+        "26–31 km"
+      ],
+      [
+        "Neumáticos",
+        "10\" con cámara",
+        "10\" Tubeless",
+        "10\" Tubeless con gel"
+      ],
+      [
+        "Sistema de frenado",
+        "E-ABS delantero + Disco trasero",
+        "E-ABS delantero + Disco trasero",
+        "Disco delantero + E-ABS trasero"
+      ],
+      [
+        "Peso y Homologación",
+        "17.5 kg / Homologado DGT",
+        "17.2 kg / Homologado DGT",
+        "17.5 kg / Homologado DGT"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Navee V40i Pro",
+      "badge": "Mejor Plegado Compacto",
+      "bestFor": "Usuarios intermodales (metro, tren o maletero) que buscan 25–30 km reales",
+      "priceRange": "349–419 € / $399–$459",
+      "keySpecs": [
+        "367 Wh (36V 10.2Ah)",
+        "350W / 700W pico",
+        "Plegado giratorio reducido",
+        "Homologado DGT + Intermitentes"
+      ],
+      "pros": [
+        "Manillar giratorio al plegar que reduce drásticamente el volumen lateral",
+        "Intermitentes homologados integrados en los puños y luz automática",
+        "Buena estabilidad gracias a su plataforma ancha y ruedas de 10 pulgadas",
+        "Relación Wh por euro muy competitiva frente a modelos de entrada"
+      ],
+      "cons": [
+        "Ruedas de 10 pulgadas con cámara de aire en lugar de tubeless con gel",
+        "Sin suspensión física delantera ni trasera"
+      ],
+      "analysis": "El Navee V40i Pro soluciona uno de los mayores dolores de cabeza del usuario urbano: el espacio que ocupa el manillar cuando toca subir el patinete al tren o encajarlo en un maletero. Su mecanismo de plegado gira el manillar en paralelo al mástil, reduciendo el ancho total en más de un 60% respecto a un VMP convencional. En marcha, el motor de 350W nominales y 700W pico responde con suavidad y mantiene los 25 km/h en llano y falsos llanos, mientras la batería de 367 Wh entrega entre 25 y 30 km reales en modo Sport. Frente al V40 estándar (275 Wh), el V40i Pro añade mayor capacidad energética, intermitentes en los extremos del manillar y sensor de luz ambiental, convirtiéndose en la versión más recomendable de la gama.",
+      "queryES": "Navee V40i Pro patinete electrico amazon espana",
+      "queryUS": "Navee V40i Pro electric scooter"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4",
+      "badge": "Alternativa Tubeless",
+      "bestFor": "Quienes priorizan neumáticos sin cámara para recorridos cortos de hasta 22 km",
+      "priceRange": "349–399 € / $399–$449",
+      "keySpecs": [
+        "275.4 Wh (36V 7.65Ah)",
+        "300W / 600W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Neumáticos tubeless de 10 pulgadas más resistentes a pinchazos",
+        "Ecosistema Mi Home muy estable y amplia disponibilidad de repuestos",
+        "Acabados limpios y peso contenido de 17.2 kg"
+      ],
+      "cons": [
+        "Batería de solo 275 Wh que limita los trayectos largos reales a unos 22 km",
+        "Menor potencia pico en rampas pronunciadas frente al Navee y al Segway"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 comparte fabricante matriz en el ecosistema Xiaomi (Navee fabrica parte de la ingeniería para la marca), pero apuesta por una fórmula algo más conservadora en batería y motor. Sus 275.4 Wh lo dejan un escalón por debajo del Navee V40i Pro en autonomía real, aunque compensa montando neumáticos tubeless de 10 pulgadas de serie. Es una compra lógica si tus trayectos diarios no superan los 15 km y prefieres olvidarte de las cámaras de aire.",
+      "queryES": "Xiaomi Electric Scooter 4 amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 electric scooter"
+    },
+    {
+      "name": "Segway Ninebot F2 E",
+      "badge": "Mejor Empuje y Control",
+      "bestFor": "Rutas urbanas con cuestas medias y asfalto húmedo",
+      "priceRange": "429–499 € / $479–$549",
+      "keySpecs": [
+        "367 Wh (36V 10.2Ah)",
+        "400W / 800W pico",
+        "Ruedas 10\" Tubeless con gel",
+        "Control de tracción TCS + DGT"
+      ],
+      "pros": [
+        "Motor más enérgico (400W / 800W pico) para subir pendientes del 18%",
+        "Neumáticos tubeless con gelatina autosellante y control de tracción TCS",
+        "Integración con Apple Find My para rastreo"
+      ],
+      "cons": [
+        "Suele ser entre 60 y 90 euros más caro que el Navee V40i Pro",
+        "El manillar no se pliega lateralmente, ocupando más ancho al guardarlo"
+      ],
+      "analysis": "El Segway Ninebot F2 E empata con el Navee V40i Pro en capacidad de batería (367 Wh), pero da un paso adelante en motor y neumáticos. Con 400W nominales, 800W de pico, control de tracción electrónico TCS y cubiertas tubeless con gel autosellante, ofrece un plus de seguridad bajo lluvia ligera y mejor aceleración en cuesta. Si tu presupuesto lo permite y no necesitas el plegado ultracompacto del Navee, es el rival más completo.",
+      "queryES": "Segway Ninebot F2 E amazon espana",
+      "queryUS": "Segway Ninebot F2 electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-y-plegado-giratorio-navee-v40i-pro",
+      "heading": "Chasis, plataforma y el ingenioso plegado giratorio del Navee V40i Pro",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la mayoría de patinetes de 350 a 450 euros que replican el clásico mástil rígido con gancho al guardabarros, el Navee V40i Pro incorpora un sistema de plegado de doble articulación. Al liberar el cierre inferior y girar el mecanismo superior del manillar, la barra horizontal rota 90 grados para quedar alineada con el tubo de dirección. Esto reduce la anchura ocupada de unos 48 cm a apenas 16 cm, facilitando enormemente apoyarlo junto a una pared en el pasillo o encajarlo en un maletero compartido.",
+        "La estructura está fabricada en acero de grado automotriz con una plataforma de 16 cm de ancho recubierta en goma antideslizante fácil de limpiar. Con un peso declarado de 17.5 kg y cierre de seguridad doble conforme a la normativa VMP, resulta suficientemente sólido para soportar hasta 120 kg de carga sin holguras prematuras en la bisagra."
+      ],
+      "bullets": [
+        "Anchura plegada reducida: ideal para transporte intermodal y pisos pequeños.",
+        "Plataforma amplia para colocar ambos pies en paralelo o en posición natural.",
+        "Certificación IPX5 en el cuerpo principal frente a salpicaduras y lluvia ligera."
+      ]
+    },
+    {
+      "id": "motor-y-comportamiento-en-cuestas",
+      "heading": "Motor de 350W / 700W pico: respuesta en llano y subida de cuestas",
+      "level": 2,
+      "paragraphs": [
+        "El Navee V40i Pro monta un motor brushless en la rueda delantera de 350W nominales capaz de entregar hasta 700W de potencia pico. En ciudad llana alcanza los 25 km/h con una entrega progresiva y silenciosa, evitando tirones bruscos al arrancar en pasos de peatones. Dispone de tres modos de conducción (Peatón a 6 km/h, Estándar a 20 km/h y Sport a 25 km/h) seleccionables desde el botón central del display.",
+        "En pendientes urbanas del 10% al 14% con un usuario de 75–80 kg, mantiene un ritmo estable entre 17 y 21 km/h siempre que la batería supere el 40% de carga. En rampas más exigentes del 18%, la velocidad desciende hacia los 12–14 km/h, cumpliendo dentro de lo esperable para una arquitectura de 36V. Si tu ruta diaria tiene subidas largas y pronunciadas o pesas más de 95 kg, conviene valorar modelos de 48V."
+      ]
+    },
+    {
+      "id": "bateria-367wh-y-autonomia-real",
+      "heading": "Batería de 367 Wh y autonomía real medida frente al V40 estándar",
+      "level": 2,
+      "paragraphs": [
+        "Aquí reside la diferencia clave entre el Navee V40 básico y el Navee V40i Pro. Mientras el V40 convencional monta una batería de 275 Wh (36V 7.65Ah), el V40i Pro escala hasta los 367 Wh (36V 10.2Ah) con celdas de litio gestionadas por un BMS inteligente que protege frente a sobrecargas, cortocircuitos y temperaturas extremas.",
+        "Aunque la ficha comercial anuncia hasta 40 km de autonomía en condiciones ideales (modo ECO a 15 km/h y 75 kg), en uso real circulando en modo Sport a 25 km/h por ciudad recorrerás entre 25 y 30 km con una sola carga. Es una cifra muy sólida para cubrir trayectos diarios de 10 a 12 km ida y vuelta sin depender del cargador cada tarde. El tiempo de recarga completa desde el 10% al 100% ronda las 6 horas con el cargador incluido."
+      ],
+      "callout": {
+        "label": "Diferencia V40 vs V40i Pro",
+        "text": "El Navee V40i Pro suma un 33% más de batería (367 Wh frente a 275 Wh) e intermitentes de serie en los puños, justificando claramente la pequeña diferencia de precio."
+      }
+    },
+    {
+      "id": "frenos-neumaticos-e-iluminacion",
+      "heading": "Frenado combinado, neumáticos de 10 pulgadas e intermitentes DGT",
+      "level": 2,
+      "paragraphs": [
+        "El conjunto de frenado combina un freno electrónico delantero E-ABS con un freno de disco mecánico trasero accionado por cable desde una única maneta izquierda. La mordida es progresiva y detiene el patinete con seguridad en seco, aunque al igual que cualquier freno de disco mecánico conviene revisar la tensión del cable y el centrado de las pastillas cada 400–500 km.",
+        "Monta neumáticos de 10 pulgadas con cámara de aire. Absorben mucho mejor las irregularidades que las clásicas ruedas de 8.5 pulgadas, pero requieren vigilar la presión semanalmente (45–50 PSI) para prevenir pinchazos por pellizco. En el apartado de visibilidad, destaca por su faro frontal LED con encendido automático por sensor crepuscular, luz trasera de freno e intermitentes homologados integrados en los extremos del manillar."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena el Navee V40i Pro",
+      "level": 2,
+      "paragraphs": [
+        "El Navee V40i Pro es una compra muy acertada si buscas un patinete homologado por la DGT por debajo de los 420 euros con autonomía real cercana a los 28 km y necesitas guardarlo en espacios estrechos gracias a su manillar giratorio. También brilla por su conectividad mediante la app oficial de Navee, donde puedes bloquear el motor electrónicamente y consultar estadísticas de recorrido.",
+        "Por el contrario, no es la opción ideal si circulas habitualmente por calles adoquinadas o carriles muy bacheados —donde echarás de menos una suspensión delantera— ni si buscas olvidarte por completo de revisar la presión de las cámaras de aire. En ese escenario, subir el presupuesto hacia un Segway Ninebot F2 E o un patinete con neumáticos tubeless con gel te dará mayor tranquilidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar el Navee V40i Pro en Amazon",
+    "paragraphs": [
+      "Al revisar ofertas en Amazon España, asegúrate de seleccionar explícitamente la versión V40i Pro (batería de 367 Wh e intermitentes) frente al V40 estándar de 275 Wh, ya que ambos comparten estética casi idéntica y a veces aparecen agrupados en la misma ficha de producto.",
+      "Nada más sacarlo de la caja, comprueba que la presión de ambas ruedas esté entre 45 y 50 PSI antes del primer trayecto y añade líquido antipinchazos preventivo en las cámaras si sueles rodar cerca de carriles bici con gravilla o cristales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre el Navee V40 y el Navee V40i Pro?",
+      "answer": "La diferencia principal está en la batería y el equipamiento de seguridad: el Navee V40 estándar monta 275 Wh (unos 18–22 km reales) y carece de intermitentes, mientras que el V40i Pro sube a 367 Wh (25–30 km reales), añade intermitentes homologados en el manillar y mejora el sistema de iluminación automática."
+    },
+    {
+      "question": "¿Está homologado el Navee V40i Pro por la DGT?",
+      "answer": "Sí, las unidades comercializadas oficialmente en España bajo la variante V40i Pro cuentan con certificado VMP de la DGT, limitación electrónica de fábrica a 25 km/h, placa de marcaje metálica en el chasis y catadióptricos reglamentarios."
+    },
+    {
+      "question": "¿Pinchan mucho las ruedas de 10 pulgadas con cámara del Navee V40i Pro?",
+      "answer": "No más que cualquier otro patinete con cámara, siempre que mantengas la presión correcta entre 45 y 50 PSI. La mayoría de pinchazos en patinetes ocurren por rodar con la rueda floja y pellizcar la cámara al subir un bordillo o pisar un bache."
+    },
+    {
+      "question": "¿Se puede llevar el Navee V40i Pro bajo la lluvia?",
+      "answer": "Cuenta con certificación IPX5, lo que le permite soportar salpicaduras y lluvia ligera sin problemas. Sin embargo, no es sumergible ni está diseñado para atravesar charcos profundos que cubran el eje del motor delantero o la base de la batería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

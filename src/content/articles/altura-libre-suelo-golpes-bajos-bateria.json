@@ -1,0 +1,214 @@
+{
+  "id": 122,
+  "slug": "altura-libre-suelo-golpes-bajos-bateria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Cómo Proteger la Tapa Inferior de la Batería Frente a Bordillos y Agua",
+  "metaDescription": "Guía técnica en español sobre proteger bajos bateria patinete bordillos: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "proteger bajos bateria patinete bordillos",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre proteger bajos bateria patinete bordillos",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "45–55 km reales",
+    "tireType": "10\" Tubeless + tapa reforzada",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1488,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger la tapa inferior de la batería del patinete frente a golpes de bordillos y filtraciones de agua, evita bajar escalones rodando con las dos ruedas en línea, instala un cubrecarter de acero inoxidable o aluminio de 1,5–2 mm si tu modelo monta tapa de plástico ABS, mantén la presión de los neumáticos entre 45 y 50 PSI para no perder altura libre al suelo y sella las juntas perimetrales con silicona neutra o burlete EPDM.",
+  "comparisonTable": {
+    "caption": "Altura libre al suelo orientativa y vulnerabilidad de la tapa de batería según tipo de patinete",
+    "headers": [
+      "Categoría de patinete",
+      "Ruedas habituales",
+      "Altura libre al suelo",
+      "Material tapa serie",
+      "Riesgo en bordillos / agua"
+    ],
+    "rows": [
+      [
+        "Urbano ligero (8,5\")",
+        "8.1\" – 8.5\" sin suspensión",
+        "7,5 – 9,0 cm",
+        "Plástico ABS (2 mm)",
+        "Alto en bordillos > 8 cm y charcos"
+      ],
+      [
+        "Urbano estándar (10\")",
+        "10\" Tubeless o cámara",
+        "9,5 – 11,5 cm",
+        "ABS reforzado o aluminio",
+        "Medio (vigilar presión PSI)"
+      ],
+      [
+        "Doble suspensión urbano",
+        "10\" con horquilla y amortiguador",
+        "11,5 – 14,0 cm (en vacío)",
+        "Aluminio 6061 o acero",
+        "Bajo si la precarga está bien ajustada"
+      ],
+      [
+        "Off-road / Potente",
+        "10\" – 11\" mixtas",
+        "14,0 – 17,5 cm",
+        "Chapa de acero o aluminio CNC",
+        "Muy bajo (protegido de serie)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Buena Altura Libre en 10\"",
+      "bestFor": "Uso urbano con badenes y bordillos rebajados sin rozar la panza",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Ruedas de 10\" Tubeless (60 mm ancho)",
+        "Batería con protección IPX6 independiente",
+        "Chasis rígido de acero al carbono",
+        "Certificado VMP DGT"
+      ],
+      "pros": [
+        "Las ruedas de 10 pulgadas elevan la base respecto a los modelos antiguos de 8,5\"",
+        "El paquete de baterías cuenta con sellado IPX6 frente a chorros de agua",
+        "Neumáticos con gel autosellante que mantienen la presión estable"
+      ],
+      "cons": [
+        "Tapa inferior de polímero rígido que conviene revisar tras golpes fuertes",
+        "Al no llevar suspensión, bajar bordillos altos sigue transmitiendo impacto al chasis"
+      ],
+      "analysis": "Dar el salto a un patinete con ruedas de 10 pulgadas como el Xiaomi Electric Scooter 4 Pro (2nd Gen) aporta de forma natural entre 2 y 3 centímetros extra de altura libre al suelo frente a los clásicos chasis de 8,5 pulgadas. Además, Xiaomi ha separado la estanqueidad del compartimento de la batería (IPX6) del resto del chasis (IPX4), reduciendo drásticamente el riesgo de sulfatación en el BMS ante salpicaduras en asfalto mojado.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Control de Altura Libre",
+      "bestFor": "Evitar que una rueda baja hunda la panza del patinete en badenes",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Inflado digital hasta 150 PSI",
+        "Corte automático exacto",
+        "Batería 2000 mAh USB-C",
+        "Lectura rápida de presión residual"
+      ],
+      "pros": [
+        "Mantiene la altura nominal del neumático para no rozar en rampas de garaje",
+        "Evita deformaciones de la carcasa de la rueda al bajar desniveles",
+        "Compacto y rápido de usar antes de salir"
+      ],
+      "cons": [
+        "Requiere adaptador incluido para válvulas muy cortas",
+        "No incluye funda rígida impermeable"
+      ],
+      "analysis": "Poca gente relaciona la presión de las ruedas con los golpes en la batería, pero rodar a 25 PSI en lugar de 48 PSI hunde el perfil del neumático hasta 1,5 centímetros bajo el peso del conductor. Ese centímetro y medio perdido es exactamente la diferencia entre librar un resalto o golpear de lleno la tapa inferior de la batería. Con el Xiaomi Portable Electric Air Compressor 2 mantienes la altura de diseño del patinete sin esfuerzo.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-golpe-en-bajos-es-peligroso",
+      "heading": "Qué ocurre realmente cuando golpeas la tapa inferior contra un bordillo",
+      "level": 2,
+      "paragraphs": [
+        "En el 90 % de los patinetes urbanos actuales, el paquete de baterías de ion-litio (celdas 18650 o 21700 conectadas en serie y paralelo mediante tiras de níquel) descansa directamente dentro de la tabla, separado del asfalto por una tapa de plástico ABS de apenas 2 mm o una chapa fina de aluminio.",
+        "Cuando bajas un bordillo alto rodando sin levantar la rueda, la esquina del escalón impacta justo en el centro de la panza. Aunque el golpe no llegue a perforar las celdas en ese instante, puede abollar la bandeja metálica, partir los tetones de los tornillos avellanados o fisurar la junta de goma perimetral, dejando una vía abierta para que entre agua en el siguiente día de lluvia."
+      ],
+      "bullets": [
+        "Un tornillo arrancado bajo la tapa permite que entre agua capilar cada vez que pisas un charco.",
+        "Las vibraciones tras un golpe pueden soltar puntos de soldadura en las tiras de níquel de la batería.",
+        "Si escuchas un ruido metálico seco o notas olor dulce químico bajo la tabla, deja de usar el patinete y revísalo de inmediato."
+      ]
+    },
+    {
+      "id": "presion-neumaticos-y-precarga-suspension",
+      "heading": "Altura libre dinámica: el papel de los PSI y la suspensión",
+      "level": 2,
+      "paragraphs": [
+        "La altura libre al suelo que anuncian las fichas técnicas siempre se mide en vacío. Cuando te subes encima del patinete (70 a 95 kg de carga dinámica), las ruedas se comprimen y, si el patinete equipa suspensión de muelle o hidráulica, el recorrido negativo (sag) reduce entre 1,5 y 3 cm la distancia real hasta el suelo.",
+        "Para no perder altura útil en badenes y rampas de garaje, mantén siempre los neumáticos en el rango alto recomendado por el fabricante (habitualmente 45–50 PSI en ruedas de 10 pulgadas). En patinetes con amortiguadores regulables, ajusta la precarga del muelle para que no haga tope al bajar desniveles suaves."
+      ],
+      "callout": {
+        "label": "Regla de Seguridad",
+        "text": "Si el bordillo supera los 6–7 cm de altura en un patinete sin suspensión, bájate y desciende a pie. Si es un rebaje de 3–5 cm, flexiona las rodillas, retrasa el peso y libera carga sobre el manillar al caer la rueda trasera."
+      }
+    },
+    {
+      "id": "cubrecarter-acero-aluminio-cuando-instalar",
+      "heading": "Cubrecarter de acero o aluminio: cuándo merece la pena instalarlo",
+      "level": 2,
+      "paragraphs": [
+        "Para modelos superventas con tapa inferior de plástico ABS (como Xiaomi M365/1S/Pro 2/4 o Segway Ninebot G30/F2), existen placas protectoras aftermarket cortadas por láser en acero inoxidable de 1,5 mm o aluminio de 2 mm que se atornillan aprovechando la misma tornillería original.",
+        "Este refuerzo añade entre 400 y 700 gramos en la parte más baja del patinete (lo cual apenas afecta al centro de gravedad) y transforma un impacto que rajaría el plástico en un simple arañazo superficial. Es una modificación muy recomendable si circulas por zonas en obras, caminos de grava o ciudades con bordillos mal rebajados."
+      ]
+    },
+    {
+      "id": "sellado-agua-juntas-tornilleria",
+      "heading": "Cómo sellar la tapa inferior frente a agua y humedad",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de averías por humedad en el BMS o la controladora no entran por arriba, sino por la parte inferior debido al espray a presión que proyecta la rueda delantera directamente contra el frontal de la tabla. Si desmontas la tapa para limpiar o revisar, es frecuente que la junta de espuma original quede aplastada o rasgada.",
+        "Para restaurar la estanqueidad sin sellar de por vida la tapa, sustituye la junta dañada por cinta de espuma de neopreno o EPDM de celda cerrada de 2 mm de espesor alrededor de todo el perímetro. Evita el uso de silicona acética (la de baño habitual), ya que libera ácido acético al curar y corroe el aluminio y las pistas electrónicas; si usas sellador, emplea siempre silicona neutra."
+      ]
+    },
+    {
+      "id": "inspeccion-periodica-bajos",
+      "heading": "Inspección visual cada 500 km: qué revisar debajo de la tabla",
+      "level": 2,
+      "paragraphs": [
+        "Acostúmbrate a volcar con cuidado el patinete cada 500 km o después de cualquier golpe fuerte en los bajos. Verifica con una linterna que no falten cabezas de tornillos (suelen desgastarse por rozamiento hasta quedar lisas, haciendo imposible sacarlas con llave Allen), comprueba que la tapa no esté abombada hacia fuera y limpia el barro acumulado alrededor de los pasacables.",
+        "Si ves algún tornillo con la cabeza comida por rozar contra bordillos, sustitúyelo antes de que sea tarde por tornillos de acero inoxidable A2 de cabeza alomada o protege las cabezas con arandelas avellanadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir patinete o protección según tu entorno urbano",
+    "paragraphs": [
+      "Si en tu ruta habitual hay adoquines, rampas pronunciadas de garaje o carriles bici con escalones frecuentes, prioriza patinetes con ruedas de al menos 10 pulgadas y suspensión delantera o doble suspensión, que mantienen la tabla por encima de los 11 cm del suelo.",
+      "Si ya tienes un patinete urbano con tapa de plástico ABS, invertir 20 € en una placa protectora metálica y revisar la presión de las ruedas cada semana alargará varios años la vida útil de tu batería y evitará sustos con el agua."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo bajar bordillos montado en el patinete eléctrico?",
+      "answer": "Solo es seguro en bordillos rebajados de 2 a 4 cm y absorbiendo el impacto con las rodillas. Bajar bordillos estándar de 10–15 cm montado provoca golpes directos de la panza contra el borde, daña la batería y puede partir el eje de plegado del mástil."
+    },
+    {
+      "question": "¿El cubrecarter metálico hace que la batería se caliente más?",
+      "answer": "No en patinetes urbanos de 250W a 500W; al contrario, el aluminio y el acero disipan mejor el calor que el plástico ABS aislante. Solo debes asegurarte de que la placa no obstruya ningún respiradero específico ni quede suelta generando vibraciones."
+    },
+    {
+      "question": "¿Qué hago si entra agua en la tapa de la batería?",
+      "answer": "Apaga el patinete inmediatamente, no lo conectes al cargador bajo ningún concepto, coloca el VMP en un lugar seco y ventilado y abre la tapa inferior para secar la humedad y revisar si el testigo de humedad del BMS ha cambiado de color o hay sulfatación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

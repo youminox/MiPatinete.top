@@ -1,0 +1,218 @@
+{
+  "id": 279,
+  "slug": "cada-cuantos-ciclos-se-degrada-bateria-patinete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Cuántos Ciclos de Carga Dura una Batería de Patinete y Cuándo Cambiarla",
+  "metaDescription": "Guía técnica en español sobre cuantos ciclos dura bateria litio patinete: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "cuantos ciclos dura bateria litio patinete",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre cuantos ciclos dura bateria litio patinete",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Celdas 18650 / 21700",
+    "realRangeKm": "500–800 ciclos útiles",
+    "tireType": "BMS Inteligente",
+    "dgtStatus": "Salud de Batería",
+    "weightKg": "36V / 48V Litio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1590,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una batería de iones de litio de patinete eléctrico (celdas 18650 o 21700) dura entre 500 y 800 ciclos completos de carga antes de bajar al 70–80 % de su capacidad original, lo que equivale a unos 15,000 a 25,000 kilómetros o 3 a 5 años de uso urbano habitual. Conviene sustituirla cuando la autonomía real cae por debajo del 60 % o aparecen cortes bruscos de tensión en cuestas.",
+  "comparisonTable": {
+    "caption": "Estimación de vida útil según hábitos de carga y tipo de batería de patinete",
+    "headers": [
+      "Hábito de carga habitual",
+      "Ciclos hasta el 80 % de salud",
+      "Kilómetros estimados (batería 470 Wh)",
+      "Impacto en las celdas de litio"
+    ],
+    "rows": [
+      [
+        "Cargas parciales (20 % – 85 %)",
+        "800 – 1,100 ciclos equiv.",
+        "28,000 – 38,000 km",
+        "Estrés mínimo, máxima longevidad"
+      ],
+      [
+        "Uso estándar (15 % – 100 %)",
+        "500 – 700 ciclos",
+        "18,000 – 25,000 km",
+        "Degradación normal esperada"
+      ],
+      [
+        "Descargas profundas al 0 % frecuentes",
+        "300 – 450 ciclos",
+        "10,000 – 15,000 km",
+        "Sulfatación/estrés químico acelerado"
+      ],
+      [
+        "Cargar inmediatamente tras ruta con calor",
+        "350 – 500 ciclos",
+        "12,000 – 17,000 km",
+        "Sobrecalentamiento de electrolito"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "BMS con Protección Térmica",
+      "bestFor": "Uso diario con gestión electrónica que protege las celdas frente a sobrecargas",
+      "priceRange": "469–529 € / $529–$579",
+      "keySpecs": [
+        "468 Wh (46.8V 10Ah)",
+        "BMS inteligente 6 protecciones",
+        "400W / 1000W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Sistema BMS que balancea celdas y corta carga ante picos térmicos",
+        "Batería de 468 Wh que reduce el número de ciclos necesarios por semana",
+        "Diagnóstico de salud y voltaje visible desde la app Xiaomi Home"
+      ],
+      "cons": [
+        "Tiempo de carga lento de unas 8-9 horas con el cargador de serie de 70W",
+        "Sustitución de batería original costosa fuera de garantía"
+      ],
+      "analysis": "A mayor capacidad en vatios-hora (Wh), menos ciclos completos consumes al año para recorrer los mismos kilómetros. El Xiaomi Electric Scooter 4 Pro (2nd Gen) integra una batería de 468 Wh gestionada por un BMS (Battery Management System) con seis niveles de protección contra sobrecarga, cortocircuito y temperatura anómala. Esto permite que un usuario que recorre 15 km diarios apenas consuma dos ciclos completos por semana, alargando la vida útil del paquete de litio por encima de los cuatro años sin pérdida severa de autonomía.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Ahorro de Ciclos en Ruedas",
+      "bestFor": "Evitar sobreesfuerzos de la batería por rodar con ruedas bajas de presión",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Inflado preciso hasta 150 PSI",
+        "Lectura digital de presión",
+        "Batería interna recargable USB-C"
+      ],
+      "pros": [
+        "Reduce la resistencia a la rodadura y el consumo eléctrico por kilómetro",
+        "Evita picos de descarga en la batería al subir cuestas con rueda blanda"
+      ],
+      "cons": [
+        "Es un accesorio de mantenimiento de ruedas, no un cargador"
+      ],
+      "analysis": "Circular con las ruedas a 25 PSI en lugar de los 45-50 PSI recomendados aumenta la resistencia a la rodadura hasta un 20 %, obligando a la batería a entregar más amperios continuos y calentándose más en cada trayecto. Mantener la presión exacta con el Xiaomi Portable Electric Air Compressor 2 reduce directamente el estrés térmico sobre las celdas de litio y ahorra ciclos de carga cada mes.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-un-ciclo-de-carga-completo",
+      "heading": "Qué es exactamente un ciclo de carga completo en litio",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy extendido es pensar que enchufar el patinete cada día cuenta como un ciclo completo. En baterías de iones de litio, un ciclo equivale al consumo acumulado del 100 % de la capacidad nominal, sin importar en cuántas recargas se divida.",
+        "Si hoy gastas un 40 % de batería y lo recargas hasta el 80 %, y mañana vuelves a gastar un 60 % y lo recargas, entre los dos días habrás sumado exactamente un ciclo completo. De hecho, las recargas parciales frecuentes entre el 20 % y el 85 % generan menos estrés químico en el ánodo y cátodo que llevar la batería desde el 0 % al 100 % de golpe."
+      ],
+      "bullets": [
+        "Celdas 18650 estándar de marcas reconocidas: 500 a 700 ciclos al 80 %.",
+        "Celdas 21700 de alta densidad modernas: hasta 800–1,000 ciclos útiles.",
+        "Celdas genéricas sin marca: suelen caer por debajo del 75 % antes de los 350 ciclos."
+      ]
+    },
+    {
+      "id": "como-saber-si-tu-bateria-esta-degradada",
+      "heading": "Señales claras de que la batería está degradada",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías de litio no mueren de un día para otro salvo fallo electrónico del BMS; su degradación es progresiva y se manifiesta en la resistencia interna de las celdas. El primer síntoma evidente es la caída de autonomía real: si un trayecto que antes consumía el 40 % ahora consume el 65 % en las mismas condiciones climáticas, la capacidad útil se ha reducido drásticamente.",
+        "El segundo síntoma es el 'voltage sag' o caída brusca de tensión bajo carga. Al apretar el acelerador en una cuesta, el indicador del manillar pasa de tres rayas a una roja parpadeante e incluso apaga el patinete de golpe, aunque al volver a encenderlo en parado vuelva a marcar un 40 % de carga."
+      ],
+      "callout": {
+        "label": "Prueba Rápida con App o Multímetro",
+        "text": "Una batería de 36V recién cargada debe marcar 42.0V (y una de 48V debe alcanzar 54.6V). Si tras desconectar el cargador la tensión cae rápidamente por debajo de 40.5V (o 52.5V en 48V), algún grupo en paralelo de celdas está desbalanceado o agotado."
+      }
+    },
+    {
+      "id": "cinco-reglas-para-duplicar-la-vida-util",
+      "heading": "5 reglas prácticas para alargar los ciclos de tu batería",
+      "level": 2,
+      "paragraphs": [
+        "La temperatura y los extremos de voltaje son los mayores enemigos de las celdas 18650 y 21700. Cuidar estos cinco detalles cotidianos puede marcar la diferencia entre cambiar la batería a los dos años o disfrutarla durante cinco.",
+        "El hábito más importante tras llegar de una ruta larga es esperar entre 20 y 30 minutos antes de enchufar el cargador. Durante el rodaje, especialmente en verano o tras subir cuestas, el paquete de celdas alcanza temperaturas internas elevadas; meter corriente inmediatamente acelera la degradación del electrolito."
+      ],
+      "bullets": [
+        "Espera 20–30 minutos tras circular antes de conectar el cargador.",
+        "Evita bajar del 15–20 % de forma habitual; no apures hasta que el patinete se apague.",
+        "Si vas a guardarlo más de un mes, déjalo entre el 50 % y el 60 % en lugar seco.",
+        "No cargues nunca el patinete a temperaturas bajo cero (por debajo de 0 °C).",
+        "Utiliza exclusivamente el cargador con el voltaje y amperaje exactos del fabricante."
+      ]
+    },
+    {
+      "id": "cuando-merece-la-pena-cambiar-la-bateria-o-el-patinete",
+      "heading": "Cuándo cambiar la batería y cuándo renovar el patinete",
+      "level": 2,
+      "paragraphs": [
+        "Sustituir una batería original de 36V o 48V cuesta entre 160 y 320 euros según capacidad y marca, sin contar la mano de obra si no sabes abrir la tapa inferior y sellarla después con silicona neutra. Si tu patinete costó menos de 350 euros, tiene más de cuatro años y además presenta holguras en el mástil o desgaste en frenos y ruedas, invertir 220 euros en una batería nueva rara vez es rentable.",
+        "En cambio, si tienes un modelo de gama media-alta (como un Segway Ninebot Max G2, un NIU KQi 300 o un Xiaomi Pro reciente) con el chasis impecable, cambiar el paquete de baterías por un repuesto original o reacondicionado con celdas de marca (Samsung, LG, EVE) devuelve al patinete el 100 % de su autonomía original por una fracción del precio de uno nuevo."
+      ]
+    },
+    {
+      "id": "como-afecta-el-frio-y-el-calor-a-la-autonomia",
+      "heading": "Diferencia entre batería degradada y pérdida temporal por frío",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios creen que su batería se ha estropeado al llegar diciembre. Las reacciones electroquímicas del litio se ralentizan con el frío: por debajo de los 8 °C, la resistencia interna aumenta y una batería perfectamente sana puede entregar entre un 15 % y un 25 % menos de autonomía real.",
+        "Antes de dar por muerta tu batería en invierno, comprueba su rendimiento guardando el patinete dentro de casa a 20 °C antes de salir. Si al recuperar temperatura ambiente la autonomía vuelve a la normalidad, las celdas están sanas y el recorte se debía únicamente al clima."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir una batería de repuesto segura si decides cambiarla",
+    "paragraphs": [
+      "Si confirmas que tu batería ha superado su vida útil y decides sustituirla, desconfía de baterías genéricas baratas en marketplaces que prometen capacidades imposibles (como 30Ah en el tamaño de una batería estándar de 10Ah). Verifica siempre el voltaje nominal exacto (36V, 46.8V o 48V), las dimensiones físicas del compartimento interno y el tipo de conector de descarga (XT30, XT60) y carga.",
+      "Prioriza paquetes ensamblados con celdas certificadas de fabricantes reconocidos (LG, Samsung, Molicel o EVE) y con BMS compatible con la controladora de tu patinete para no perder la telemetría en pantalla ni las protecciones térmicas de seguridad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es malo dejar el patinete cargando toda la noche?",
+      "answer": "Los cargadores y BMS modernos cortan la entrada de corriente al llegar al 100 % (42.0V o 54.6V), por lo que no se produce sobrecarga. Sin embargo, mantener las celdas al 100 % de voltaje durante muchas horas seguidas cada día genera ligero estrés químico; es mejor desconectarlo cuando el LED pase a verde."
+    },
+    {
+      "question": "¿Cuántos años dura la batería de un patinete eléctrico usado a diario?",
+      "answer": "Con un uso urbano medio de 10 a 15 km diarios y buenos hábitos de carga, una batería de calidad dura entre 3 y 5 años antes de notar una pérdida de autonomía superior al 25 %."
+    },
+    {
+      "question": "¿Se puede reparar una batería que se apaga sola en cuesta?",
+      "answer": "A veces el fallo se debe a un único grupo de celdas en paralelo desbalanceado o a una soldadura por puntos rota por vibración. Un técnico especializado en baterías de litio puede medir cada serie y valorar si es reparable, aunque si todas las celdas tienen muchos ciclos es más seguro cambiar el paquete completo."
+    },
+    {
+      "question": "¿Los cargadores rápidos degradan antes la batería?",
+      "answer": "Sí, cargar habitualmente por encima de 0.5C (por ejemplo, usar un cargador de 4A o 5A en una batería pequeña de 10Ah) genera más calor interno y reduce el número total de ciclos útiles frente a la carga estándar de 1.7A o 2A."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "como-enderezar-disco-freno-doblado-patinete",
+    "fijatornillos-loctite-azul-contra-vibraciones-vmp",
+    "como-almacenar-patinete-vacaciones-invierno",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

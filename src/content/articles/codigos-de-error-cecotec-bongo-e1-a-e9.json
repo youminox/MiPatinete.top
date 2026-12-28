@@ -1,0 +1,280 @@
+{
+  "id": 149,
+  "slug": "codigos-de-error-cecotec-bongo-e1-a-e9",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Códigos de Error Cecotec Bongo (E1 a E9): Guía de Diagnóstico",
+  "metaDescription": "Guía técnica en español sobre codigos de error cecotec bongo e1 e2 e3 e4: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "codigos de error cecotec bongo e1 e2 e3 e4",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre codigos de error cecotec bongo e1 e2 e3 e4",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "350W–500W / hasta 1000W pico",
+    "realRangeKm": "25–45 km según serie",
+    "tireType": "8.5\" a 10\" Tubeless o cámara",
+    "dgtStatus": "Homologado DGT (series actuales)",
+    "weightKg": "14.5–19 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "13 min de lectura",
+  "wordCount": 2574,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos de error E1 a E9 en los patinetes Cecotec Bongo (Serie A, Serie Z, Serie D y Serie X) indican fallos específicos detectados por la controladora o el BMS: E1 y E2 suelen apuntar a problemas de acelerador o sensor de freno, E3/E4 a comunicación entre display y placa base, E5/E6 a subtensión o fallo del motor Hall, y E7–E9 a sobretemperatura de MOSFET o bloqueo de corriente. Reiniciar y revisar conectores del mástil resuelve más del 60 % de los avisos.",
+  "comparisonTable": {
+    "caption": "Tabla de diagnóstico rápido de códigos de error Cecotec Bongo (E1 a E9)",
+    "headers": [
+      "Código",
+      "Componente afectado",
+      "Causa más habitual",
+      "Solución inicial recomendada"
+    ],
+    "rows": [
+      [
+        "E1",
+        "Acelerador (sensor Hall)",
+        "Gatillo atascado, golpe o cable cortado en el manillar",
+        "Comprobar retorno del gatillo y conector de 3 pines bajo el display"
+      ],
+      [
+        "E2",
+        "Maneta de freno / sensor",
+        "Imán desplazado en la maneta o microinterruptor bloqueado",
+        "Soltar y lubricar la maneta; verificar continuidad del cable de freno"
+      ],
+      [
+        "E3 / E4",
+        "Comunicación UART",
+        "Cable de datos flojo dentro del mástil o humedad en el dashboard",
+        "Desmontar 4 tornillos del mástil, desconectar y secar el conector"
+      ],
+      [
+        "E5",
+        "Batería / BMS (Subtensión)",
+        "Voltaje por debajo del corte (aprox. <30V en 36V) o celdas desbalanceadas",
+        "Dejar cargando 2–3 horas; medir tensión en puerto de descarga"
+      ],
+      [
+        "E6",
+        "Motor (sensores Hall)",
+        "Conector de 5 pines del motor suelto o sensor Hall quemado",
+        "Revisar mazo de cables que sale del eje y comprobar fases con multímetro"
+      ],
+      [
+        "E7 / E8",
+        "Controladora (MOSFET)",
+        "Sobrecorriente en cuestas largas o cortocircuito en fases del motor",
+        "Apagar 15 min para enfriar; comprobar resistencia entre fases azul/verde/amarillo"
+      ],
+      [
+        "E9",
+        "Placa / EEPROM / Sobrecarga",
+        "Fallo interno de firmware o pico de corriente sostenido",
+        "Hard reset desconectando batería 5 minutos; si persiste, sustituir controladora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Alternativa más fiable",
+      "bestFor": "Usuarios que buscan menos fallos eléctricos y repuestos universales",
+      "priceRange": "449–549 € / $499–$579",
+      "keySpecs": [
+        "468 Wh (48V / 10 Ah)",
+        "400W nominal / 1000W pico",
+        "Ruedas 10\" Tubeless con gel",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Cableado interno sellado con conectores estancos IPX4",
+        "Diagnóstico preciso desde la app Xiaomi Home sin códigos ambiguos",
+        "Disponibilidad inmediata de controladoras, sensores Hall y baterías"
+      ],
+      "cons": [
+        "Peso cercano a 19 kg para subir escaleras a diario",
+        "Sin suspensión mecánica delantera ni trasera"
+      ],
+      "analysis": "Cuando un Cecotec Bongo acumula averías repetidas de comunicación o placa fuera de garantía, muchos usuarios optan por dar el salto a una plataforma con mayor estandarización de repuestos. El Xiaomi Electric Scooter 4 Pro (2nd Gen) destaca por su arquitectura de 48V, cableado protegido frente a vibraciones en el mástil y un motor trasero de 400W nominales (1000W pico) que evita el sobrecalentamiento de MOSFET en pendientes prolongadas. Su app muestra el estado celda por celda del BMS, reduciendo drásticamente los fallos sorpresa.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Mantenimiento preventivo",
+      "bestFor": "Evitar sobrecargas de motor por circular con baja presión",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI (10.3 Bar)",
+        "Batería interna USB-C 2000 mAh",
+        "Lectura digital en tiempo real",
+        "Boquilla rápida sin pérdida de aire"
+      ],
+      "pros": [
+        "Mantiene la presión exacta entre 45 y 50 PSI reduciendo el consumo de amperios",
+        "Previene errores E7/E8 por sobreesfuerzo del motor en rueda deshinchada",
+        "Compacto para llevar en mochila o bolsa de manillar"
+      ],
+      "cons": [
+        "Algo ruidoso durante el inflado en interiores",
+        "No incluye prolongador flexible largo de serie para válvulas muy hundidas"
+      ],
+      "analysis": "Circular con neumáticos por debajo de 30 PSI multiplica la resistencia a la rodadura y dispara la intensidad que la controladora debe entregar al motor, provocando errores térmicos (E7/E8) y pinchazos por pellizco. Este compresor portátil permite ajustar la presión exacta en segundos gracias a su válvula de cierre rápido, protegiendo tanto la batería como los transistores MOSFET.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-series-cecotec-bongo",
+      "heading": "Por qué cambian los códigos según tu modelo Cecotec Bongo",
+      "level": 2,
+      "paragraphs": [
+        "Cecotec comercializa distintas familias bajo la denominación Bongo (Serie A de batería extraíble en mástil, Serie D urbana, Serie Z con tracción trasera y Serie Y/X más recientes). Aunque el fabricante comparte proveedores de controladoras sinusoidales de 36V y 48V, la numeración de errores presenta ligeros matices entre displays LED básicos y pantallas multifunción.",
+        "En las series A y D, los códigos E1 a E4 suelen corresponder a periféricos del manillar (acelerador, freno y cable UART), mientras que E5 en adelante señalan anomalías en el tren de potencia. En modelos Serie Z con controladora de mayor amperaje, un E6 o E7 aparece casi siempre tras rodar bajo lluvia o forzar pendientes superiores al 15 % con poca carga.",
+        "También conviene distinguir entre un código fijo que bloquea el patinete nada más encenderlo y un código intermitente que aparece solo al acelerar fuerte o al girar el manillar. Un aviso intermitente al girar suele apuntar a un cable pinzado o fatigado dentro de la bisagra de plegado, mientras que un código inmediato al arranque indica casi siempre un circuito abierto o un sensor Hall fuera de rango."
+      ],
+      "bullets": [
+        "Serie A (Connected / Advance): muy sensible al conector superior del mástil por las vibraciones del sistema de batería extraíble.",
+        "Serie D (D20, D30, D40 XL): utiliza conectores JST estancos en la zona del manillar; la humedad en la maneta de freno dispara el E2.",
+        "Serie Z (Z City, Z Mountain, Z+): mayor consumo de corriente en pico; los errores E7 y E8 se relacionan con temperatura de controladora."
+      ]
+    },
+    {
+      "id": "errores-manillar-e1-e2-e3-e4",
+      "heading": "Diagnóstico de los errores E1, E2, E3 y E4 (manillar y cableado)",
+      "level": 2,
+      "paragraphs": [
+        "El error E1 indica que la controladora recibe una señal de voltaje fuera de rango desde el gatillo del acelerador (normalmente por debajo de 0.8V o por encima de 4.2V al encender el patinete). Si pulsas el acelerador mientras enciendes el botón de arranque, el sistema bloqueará la marcha por seguridad y mostrará E1 en pantalla.",
+        "El error E2 sigue la misma lógica pero en el sensor Hall de la maneta de freno. Un golpe en una caída leve puede desplazar el pequeño imán interno de la maneta, dejando el freno electrónicamente activado de forma permanente. Por su parte, E3 y E4 delatan una pérdida de comunicación serie (TX/RX) entre el display superior y la placa base inferior.",
+        "En el caso específico de la Serie A con batería extraíble en el mástil, las vibraciones continuas sobre adoquines o juntas de acera provocan microdesconexiones en el conector multipin de la base del tubo. Si el display parpadea entre E3 y E4 justo al pasar por un bache, el problema casi nunca está en la placa base, sino en la holgura del conector interno o en un pin ligeramente hundido."
+      ],
+      "callout": {
+        "label": "Prueba rápida sin herramientas",
+        "text": "Antes de comprar repuestos, apaga el patinete, mueve el gatillo del acelerador y la maneta de freno diez veces para descartar suciedad mecánica, y vuelve a encender sin tocar ningún mando."
+      }
+    },
+    {
+      "id": "errores-potencia-e5-e6-e7-e8-e9",
+      "heading": "Errores de batería, motor y controladora: E5, E6, E7, E8 y E9",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el display marca E5, el BMS (Battery Management System) ha detectado una caída de tensión crítica o un desequilibrio severo entre series de celdas 18650. En sistemas de 36V nominales (10S), el voltaje mínimo operativo ronda los 30V–31V; si una fila de celdas cae por debajo de 2.8V, la placa corta la salida para evitar daños irreversibles.",
+        "El código E6 apunta a los tres sensores Hall alojados en el estator del motor brushless. Si el cable que entra por el eje de la rueda sufre un tirón o rozamiento, la controladora pierde la lectura de posición del rotor y detiene el empuje. Los códigos E7, E8 y E9 son los más delicados: indican sobretemperatura en los transistores MOSFET, sobrecorriente por cortocircuito en las tres fases del motor (cables gruesos azul, verde y amarillo) o fallo de memoria en la placa.",
+        "Un error E7 tras subir una cuesta larga suele desaparecer al dejar enfriar la base durante 15 o 20 minutos a la sombra, pero si reaparece en frío nada más dar gas, es señal inequívoca de que uno o varios MOSFET de potencia han quedado en cortocircuito interno. En ese escenario, intentar forzar el arranque puede fundir el fusible principal de la batería o dañar el bobinado de cobre del motor."
+      ],
+      "bullets": [
+        "Con el patinete apagado, intenta girar la rueda motriz con la mano: si notas resistencia magnética dura o escalonada, hay un cortocircuito en las fases del motor o en los MOSFET de la controladora.",
+        "Si la rueda gira libre pero aparece E6 al acelerar, revisa primero el conector blanco de 5 pines (rojo, negro, amarillo, verde, azul) antes de abrir el motor."
+      ]
+    },
+    {
+      "id": "protocolo-reparacion-paso-a-paso",
+      "heading": "Protocolo paso a paso para resetear y reparar el fallo",
+      "level": 2,
+      "paragraphs": [
+        "Para abordar cualquier código de error de forma segura, comienza por desconectar la alimentación principal. En los Bongo Serie A basta con extraer la batería del mástil durante cinco minutos; en los Serie D y Z necesitarás retirar los tornillos de la tapa inferior del deck con una llave Torx o Allen para soltar el conector XT60 amarillo de la batería.",
+        "Con la energía cortada, inspecciona visualmente el conector de datos que sube por el tubo de dirección. Es habitual que la condensación o el movimiento del plegado aflojen el pin de 4 o 5 vías. Aplica limpiador de contactos dieléctrico (residuo cero), deja evaporar dos minutos y vuelve a ensamblar comprobando que no quede ningún pin doblado.",
+        "Si tras limpiar conectores el error persiste, utiliza un multímetro digital en escala de corriente continua (DC) para verificar tres puntos básicos: tensión de salida de la batería en reposo, alimentación de 5V hacia los sensores Hall del acelerador y del motor, y continuidad entre los cables de fase. Este descarte ordenado te evita comprar piezas a ciegas y reduce el tiempo de reparación a una sola intervención."
+      ],
+      "table": {
+        "caption": "Valores de comprobación eléctrica con multímetro (referencia 36V y 48V)",
+        "headers": [
+          "Medición",
+          "Valor correcto (36V)",
+          "Valor correcto (48V)",
+          "Señal de avería"
+        ],
+        "rows": [
+          [
+            "Batería cargada 100 %",
+            "42.0 V",
+            "54.6 V",
+            "Inferior a 40.5 V / 52.0 V tras carga completa"
+          ],
+          [
+            "Señal acelerador (reposo -> fondo)",
+            "0.8 V -> 3.8 V",
+            "0.8 V -> 3.8 V",
+            "0 V fijo o 5 V constantes"
+          ],
+          [
+            "Alimentación sensores Hall",
+            "4.5 V – 5.0 V",
+            "4.5 V – 5.0 V",
+            "0 V (regulador 5V de placa dañado)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prevencion-humedad-y-sobrecalentamiento",
+      "heading": "Cómo evitar que vuelvan a aparecer errores eléctricos",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los códigos E2, E3 y E6 en patinetes urbanos no se deben a defectos de fábrica aislados, sino a filtraciones de agua tras circular sobre charcos profundos o lavar el patinete con manguera a presión. El sellado IPX4 protege frente a salpicaduras ligeras, nunca frente a chorros directos sobre el eje del motor o la base del mástil.",
+        "Asimismo, mantener la presión de los neumáticos en su rango óptimo (entre 45 y 50 PSI en ruedas de 8.5\" y 10\") reduce el consumo eléctrico hasta un 18 %. Menos amperios circulando por la controladora significan menor temperatura en los MOSFET y una vida útil mucho más larga para las celdas de litio.",
+        "Por último, evita utilizar cargadores universales sin regulación precisa o superar la intensidad recomendada por Cecotec (habitualmente 1.5A o 2A en 42V). Una carga excesivamente rápida o con picos de voltaje superiores a 42.2V dispara las protecciones del BMS y acelera la aparición de errores E5 por desbalanceo prematuro entre grupos de celdas.",
+        "Si circulas con frecuencia por zonas húmedas o con rocío matinal, aplica un cordón fino de silicona neutra alrededor de la junta de la tapa inferior de la batería y revisa el pasacables del mástil. Proteger estos dos puntos de entrada evita que el agua salpicada por la rueda delantera alcance los conectores JST de datos y provoque fallos intermitentes E3 o E4 difíciles de reproducir en seco."
+      ]
+    },
+    {
+      "id": "compatibilidad-repuestos-y-garantia-cecotec",
+      "heading": "Compatibilidad de repuestos, firmware y gestión de garantía oficial",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir una controladora o un display de repuesto por internet, anota la referencia exacta impresa en la etiqueta blanca de tu placa base (por ejemplo, versión de 36V o 48V, con o sin módulo Bluetooth integrado). Aunque dos patinetes Cecotec Bongo parezcan idénticos por fuera, una controladora de Serie D20 no gestiona igual la corriente que una D40 XL, y mezclar firmwares de display distintos suele provocar error E3 permanente.",
+        "Si tu patinete tiene menos de tres años en España y no ha sufrido golpes por caída ni entrada de agua en la batería, tramita primero la garantía oficial con tu factura de compra antes de abrir la tapa inferior. Manipular los precintos de la batería o cortar conectores originales anula la cobertura del fabricante, mientras que en el servicio técnico oficial suelen sustituir el conjunto completo de controladora o mástil sin coste cuando se trata de un fallo eléctrico de fábrica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo reparar tu Cecotec Bongo y cuándo conviene renovar",
+    "paragraphs": [
+      "Si el diagnóstico confirma un fallo de acelerador (E1), sensor de freno (E2) o cable de comunicación (E3/E4), la reparación es muy económica: un gatillo o cable de datos cuesta entre 12 € y 22 € y se sustituye en menos de treinta minutos. En esos casos merece totalmente la pena reparar y seguir exprimiendo el patinete varios miles de kilómetros más.",
+      "En cambio, cuando el problema combina un error E5 por batería degradada junto a una controladora quemada (E7/E8/E9) en un patinete con más de dos años, el coste de batería nueva (130–180 €) más placa (45–70 €) supera la mitad del valor de un patinete homologado DGT actual con mejor estanqueidad, ruedas tubeless de 10 pulgadas y frenada más progresiva.",
+      "Antes de invertir en repuestos caros, verifica también si tu modelo cuenta con placa de marcaje VMP oficial de la DGT: si es un patinete antiguo sin homologación, a partir de enero de 2027 dejará de ser apto para circular en España y te compensará destinar ese presupuesto a un modelo certificado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo quitar el error E1 o E2 en un Cecotec Bongo sin ir al taller?",
+      "answer": "Apaga el patinete, comprueba que ni el gatillo del acelerador ni la maneta de freno estén enganchados y revisa el conector del manillar retirando los tornillos superiores del mástil. En muchos casos basta con soltar y volver a encajar la ficha de tres o cuatro pines tras limpiarla con spray dieléctrico. Si el error E2 persiste tras revisar el cable, desconecta brevemente el sensor de la maneta para confirmar si el imán interno se ha movido de su alojamiento."
+    },
+    {
+      "question": "¿Es peligroso seguir usando el patinete si aparece el error E5 de forma intermitente?",
+      "answer": "Sí, conviene detener la marcha y revisar la batería cuanto antes. Un error E5 intermitente al acelerar fuerte suele indicar una caída de voltaje brusca provocada por celdas envejecidas, humedad en el BMS o una soldadura por puntos floja en el pack de litio. Forzar la descarga en esas condiciones puede activar el corte súbito del BMS en plena circulación y dejarte sin asistencia eléctrica ni freno regenerativo."
+    },
+    {
+      "question": "¿Cuánto cuesta cambiar la controladora si sale el error E7 o E8?",
+      "answer": "El recambio original o compatible para Cecotec Bongo Serie A, D o Z oscila entre 35 € y 70 € según el modelo exacto, el año de fabricación y el voltaje (36V o 48V). Si acudes a un servicio técnico especializado en VMP, la mano de obra de diagnóstico con multímetro, sustitución de la placa, aplicación de pasta térmica y sellado de la tapa suele añadir entre 35 € y 50 € al presupuesto total."
+    },
+    {
+      "question": "¿Por qué aparece el error E3 justo después de lavar el patinete?",
+      "answer": "El error E3 tras un lavado indica casi siempre que ha entrado humedad en el display superior o en el conector UART alojado dentro del tubo de dirección. No vuelvas a encender el patinete de inmediato: deja el mástil abierto en un lugar seco y ventilado durante 24 horas, aplica limpiador de contactos sin residuo en los pines y comprueba si desaparece antes de sustituir ninguna pieza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "codigos-de-error-segway-ninebot-e10-a-e55",
+    "error-24-39-40-voltaje-temperatura-bateria-mosfet",
+    "lubricantes-limpiadores-frenos-patinete",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 227,
+  "slug": "como-limitar-velocidad-patinete-desde-app-padres",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-infantiles-juveniles",
+  "title": "Cómo Limitar la Velocidad Máxima de un Patinete desde su App Oficial",
+  "metaDescription": "Guía técnica en español sobre como limitar velocidad patinete electrico app: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como limitar velocidad patinete electrico app",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como limitar velocidad patinete electrico app",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Modos 6 / 15 / 20 / 25 km/h",
+    "realRangeKm": "Control parental por Bluetooth",
+    "tireType": "Configuración app oficial",
+    "dgtStatus": "Edad mínima 14–16 años según ciudad",
+    "weightKg": "Bloqueo PIN en app"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1449,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limitar la velocidad máxima de un patinete eléctrico desde su aplicación oficial debes emparejar el VMP por Bluetooth con el teléfono del adulto, acceder a los ajustes de modo de conducción (Segway-Ninebot permite fijar topes personalizados en el modo Sport o Estándar desde 10 hasta 25 km/h, mientras Xiaomi y NIU gestionan modos Eco/D/S y bloqueo por PIN). Si el menor tiene acceso físico al botón del manillar, recuerda activar el bloqueo de cambio de modo o vincular el patinete exclusivamente a tu cuenta principal.",
+  "comparisonTable": {
+    "caption": "Opciones de limitación de velocidad en las principales apps oficiales de VMP",
+    "headers": [
+      "Marca / App oficial",
+      "¿Permite fijar velocidad máxima exacta?",
+      "Modos predefinidos habituales",
+      "¿Bloqueo para que el menor no lo cambie?"
+    ],
+    "rows": [
+      [
+        "Segway-Ninebot (App Segway)",
+        "Sí (deslizador por km/h en modos D y S)",
+        "Peatón (5), Eco (15), Drive (20), Sport (25)",
+        "Sí, requiere app vinculada para editar el tope"
+      ],
+      [
+        "Xiaomi (Xiaomi Home)",
+        "Parcial (depende del modelo; por modos)",
+        "Peatón (6), Estándar D (20), Sport S (25)",
+        "No bloquea el botón físico del display"
+      ],
+      [
+        "NIU (NIU E-Scooter App)",
+        "Sí (Modo Custom configurable)",
+        "E-Save (15), Sport (25), Custom (6–25)",
+        "Sí, vinculación a cuenta + PIN"
+      ],
+      [
+        "Cecotec (App Bongo)",
+        "Por modos + crucero",
+        "Peatón (6), Confort (20), Sport (25)",
+        "Limitado (el botón del manillar cambia modo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Patinete Juvenil / Adulto Seguro",
+      "bestFor": "Adolescentes con edad legal (15–16+ años) que necesitan frenada estable y modos claros",
+      "priceRange": "499–549 € / $529–$589",
+      "keySpecs": [
+        "3 modos de velocidad (6 / 20 / 25 km/h)",
+        "Intermitentes integrados en manillar",
+        "Ruedas 10\" Tubeless de alta estabilidad",
+        "Freno tambor delantero + E-ABS trasero"
+      ],
+      "pros": [
+        "Aceleración progresiva y predecible en modo Estándar (20 km/h)",
+        "Intermitentes de serie que aumentan la visibilidad del menor en cruces",
+        "Freno de tambor delantero muy difícil de bloquear bruscamente por error"
+      ],
+      "cons": [
+        "Con doble pulsación en el botón central se puede pasar de D (20) a S (25)",
+        "19 kg de peso, pensado para jóvenes a partir de 15–16 años"
+      ],
+      "analysis": "Cuando un adolescente cumple la edad mínima municipal para conducir un VMP adulto, el Xiaomi Electric Scooter 4 Pro (2nd Gen) ofrece una curva de potencia muy dosificable gracias a su modo Estándar limitado a 20 km/h y a su freno delantero de tambor combinado con E-ABS trasero. Desde la app Xiaomi Home los padres pueden comprobar el kilometraje, activar la recuperación de energía en nivel alto (que frena suavemente al soltar el acelerador) y bloquear el motor electrónicamente cuando no debe usarse.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Control de Presión Seguro",
+      "bestFor": "Padres que revisan el estado mecánico del patinete juvenil cada fin de semana",
+      "priceRange": "39–49 € / $42–$52",
+      "keySpecs": [
+        "Lectura digital exacta en PSI y Bar",
+        "Parada automática programable",
+        "Batería recargable USB-C",
+        "Boquilla rápida sin pérdida de aire"
+      ],
+      "pros": [
+        "Permite que el propio adolescente revise las ruedas en 2 minutos sin errores",
+        "Evita pinchazos y pérdida de control por neumáticos desinflados"
+      ],
+      "cons": [
+        "No sirve como accesorio de limitación electrónica, sino de seguridad mecánica"
+      ],
+      "analysis": "Limitar la velocidad en la app no sirve de mucho si las ruedas del patinete van medio vacías. Con apenas 25 PSI en lugar de 45 PSI, el neumático flanea en las curvas y la distancia de frenado aumenta. Con el Xiaomi Portable Electric Air Compressor 2 puedes dejar memorizado el valor exacto en el modo patinete para que el mantenimiento semanal sea rápido y seguro.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-limitar-app-vs-modo-display",
+      "heading": "Diferencia entre cambiar de modo en el display y limitar desde la app",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los patinetes permiten alternar entre modo Peatón, Eco/Drive y Sport pulsando dos veces el botón de encendido del manillar. El problema para padres es evidente: si solo pones el patinete en modo Eco antes de entregarlo, el menor puede pulsar el botón dos veces a la vuelta de la esquina y volver a los 25 km/h.",
+        "La limitación real desde la aplicación oficial (disponible en marcas como Segway-Ninebot o NIU) modifica el techo electrónico interno de cada modo dentro de la controladora. Si reduces el límite del modo Sport a 18 km/h en la app, aunque el usuario cambie de modo en el manillar nunca superará esos 18 km/h mientras no se vuelva a conectar la app vinculada a tu teléfono."
+      ]
+    },
+    {
+      "id": "paso-a-paso-segway-niu-xiaomi",
+      "heading": "Cómo hacerlo paso a paso en Segway-Ninebot, NIU y Xiaomi Home",
+      "level": 2,
+      "paragraphs": [
+        "En la app oficial de Segway-Ninebot, enciende el patinete, conéctalo por Bluetooth a tu cuenta principal (nunca compartas la contraseña con el menor) y entra en Ajustes del vehículo > Modo de conducción / Velocidad máxima. Verás barras deslizantes para fijar el límite exacto en km/h de los modos Drive y Sport, por ejemplo dejando D en 15 km/h y S en 20 km/h.",
+        "En NIU E-Scooter App, dirígete a la pestaña de modo Custom, activa la limitación personalizada entre 6 y 25 km/h y guarda los cambios con el patinete encendido. En Xiaomi Home, la mayoría de modelos actuales solo permiten elegir entre modos fijos y activar el nivel alto de KERS (freno motor al soltar acelerador), que ayuda a contener la velocidad en bajadas suaves."
+      ],
+      "callout": {
+        "label": "Consejo Parental",
+        "text": "Activa el 'Arranque con impulso' (Kick-to-Start) en la app para que el acelerador no responda desde cero si el menor apoya el pie y pulsa el gatillo por accidente en un semáforo."
+      }
+    },
+    {
+      "id": "patinetes-infantiles-vs-vmp-adulto-limitado",
+      "heading": "Patinete infantil dedicado vs patinete adulto limitado por software",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir edades y pesos: para niños de 6 a 12 años no debes comprar un patinete de adulto de 18 kg y limitarlo a 15 km/h. Un chasis adulto tiene el manillar demasiado alto, una base pesada que puede lesionar el tobillo y frenos pensados para manos grandes.",
+        "Para menores de 14 años existen modelos específicos como la gama Segway Zing (C8, C10, C20), que pesan 8–10 kg, tienen manillar a su altura y limitan la velocidad de fábrica o mediante modos seguros a 14–16 km/h. Limitar un VMP adulto por app tiene sentido únicamente para adolescentes de 14 a 17 años en fase de aprendizaje o cuando la ordenanza local exige prudencia en zonas escolares."
+      ],
+      "bullets": [
+        "6 a 12 años: patinete infantil específico (ruedas 6–7\", peso < 10 kg, máx 14–16 km/h) solo en recintos cerrados o parques según ley.",
+        "14 a 16+ años: verificar edad mínima legal de tu municipio en España (habitualmente 15 o 16 años) antes de circular por calzada o carril bici."
+      ]
+    },
+    {
+      "id": "ajustes-seguridad-adicionales-app",
+      "heading": "Otros tres ajustes de la app que mejoran la seguridad del menor",
+      "level": 2,
+      "paragraphs": [
+        "Además de la velocidad máxima, las aplicaciones oficiales esconden tres parámetros muy útiles para principiantes. El primero es desactivar el control de crucero: mantener la velocidad constante sin pulsar el acelerador reduce los reflejos ante imprevistos.",
+        "El segundo es configurar la luz trasera en modo siempre encendido (no solo al frenar), aumentando la visibilidad diurna. El tercero es subir la intensidad de la frenada regenerativa (KERS) a nivel medio o alto para que el patinete retenga suavemente en cuanto el joven suelta el pulgar del acelerador."
+      ]
+    },
+    {
+      "id": "edad-minima-y-responsabilidad-legal",
+      "heading": "Normativa de edad mínima y responsabilidad civil",
+      "level": 2,
+      "paragraphs": [
+        "En España, la edad mínima para circular con un VMP por la vía pública no es uniforme en todo el país y depende de cada ordenanza municipal: ciudades como Madrid o Barcelona fijan el mínimo en 15 o 16 años, mientras otras permiten desde los 14 años con casco obligatorio.",
+        "Recuerda que los padres o tutores legales responden civilmente de los daños que cause un menor circulando en patinete. Por ello, además de limitar la velocidad en la app y exigir casco homologado, es muy recomendable incluir al menor en una póliza de seguro de responsabilidad civil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación práctica antes de entregar el patinete",
+    "paragraphs": [
+      "Vincula siempre el patinete a tu propio teléfono antes de regalárselo o prestárselo al menor. Si el joven lo empareja primero con su móvil, tendrá control total sobre los límites de velocidad y los modos de conducción.",
+      "Dedica media hora en un recinto cerrado sin tráfico a practicar frenadas de emergencia combinando freno mecánico y freno motor antes de permitirle circular por carril bici."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede limitar la velocidad de un patinete que no tiene Bluetooth ni app?",
+      "answer": "No desde el teléfono. En patinetes sin conectividad solo puedes seleccionar el modo Eco o 1 directamente en el display del manillar, lo cual el usuario puede cambiar en cualquier momento con una pulsación."
+    },
+    {
+      "question": "¿Qué pasa si el menor desinstala la app o intenta resetear el patinete?",
+      "answer": "En marcas como Segway-Ninebot y NIU el patinete queda vinculado a la cuenta en la nube del propietario original. Aunque alguien descargue la app en otro móvil, no podrá emparejarlo ni modificar el límite de velocidad sin desvincularlo primero desde tu cuenta."
+    },
+    {
+      "question": "¿Cuál es la velocidad recomendable para un adolescente principiante?",
+      "answer": "Durante las primeras dos semanas de uso conviene limitar la velocidad máxima a 15–18 km/h. Una vez domine la frenada progresiva, los giros sin perder equilibrio y la lectura del tráfico, puedes subir el tope a 20 km/h o al límite legal de 25 km/h."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-ninos-adolescentes",
+    "mejores-patinetes-electricos-ligeros-ciudad",
+    "protecciones-rodilleras-coderas-casco-menores-patinete",
+    "cuidar-bateria-patinete-infantil-periodos-sin-uso",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": 213,
+  "slug": "como-ajustar-freno-disco-mecanico-roza-no-frena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Cómo Ajustar un Freno de Disco Mecánico que Roza o No Frena Bien",
+  "metaDescription": "Guía técnica en español sobre como ajustar freno de disco patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como ajustar freno de disco patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como ajustar freno de disco patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Llave Allen 4 mm / 5 mm",
+    "realRangeKm": "Ajuste en 5 minutos",
+    "tireType": "Disco 110–140 mm",
+    "dgtStatus": "Doble freno obligatorio",
+    "weightKg": "Pastillas resina / semi-met."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1516,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar un freno de disco mecánico que roza o tiene poco mordiente en tu patinete eléctrico, afloja ligeramente los dos tornillos Allen de 5 mm que sujetan la pinza al chasis, mantén apretada la maneta de freno con fuerza para que la pinza se autocentre sobre el disco y vuelve a apretar los tornillos de forma alterna sin soltar la maneta. Si la maneta sigue blanda, acerca la pastilla fija interior con una llave Allen y tensa el cable prisionero.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de síntomas habituales en frenos de disco mecánicos de patinetes eléctricos",
+    "headers": [
+      "Síntoma observado",
+      "Causa más probable",
+      "Herramienta necesaria",
+      "Solución técnica directa"
+    ],
+    "rows": [
+      [
+        "Roce continuo (chirrido constante)",
+        "Pinza descentrada respecto al rotor",
+        "Llave Allen 5 mm",
+        "Aflojar pinza, frenar fuerte y apretar alternando"
+      ],
+      [
+        "Roce rítmico ('clic-clic' en un punto)",
+        "Disco de freno ligeramente doblado",
+        "Llave inglesa pequeña o enderezador",
+        "Marcar punto de roce y flexar suave en sentido opuesto"
+      ],
+      [
+        "Maneta llega hasta el puño y no frena",
+        "Cable destensado o pastillas gastadas",
+        "Llave Allen 4/5 mm + alicates",
+        "Acercar pastilla fija interior y tensar cable en pinza"
+      ],
+      [
+        "Chirrido agudo al frenar + poco agarre",
+        "Pastillas o disco contaminados con aceite",
+        "Alcohol isopropílico + lija fina",
+        "Limpiar disco, lijar pastillas o sustituirlas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Freno de Tambor Sin Desajustes",
+      "bestFor": "Quienes prefieren olvidarse de centrar pinzas de disco y buscan frenada sellada fiable",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Freno delantero de tambor sellado + E-ABS trasero",
+        "Motor 400W / 1000W pico",
+        "Batería 468 Wh (48V)",
+        "Homologado DGT con placa de marcaje"
+      ],
+      "pros": [
+        "El freno de tambor no se dobla con golpes al aparcar ni chirría bajo la lluvia",
+        "Mantenimiento casi nulo: solo girar una tuerca tensora cada varios meses",
+        "Combinación equilibrada con el freno motor regenerativo E-ABS"
+      ],
+      "cons": [
+        "No ofrece el mordiente seco inicial de un freno de disco hidráulico de gama alta",
+        "Cambiar zapatas internas tras miles de kilómetros es algo más laborioso que cambiar pastillas"
+      ],
+      "analysis": "Muchos usuarios que sufren desajustes constantes en frenos de disco mecánicos baratos acaban valorando la simplicidad del freno de tambor combinado con E-ABS. El Xiaomi Electric Scooter 4 Pro (2nd Gen) adopta precisamente esta arquitectura: al ir todo el mecanismo de fricción protegido dentro del buje de la rueda delantera, ni el polvo de obra, ni el agua de los charcos ni un golpe accidental en un aparcabicis pueden doblar un rotor ni contaminar pastillas. Si buscas un patinete diario sin visitas frecuentes al taller para centrar pinzas, es una referencia muy cómoda.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Revisión Completa de Seguridad",
+      "bestFor": "Combinar el ajuste de frenos con la presión correcta para reducir la distancia de frenado",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Control digital hasta 150 PSI",
+        "Batería interna USB-C de 2000 mAh",
+        "Auto-stop programable por rueda",
+        "Luz LED incorporada para trabajar en garajes"
+      ],
+      "pros": [
+        "Un neumático a 45–50 PSI evita que la rueda patine o flanee en frenadas de emergencia",
+        "Su luz LED ayuda a iluminar la pinza de freno si ajustas el patinete en el trastero",
+        "Compacto y rápido para revisar presión cada 15 días"
+      ],
+      "cons": [
+        "No incluye llaves Allen para mecánica",
+        "Requiere carga periódica por USB-C"
+      ],
+      "analysis": "De nada sirve dejar la pinza de freno perfectamente centrada si el neumático delantero va flojo a 25 PSI y pierde tracción al clavar la maneta. Mantener la presión exacta con el Xiaomi Portable Electric Air Compressor 2 garantiza que la huella de goma trabaje como debe en frenadas bruscas sobre asfalto mojado o pasos de cebra.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-freno-disco-mecanico",
+      "heading": "Cómo funciona un freno de disco mecánico de patinete (y por qué se desajusta)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los frenos hidráulicos de doble pistón, la inmensa mayoría de patinetes eléctricos urbanos monta pinzas mecánicas de un solo pistón móvil. Esto significa que, al apretar la maneta, solo la pastilla exterior se desplaza hacia dentro para empujar el disco contra la pastilla interior, que permanece fija.",
+        "Con el paso de los kilómetros, ambas pastillas se desgastan, el cable de acero se estira ligeramente y los baches pueden desplazar un milímetro la pinza sobre sus correderas. El resultado es doble: o bien el disco roza de forma molesta, o bien la maneta tiene demasiado recorrido muerto antes de empezar a frenar."
+      ],
+      "bullets": [
+        "Herramientas básicas necesarias: llaves Allen de 4 mm y 5 mm, y unos alicates.",
+        "Tiempo estimado de un ajuste completo: menos de 10 minutos.",
+        "Frecuencia recomendada de revisión: cada 300–500 km o tras cada caída o golpe."
+      ]
+    },
+    {
+      "id": "centrar-pinza-eliminar-roce-continuo",
+      "heading": "Paso 1: Centrar la pinza para eliminar el roce continuo",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el patinete elevado sobre un taburete o caja para que la rueda gire libremente en el aire. Gira la rueda con la mano y escucha si el roce es constante durante toda la vuelta o intermitente. Si es continuo, la pinza está descentrada.",
+        "Con una llave Allen de 5 mm, afloja media vuelta los dos tornillos verticales que fijan la pinza al adaptador del chasis, lo justo para que la pinza pueda moverse lateralmente con los dedos. A continuación, aprieta con fuerza la maneta de freno en el manillar y, sin soltarla en ningún momento, vuelve a apretar los dos tornillos poco a poco (un cuarto de vuelta cada uno de forma alterna) para que no se tuerza al hacer tope. Al soltar la maneta, la rueda debería girar libre sin rozar."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si tras centrar con la maneta sigue rozando ligeramente por un lado, inserta una tarjeta de visita o una galga fina entre el disco y la pastilla que roza antes de apretar la maneta para crear una holgura exacta de 0,3 mm."
+      }
+    },
+    {
+      "id": "ajustar-pastilla-fija-y-tensar-cable",
+      "heading": "Paso 2: Acercar la pastilla fija y tensar el cable si no frena bien",
+      "level": 2,
+      "paragraphs": [
+        "Si la maneta llega casi hasta el puño o tienes poca potencia de frenado, el error habitual es tirar únicamente del cable. Primero debes ajustar la pastilla fija interior: en la cara interna de la pinza (la que mira hacia los radios o el motor) verás una rosca con hueco Allen (normalmente de 5 mm). Gírala en sentido horario un par de clics hasta que la pastilla quede a menos de un milímetro del disco sin llegar a tocarlo.",
+        "Después, pasa al ajuste fino del cable. Si solo falta un poco de tensión, gira hacia fuera el tensor roscado que hay a la salida de la maneta del manillar (o en la entrada de la pinza). Si el cable está muy flojo, enrosca el tensor del manillar a tope hacia dentro, suelta el tornillo prisionero del brazo de la pinza, tira del cable con unos alicates manteniendo el brazo ligeramente levantado y vuelve a apretar el prisionero."
+      ]
+    },
+    {
+      "id": "enderezado-disco-doblado-y-limpieza",
+      "heading": "Paso 3: Qué hacer si el disco está alabeado o contaminado",
+      "level": 2,
+      "paragraphs": [
+        "Los discos de 110 a 140 mm de los patinetes son muy finos (unos 1,8 mm) y se doblan con facilidad al chocar contra bordillos o candados. Si al girar la rueda escuchas un 'clic-clic' en un único punto del giro, agáchate mirando la rendija de luz entre las pastillas y localiza hacia qué lado se desvía el rotor en ese punto.",
+        "Limpia primero el disco con alcohol isopropílico (nunca uses aceite ni limpiadores con silicona) y, utilizando una llave inglesa limpia bien cerrada sobre el borde del disco en la zona doblada, haz una presión muy suave en sentido contrario al roce hasta que gire recto."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-pastillas-de-freno",
+      "heading": "Cuándo sustituir las pastillas de freno y qué compuesto elegir",
+      "level": 2,
+      "paragraphs": [
+        "Mira por la parte superior de la pinza con una linterna: si el material de fricción de las pastillas tiene menos de 1 milímetro de grosor (casi al ras de la placa metálica de soporte), es momento de cambiarlas de inmediato antes de rayar el disco de acero.",
+        "Para uso urbano diario, las pastillas orgánicas (de resina) ofrecen una frenada silenciosa y progresiva desde frío; las semimetálicas duran más kilómetros y resisten mejor las bajadas largas, aunque pueden sonar algo más en días húmedos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Comprobación rápida de seguridad tras el ajuste",
+    "paragraphs": [
+      "Antes de salir a circular por la calle tras ajustar el freno, haz girar la rueda en el aire para confirmar que no hay frenado residual que consuma batería, y realiza dos o tres frenadas progresivas a baja velocidad en una zona segura para asentar las pastillas.",
+      "Recuerda que el freno de disco mecánico funciona mejor cuando se combina de forma equilibrada con el freno motor electrónico (E-ABS), evitando bloquear la rueda trasera en asfalto deslizante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué chirría muchísimo mi freno de disco aunque acabe de centrarlo?",
+      "answer": "Un chirrido agudo acompañado de poca frenada suele indicar contaminación por grasa, aceite de spray o cera en el disco y las pastillas. Limpia el disco con alcohol isopropílico y lija suavemente la superficie de las pastillas (o cámbialas si el aceite penetró en el compuesto)."
+    },
+    {
+      "question": "¿Cada cuántos kilómetros hay que ajustar un freno de disco mecánico?",
+      "answer": "Por lo general basta con dar un cuarto de vuelta a la pastilla fija interior y al tensor de la maneta cada 300 a 500 km para compensar el desgaste natural del ferodo."
+    },
+    {
+      "question": "¿Puedo poner un freno hidráulico si mi patinete lleva uno mecánico?",
+      "answer": "En muchos modelos sí es posible instalar una pinza semi-hidráulica (accionada por el mismo cable mecánico pero con doble pistón hidráulico interno, como las XTech HB100) usando el adaptador adecuado, mejorando mucho el tacto sin cambiar cables ni manetas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "seguridad-cargar-bateria-patinete-casa-incendios",
+    "como-balancear-calibrar-celdas-bateria-bms",
+    "por-que-patinete-no-enciende-cargador-luz-verde",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

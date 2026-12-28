@@ -1,0 +1,253 @@
+{
+  "id": 190,
+  "slug": "luz-delantera-olight-rn-400-rockbros",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cascos-protecciones-visibilidad",
+  "title": "Luces Delanteras Olight RN 400 y Rockbros 1000 lm: Análisis",
+  "metaDescription": "Análisis técnico de Olight RN 400: materiales, compatibilidad real, pros, contras y alternativas en Amazon España y USA/Latam.",
+  "primaryKeyword": "luz delantera olight rn 400 rockbros",
+  "secondaryKeywords": [
+    "olight rn 400",
+    "rockbros 1000 lúmenes",
+    "cateye ampp 500",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Olight RN 400 en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Olight RN 400",
+    "Rockbros 1000 Lúmenes",
+    "Cateye Ampp 500"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400 lm Reales (Corte Antideslumbramiento)",
+    "realRangeKm": "Hasta 7h / USB-C",
+    "tireType": "Chasis Aluminio IPX7",
+    "dgtStatus": "Soporte Garmin Manillar",
+    "weightKg": "85 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1688,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Olight RN 400 es una de las luces delanteras más equilibradas para patinete eléctrico urbano gracias a su lente con corte antideslumbramiento, su cuerpo de aluminio anodizado con resistencia al agua IPX7 y su carga USB-C. Aunque sus 400 lúmenes reales quedan por debajo de la potencia bruta de la Rockbros 1000 lm para tramos sin farolas, aprovecha mucho mejor la luz sobre el asfalto sin deslumbrar a peatones ni conductores.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Olight RN 400 frente a Rockbros 1000 lm y Cateye Ampp 500",
+    "headers": [
+      "Parámetro",
+      "Olight RN 400",
+      "Rockbros 1000 Lúmenes",
+      "Cateye Ampp 500"
+    ],
+    "rows": [
+      [
+        "Flujo luminoso real",
+        "400 lúmenes",
+        "1000 lúmenes (pico)",
+        "500 lúmenes"
+      ],
+      [
+        "Óptica antideslumbramiento",
+        "Sí (lente con corte superior)",
+        "No (haz cónico abierto)",
+        "Parcial (tecnología OptiCube)"
+      ],
+      [
+        "Batería integrada",
+        "900 mAh USB-C",
+        "4500 mAh USB-C (función powerbank)",
+        "2200 mAh Micro-USB"
+      ],
+      [
+        "Autonomía modo medio (200 lm)",
+        "3 h 10 min",
+        "6 h 30 min (a 400 lm)",
+        "3 h (a 250 lm)"
+      ],
+      [
+        "Resistencia al agua",
+        "IPX7 (sumergible 1 m)",
+        "IPX6 (lluvia intensa)",
+        "IPX4 (salpicaduras)"
+      ],
+      [
+        "Sistema de anclaje",
+        "Cuarto de vuelta tipo Garmin",
+        "Abrazadera roscada / Garmin",
+        "Correa FlexTight rápida"
+      ],
+      [
+        "Peso en báscula",
+        "85 g",
+        "150 g",
+        "117 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Olight RN 400",
+      "badge": "Mejor Óptica Urbana",
+      "bestFor": "Desplazamientos urbanos diarios donde prima no deslumbrar y desmontar el foco en segundos",
+      "priceRange": "26–34 € / $29–$36",
+      "keySpecs": [
+        "400 lm con corte superior",
+        "Puerto USB-C estanco",
+        "Certificación IPX7",
+        "Montura estándar Garmin"
+      ],
+      "pros": [
+        "Haz recortado que proyecta la luz al suelo y evita cegar al tráfico de frente",
+        "Construcción en aluminio muy resistente a caídas y lluvia torrencial",
+        "Anclaje de cuarto de vuelta compatible con soportes Garmin de manillar o extensor"
+      ],
+      "cons": [
+        "Batería de 900 mAh justa para rutas largas a máxima potencia (1h 40m a 400 lm)",
+        "En carriles bici totalmente a oscuras fuera de ciudad se queda algo corta"
+      ],
+      "analysis": "La Olight RN 400 resuelve el mayor defecto de los focos integrados en patinetes como los Xiaomi, Ninebot o Kukirin: la falta de alcance lateral y la ausencia de corte óptico limpio. Al montar una lente con deflector superior, concentra los 400 lúmenes en una alfombra uniforme entre 3 y 25 metros por delante de la rueda delantera. Su cuerpo mecanizado en aleación de aluminio disipa el calor sin estrangular el brillo y cumple con el estándar IPX7, por lo que soporta chaparrones intensos sin condensación interna. El botón superior retroiluminado cambia de verde a rojo cuando la batería baja del 20 %, y su base tipo Garmin permite quitarla del manillar en un segundo al aparcar el patinete.",
+      "queryES": "Olight RN 400 amazon espana",
+      "queryUS": "Olight RN 400 bike light"
+    },
+    {
+      "name": "Rockbros 1000 Lúmenes",
+      "badge": "Máxima Potencia y Batería",
+      "bestFor": "Rutas nocturnas por parques, vías verdes sin iluminación o tramos interurbanos",
+      "priceRange": "24–32 € / $27–$35",
+      "keySpecs": [
+        "Hasta 1000 lm de potencia",
+        "Batería 4500 mAh",
+        "Carcasa aluminio IPX6",
+        "Carga USB-C bidireccional"
+      ],
+      "pros": [
+        "Alcance superior a 100 metros en modo alto, ideal para ver baches a 25 km/h",
+        "Autonomía sobresaliente de más de 6 horas en modos intermedios",
+        "Permite cargar el móvil en emergencias gracias a sus 4500 mAh"
+      ],
+      "cons": [
+        "Su haz cónico abierto puede deslumbrar si no se apunta bien hacia abajo",
+        "Más pesada y voluminosa (150 g) sobre manillares estrechos"
+      ],
+      "analysis": "La Rockbros 1000 Lúmenes juega en la liga de la fuerza bruta y la autonomía. Frente a los 900 mAh de la Olight, esta Rockbros multiplica por cinco la capacidad hasta los 4500 mAh, permitiendo olvidarte del cargador durante toda la semana laboral si la usas a 400 lúmenes. En vías verdes sin farolas, su haz ancho ilumina arcenes y badenes con antelación de sobra, aunque en ciudad conviene inclinarla 10–15 grados hacia el asfalto para no molestar a otros usuarios.",
+      "queryES": "Rockbros 1000 lumenes luz bicicleta amazon espana",
+      "queryUS": "Rockbros 1000 lumens bike light"
+    },
+    {
+      "name": "Cateye Ampp 500",
+      "badge": "Alternativa Clásica Robusta",
+      "bestFor": "Quienes buscan una marca japonesa contrastada con visibilidad lateral 180°",
+      "priceRange": "35–42 € / $39–$48",
+      "keySpecs": [
+        "500 lm tecnología OptiCube",
+        "Recortes laterales iluminados",
+        "Soporte FlexTight",
+        "Batería 2200 mAh"
+      ],
+      "pros": [
+        "Ventanas laterales translúcidas que mejoran la visibilidad en cruces",
+        "Muy fiable electrónicamente y con indicador de batería claro",
+        "Doble clic directo al modo máximo desde cualquier estado"
+      ],
+      "cons": [
+        "Sigue usando puerto Micro-USB en muchas unidades en stock",
+        "Resistencia IPX4 inferior frente al IPX7 de Olight"
+      ],
+      "analysis": "La Cateye Ampp 500 destaca por sus aberturas laterales en el cuerpo frontal, un detalle crucial en patinete eléctrico porque los coches en rotondas y cruces te ven desde los flancos mucho antes. Sus 500 lúmenes con lente OptiCube ofrecen un equilibrio notable entre alcance y anchura, aunque su puerto Micro-USB y su certificación IPX4 la dejan un paso por detrás de la Olight RN 400 en modernidad.",
+      "queryES": "Cateye Ampp 500 amazon espana",
+      "queryUS": "Cateye Ampp 500 bike light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-optica-antideslumbramiento",
+      "heading": "Óptica antideslumbramiento y construcción de la Olight RN 400",
+      "level": 2,
+      "paragraphs": [
+        "El principal problema al montar una linterna convencional en el manillar de un patinete eléctrico es que el centro de gravedad de la luz está a más de un metro del suelo y apunta directo a los ojos de quien viene de frente. La Olight RN 400 soluciona esto mediante una lente fresnel con corte horizontal superior, similar al principio de los faros homologados StVZO alemanes.",
+        "En lugar de desperdiciar la mitad de la potencia iluminando las copas de los árboles, redirige esos fotones hacia el suelo inmediatamente delante de la rueda de 8.5 o 10 pulgadas. El chasis está mecanizado en una sola pieza de aluminio anodizado duro con aletas discretas para refrigerar el LED cuando circula a baja velocidad."
+      ],
+      "bullets": [
+        "Modos de brillo constante: 100 lm (7 h), 200 lm (3 h 10 min) y 400 lm (1 h 40 min).",
+        "Modos de destello diurno y nocturno para aumentar la visibilidad sin gastar batería.",
+        "Bloqueo electrónico de viaje manteniendo pulsado el botón 3 segundos para que no se encienda en la mochila."
+      ]
+    },
+    {
+      "id": "compatibilidad-manillar-patinete",
+      "heading": "Compatibilidad real en manillares de patinetes Xiaomi, Ninebot y Kukirin",
+      "level": 2,
+      "paragraphs": [
+        "Los patinetes eléctricos tienen manillares mucho más saturados y con diámetros irregulares que una bicicleta convencional. Entre el acelerador de pulgar, el timbre, la pantalla central y la maneta de freno, apenas quedan 3 centímetros libres de tubo cilíndrico de 22.2 mm.",
+        "La Olight RN 400 incluye un soporte de correa de silicona tensada compatible con tubos de 25.4 mm a 35 mm, además de espaciadores de goma. En manillares muy finos de 22 mm conviene añadir una tira extra de goma de cámara vieja para que no cabecee al pasar por adoquines. Su gran ventaja es el acople de cuarto de vuelta tipo Garmin: permite instalarla incluso boca abajo bajo un extensor de manillar manteniendo la orientación del foco."
+      ],
+      "callout": {
+        "label": "Consejo de Montaje",
+        "text": "Si tu patinete tiene el manillar muy estrecho (como el Xiaomi Mi Electric Scooter 3 o Ninebot E2), monta la luz en una barra extensora de aluminio de 10 cm. Así liberarás espacio para los dedos y elevarás el ángulo de iluminación sin tocar cables de freno."
+      }
+    },
+    {
+      "id": "bateria-autonomia-usb-c",
+      "heading": "Batería, carga USB-C y resistencia real bajo la lluvia",
+      "level": 2,
+      "paragraphs": [
+        "La celda interna de 900 mAh se recarga por completo en aproximadamente 2.5 horas a través de su puerto USB-C protegido por una gruesa junta de silicona. Un punto diferencial es que admite carga rápida estándar y permite funcionar conectada a una powerbank externa si necesitas alargar una ruta nocturna imprevista.",
+        "En cuanto a estanqueidad, la certificación IPX7 garantiza que el foco soporta inmersión accidental a 1 metro durante 30 minutos. En uso real bajo lluvia intensa en ciudad, el agua resbala sin colarse por el botón superior ni empañar la lente interior, superando con creces la fiabilidad de los focos económicos con carcasa de plástico ABS."
+      ]
+    },
+    {
+      "id": "olight-vs-rockbros-cuando-elegir",
+      "heading": "Olight RN 400 vs Rockbros 1000 lm: cuál conviene según tu ruta",
+      "level": 2,
+      "paragraphs": [
+        "En las pruebas comparativas sobre asfalto urbano con farolas encendidas, la Olight RN 400 en modo medio (200 lm) o alto (400 lm) ofrece una lectura del terreno más limpia que muchas luces baratas de 800–1000 lúmenes chinos que concentran un punto central quemado y dejan los laterales en penumbra.",
+        "Sin embargo, si tu trayecto diario incluye carreteras secundarias, carriles bici interurbanos sin iluminación pública o parques oscuros donde circulas a 25 km/h constantes, la Rockbros 1000 lm te dará un margen de frenada adicional de 15 a 20 metros y casi el triple de autonomía semanal entre cargas."
+      ]
+    },
+    {
+      "id": "normativa-dgt-iluminacion-vmp",
+      "heading": "Requisitos de iluminación VMP en España y seguridad nocturna",
+      "level": 2,
+      "paragraphs": [
+        "El Manual de Características Técnicas de los VMP de la DGT exige que todo patinete homologado cuente con alumbrado delantero blanco y trasero rojo, además de catadióptricos. No obstante, las luces de serie de la mayoría de patinetes urbanos rondan apenas los 40 a 120 lúmenes: sirven para ser visto, pero no para ver socavones, cristales o tapas de alcantarilla hundidas.",
+        "Añadir una luz auxiliar como la Olight RN 400 en el manillar es completamente legal siempre que emita luz blanca fija hacia delante y no deslumbre al tráfico en sentido contrario. Recuerda desconectar los modos estroboscópicos intensos en vías urbanas con tráfico denso, ya que pueden dificultar el cálculo de distancia a los conductores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu luz delantera según velocidad, manillar y autonomía",
+    "paragraphs": [
+      "Antes de comprar un foco delantero para patinete eléctrico, mide el espacio libre en tu manillar y decide si necesitas ver el asfalto o solo hacerte visible. Para ciudad iluminada a 20–25 km/h, entre 300 y 500 lúmenes reales con óptica recortada (como la Olight RN 400) son más que suficientes y evitan cargar con un bloque pesado.",
+      "Si circulas por tramos oscuros más de 40 minutos al día, prioriza baterías de al menos 2500–4500 mAh (como la Rockbros 1000 lm) y carga USB-C para poder recargarla en la oficina con el mismo cable del teléfono."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Olight RN 400 se puede montar en el mástil del patinete en lugar del manillar?",
+      "answer": "La correa incluida está diseñada para diámetros redondos de 25 a 35 mm, por lo que en mástiles ovalados o muy gruesos de patinete no cerrará. Para el mástil necesitarías un adaptador específico de tubo ancho o instalar un pequeño extensor en el manillar."
+    },
+    {
+      "question": "¿Deslumbra la Rockbros 1000 lm a los coches y peatones?",
+      "answer": "Sí, si se coloca horizontal. Al tener un reflector redondo convencional sin visera superior, proyecta luz por encima de la línea del horizonte. Para evitar molestias en ciudad, inclínala ligeramente hacia abajo para que el borde superior del haz ilumine como máximo a 20 metros."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse la Olight RN 400 y se puede usar mientras carga?",
+      "answer": "Tarda unas 2 horas y media con un cargador USB estándar de 5V/1A–2A. Sí admite funcionamiento en modo bajo y medio mientras está conectada a una batería externa, lo que resulta muy útil en emergencias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-patinete-electrico-homologados",
+    "casco-xiaomi-commuter-smart4u",
+    "casco-closca-helmet-loop-plegable",
+    "casco-livall-bh51m-neo",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

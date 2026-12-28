@@ -1,0 +1,253 @@
+{
+  "id": 193,
+  "slug": "niu-kqi-100p",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "NIU KQi 100P: Análisis del Urbano con Suspensión Delantera",
+  "metaDescription": "Análisis técnico de NIU KQi 100P: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "niu kqi 100p analisis",
+  "secondaryKeywords": [
+    "niu kqi 100p",
+    "segway ninebot e2 pro e",
+    "xiaomi electric scooter 4 lite (2nd gen)",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto NIU KQi 100P en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "NIU KQi 100P",
+    "Segway Ninebot E2 Pro E",
+    "Xiaomi Electric Scooter 4 Lite (2nd Gen)"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "300W / 600W pico",
+    "realRangeKm": "18–23 km reales (243 Wh)",
+    "tireType": "9.5\" x 2.3\" Neumático con cámara",
+    "dgtStatus": "Homologado DGT (Versión ES)",
+    "weightKg": "17.3 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1642,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El NIU KQi 100P es el patinete urbano de acceso más cómodo de su rango de precio gracias a su horquilla delantera de doble tubo con 36 mm de recorrido, un detalle inédito por debajo de los 350 €. Monta un motor trasero de 300W nominales (600W pico) que ofrece buen tacto en llano y pendientes suaves del 12–15 %, pero su batería de 243 Wh limita la autonomía real a unos 18–23 km con un conductor de 75 kg.",
+  "comparisonTable": {
+    "caption": "NIU KQi 100P frente a sus rivales directos de gama de entrada urbana",
+    "headers": [
+      "Especificación",
+      "NIU KQi 100P",
+      "Segway Ninebot E2 Pro E",
+      "Xiaomi 4 Lite (2nd Gen)"
+    ],
+    "rows": [
+      [
+        "Motor nominal / pico",
+        "300W / 600W (trasero)",
+        "350W / 750W (trasero)",
+        "300W / 390W (delantero)"
+      ],
+      [
+        "Batería real (Wh)",
+        "243 Wh (48V 5.2Ah)",
+        "275 Wh (36V 7.65Ah)",
+        "216 Wh (36V 6Ah)"
+      ],
+      [
+        "Autonomía real (75 kg)",
+        "18–23 km",
+        "22–27 km",
+        "16–20 km"
+      ],
+      [
+        "Suspensión",
+        "Horquilla delantera 36 mm",
+        "No (solo neumáticos)",
+        "No (solo neumáticos)"
+      ],
+      [
+        "Neumáticos",
+        "9.5\" x 2.3\" con cámara",
+        "10\" Tubeless antipinchazos",
+        "10\" con cámara"
+      ],
+      [
+        "Frenos",
+        "Tambor delantero + E-ABS trasero",
+        "Tambor delantero + E-ABS trasero",
+        "Tambor trasero + E-ABS delantero"
+      ],
+      [
+        "Peso",
+        "17.3 kg",
+        "18.8 kg",
+        "16.2 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "NIU KQi 100P",
+      "badge": "Mejor Confort de Entrada",
+      "bestFor": "Trayectos urbanos cortos y medios (hasta 15 km/día) sobre asfalto bacheado o adoquines",
+      "priceRange": "299–349 € / $329–$369",
+      "keySpecs": [
+        "Horquilla delantera 36 mm",
+        "Arquitectura 48V 243 Wh",
+        "Motor trasero 600W pico",
+        "Manillar ancho 54 cm"
+      ],
+      "pros": [
+        "Suspensión delantera real que absorbe juntas de dilatación, adoquines y aceras",
+        "Arquitectura de 48V que mantiene la fuerza en cuestas incluso con poca batería",
+        "Manillar ancho de 54 cm e intermitentes integrados en los puños (muy estable)"
+      ],
+      "cons": [
+        "Batería de 243 Wh justa si recorres más de 20 km diarios sin cargar",
+        "Neumáticos de 9.5\" con cámara (más expuestos a pinchazos si no vigilas la presión)"
+      ],
+      "analysis": "El NIU KQi 100P rompe el molde de los patinetes básicos rígidos. Mientras casi todos sus competidores por debajo de 350 € obligan a absorber cada grieta con las rodillas, NIU ha integrado una horquilla telescópica de doble tubo con 36 mm de recorrido real que transforma la conducción en ciudad. Su sistema eléctrico trabaja a 48V (frente a los 36V habituales en esta gama), lo que permite al motor trasero de 300W nominales entregar picos de 600W con menor caída de rendimiento cuando la batería baja del 40 %. A esto se suma un manillar ancho de 54 cm con intermitentes en los extremos y freno de tambor delantero sellado que no requiere ajustes constantes de pastillas.",
+      "queryES": "NIU KQi 100P amazon espana",
+      "queryUS": "NIU KQi 100P electric scooter"
+    },
+    {
+      "name": "Segway Ninebot E2 Pro E",
+      "badge": "Mejor Autonomía y Tubeless",
+      "bestFor": "Quienes priorizan ruedas sin cámara con gel y unos kilómetros extra frente a la suspensión",
+      "priceRange": "349–399 € / $379–$429",
+      "keySpecs": [
+        "Motor 350W / 750W pico",
+        "Ruedas 10\" Tubeless",
+        "Control de tracción TCS",
+        "275 Wh de batería"
+      ],
+      "pros": [
+        "Neumáticos de 10 pulgadas tubeless mucho más resistentes a pinchazos",
+        "Mayor par motor (750W pico) para cuestas del 18 %",
+        "Control de tracción TCS útil sobre pasos de cebra mojados"
+      ],
+      "cons": [
+        "Carece de suspensión delantera mecánica",
+        "1.5 kg más pesado que el NIU KQi 100P"
+      ],
+      "analysis": "El Segway Ninebot E2 Pro E es el rival más duro del NIU KQi 100P. No tiene horquilla de suspensión, pero compensa parte de las vibraciones con neumáticos tubeless de 10 pulgadas y ofrece un motor ligeramente más capaz (750W pico) y 32 Wh adicionales de batería. Si tu ruta tiene cuestas pronunciadas y prefieres olvidarte de cambiar cámaras, el E2 Pro E es una alternativa muy sólida.",
+      "queryES": "Segway Ninebot E2 Pro E amazon espana",
+      "queryUS": "Segway Ninebot E2 Pro E electric scooter"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Lite (2nd Gen)",
+      "badge": "Más Ligero y Económico",
+      "bestFor": "Combinar con metro o autobús y subir escaleras a diario con presupuesto ajustado",
+      "priceRange": "269–299 € / $299–$329",
+      "keySpecs": [
+        "Peso ligero 16.2 kg",
+        "Motor 300W / 390W pico",
+        "Ruedas 10\" con cámara",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "1.1 kg más ligero que el NIU y 2.6 kg menos que el Segway",
+        "Repuestos universales fáciles de encontrar en cualquier tienda",
+        "Precio habitualmente por debajo de los 300 €"
+      ],
+      "cons": [
+        "Motor delantero de solo 390W pico que sufre en rampas >12 %",
+        "Sin suspensión y autonomía real corta (16–20 km)"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Lite (2nd Gen) juega la baza del peso contenido (16.2 kg) y el precio ajustado. Sin embargo, su motor delantero de 390W pico pierde tracción con facilidad en asfalto mojado y queda claramente por detrás del empuje trasero de 600W del NIU KQi 100P.",
+      "queryES": "Xiaomi Electric Scooter 4 Lite 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Lite 2nd Gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-suspension-y-plegado",
+      "heading": "Chasis, suspensión delantera de 36 mm y sistema de plegado",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento del NIU KQi 100P es su tren delantero. La horquilla de doble tubo con 36 mm de recorrido filtra con eficacia las tapas de alcantarilla, los rebajes mal ejecutados de los carriles bici y el empedrado ligero. Aunque el eje trasero sigue siendo rígido, quitar el golpe seco de las muñecas reduce notablemente la fatiga en trayectos de 20 minutos.",
+        "El mástil mantiene el diseño inclinado hacia delante característico de NIU (75°), lo que aporta una geometría de dirección muy aplomada a 25 km/h. El manillar mide 54 cm de ancho —bastante más generoso que los 43–47 cm de otros urbanos— e integra intermitentes LED en los extremos accionables desde un botón en el puño izquierdo. Su mecanismo de plegado bloquea mediante un pestillo lateral seguro, aunque sus 17.3 kg requieren algo de esfuerzo si subes varios pisos sin ascensor."
+      ],
+      "bullets": [
+        "Plataforma (deck) antideslizante de goma lavable con 15.5 cm de anchura útil.",
+        "Certificación de resistencia al agua IP55 en chasis y batería.",
+        "Pata de cabra lateral estable con goma protectora."
+      ]
+    },
+    {
+      "id": "motor-48v-y-cuestas",
+      "heading": "Motor trasero de 48V y comportamiento real en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de casi todos los patinetes económicos que funcionan a 36V, el NIU KQi 100P emplea un sistema de 48V con motor situado en la rueda trasera de 300W nominales y 600W pico. La tracción trasera mejora el reparto de pesos al acelerar y evita que la rueda patine al arrancar sobre pintura vial húmeda.",
+        "En llano alcanza los 25 km/h legales con solvencia y sin tirones bruscos gracias a un acelerador de pulgar bien calibrado. En pendientes del 10 % al 12 % mantiene velocidades de 18–21 km/h con un usuario de 75 kg; en rampas sostenidas del 15 % cae a 13–15 km/h, cumpliendo con dignidad para su segmento urbano."
+      ]
+    },
+    {
+      "id": "bateria-243wh-autonomia-real",
+      "heading": "Batería de 243 Wh: autonomía real y tiempos de carga",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde NIU ha recortado costes para ofrecer suspensión a precio de entrada. El pack de baterías es de 48V y 5.2Ah, lo que arroja exactamente 243 Wh de energía almacenada. Aunque el fabricante anuncia hasta 29 km en condiciones ideales (modo Eco, 15 km/h, terreno llano y piloto ligero), la realidad urbana en modo Sport a 25 km/h es distinta.",
+        "Con un conductor de 75–80 kg, tráfico con semáforos y alguna pendiente moderada, la autonomía real se sitúa entre 18 y 23 km antes de que el patinete entre en modo ahorro. Si haces 6–8 km de ida y otros tantos de vuelta, llegarás a casa con margen; si superas los 20 km diarios, necesitarás cargar en el trabajo. El cargador incluido de 48V tarda unas 6 horas en completar del 0 al 100 %."
+      ],
+      "callout": {
+        "label": "Diferencia KQi 100P vs KQi 100F",
+        "text": "En Amazon verás también el NIU KQi 100F: comparte exactamente la misma batería de 243 Wh, motor y suspensión, pero añade manillar plegable para meterlo en maleteros estrechos o bajo el escritorio por unos 40–50 € más."
+      }
+    },
+    {
+      "id": "frenos-neumaticos-y-app",
+      "heading": "Frenos, neumáticos de 9.5 pulgadas y app NIU",
+      "level": 2,
+      "paragraphs": [
+        "La frenada combina un freno de tambor mecánico en la rueda delantera con freno motor regenerativo (E-ABS) en la trasera, todo gobernado desde una única maneta en el manillar izquierdo. El tambor delantero está completamente sellado frente al polvo y el agua, ofrece una mordida progresiva que no bloquea en seco y prácticamente no exige mantenimiento durante miles de kilómetros.",
+        "Las ruedas son de 9.5 x 2.3 pulgadas con cámara de aire. Aportan buen agarre en curva gracias a su balón ancho, pero exigen revisar la presión cada 15 días (45–50 PSI) para prevenir pinchazos por pellizco. La aplicación móvil de NIU permite bloquear el motor por Bluetooth, ajustar la intensidad de la frenada regenerativa y consultar estadísticas de recorrido."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "Para quién sí y para quién no merece la pena el NIU KQi 100P",
+      "level": 2,
+      "paragraphs": [
+        "El NIU KQi 100P es una compra maestra si buscas tu primer patinete serio por menos de 350 €, tus trayectos diarios no superan los 15–18 km totales y circulas por calles con pavimento irregular donde la suspensión delantera marca una diferencia enorme frente a Xiaomi 4 Lite o Ninebot E2.",
+        "En cambio, descártalo si pesas más de 95 kg y tienes cuestas largas del 18–20 % en tu ruta, o si necesitas hacer 28–30 km reales sin enchufe intermedio. En esos casos, te compensará subir un peldaño hacia modelos de 450–500 Wh."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el NIU KQi 100P en Amazon",
+    "paragraphs": [
+      "Asegúrate de seleccionar la versión europea (con velocidad limitada a 25 km/h y certificación VMP si circulas en España), ya que en Amazon a veces aparecen fichas de versión norteamericana (28 km/h / 17.4 mph) que no disponen de placa DGT española.",
+      "Añade a tu carrito un inflador portátil digital y un bote de líquido antipinchazos preventivo para cámaras de aire: con esos dos accesorios mantendrás las ruedas de 9.5\" libres de averías durante todo el año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El NIU KQi 100P está homologado por la DGT en España?",
+      "answer": "Sí, la versión comercializada oficialmente en España y Europa (KQi 100P versión ES/EU) cuenta con certificado VMP de la DGT, placa metálica identificativa en el chasis y limitación de fábrica a 25 km/h."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el NIU KQi 100P y el NIU KQi2 Pro?",
+      "answer": "El KQi 100P incorpora suspensión delantera de 36 mm, intermitentes y sistema de 48V, pero tiene menos batería (243 Wh frente a 365 Wh del KQi2 Pro) y ruedas con cámara en lugar de las 10\" tubeless del KQi2 Pro."
+    },
+    {
+      "question": "¿Soporta lluvia ligera el NIU KQi 100P?",
+      "answer": "Cuenta con certificación IP55, superior al IPX4 habitual en su precio, por lo que resiste salpicaduras y lluvia moderada sin problemas, aunque siempre conviene evitar charcos profundos que cubran el eje del motor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": 253,
+  "slug": "que-hacer-si-patinete-se-ha-mojado-agua-dentro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Qué Hacer Paso a Paso si tu Patinete Eléctrico Se Ha Mojado por Dentro",
+  "metaDescription": "Guía técnica en español sobre que hacer si se moja patinete electrico lluvia: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "que hacer si se moja patinete electrico lluvia",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre que hacer si se moja patinete electrico lluvia",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Protocolo emergencia IPX4/IPX5",
+    "realRangeKm": "Evita cortocircuito en BMS",
+    "tireType": "Secado 48–72h + alcohol isopropílico",
+    "dgtStatus": "Seguridad eléctrica batería Li-ion",
+    "weightKg": "Sin enchufar al cargador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1613,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu patinete eléctrico se ha mojado por dentro tras rodar bajo lluvia intensa o cruzar un charco profundo, apágalo de inmediato, NO lo enchufes al cargador bajo ningún concepto y colócalo en un lugar seco y ventilado. Abre la tapa inferior de la batería, desconecta el conector XT60/XT30 del BMS para cortar la tensión, seca el agua visible con papel absorbente, limpia cualquier rastro de corrosión con alcohol isopropílico 99% y deja ventilar 48 a 72 horas antes de volver a encenderlo.",
+  "comparisonTable": {
+    "caption": "Grado de riesgo y actuación según la zona donde haya entrado agua",
+    "headers": [
+      "Componente afectado",
+      "Síntoma habitual",
+      "Nivel de riesgo",
+      "Acción inmediata recomendada"
+    ],
+    "rows": [
+      [
+        "Pantalla / Dashboard superior",
+        "No apaga, botones locos, vaho",
+        "Medio",
+        "Desmontar embellecedor, secar y aplicar alcohol isopropílico"
+      ],
+      [
+        "Compartimento batería y BMS",
+        "Chispazos, olor a ozono, corte total",
+        "Crítico",
+        "Desconectar batería de controladora, NO cargar, secado 72h"
+      ],
+      [
+        "Controladora (ESC)",
+        "Error de comunicación, rueda frenada",
+        "Alto",
+        "Desconectar, limpiar placa con limpiador de contactos y secar"
+      ],
+      [
+        "Motor hub en rueda",
+        "Ruido áspero o fallo sensor Hall",
+        "Medio-Alto",
+        "Abrir tapa lateral del motor, secar bobinado y revisar rodamientos"
+      ],
+      [
+        "Puerto de carga",
+        "Chispazo al acercar el cargador",
+        "Alto",
+        "Secar con aire frío y bastoncillo; revisar fusible/BMS antes de cargar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD-40 Specialist Limpiador de Contactos",
+      "badge": "Rescate Electrónica",
+      "bestFor": "Desplazar humedad residual y evitar sulfatación en placas PCB, dashboard y conectores tras lluvia",
+      "priceRange": "9–13 € / $10–$14",
+      "keySpecs": [
+        "Spray dieléctrico de evaporación rápida sin residuos",
+        "Seguro en placas electrónicas, conectores JST y plásticos",
+        "Disuelve humedad y sales minerales antes de que oxiden el cobre",
+        "Bote de 250–400 ml con cánula de precisión"
+      ],
+      "pros": [
+        "Detiene la corrosión electrolítica en placas de dashboard y controladora",
+        "Se evapora en segundos sin dejar película grasa ni conductiva",
+        "Mucho más cómodo y preciso que un bote abierto de alcohol"
+      ],
+      "cons": [
+        "No repara pistas ya quemadas por un cortocircuito previo",
+        "Debe aplicarse siempre con la batería desconectada"
+      ],
+      "analysis": "Cuando entra agua de lluvia en el display superior o en los conectores de la controladora, el problema no es solo el agua limpia, sino las sales y suciedad del asfalto que dejan residuos conductores incluso después de evaporarse. Un limpiador de contactos electrónicos de secado rápido (como el WD-40 Specialist Limpiador de Contactos, que NO es el multiusos clásico) desplaza la humedad atrapada bajo los microchips SMD y limpia el sulfato incipiente en segundos. Aplicarlo tras desconectar la batería suele salvar pantallas y conectores de sensores Hall antes de que el óxido verde los inutilice.",
+      "queryES": "WD-40 Specialist Limpiador de Contactos 400ml",
+      "queryUS": "WD-40 Specialist Contact Cleaner spray"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Mejor Protección IPX4/IPX5",
+      "bestFor": "Quienes buscan un patinete urbano con sellado de fábrica más fiable frente a salpicaduras",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Chasis con certificación de resistencia al agua IPX4 (batería IPX6 en pack interno)",
+        "Freno delantero de tambor sellado menos sensible al barro",
+        "Neumáticos 10\" tubeless con gel antipinchazos",
+        "Motor 400W / 1000W pico con homologación DGT"
+      ],
+      "pros": [
+        "Pack de batería sellado internamente para reducir riesgos ante salpicaduras",
+        "Puerto de carga elevado con tapón de goma de ajuste firme",
+        "Sin pinza de disco trasera expuesta a charcos sucios"
+      ],
+      "cons": [
+        "IPX4/IPX5 no significa sumergible: no apto para charcos que cubran la tabla",
+        "Si falla el sello por un golpe inferior, la garantía no cubre daños por agua"
+      ],
+      "analysis": "Ningún patinete eléctrico convencional es 100% sumergible, pero modelos de última generación como el Xiaomi Electric Scooter 4 Pro (2nd Gen) incorporan juntas perimetrales mejoradas en la tapa de la batería y encapsulado interno del pack de celdas para resistir salpicaduras de lluvia ligera. Aun así, si te sorprende una tormenta fuerte, sigue siendo clave revisar que el tapón del puerto de carga quede bien cerrado y secar el patinete al llegar a casa.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lo-que-nunca-debes-hacer",
+      "heading": "Los 3 errores fatales que queman la batería y la controladora al mojarse",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de patinetes eléctricos mojados no mueren por la lluvia en sí, sino por lo que el usuario hace en las dos horas siguientes. El primer error fatal es enchufar el cargador 'para ver si carga': si hay humedad dentro del BMS o de la controladora, inyectar 42V o 54.6V desde la red provoca un cortocircuito instantáneo que puede dañar celdas de litio o provocar un incendio.",
+        "El segundo error es usar un secador de pelo a máxima temperatura o poner el patinete pegado a un radiador. El calor excesivo deforma las juntas de goma, derrite los tubos termorretráctiles de la batería y, peor aún, empuja el vapor de agua hacia el interior de los chips sellados. El tercero es meter el patinete en arroz: el almidón y el polvo de arroz se cuelan en los conectores y forman una pasta pegajosa con la humedad."
+      ],
+      "bullets": [
+        "NO enchufes el cargador durante al menos 48–72 horas tras una entrada de agua.",
+        "NO intentes encenderlo repetidamente para 'probar si ya funciona'.",
+        "NO apliques aire caliente a más de 40 °C ni lo entierres en arroz."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-48h",
+      "heading": "Protocolo paso a paso de rescate en las primeras 48 horas",
+      "level": 2,
+      "paragraphs": [
+        "Actuar con orden durante la primera hora multiplica las probabilidades de recuperar el patinete sin cambiar piezas caras. Empieza apagando el vehículo (si no responde al botón porque la pantalla está en corto, tendrás que ir directo a desconectar la batería por abajo) y seca todo el exterior con una toalla antes de tumbarlo.",
+        "A continuación, retira los tornillos de la tapa inferior del deck (normalmente Allen de 2.5 o 3 mm o Torx de seguridad). Al abrirla verás la batería y la controladora. Desenchufa inmediatamente el conector amarillo de potencia (XT60 o XT30) que une la batería con la controladora para dejar todo el circuito sin tensión."
+      ],
+      "bullets": [
+        "Paso 1: Retira el agua acumulada en el fondo de la bandeja con papel absorbente sin frotar placas electrónicas.",
+        "Paso 2: Inspecciona el testigo de humedad (pegatina blanca que se vuelve roja) y busca restos de sulfato blanco o verde.",
+        "Paso 3: Rocía limpiador de contactos electrónicos o alcohol isopropílico 99% sobre conectores y placas húmedas.",
+        "Paso 4: Deja la tapa abierta en una habitación seca y ventilada (puedes usar un ventilador de aire frío) durante 48 a 72 horas."
+      ],
+      "callout": {
+        "label": "Seguridad con baterías de litio",
+        "text": "Si notas olor dulce/químico fuerte, calor anormal en la batería estando apagada o siseo, saca el patinete al exterior lejos de materiales inflamables y no lo manipules."
+      }
+    },
+    {
+      "id": "revisar-dashboard-y-motor",
+      "heading": "Cómo secar el dashboard (pantalla superior) y detectar agua en el motor",
+      "level": 2,
+      "paragraphs": [
+        "Muchos patinetes se paran bajo la lluvia no porque haya entrado agua en la batería, sino porque se filtra por el botón de encendido del manillar. Si ves gotitas o vaho detrás del plástico de la pantalla, o si el patinete se enciende y apaga solo, levanta con cuidado el embellecedor superior, suelta los 3 tornillos de la placa BLE y límpiala por ambas caras con limpiador de contactos.",
+        "Si además notas que la rueda motora ofrece resistencia al girarla con la mano incluso con el patinete apagado, puede haber entrado agua en el motor hub o haberse puesto en corto una fase de la controladora. En ese caso, abrir la tapa lateral del motor permite secar el estator de cobre y evitar que se oxiden los imanes de neodimio y los rodamientos."
+      ]
+    },
+    {
+      "id": "como-sellar-patinete-futura-lluvia",
+      "heading": "Cómo mejorar la estanqueidad para que no vuelva a entrar agua",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que el patinete vuelva a funcionar con normalidad, aprovecha que tienes la tapa inferior abierta para mejorar el sellado de fábrica. La mayoría de filtraciones entran por tres puntos: el agujero por donde pasan los cables desde el mástil hacia la caja de la batería, el perímetro de la tapa inferior y el botón del dashboard.",
+        "Aplica un cordón fino de silicona neutra (nunca silicona ácida porque corroe el aluminio y el cobre) alrededor del pasacables frontal y sustituye la junta de goma de la tapa si está aplastada. En el manillar, una funda de silicona transparente de 5 € sobre el dashboard evita que la lluvia directa se cuele por la rendija del botón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo acudir a un taller técnico en lugar de arriesgarte en casa",
+    "paragraphs": [
+      "Si tras 72 horas de secado y limpieza con spray dieléctrico vuelves a conectar el XT60 y notas un chispazo anormal, olor a quemado, el patinete no enciende o muestra códigos de error permanentes de BMS o sensor Hall, detén las pruebas. Un cortocircuito en una placa BMS de 36V o 48V puede dañar celdas 18650 o 21700 en buen estado si se fuerza.",
+      "En ese escenario, acude a un taller especializado en VMP para que midan voltajes por grupos de celdas y comprueben los MOSFET de la controladora con polímetro. Y si tu patinete actual ha sufrido daños irreversibles y necesitas uno nuevo para clima húmedo, prioriza modelos con certificación mínima IPX5, freno de tambor sellado y batería encapsulada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo hay que esperar para encender un patinete eléctrico mojado?",
+      "answer": "Como mínimo 48 horas con la tapa inferior abierta en un lugar seco y ventilado, y preferiblemente 72 horas si entró bastante agua o había humedad en el interior del motor o la pantalla. Nunca intentes encenderlo ni cargarlo antes de asegurarte de que está completamente seco."
+    },
+    {
+      "question": "¿Cubre la garantía si se moja mi patinete eléctrico con certificación IPX4 o IPX5?",
+      "answer": "En la gran mayoría de marcas (Xiaomi, Segway, Cecotec, SmartGyro), la garantía comercial NO cubre los daños por entrada de agua ni corrosión, aunque el patinete tenga certificación IPX4 o IPX5. Esas certificaciones indican resistencia a salpicaduras leves en condiciones de prueba, pero si el testigo interno de humedad cambia de color, el servicio técnico anula la cobertura."
+    },
+    {
+      "question": "¿Por qué mi patinete se enciende solo o pita sin parar después de llover?",
+      "answer": "Es el síntoma clásico de humedad en la placa superior del manillar (dashboard/BLE). El agua cierra el circuito del botón de encendido de forma intermitente. Desconecta el cable del manillar o la batería, desmonta la placa de la pantalla, límpiala con alcohol isopropílico o limpiador de contactos y déjala secar 24 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "que-lubricante-usar-patinete-por-que-no-wd40-discos",
+    "como-saber-si-rodamientos-rueda-estan-gastados",
+    "como-quitar-holgura-crujidos-mastil-plegado",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

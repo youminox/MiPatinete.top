@@ -1,0 +1,213 @@
+{
+  "id": 100,
+  "slug": "por-que-pierde-aire-rueda-tubeless-talon-valvula",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neumaticos-camaras-antipinchazos",
+  "title": "Por Qué Pierde Aire una Rueda Tubeless por el Talón o la Válvula",
+  "metaDescription": "Guía técnica en español sobre rueda tubeless patinete pierde aire talon valvula: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "rueda tubeless patinete pierde aire talon valvula",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre rueda tubeless patinete pierde aire talon valvula",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Mantenimiento 10\" Tubeless",
+    "realRangeKm": "Presión óptima 45–50 PSI",
+    "tireType": "Tubeless / Válvula PVR50",
+    "dgtStatus": "Aplica a VMP Homologados DGT",
+    "weightKg": "Compresor portátil 0.49 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1563,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una rueda tubeless de patinete sin pinchazo visible pierde aire casi siempre por dos puntos: un mal asentamiento del talón contra el labio de la llanta (por suciedad, golpe o baja presión) o una fuga en la válvula tubeless (goma cuarteada, tuerca floja u obús sucio). Aplicar agua jabonosa sobre el perímetro y la válvula permite localizar el burbujeo exacto en menos de dos minutos y repararlo sin desmontar el motor.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de fugas lentas en neumáticos tubeless de patinete",
+    "headers": [
+      "Zona de la fuga",
+      "Síntoma típico",
+      "Causa principal",
+      "Solución técnica"
+    ],
+    "rows": [
+      [
+        "Talón de la cubierta",
+        "Baja de 50 a 15 PSI en 12–48 horas",
+        "Llanta sucia, óxido de aluminio o golpe en bordillo",
+        "Desinflar, limpiar asiento con alcohol, lubricar y talonar a 60–65 PSI"
+      ],
+      [
+        "Base de la válvula (goma)",
+        "Burbujea al mover el vástago lateralmente",
+        "Goma reseca o corte al pasar por baches",
+        "Sustituir válvula tubeless PVR50/PVR70 nueva"
+      ],
+      [
+        "Obús (núcleo interno)",
+        "Silbido o burbuja en la boca de la válvula",
+        "Suciedad, sellador seco o núcleo desenroscado",
+        "Apretar con llave de obús o cambiar núcleo"
+      ],
+      [
+        "Micro-poro en banda",
+        "Pérdida muy lenta en 4–7 días",
+        "Pinchazo fino no sellado del todo",
+        "Añadir 50–60 ml de líquido sellador preventivo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Herramienta Imprescindible",
+      "bestFor": "Controlar la presión exacta en PSI y talonar neumáticos tubeless en segundos",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI (10,3 bar) de presión máxima",
+        "Parada automática digital por PSI objetivo",
+        "Boquilla de acoplamiento rápido sin pérdida de aire",
+        "Batería USB-C de 2000 mAh y 490 g de peso"
+      ],
+      "pros": [
+        "Boquilla rápida que evita perder 5–8 PSI al desenroscar en ruedas pequeñas de 10\"",
+        "Precisión digital de ±1 PSI ideal para detectar fugas lentas día a día",
+        "Caudal un 25% más rápido que la primera generación para talonar cubiertas"
+      ],
+      "cons": [
+        "El latiguillo corto puede quedar justo en válvulas rectas muy hundidas",
+        "Se calienta ligeramente tras inflar más de 4 ruedas seguidas a 55 PSI"
+      ],
+      "analysis": "En neumáticos tubeless de 10 pulgadas, el volumen interno de aire es tan reducido que desenroscar una bomba manual convencional puede vaciar hasta un 15% de la presión en medio segundo. El Xiaomi Portable Electric Air Compressor 2 resuelve este problema con su cabezal de palanca rápida y su lectura digital en tiempo real. Permite programar 48 o 50 PSI y detenerse automáticamente, además de ofrecer la fuerza de caudal necesaria para volver a asentar un talón rebelde tras limpiar la llanta.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2 amazon"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia Tubeless DGT",
+      "bestFor": "Usuarios que buscan ruedas de 10\" tubeless anchas y homologación DGT",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Neumáticos 10\" x 60 mm tubeless sin cámara",
+        "Motor 400W nominal / 1000W pico",
+        "Batería 468 Wh (hasta 60 km teóricos)",
+        "Homologado DGT con intermitentes integrados"
+      ],
+      "pros": [
+        "Cubierta ancha de 60 mm que mejora estabilidad y sellado en la llanta",
+        "Elimina los pinchazos por pellizco de cámara",
+        "Certificado VMP oficial de la DGT para circular en España"
+      ],
+      "cons": [
+        "Exige revisar la presión cada 10–15 días para no destalonar en baches",
+        "Cambiar la cubierta trasera requiere desmontar cableado y buenas palancas"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) monta neumáticos tubeless de 10 pulgadas y 60 mm de ancho que ofrecen una pisada muy superior a las ruedas estrechas de 8,5\". Al prescindir de cámara interior, el sellado depende directamente de la limpieza del talón y de mantener la presión entre 45 y 50 PSI. Con el mantenimiento adecuado, ofrece miles de kilómetros sin pinchazos y una frenada segura bajo homologación DGT.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen homologado DGT amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter amazon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-agua-jabonosa",
+      "heading": "Cómo localizar la fuga en 2 minutos con agua jabonosa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una cubierta nueva o pensar en un pinchazo invisible, hincha la rueda a 50 PSI (3,4 bar) y prepara un pulverizador con agua y unas gotas de lavavajillas. Rocía primero la boca de la válvula, luego su base de goma donde entra en la llanta y, por último, todo el contorno donde el flanco del neumático toca el metal en ambos lados.",
+        "Si ves espuma fina o burbujas creciendo lentamente en un punto fijo de la llanta, el problema está en el talón. Si las burbujas nacen al doblar ligeramente el pitorro de goma con el dedo, la válvula está rajada o mal encajada."
+      ],
+      "bullets": [
+        "No uses agua a presión ni mangueras directas sobre el eje del motor para no dañar los rodamientos sellados.",
+        "Marca el punto exacto de la fuga con tiza o cinta de carrocero antes de desinflar."
+      ]
+    },
+    {
+      "id": "fugas-por-el-talon",
+      "heading": "Por qué pierde aire el talón de una rueda tubeless",
+      "level": 2,
+      "paragraphs": [
+        "El talón es el aro reforzado del neumático que sella herméticamente contra el labio interior de la llanta gracias a la presión del aire. En patinetes eléctricos, el diámetro reducido (8,5 a 10 pulgadas) y los flancos muy rígidos hacen que cualquier irregularidad rompa ese sello.",
+        "Las causas más frecuentes son restos de goma seca, arenilla atrapada tras un llantazo, corrosión blanca del aluminio por humedad o haber circulado por debajo de 25 PSI. Al bajar un bordillo con poca presión, el neumático se deforma lateralmente, despega unos milímetros el talón y deja entrar polvo en el canal de asiento."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca intentes volver a talonar un neumático sucio inflándolo sin más: la presión puede retener el aire un día, pero la arenilla volverá a abrir una microfuga en el primer bache."
+      }
+    },
+    {
+      "id": "fugas-por-la-valvula-y-obus",
+      "heading": "Fugas en la válvula tubeless y el obús interno",
+      "level": 2,
+      "paragraphs": [
+        "La válvula de goma tipo PVR50 o PVR70 soporta fuerzas centrífugas constantes y roces cada vez que conectas un inflador. Con el sol y el ozono, el cuello de goma se agrieta en la base donde atraviesa el orificio de 11,5 mm de la llanta.",
+        "En otras ocasiones la goma está sana, pero pierde el obús (la pieza metálica interior con muelle). Esto ocurre cuando entra suciedad al circular sin tapón o cuando el líquido sellador antipinchazos se seca dentro del vástago e impide que la junta del obús cierre del todo."
+      ],
+      "bullets": [
+        "Cambia el obús en 30 segundos con un extractor de obuses de 2 € sin desmontar la rueda.",
+        "Usa siempre tapón roscado con junta tórica interior para proteger el núcleo del polvo y el agua.",
+        "Si la fuga está en la base de goma, desinfla, destalona solo un lado con dos desmontables y empuja una válvula nueva lubricada con agua jabonosa desde el interior."
+      ]
+    },
+    {
+      "id": "como-reparar-y-retalonar-en-casa",
+      "heading": "Cómo limpiar el asiento y retalonar en casa paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si la fuga procede del talón, desinfla completamente retirando el obús para trabajar sin resistencia. Presiona los flancos hacia el centro del canal de la llanta hasta despegar todo el perímetro. Limpia el labio metálico de la llanta y el borde del neumático con un trapo empapado en alcohol isopropílico o agua jabonosa hasta eliminar restos negros o arenilla.",
+        "Aplica pasta de montaje o agua con jabón concentrado por todo el contorno del talón para que resbale al expandirse. Retira el obús, conecta un compresor potente o aplica un golpe seco de aire en gasolinera (sin pasar de 65 PSI) hasta escuchar los dos 'clack' característicos de asentamiento en ambos flancos. Vuelve a roscar el obús y ajusta la presión definitiva entre 45 y 50 PSI."
+      ]
+    },
+    {
+      "id": "mantenimiento-preventivo-sellador",
+      "heading": "Sellador preventivo y presión recomendada según tu peso",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas tubeless convencionales (sin capa de gel autosecante de fábrica) se benefician enormemente de añadir 50 a 60 ml de líquido sellador específico para patinete o bicicleta tubeless a través de la válvula. Este látex sella micro-poros en el talón y pequeños pinchazos antes de que notes pérdida de presión.",
+        "Recuerda que la presión correcta no es fija para todo el mundo: un piloto de 65 kg irá cómodo a 42–45 PSI, mientras que uno de 90 kg debe llevar 50–52 PSI para evitar que el flanco flexe en exceso y vuelva a perder aire por el talón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de cambiar la rueda completa",
+    "paragraphs": [
+      "Muchos usuarios sustituyen un neumático tubeless entero gastando 35 € más mano de obra cuando la cubierta todavía tiene dibujo para 2.000 km más. Antes de cambiarla, inspecciona la llanta de aluminio: si ha sufrido un llantazo fuerte que ha doblado el labio metálico hacia fuera, ninguna goma nueva sellará bien hasta que un taller enderece el borde con cuidado.",
+      "Si decides renovar la válvula, mide primero si tu patinete usa vástago recto (PVR50) o acodado (PVR70/PVR90), muy común en motores traseros anchos donde el espacio junto al disco de freno es mínimo. Llevar siempre en la mochila un compresor portátil compacto y revisar la presión cada 10 días es la forma más barata de alargar la vida de tus tubeless."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar espuma reparapinchazos de coche en un patinete tubeless?",
+      "answer": "No es recomendable. Las espumas con gas propulsor de coche están pensadas para volúmenes de rueda mucho mayores y suelen obstruir por completo la válvula del patinete, dejando residuos pegajosos difíciles de limpiar en la llanta. Usa líquido sellador líquido específico inyectado por el obús."
+    },
+    {
+      "question": "¿Qué presión máxima es segura para talonar una rueda de 10 pulgadas?",
+      "answer": "Durante el talonado momentáneo puedes subir brevemente hasta 60–65 PSI para que el flanco encaje en su sitio, pero una vez escuchado el 'clack' debes bajar inmediatamente la presión a 45–50 PSI (o lo que indique el flanco de tu cubierta) antes de rodar."
+    },
+    {
+      "question": "¿Cada cuánto tiempo es normal que pierda aire una rueda tubeless?",
+      "answer": "En perfecto estado, un neumático tubeless de patinete pierde entre 2 y 4 PSI al mes de forma natural. Si pierde más de 5 PSI por semana, existe una microfuga en el talón, en la válvula o un pinchazo fino que conviene revisar con agua jabonosa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neumaticos-ruedas-antipinchazos-patinete",
+    "mejores-infladores-compresores-portatiles-patinete",
+    "por-que-pincho-tanto-rueda-trasera-patinete",
+    "como-montar-rueda-maciza-patinete-sin-sufrir",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

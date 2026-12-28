@@ -1,0 +1,270 @@
+{
+  "id": 246,
+  "slug": "cecotec-bongo-serie-s-max",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Cecotec Bongo Serie S+ Max Infinity: Análisis y Opiniones",
+  "metaDescription": "Análisis técnico de Cecotec Bongo Serie S+ Max Infinity: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "cecotec bongo serie s max infinity",
+  "secondaryKeywords": [
+    "cecotec bongo serie s+ max infinity",
+    "cecotec bongo serie y65",
+    "smartgyro k2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Cecotec Bongo Serie S+ Max Infinity en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Cecotec Bongo Serie S+ Max Infinity",
+    "Cecotec Bongo Serie Y65",
+    "SmartGyro K2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "500W / 750W pico",
+    "realRangeKm": "32–38 km reales",
+    "tireType": "10\" Tubeless",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "18.8 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1532,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Cecotec Bongo Serie S+ Max Infinity es un patinete eléctrico homologado por la DGT con motor trasero de 500 W nominales (750 W pico), batería de 48 V y 10 Ah (480 Wh) y ruedas tubeless de 10 pulgadas. Frente al Bongo Serie Y65, sacrifica algo de batería y suspensión para ofrecer un chasis más ligero (unos 18.8 kg) y ágil, logrando entre 32 y 38 km reales con buena soltura en cuestas urbanas moderadas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Cecotec Bongo Serie S+ Max Infinity frente a sus rivales",
+    "headers": [
+      "Modelo",
+      "Motor (Nominal / Pico)",
+      "Batería (Wh)",
+      "Autonomía real",
+      "Suspensión",
+      "Peso y DGT"
+    ],
+    "rows": [
+      [
+        "Cecotec Bongo Serie S+ Max Infinity",
+        "500W / 750W pico",
+        "480 Wh (48V 10Ah)",
+        "32–38 km",
+        "Sin suspensión mecánica (rueda 10\")",
+        "18.8 kg | DGT"
+      ],
+      [
+        "Cecotec Bongo Serie Y65",
+        "500W / 1200W pico",
+        "624 Wh (48V 13Ah)",
+        "38–46 km",
+        "Doble suspensión",
+        "23.5 kg | DGT"
+      ],
+      [
+        "SmartGyro K2",
+        "500W / 800W pico",
+        "624 Wh (48V 13Ah)",
+        "38–45 km",
+        "Horquilla delantera hidráulica",
+        "21 kg | DGT"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec Bongo Serie S+ Max Infinity",
+      "badge": "Equilibrio Peso-Potencia 48V",
+      "bestFor": "Quienes buscan motor de 48V y ruedas de 10\" tubeless por debajo de 19 kg y 450 €",
+      "priceRange": "379–449 € / $419–$499",
+      "keySpecs": [
+        "Motor trasero de 500W nominales / 750W pico con tracción trasera",
+        "Batería de 480 Wh (48V 10Ah) con autonomía real de 32–38 km",
+        "Ruedas de 10 pulgadas tubeless sin cámara",
+        "Doble freno de disco + E-ABS y certificado VMP DGT"
+      ],
+      "pros": [
+        "Casi 5 kg más ligero que el Bongo Y65 manteniendo arquitectura de 48V",
+        "Tracción trasera más estable en arrancadas sobre mojado que motores delanteros",
+        "Precio muy competitivo para llevar 500W nominales y placa DGT"
+      ],
+      "cons": [
+        "Sin suspensión mecánica: en adoquines todo depende de la presión de las ruedas",
+        "Potencia pico de 750W suficiente en ciudad pero inferior a los 1200W del Y65"
+      ],
+      "analysis": "El Cecotec Bongo Serie S+ Max Infinity ocupa un hueco muy lógico dentro del catálogo de la marca valenciana: ofrecer la eficiencia eléctrica de los 48 V y el empuje de un motor trasero de 500 W nominales sin disparar el peso por encima de los 23 kg. Con sus 18.8 kg aproximados resulta viable subirlo por un tramo de escaleras o meterlo en el maletero con frecuencia. Sus 480 Wh reales permiten completar trayectos urbanos diarios de 15 a 35 km a 25 km/h sin sufrir ansiedad por la autonomía. La ausencia de suspensión mecánica se compensa parcialmente con neumáticos tubeless de 10 pulgadas, aunque conviene revisar la alineación de los discos de freno tras el desembalaje.",
+      "queryES": "cecotec bongo serie s max infinity amazon espana",
+      "queryUS": "cecotec bongo serie s max infinity electric scooter"
+    },
+    {
+      "name": "Cecotec Bongo Serie Y65",
+      "badge": "Hermano Mayor con Suspensión",
+      "bestFor": "Rutas largas con cuestas exigentes y asfalto deteriorado",
+      "priceRange": "499–599 € / $549–$649",
+      "keySpecs": [
+        "Motor trasero 500W nominales / 1200W pico",
+        "Batería de 624 Wh (48V 13Ah)",
+        "Doble suspensión + ruedas de 10\" tubeless",
+        "Homologado DGT | 23.5 kg"
+      ],
+      "pros": [
+        "30 % más de capacidad de batería (624 Wh frente a 480 Wh)",
+        "Mucho mayor par en rampas del 15 % gracias a sus 1200W pico",
+        "Doble suspensión que mejora el confort en pavimentos rotos"
+      ],
+      "cons": [
+        "Pesa 23.5 kg, bastante más exigente para transportar a pulso",
+        "Entre 100 y 150 € más caro"
+      ],
+      "analysis": "El Cecotec Bongo Serie Y65 es la evolución directa si tu presupuesto lo permite y no necesitas cargar el patinete por escaleras. Aporta doble suspensión, 144 Wh adicionales de batería y un pico de 1200 W que se nota claramente en pendientes pronunciadas.",
+      "queryES": "cecotec bongo serie y65 amazon espana",
+      "queryUS": "cecotec bongo serie y65 electric scooter"
+    },
+    {
+      "name": "SmartGyro K2",
+      "badge": "Rival con Horquilla Delantera",
+      "bestFor": "Conductores que buscan suspensión delantera en un chasis robusto con 624 Wh",
+      "priceRange": "499–569 € / $549–$619",
+      "keySpecs": [
+        "Motor trasero 500W nominales / 800W pico",
+        "Batería de 624 Wh (48V 13Ah)",
+        "Suspensión delantera de horquilla y ruedas de 10 pulgadas",
+        "Homologado DGT | 21 kg"
+      ],
+      "pros": [
+        "Suspensión delantera eficaz para bordillos rebajados y grietas",
+        "Batería de 624 Wh con autonomía real superior a 40 km",
+        "Buena disponibilidad de repuestos en España"
+      ],
+      "cons": [
+        "Peso algo superior al S+ Max Infinity (21 kg frente a 18.8 kg)",
+        "Precio habitualmente 80–120 € por encima"
+      ],
+      "analysis": "El SmartGyro K2 se sitúa a medio camino en peso entre el S+ Max Infinity y el Y65, añadiendo una horquilla delantera que filtra los impactos secos del tren delantero y una batería de 624 Wh muy solvente.",
+      "queryES": "smartgyro k2 homologado dgt amazon espana",
+      "queryUS": "smartgyro k2 electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-plegado-peso-portabilidad",
+      "heading": "Chasis, sistema de plegado y portabilidad del S+ Max Infinity",
+      "level": 2,
+      "paragraphs": [
+        "El Cecotec Bongo Serie S+ Max Infinity apuesta por una estructura de aluminio más estilizada que la serie Y, prescindiendo de brazos de suspensión pesados para contener la báscula en torno a los 18.8 kg. Esa diferencia de casi 5 kg frente a los modelos de doble amortiguación se nota al levantarlo para salvar escalones o introducirlo en el coche.",
+        "El mecanismo de plegado abate el mástil sobre el guardabarros trasero mediante un cierre rápido con seguro mecánico. Como en otros VMP de este rango de precio, conviene verificar tras los primeros 200 km que el tornillo de ajuste del plegado mantenga la tensión adecuada para evitar crujidos."
+      ],
+      "bullets": [
+        "Peso de 18.8 kg manejable en ascensores y tramos cortos",
+        "Plataforma antideslizante con espacio cómodo para pies en diagonal",
+        "Plegado rápido en menos de 5 segundos"
+      ]
+    },
+    {
+      "id": "motor-500w-y-comportamiento-en-cuestas",
+      "heading": "Motor trasero de 500W / 750W pico y comportamiento en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "Al montar el motor en la rueda trasera con alimentación a 48 V, el S+ Max Infinity ofrece una tracción muy superior a los patinetes de motor delantero de 350 W cuando arrancas en pendientes o sobre asfalto ligeramente húmedo. El peso del conductor carga directamente sobre el eje motriz, evitando que la rueda patine en vacío.",
+        "Sus 500 W nominales (limitados a 25 km/h por normativa DGT) y 750 W pico permiten mantener velocidades de 20-23 km/h en cuestas urbanas del 8 al 10 % con un piloto de 75-80 kg. En rampas más duras del 14-15 % pierde algo de velocidad hasta situarse en 14-16 km/h, cumpliendo sin calentarse."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Mantén los neumáticos tubeless de 10 pulgadas entre 45 y 48 PSI. Al no tener suspensión mecánica, rodar a 55 PSI volverá el patinete muy rebotón y bajar de 35 PSI aumentará el consumo de batería."
+      }
+    },
+    {
+      "id": "bateria-480wh-y-autonomia-real",
+      "heading": "Batería de 480 Wh (48V 10Ah) y autonomía real verificada",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la ficha comercial anuncia hasta 45-50 km en condiciones ideales de laboratorio, en conducción urbana real a 25 km/h con paradas y arrancadas en semáforos el consumo medio ronda los 12.5-14 Wh/km.",
+        "Con sus 480 Wh de capacidad útil, la autonomía real se sitúa entre 32 y 38 km por carga completa. Es suficiente para cubrir dos o tres días de trayectos diarios medios de 10-12 km sin depender del cargador en la oficina."
+      ],
+      "table": {
+        "caption": "Autonomía real estimada del Cecotec Bongo Serie S+ Max Infinity",
+        "headers": [
+          "Perfil de uso",
+          "Modo / Velocidad",
+          "Autonomía real estimada",
+          "Tiempo de carga"
+        ],
+        "rows": [
+          [
+            "Piloto 70 kg en llano",
+            "Confort (20 km/h)",
+            "38–42 km",
+            "5–5.5 horas"
+          ],
+          [
+            "Piloto 75–85 kg mixto",
+            "Sport (25 km/h)",
+            "32–37 km",
+            "5–5.5 horas"
+          ],
+          [
+            "Piloto 90+ kg con cuestas",
+            "Sport (25 km/h)",
+            "27–31 km",
+            "5–5.5 horas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "frenos-neumaticos-tubeless-10",
+      "heading": "Doble freno de disco y neumáticos de 10 pulgadas tubeless",
+      "level": 2,
+      "paragraphs": [
+        "La frenada recae en dos discos mecánicos (delantero y trasero) asistidos por freno electrónico regenerativo E-ABS. Frente a patinetes con un solo freno físico, contar con doble disco aporta mejor modulación en bajadas prolongadas.",
+        "Las ruedas tubeless de 10 pulgadas absorben las irregularidades pequeñas del asfalto y evitan los pinchazos por pellizco de cámara. Al igual que en el Y65, no traen gel autosellante de fábrica, por lo que inyectar líquido preventivo para tubeless es una mejora económica muy recomendable."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena el S+ Max Infinity",
+      "level": 2,
+      "paragraphs": [
+        "Es una compra muy acertada si quieres un patinete homologado DGT con motor trasero de 500 W y 48 V por debajo de los 450 €, y valoras que no supere los 19 kg para subirlo a casa o meterlo en el coche.",
+        "No es la mejor opción si tu ruta diaria atraviesa calles muy adoquinadas (donde echarás en falta la suspensión del Bongo Y65 o SmartGyro K2) o si recorres más de 40 km diarios sin recargar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el Cecotec Bongo Serie S+ Max Infinity",
+    "paragraphs": [
+      "Verifica siempre en la descripción del vendedor de Amazon que se trata de la versión con certificado de circulación VMP de la DGT y placa identificativa en el chasis. Al existir nomenclaturas muy parecidas dentro de la gama Bongo (Serie S, S+, S+ Max, S+ Max Infinity), confirma la capacidad de 48V 10Ah (480 Wh) en la ficha técnica.",
+      "Nada más recibirlo, dedica diez minutos a comprobar la presión de ambas ruedas tubeless a 46-48 PSI, centrar los discos de freno si notas algún roce leve y verificar el apriete de los tornillos del manillar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el Cecotec Bongo Serie S+ Max Infinity y el Y65?",
+      "answer": "El S+ Max Infinity pesa unos 18.8 kg, tiene batería de 480 Wh, pico de 750W y no lleva suspensión mecánica; el Y65 pesa 23.5 kg, monta batería de 624 Wh, pico de 1200W y doble suspensión."
+    },
+    {
+      "question": "¿Está homologado por la DGT el Bongo Serie S+ Max Infinity?",
+      "answer": "Sí, la versión actual cumple con la normativa VMP de la DGT en España, incluye limitación a 25 km/h y placa de marcaje metálica."
+    },
+    {
+      "question": "¿Cuántos kilómetros reales hace con una carga?",
+      "answer": "En condiciones reales a 25 km/h con un conductor de 75-80 kg recorre entre 32 y 38 km por carga completa."
+    },
+    {
+      "question": "¿Lleva gel antipinchazos en sus ruedas de 10 pulgadas?",
+      "answer": "No de serie. Son neumáticos tubeless sin cámara, por lo que es aconsejable añadir 60 ml de líquido sellante preventivo en cada rueda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

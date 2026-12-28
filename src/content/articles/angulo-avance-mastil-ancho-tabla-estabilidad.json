@@ -1,0 +1,215 @@
+{
+  "id": 310,
+  "slug": "angulo-avance-mastil-ancho-tabla-estabilidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Geometría del Patinete: Por Qué Unos Son Muy Estables y Otros Nerviosos",
+  "metaDescription": "Guía técnica en español sobre por que vibra manillar patinete estabilidad: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "por que vibra manillar patinete estabilidad",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre por que vibra manillar patinete estabilidad",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico (Ref.)",
+    "realRangeKm": "35–48 km reales",
+    "tireType": "10\" Tubeless",
+    "dgtStatus": "Geometría VMP",
+    "weightKg": "16–22 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1355,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La estabilidad o nerviosismo de un patinete eléctrico depende principalmente de cuatro factores geométricos: el ángulo de lanzamiento de la horquilla (rake) y su avance (trail), la distancia entre ejes (battle), el diámetro de las ruedas (10\" frente a 8,5\") y el ancho de la tabla junto al manillar. Un mástil demasiado vertical con ruedas pequeñas vuelve el manillar muy nervioso e incluso propenso a vibraciones (shimmy) a 25 km/h, mientras que un ángulo lanzado de 14–18° y manillar ancho aportan aplomo.",
+  "comparisonTable": {
+    "caption": "Cómo afecta cada parámetro geométrico a la estabilidad y agilidad del patinete",
+    "headers": [
+      "Parámetro geométrico",
+      "Valor ágil / nervioso",
+      "Valor estable / aplomado",
+      "Efecto en la conducción"
+    ],
+    "rows": [
+      [
+        "Ángulo del mástil (Rake)",
+        "10° – 12° (muy vertical)",
+        "15° – 18° (lanzado)",
+        "Más ángulo aumenta el efecto autocentrado del manillar"
+      ],
+      [
+        "Distancia entre ejes",
+        "82 – 88 cm (compacto)",
+        "92 – 102 cm (largo)",
+        "Mayor batalla filtra mejor baches y estabiliza en recta"
+      ],
+      [
+        "Diámetro de rueda",
+        "8.0\" – 8.5\"",
+        "10.0\" – 11.0\"",
+        "Mayor inercia giroscópica y mejor ataque ante grietas"
+      ],
+      [
+        "Ancho del manillar",
+        "42 – 45 cm",
+        "52 – 60 cm",
+        "Más palanca y control fino sobre irregularidades"
+      ],
+      [
+        "Ancho de tabla (Deck)",
+        "14 – 15 cm",
+        "17 – 22 cm",
+        "Permite apoyar los pies en ángulo abierto sin perder equilibrio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Geometría Urbana Equilibrada",
+      "bestFor": "Usuarios que buscan un chasis estable a 25 km/h sin pasar a patinetes de 25 kg",
+      "priceRange": "449–499 € / $499–$549",
+      "keySpecs": [
+        "Ruedas 10\" Tubeless",
+        "Manillar ancho y plataforma amplia",
+        "468 Wh (48V 10Ah)",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Paso a ruedas de 10\" y tabla ensanchada respecto a generaciones anteriores de 8.5\"",
+        "Geometría de dirección muy noble que permite soltar una mano brevemente con menos nerviosismo",
+        "Neumáticos anchos de 60 mm que aportan mayor huella de contacto"
+      ],
+      "cons": [
+        "Sigue careciendo de suspensión física para absorber escalones secos",
+        "El chasis más largo ocupa algo más de espacio al guardarlo plegado"
+      ],
+      "analysis": "La evolución de Xiaomi en el Electric Scooter 4 Pro (2nd Gen) demuestra el peso real de la geometría en la seguridad. Al aumentar la longitud entre ejes, ensanchar tanto el manillar como la plataforma y pasar a neumáticos tubeless de 10 pulgadas con 60 mm de sección, el comportamiento a 25 km/h resulta mucho más predecible y estable que en los antiguos patinetes compactos de 8,5 pulgadas.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Control de Vibraciones",
+      "bestFor": "Evitar flaneos y vibraciones causadas por presiones desiguales o ruedas blandas",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Manómetro digital preciso",
+        "Hasta 150 PSI (10,3 bar)",
+        "Batería USB-C",
+        "Boquilla de conexión rápida"
+      ],
+      "pros": [
+        "Permite igualar la presión exacta en ambas ruedas (45–50 PSI)",
+        "Elimina el flaneo lateral en curvas provocado por un neumático desinflado",
+        "Portátil y muy rápido de usar antes de salir"
+      ],
+      "cons": [
+        "No sustituye el equilibrado si la llanta está doblada por un golpe",
+        "Requiere revisar que el obús de la válvula quede bien cerrado tras inflar"
+      ],
+      "analysis": "Una causa frecuente de inestabilidad o vibración en el manillar es circular con el neumático delantero por debajo de 30 PSI: la carcasa se deforma en cada giro y retrasa la respuesta de la dirección. Mantener la presión exacta con el Xiaomi Portable Electric Air Compressor 2 devuelve al instante la precisión geométrica original del patinete.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "angulo-avance-y-efecto-trail",
+      "heading": "Ángulo de avance del mástil y el efecto trail: por qué unos se enderezan solos",
+      "level": 2,
+      "paragraphs": [
+        "Igual que en una bicicleta o una motocicleta, la horquilla delantera de un patinete eléctrico no es completamente vertical. Tiene un ángulo de lanzamiento (normalmente entre 13° y 18°) que proyecta el eje de giro de la dirección por delante del punto real donde el neumático toca el asfalto. Esa distancia en el suelo se conoce como avance o trail.",
+        "Cuanto mayor es el trail positivo, más fuerte es el par de autocentrado cuando el patinete avanza: la rueda tiende a volver sola al centro tras pasar un bache. Por el contrario, un mástil casi vertical con muy poco avance reacciona de forma instantánea al mínimo movimiento de muñeca, volviendo nervioso el patinete a 25 km/h."
+      ],
+      "callout": {
+        "label": "Por qué aparece el efecto Shimmy",
+        "text": "La vibración rápida e incontrolable del manillar (shimmy) suele aparecer cuando se combinan un trail muy corto, holgura en los rodamientos de dirección, rueda desequilibrada o una postura con demasiado peso atrás y brazos rígidos."
+      }
+    },
+    {
+      "id": "diametro-de-rueda-e-inercia-giroscopica",
+      "heading": "Diámetro de rueda de 8,5\" frente a 10\": física e inercia giroscópica",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas de 10 pulgadas (o 11\" en modelos de gama alta) mejoran la estabilidad por dos motivos físicos directos. Primero, tienen un ángulo de ataque más favorable frente a grietas, alcantarillas o resaltos, evitando que la rueda se clave.",
+        "Segundo, al tener mayor diámetro y masa en el perímetro, generan un efecto giroscópico superior cuando giran a 25 km/h, oponiéndose de forma natural a las desviaciones laterales bruscas causadas por juntas del asfalto."
+      ]
+    },
+    {
+      "id": "ancho-de-manillar-y-palanca",
+      "heading": "Por qué un manillar ancho (52–58 cm) reduce la fatiga",
+      "level": 2,
+      "paragraphs": [
+        "En los primeros patinetes urbanos eran habituales manillares estrechos de 42–44 cm para facilitar el paso entre coches o puertas. Sin embargo, un manillar estrecho reduce el brazo de palanca y obliga a hacer microcorrecciones muy bruscas con los brazos.",
+        "Los diseños modernos homologados optan por manillares de entre 50 y 58 cm. Esa anchura extra permite aplicar fuerza con suavidad, absorbe mejor las sacudidas de un bache imprevisto y hace mucho más seguro señalizar un giro o mantener el equilibrio sobre firme irregular."
+      ]
+    },
+    {
+      "id": "ancho-de-tabla-y-centro-de-gravedad",
+      "heading": "Ancho de la tabla, altura libre y centro de gravedad",
+      "level": 2,
+      "paragraphs": [
+        "Una plataforma estrecha de 14 cm obliga a colocar los pies completamente en línea recta (uno justo detrás del otro), lo que reduce el apoyo lateral en frenadas fuertes o rachas de viento.",
+        "Las tablas anchas de 17 a 21 cm permiten abrir ligeramente el ángulo de los pies en diagonal, repartiendo el peso de forma triangular entre la cadera y el manillar. Además, alojar la batería bajo el suelo mantiene el centro de gravedad muy bajo, mejorando el aplomo en curvas."
+      ],
+      "bullets": [
+        "Evita apoyar tu peso tirando del manillar hacia atrás; el manillar sirve para dirigir, no para sujetarte.",
+        "Coloca el pie trasero ligeramente cruzado para resistir las inercias al frenar y acelerar.",
+        "Flexiona suavemente las rodillas para que tus piernas actúen como suspensión natural."
+      ]
+    },
+    {
+      "id": "diagnostico-si-tu-patinete-vibra",
+      "heading": "Checklist rápido si tu patinete actual vibra o se siente inestable",
+      "level": 2,
+      "paragraphs": [
+        "Antes de culpar al diseño del chasis, descarta fallos mecánicos simples. Un neumático con 22 PSI de presión, una llanta ligeramente golpeada tras subir un bordillo o unos rodamientos de dirección secos pueden arruinar la estabilidad de cualquier patinete.",
+        "Levanta la rueda delantera, gira el manillar despacio de lado a lado para notar si hay saltos en los rodamientos y revisa con un compresor digital que la presión coincida con la marcada en el flanco de la cubierta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mirar en la ficha técnica para comprar un patinete estable",
+    "paragraphs": [
+      "Si alguna vez has sentido miedo al soltar una mano para ajustar el casco o has notado que el manillar tiembla al bajar una avenida rápida, prioriza tres especificaciones en tu próxima compra: ruedas neumáticas de al menos 10 pulgadas, manillar por encima de los 50 cm de ancho y una plataforma de 17 cm o más.",
+      "Siempre que puedas, compara la distancia entre ejes y la altura del manillar respecto al suelo en relación con tu estatura. Un conductor de más de 1,80 m necesita un mástil alto para no cargar peso excesivo hacia delante sobre el eje delantero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué me tiembla el manillar del patinete cuando voy a 25 km/h?",
+      "answer": "Las causas más habituales son presión baja en la rueda delantera, holgura en la bisagra de plegado o en los rodamientos de la dirección, cubierta deformada por un llantazo o llevar los brazos completamente rígidos apoyando todo el peso sobre el manillar."
+    },
+    {
+      "question": "¿Es más estable un patinete con ruedas de 10 pulgadas que uno de 8,5?",
+      "answer": "Sí, notablemente. Las ruedas de 10 pulgadas tienen mayor inercia giroscópica a 25 km/h y superan grietas, alcantarillas y juntas de asfalto con mucha menos desviación lateral que las de 8,5 pulgadas."
+    },
+    {
+      "question": "¿Ayuda tener doble suspensión a la estabilidad en recta?",
+      "answer": "Ayuda sobre todo en asfalto roto porque mantiene el neumático pegado al suelo tras un bache en lugar de rebotar en el aire. Eso sí, si la suspensión es muy blanda y no tiene buen ajuste, puede provocar cierto balanceo en curvas rápidas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

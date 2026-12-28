@@ -1,0 +1,239 @@
+{
+  "id": 65,
+  "slug": "xiaomi-electric-scooter-4",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Xiaomi Electric Scooter 4: Análisis, Autonomía y Opiniones",
+  "metaDescription": "Análisis técnico de Xiaomi Electric Scooter 4: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "xiaomi electric scooter 4 opiniones",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4",
+    "segway ninebot f2 e",
+    "niu kqi2 pro",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Xiaomi Electric Scooter 4 en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4",
+    "Segway Ninebot F2 E",
+    "NIU KQi2 Pro"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "300W / 600W pico",
+    "realRangeKm": "22–26 km reales",
+    "tireType": "10\" Tubeless con cámara/gel según versión",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "17.2 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1700,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Xiaomi Electric Scooter 4 es un patinete urbano equilibrado de gama media-entrada pensado para trayectos diarios de hasta 20 km reales. Destaca por dar el salto a ruedas de 10 pulgadas, un chasis más ancho y cómodo que el antiguo Mi 3, freno de disco trasero de doble pistón y homologación DGT. Sin embargo, su batería de 275 Wh (36V) y su motor de 600W pico lo limitan en cuestas fuertes.",
+  "comparisonTable": {
+    "caption": "Xiaomi Electric Scooter 4 frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia nom. / pico",
+      "Batería (Wh)",
+      "Autonomía real",
+      "Ruedas y frenos",
+      "Peso"
+    ],
+    "rows": [
+      [
+        "Xiaomi Electric Scooter 4",
+        "300W / 600W",
+        "275,4 Wh (36V 7.65Ah)",
+        "22–26 km",
+        "10\" sin cámara + disco trasero / E-ABS",
+        "17,2 kg"
+      ],
+      [
+        "Segway Ninebot F2 E",
+        "400W / 800W",
+        "367 Wh (36V 10.2Ah)",
+        "28–33 km",
+        "10\" Tubeless con gel + disco / E-ABS + TCS",
+        "17,5 kg"
+      ],
+      [
+        "NIU KQi2 Pro",
+        "300W / 600W",
+        "365 Wh (48V 7.6Ah)",
+        "28–32 km",
+        "10\" Tubeless + tambor delantero / E-ABS",
+        "18,4 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Desplazamientos urbanos de 8 a 18 km diarios en ciudades mayormente llanas",
+      "priceRange": "349–429 € / $399–$479",
+      "keySpecs": [
+        "Motor delantero 300W nominal / 600W pico",
+        "Batería 275,4 Wh (36V 7.65Ah)",
+        "Neumáticos de 10 pulgadas",
+        "Homologado DGT con placa de marcaje"
+      ],
+      "pros": [
+        "Plataforma y manillar más altos y cómodos que la serie Mi 3 / Essential",
+        "Ruedas de 10 pulgadas que filtran mucho mejor los baches urbanos",
+        "Freno de disco trasero de doble pastilla con buena dosificación y E-ABS",
+        "Homologación oficial DGT y ecosistema de recambios muy accesible"
+      ],
+      "cons": [
+        "Batería justa de 275 Wh: en modo Sport a 25 km/h ronda los 22–25 km reales",
+        "Tracción delantera de 36V que pierde fuelle en rampas superiores al 12–14 %",
+        "Sin suspensión delantera ni trasera"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 ocupa el escalón central de la familia urbana de Xiaomi, corrigiendo la principal queja de los antiguos M365 y Mi Electric Scooter 3: el tamaño reducido de las ruedas y la estrechez del manillar. Ahora monta neumáticos de 10 pulgadas, una plataforma más ancha de 16 cm y un mástil ligeramente más alto que mejora la postura para conductores de hasta 1,90 metros. En marcha, su motor delantero de 300W nominales (600W pico) ofrece una aceleración suave y silenciosa, alcanzando los 25 km/h reglamentarios con rapidez en llano. Su punto más conservador es la batería de 275,4 Wh, que rinde unos 22–26 km reales con un usuario de 75–80 kg en modo Sport, lejos de los 35 km teóricos en modo ECO. Para quienes buscan un patinete fiable, homologado por la DGT y fácil de mantener para ir a trabajar o estudiar dentro de la ciudad sin cuestas extremas, sigue siendo una apuesta muy sólida cuando baja de 380 €.",
+      "queryES": "Xiaomi Electric Scooter 4 amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 electric scooter"
+    },
+    {
+      "name": "Segway Ninebot F2 E",
+      "badge": "Rival con Más Batería y Tracción Trasera",
+      "bestFor": "Quien necesita más autonomía real y mejor agarre en suelo mojado",
+      "priceRange": "399–469 € / $449–$529",
+      "keySpecs": [
+        "Motor trasero 400W / 800W pico",
+        "Batería 367 Wh",
+        "Neumáticos 10\" Tubeless autosellantes",
+        "Control de tracción TCS e intermitentes"
+      ],
+      "pros": [
+        "33 % más de batería que el Xiaomi 4 con prácticamente el mismo peso",
+        "Tracción trasera y sistema TCS muy útiles sobre asfalto húmedo",
+        "Incluye intermitentes integrados en los puños"
+      ],
+      "cons": [
+        "Algo más caro en precio oficial fuera de oferta",
+        "Tampoco incorpora suspensión mecánica"
+      ],
+      "analysis": "El Segway Ninebot F2 E es el competidor más directo del Xiaomi Electric Scooter 4 y lo supera en dos apartados clave: pasa de 275 Wh a 367 Wh de batería y cambia el motor delantero por uno trasero de 400W nominales y 800W pico. Además añade neumáticos tubeless con gel antipinchazos, intermitentes en el manillar y control de tracción TCS, manteniendo un peso casi idéntico de 17,5 kg.",
+      "queryES": "Segway Ninebot F2 E amazon espana",
+      "queryUS": "Segway Ninebot F2 electric scooter"
+    },
+    {
+      "name": "NIU KQi2 Pro",
+      "badge": "Alternativa 48V Muy Estable",
+      "bestFor": "Conductores que priorizan estabilidad de chasis y cero mantenimiento de frenos",
+      "priceRange": "369–449 € / $399–$499",
+      "keySpecs": [
+        "Motor trasero 300W / 600W pico",
+        "Batería 365 Wh a 48V",
+        "Ruedas 10\" Tubeless anchas",
+        "Freno de tambor delantero + regenerativo"
+      ],
+      "pros": [
+        "Arquitectura de 48V con entrega más consistente al bajar la carga",
+        "Manillar ancho y plataforma muy estable para pies grandes",
+        "Freno de tambor delantero libre de roces de disco"
+      ],
+      "cons": [
+        "18,4 kg algo más pesados que el Xiaomi 4",
+        "Estética más voluminosa al plegarse"
+      ],
+      "analysis": "El NIU KQi2 Pro aporta un chasis de aluminio muy sólido y una batería de 365 Wh trabajando a 48V, lo que le permite mantener mejor el ritmo en falsos llanos cuando la batería cae por debajo del 40 %. Sus ruedas tubeless de 10 pulgadas y su freno de tambor delantero reducen las visitas al taller, aunque pesa 1,2 kg más que el modelo de Xiaomi.",
+      "queryES": "NIU KQi2 Pro amazon espana",
+      "queryUS": "NIU KQi2 Pro electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-ergonomia-plegado",
+      "heading": "Chasis, ergonomía y sistema de plegado",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista el Xiaomi Electric Scooter 4 mantiene la estética minimalista clásica de la marca en aluminio aeroespacial, pero las cotas cambian para bien. La plataforma crece en anchura hasta los 16 cm y añade longitud útil para colocar los pies en paralelo o en diagonal con comodidad, mientras que el mástil gana altura respecto al Xiaomi Mi 3.",
+        "El mecanismo de plegado delantero utiliza el cierre rápido con pestillo de seguridad que bloquea la barra de dirección sin holguras iniciales. Al plegarse, el timbre metálico engancha en el guardabarros trasero, permitiendo levantar sus 17,2 kg para meterlo en el maletero del coche o subir un tramo corto de escaleras. No es un patinete ultraligero como los modelos de 13 kg, pero sigue siendo manejable."
+      ],
+      "bullets": [
+        "Peso total: 17,2 kg con carga máxima soportada de 110 kg.",
+        "Certificación IP55 frente a polvo y salpicaduras ligeras de agua.",
+        "Cargador magnético en la parte alta del tubo inferior, muy cómodo para enchufar sin agacharse."
+      ]
+    },
+    {
+      "id": "motor-rendimiento-cuestas",
+      "heading": "Motor delantero de 600W pico y comportamiento en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "Xiaomi monta en este modelo un motor brushless en la rueda delantera con 300W de potencia nominal y 600W de potencia máxima pico (declarada para pendientes de hasta el 16 %). En terreno llano y falsos llanos del 3–5 %, la respuesta del acelerador de pulgar es lineal, silenciosa y alcanza los 25 km/h sin vibraciones.",
+        "Cuando aparecen cuestas urbanas del 10 % al 14 %, el patinete logra coronarlas si entras con inercia y tu peso está entre 65 y 80 kg, aunque la velocidad caerá progresivamente a 13–16 km/h. En rampas más exigentes o con más de 90 kg de carga, la arquitectura de 36V muestra sus límites: al ir el motor delante, si el asfalto está húmedo o pasas por pintura vial en subida, la rueda delantera puede perder tracción brevemente."
+      ],
+      "callout": {
+        "label": "Comparativa Interna Xiaomi",
+        "text": "Si tu ciudad tiene cuestas frecuentes superiores al 12 %, te compensa dar el salto al Xiaomi Electric Scooter 4 Pro (2nd Gen) de 48V y tracción trasera antes que forzar este modelo de 36V."
+      }
+    },
+    {
+      "id": "bateria-wh-autonomia-real",
+      "heading": "Batería de 275 Wh y autonomía real medida en ciudad",
+      "level": 2,
+      "paragraphs": [
+        "La batería integrada bajo la plataforma tiene una capacidad de 275,4 Wh (36V y 7.65Ah), gestionada por un BMS inteligente con protecciones contra sobrecarga, cortocircuito y temperatura. Xiaomi anuncia hasta 35 km de autonomía en condiciones ideales (modo Standard a 20 km/h, 75 kg, sin viento ni pendientes).",
+        "En uso real urbano utilizando el modo Sport a 25 km/h, con paradas en semáforos y desniveles moderados, la cifra realista se sitúa entre 22 y 26 kilómetros antes de entrar en el modo reserva. El tiempo de carga completa ronda las 5 horas con el cargador incluido de 70W."
+      ]
+    },
+    {
+      "id": "ruedas-frenos-confort-marcha",
+      "heading": "Ruedas de 10 pulgadas, frenos y confort sin suspensión",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento frente a generaciones antiguas de entrada son sus neumáticos de 10 pulgadas. Aunque el Xiaomi Electric Scooter 4 carece de suspensión mecánica delantera o trasera, el mayor volumen de aire de las ruedas de 10\" absorbe mucho mejor las juntas de dilatación, tapas de alcantarilla y aceras rebajadas que las clásicas de 8,5\".",
+        "En el apartado de frenada combina un freno de disco trasero mecánico de doble pastilla con el freno motor regenerativo E-ABS en la rueda delantera. La distancia de detención es corta y predecible, aunque conviene revisar la tensión del cable del disco trasero cada 500 km para mantener el tacto firme en la maneta."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-merece-pena",
+      "heading": "Para quién sí merece la pena y quién debería mirar otro modelo",
+      "level": 2,
+      "paragraphs": [
+        "El Xiaomi Electric Scooter 4 es una compra muy acertada si recorres entre 5 y 18 km diarios por ciudad mayormente llana, valoras la fiabilidad de la app Xiaomi Home, necesitas homologación DGT oficial y quieres un patinete cómodo de 10 pulgadas sin gastar más de 400–430 €.",
+        "Por el contrario, no es el patinete adecuado si haces más de 25 km diarios sin cargar en la oficina, si vives en una zona con pendientes constantes del 15 % o si pesas más de 95 kg; en esos casos modelos como el Segway Ninebot F2 E (367 Wh, motor trasero) o el Xiaomi 4 Pro 2nd Gen ofrecen mucho mayor margen."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra y consejos antes de elegir el Xiaomi 4",
+    "paragraphs": [
+      "El Xiaomi Electric Scooter 4 cumple exactamente con lo que promete: moderniza el patinete urbano de acceso con ruedas de 10 pulgadas, buena plataforma y certificación VMP DGT a un precio contenido. No busca competir en autonomía extrema ni en escalada de puertos, sino ofrecer un transporte diario predecible y fácil de reparar.",
+      "Vigila siempre su precio en Amazon España o distribuidores oficiales: por debajo de 380 € tiene una relación calidad-precio excelente, pero si se acerca a los 449 € conviene compararlo directamente con el Segway Ninebot F2 E, que aporta más batería, intermitentes y tracción trasera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Xiaomi Electric Scooter 4 está homologado por la DGT?",
+      "answer": "Sí, las unidades comercializadas oficialmente en España incluyen la placa de marcaje metálica en el chasis y el certificado VMP de la DGT, cumpliendo con la limitación de 25 km/h y las exigencias de iluminación y frenado vigentes."
+    },
+    {
+      "question": "¿Cuántos kilómetros reales hace el Xiaomi Electric Scooter 4?",
+      "answer": "Aunque la ficha oficial declara hasta 35 km, en uso real a 25 km/h (modo Sport) con un adulto de 75–80 kg la autonomía habitual se mueve entre 22 y 26 km. Si circulas a 20 km/h en llano puedes acercarte a los 28–30 km."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Xiaomi Electric Scooter 4 y el 4 Lite (2nd Gen)?",
+      "answer": "El Xiaomi 4 estándar monta un motor ligeramente más capaz (600W pico frente a 500W del Lite), mejor batería de 275 Wh frente a 220 Wh reales en versiones básicas y freno de disco trasero en lugar de tambor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

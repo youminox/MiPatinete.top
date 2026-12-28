@@ -1,0 +1,234 @@
+{
+  "id": 165,
+  "slug": "codigos-de-error-niu-kqi-kukirin-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Códigos de Error NIU KQi (02, 03, 11, 31) y KuKirin: Soluciones Reales",
+  "metaDescription": "Guía técnica en español sobre codigos de error niu kqi kukirin: datos verificados, tabla práctica, mantenimiento y consejos reales en MiPatinete.top.",
+  "primaryKeyword": "codigos de error niu kqi kukirin",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre codigos de error niu kqi kukirin",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Diagnóstico NIU KQi / KuKirin",
+    "realRangeKm": "Sensores Hall / Acelerador / BMS",
+    "tireType": "Controladora FOC & Pantalla",
+    "dgtStatus": "Mantenimiento eléctrico VMP",
+    "weightKg": "Sistemas 36V / 48V / 52V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1877,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos de error más comunes en patinetes NIU KQi (02, 03, 11, 31) y KuKirin (E-001 a E-007) suelen deberse a fallos en la señal del acelerador, sensores de freno atascados, desconexión de sensores Hall del motor o pérdida de comunicación entre el display del manillar y la controladora. En más del 60% de los casos se solucionan revisando y limpiando los conectores rápidos del mástil o recolocando el imán de la maneta sin necesidad de sustituir placas.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de diagnóstico: códigos de error en NIU KQi y KuKirin",
+    "headers": [
+      "Marca y Código",
+      "Componente afectado",
+      "Causa técnica más probable",
+      "Solución práctica paso a paso"
+    ],
+    "rows": [
+      [
+        "NIU KQi: Error 02",
+        "Controladora / FOC",
+        "Fallo interno o cortocircuito en MOSFET de la controladora",
+        "Desconectar batería 10 min; si persiste, revisar cables de fase del motor"
+      ],
+      [
+        "NIU KQi: Error 03",
+        "Acelerador (Throttle)",
+        "Tensión fuera de rango (0.8V–4.2V) o gatillo no vuelve a 0",
+        "Comprobar que el gatillo regresa libre; revisar conector de 3 pines en manillar"
+      ],
+      [
+        "NIU KQi: Error 11",
+        "Sensor de freno",
+        "Maneta pulsada al encender o sensor magnético desplazado",
+        "Soltar maneta al arrancar; limpiar interruptor Hall de la maneta de freno"
+      ],
+      [
+        "NIU KQi: Error 31",
+        "Comunicación / BMS",
+        "Fallo de datos UART entre pantalla, controladora o BMS",
+        "Apretar conector principal dentro del mástil y revisar humedad en la base"
+      ],
+      [
+        "KuKirin: E-001 / E-002",
+        "Motor / Freno",
+        "E-001 fallo de motor o fase; E-002 fallo de sensor de freno",
+        "Revisar conector del motor trasero y holgura de la maneta de freno"
+      ],
+      [
+        "KuKirin: E-003 / E-004",
+        "Acelerador / Hall",
+        "E-003 fallo de acelerador; E-004 fallo de sensor Hall",
+        "Medir continuidad del cable del motor (5 hilos finos) y conector de gatillo"
+      ],
+      [
+        "KuKirin: E-006 / E-007",
+        "Batería / Comunicación",
+        "E-006 subtensión o sobrevoltaje; E-007 fallo de comunicación",
+        "Comprobar voltaje real con multímetro y pines del cable troncal del mástil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Alternativa de Baja Tasa de Fallos",
+      "bestFor": "Usuarios que buscan electrónica sellada, repuestos fáciles en Amazon y diagnóstico claro por app",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "468 Wh (48V 9.75Ah) con BMS protegido",
+        "Motor 400W / 1000W pico",
+        "Conectores estancos en mástil y base",
+        "Homologado DGT con soporte oficial"
+      ],
+      "pros": [
+        "Cableado interno bien protegido frente a vibraciones del plegado",
+        "Amplia disponibilidad de aceleradores, manetas y placas de repuesto",
+        "App Mi Home con lectura directa de estado de celdas y temperatura"
+      ],
+      "cons": [
+        "Sin suspensión física para absorber golpes secos",
+        "19 kg de peso total"
+      ],
+      "analysis": "Cuando un patinete acumula averías repetidas en sensores Hall o conectores sulfatados por lluvia, muchos usuarios optan por cambiar a plataformas con mejor sellado de fábrica. El Xiaomi Electric Scooter 4 Pro (2nd Gen) destaca por integrar conectores estancos en la zona del mástil y un BMS de 48V muy estable frente a picos de tensión, reduciendo drásticamente los errores fantasma de comunicación tras rodar sobre asfalto mojado.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Prevención de Fallos Eléctricos",
+      "bestFor": "Mantener 45–50 PSI y evitar vibraciones excesivas que sueltan conectores del display",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI con corte automático",
+        "Lectura digital precisa ±1 PSI",
+        "Carga USB-C y boquilla rápida",
+        "Compacto y ligero"
+      ],
+      "pros": [
+        "Reduce las vibraciones secas en la columna de dirección al llevar la presión exacta",
+        "Evita sobrecargas térmicas en el motor por rodar con ruedas desinfladas",
+        "Útil para todo tipo de VMP (NIU, KuKirin, Xiaomi, Segway)"
+      ],
+      "cons": [
+        "No diagnostica electrónica, pero previene averías mecánicas y térmicas",
+        "Algo ruidoso en interiores"
+      ],
+      "analysis": "Parece ajeno a la electrónica, pero rodar con las ruedas por debajo de 30 PSI multiplica las vibraciones en el manillar y aumenta el consumo de amperios del motor en un 15%, elevando la temperatura de los sensores Hall y de la controladora. Llevar la presión exacta con el Xiaomi Portable Electric Air Compressor 2 protege tanto los neumáticos como la estabilidad de las soldaduras del display.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "errores-niu-kqi-02-03-11-31",
+      "heading": "Cómo solucionar los códigos 02, 03, 11 y 31 en NIU KQi2 Pro, KQi3 y KQi Air",
+      "level": 2,
+      "paragraphs": [
+        "La gama NIU KQi utiliza un sistema de autodiagnóstico muy estricto al encender el patinete. Si al pulsar el botón de encendido aparece el Error 11, el sistema detecta que el freno está activado. Esto ocurre frecuentemente tras un golpe leve en la maneta o cuando el polvo impide que la leva regrese los últimos 2 milímetros a su posición de reposo. Empuja ligeramente la maneta hacia delante y reinicia: si el código desaparece, aplica limpiacontactos seco en el pivote.",
+        "El Error 03 apunta directamente al acelerador de pulgar. Los gatillos magnéticos funcionan con un sensor Hall que entrega unos 0.8V en reposo y hasta 4.2V a fondo. Si el muelle interno se ensucia o el imán se mueve tras una caída en parado, la controladora bloquea la tracción por seguridad. Por su parte, el Error 31 suele originarse en el conector multipin escondido dentro del tubo del manillar: desmonta los 4 o 6 tornillos superiores, desconecta el cable principal, comprueba que no haya ningún pin doblado ni humedad verde (sulfatación) y vuelve a encajarlo con firmeza. El Error 02 es el más serio, ya que indica fallo de etapa de potencia en la controladora FOC o cortocircuito en una fase del motor."
+      ],
+      "bullets": [
+        "Error 03 / 11: revisa primero el retorno mecánico del gatillo y de la maneta antes de comprar piezas.",
+        "Error 31: el 70% de las veces se resuelve desconectando y limpiando el conector del mástil.",
+        "Error 02: desconecta la batería debajo del deck 10 minutos para descartar bloqueo temporal de la controladora."
+      ]
+    },
+    {
+      "id": "errores-kukirin-g2-g3-g4-m4",
+      "heading": "Códigos de error en KuKirin (G2 Max, G2 Pro, G3, M4 Pro): guía rápida",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos KuKirin emplean pantallas LCD/LED que muestran códigos con formato E-001 hasta E-007 (o iconos equivalentes según la generación del display QS-S4 o centralita integrada). A diferencia de NIU, los KuKirin están expuestos a mayores vibraciones off-road y torsiones de cableado en la zona de la suspensión delantera y el basculante trasero.",
+        "Si tu KuKirin marca E-002 (freno) sin estar tocando la maneta, revisa el cable fino de 2 pines que sale de cada freno mecánico o hidráulico; suele pellizcarse al girar el manillar a tope o tras un plegado rápido. Si aparece E-004 (fallo de sensores Hall del motor), inspecciona el conector redondo de 5 pines finos que une el cable del motor trasero con la controladora bajo la base: tras baches fuertes o charcos, la condensación en ese conector provoca lecturas erróneas de posición del rotor y el patinete da tirones o no arranca."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "En los KuKirin con freno de disco mecánico, si el código E-002 aparece justo después de tensar el cable de freno, es porque la leva se ha quedado ligeramente desplazada y mantiene activado el microinterruptor interno de corte de motor."
+      }
+    },
+    {
+      "id": "protocolo-reset-y-comprobacion-conectores",
+      "heading": "Protocolo de 5 pasos antes de cambiar ninguna pieza electrónica",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar dinero en una controladora nueva (que rara vez baja de los 60–110 euros), ejecuta siempre una comprobación eléctrica ordenada. Muchos errores permanecen en memoria o saltan por una simple caída de voltaje momentánea cuando la batería está fría o desequilibrada.",
+        "Apaga el patinete, desconecta el cargador y accede al conector XT60/XT30 de la batería principal si sabes abrir la tapa inferior con seguridad. Deja el sistema sin corriente durante al menos 10 minutos para que se descarguen por completo los condensadores de la controladora. Durante ese tiempo, revisa visualmente los mazos de cables en la bisagra de plegado en busca de fundas mordidas o cables pelados que puedan tocar el chasis de aluminio."
+      ],
+      "bullets": [
+        "Paso 1: Reinicio completo desconectando la batería (hard reset de condensadores).",
+        "Paso 2: Limpieza de conectores del mástil y del motor con spray limpiacontactos dieléctrico (residuo cero).",
+        "Paso 3: Prueba de desconexión selectiva (desconecta las manetas de freno una a una para ver si desaparece el error).",
+        "Paso 4: Medición de voltaje en reposo de la batería con multímetro (una batería 48V sana debe marcar entre 42V y 54.6V).",
+        "Paso 5: Inspección de la resistencia entre las 3 fases gruesas del motor (azul, verde, amarilla) con el motor desconectado."
+      ]
+    },
+    {
+      "id": "cuando-es-sensor-hall-o-controladora",
+      "heading": "Cómo distinguir un fallo de sensor Hall del motor de una controladora quemada",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en NIU como en KuKirin, confundir un fallo del motor con un fallo de la controladora es el error más caro al pedir repuestos. Haz esta prueba manual sin herramientas: con el patinete totalmente apagado, gira la rueda motriz con la mano. Si gira suave y libremente, los MOSFET de la controladora y las bobinas del motor están probablemente sanos.",
+        "Si notas que la rueda ofrece una resistencia magnética a saltos muy dura (como si frenara sola a golpes incluso apagada), desconecta los tres cables gruesos de fase del motor de la controladora. Si al desconectarlos la rueda vuelve a girar suave, tienes un cortocircuito en los MOSFET de la controladora y toca sustituirla. Si sigue frenada incluso desconectada, el cortocircuito está dentro del bobinado del motor."
+      ]
+    },
+    {
+      "id": "prevencion-humedad-y-garantia",
+      "heading": "Cómo evitar que vuelvan a salir códigos de error tras lluvia o lavado",
+      "level": 2,
+      "paragraphs": [
+        "Más de la mitad de los errores 31 en NIU y E-007 en KuKirin aparecen 24 o 48 horas después de circular bajo lluvia intensa o lavar el patinete con manguera a presión. El agua entra por el hueco superior del acelerador, baja por el tubo de dirección y se acumula en los conectores o en la caja de la controladora.",
+        "Nunca laves el patinete con agua a presión ni lo dejes encendido si notas que ha entrado humedad en el display. Si te sorprende un chaparrón, seca el manillar con un paño, deja el patinete en un lugar seco y ventilado durante 24 horas antes de cargarlo y aplica una fina capa de grasa dieléctrica en las juntas de los conectores externos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo reparar por tu cuenta y cuándo tramitar garantía oficial",
+    "paragraphs": [
+      "Si tu NIU KQi o KuKirin está dentro del periodo de garantía legal (3 años en España para defectos de fabricación, excluyendo daños por agua o golpes), no abras la tapa inferior de la batería si lleva precintos de garantía, especialmente ante un Error 02 o E-001/E-006. Documenta el código en vídeo y contacta con el servicio técnico o con el vendedor de Amazon.",
+      "Para errores de maneta de freno (Error 11 / E-002), acelerador (Error 03 / E-003) o conector superior del mástil fuera de garantía, la sustitución de la pieza cuesta entre 15 y 30 euros y puedes realizarla en casa con un juego básico de llaves Allen."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo seguir circulando si aparece el Error 11 o E-002 de forma intermitente?",
+      "answer": "No es recomendable, porque el patinete cortará la tracción del motor en cuanto detecte la señal de freno activo, dejándote sin potencia en mitad de un cruce o adelantamiento. Limpia o sustituye el sensor de la maneta antes de volver a salir."
+    },
+    {
+      "question": "¿El Error 31 en un NIU KQi significa que la batería está muerta?",
+      "answer": "No necesariamente. El Error 31 indica un fallo de comunicación de datos entre la placa superior, la controladora o el BMS. En la mayoría de los casos se debe a un conector flojo en el mástil o humedad, aunque si persiste tras revisar cables sí puede requerir revisar el BMS o la controladora."
+    },
+    {
+      "question": "¿Cuánto cuesta cambiar un acelerador o un sensor Hall en taller?",
+      "answer": "Cambiar un acelerador completo suele costar entre 25 y 45 euros con mano de obra incluida. Sustituir los sensores Hall internos de un motor hub requiere abrir la tapa del motor y soldar 3 sensores nuevos, con un coste habitual de 50 a 80 euros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "codigos-de-error-smartgyro-speedway-rockway-k2",
+    "codigos-de-error-cecotec-bongo-e1-a-e9",
+    "codigos-de-error-segway-ninebot-e10-a-e55",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

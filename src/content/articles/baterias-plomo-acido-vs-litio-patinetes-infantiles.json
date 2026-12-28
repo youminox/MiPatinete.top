@@ -1,0 +1,241 @@
+{
+  "id": 179,
+  "slug": "baterias-plomo-acido-vs-litio-patinetes-infantiles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-infantiles-juveniles",
+  "title": "Batería de Plomo-Ácido vs Litio en Patinetes Infantiles: Peso y Carga",
+  "metaDescription": "Guía técnica en español sobre bateria plomo vs litio patinete infantil: datos verificados, tabla práctica, mantenimiento y consejos reales en MiPatinete.top.",
+  "primaryKeyword": "bateria plomo vs litio patinete infantil",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre bateria plomo vs litio patinete infantil",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "24V SLA vs 21.6V Li-Ion",
+    "realRangeKm": "40 min vs 15–22 km",
+    "tireType": "Peso: 4.5 kg vs 1.3 kg",
+    "dgtStatus": "Uso privado / Parque",
+    "weightKg": "8–12 kg (patinete)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1575,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En patinetes eléctricos infantiles, la batería de litio supera claramente a la de plomo-ácido (SLA) en peso, vida útil y tiempo de carga: pesa un 65% menos (1,2 kg frente a 4,2 kg), se carga en 3–4 horas en lugar de 8–12 horas y dura entre 600 y 800 ciclos frente a apenas 200–300 ciclos del plomo. El plomo-ácido solo compensa en juguetes muy baratos de menos de 130 € para uso esporádico en jardín.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Batería de Plomo-Ácido (SLA 24V) vs Iones de Litio (Li-Ion 21.6V/24V) en patinetes infantiles",
+    "headers": [
+      "Parámetro técnico",
+      "Plomo-Ácido sellada (SLA / AGM 24V)",
+      "Iones de Litio (Li-Ion 18650)",
+      "Impacto real para el niño"
+    ],
+    "rows": [
+      [
+        "Peso del pack (aprox. 110–130 Wh)",
+        "3,8 a 4,6 kg (2 bloques de 12V)",
+        "1,1 a 1,4 kg",
+        "El niño puede levantar o empujar el patinete solo"
+      ],
+      [
+        "Tiempo de carga 0%–100%",
+        "8 a 12 horas",
+        "2,5 a 4,5 horas",
+        "Se recarga entre la mañana y la tarde del mismo día"
+      ],
+      [
+        "Vida útil (ciclos reales)",
+        "200–300 ciclos",
+        "600–800 ciclos",
+        "Dura varios años sin perder la mitad de autonomía"
+      ],
+      [
+        "Gestión electrónica (BMS)",
+        "No lleva (solo fusible térmico)",
+        "Sí (BMS integrado)",
+        "Mayor protección frente a sobrecargas y cortes"
+      ],
+      [
+        "Tolerancia a descargas largas",
+        "Muy baja (sulfatación rápida)",
+        "Media-Alta (si queda al 40–60%)",
+        "El plomo muere si se guarda descargado en invierno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia Litio 48V para Adolescentes/Adultos",
+      "bestFor": "Familias que dan el salto del patinete infantil al primer VMP homologado DGT con batería de litio duradera",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Batería de litio 468 Wh (48V 10Ah) con BMS inteligente",
+        "Motor 400W nominal / 1000W pico",
+        "Neumáticos 10\" Tubeless sin cámara",
+        "Homologado DGT para vía pública (edad mínima según municipio)"
+      ],
+      "pros": [
+        "Arquitectura de litio de 48V con BMS avanzado de 6 protecciones",
+        "Autonomía real de 38–45 km y degradación mínima tras cientos de cargas",
+        "Chasis robusto de acero al carbono que acompaña el crecimiento del joven"
+      ],
+      "cons": [
+        "Peso de 19 kg no apto para niños pequeños (solo adolescentes/adultos)",
+        "Precio muy superior al de un patinete infantil de parque"
+      ],
+      "analysis": "Cuando un patinete infantil de plomo-ácido se queda pequeño o su batería muere tras un par de veranos, muchas familias prefieren dar el salto directamente a un modelo con batería de litio moderna y homologación oficial como el Xiaomi Electric Scooter 4 Pro (2nd Gen). Su paquete de iones de litio de 468 Wh gestionado por BMS mantiene la tensión estable incluso al 30% de carga y ofrece más de 600 ciclos completos sin el desplome típico de las baterías de plomo.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Accesorio Útil en Casa",
+      "bestFor": "Mantener ruedas neumáticas infantiles y juveniles a la presión justa para no forzar la batería",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Inflado digital automático hasta 150 PSI",
+        "Batería recargable USB-C",
+        "Pantalla LED con lectura en PSI y Bar",
+        "Válido para patinetes, bicis infantiles y balones"
+      ],
+      "pros": [
+        "Aumenta la autonomía de baterías pequeñas evitando rodar con ruedas bajas",
+        "Sirve también para bicicletas infantiles y balones deportivos",
+        "Parada automática exacta sin riesgo de reventar cámaras pequeñas"
+      ],
+      "cons": [
+        "No es necesario si el patinete infantil lleva ruedas macizas",
+        "Requiere recarga ocasional por USB-C"
+      ],
+      "analysis": "En patinetes infantiles y juveniles con ruedas neumáticas de 6 a 10 pulgadas, llevar la rueda 10 PSI por debajo de lo recomendado multiplica el rozamiento y puede recortar un 20% la duración de una batería pequeña de 100 Wh. El Xiaomi Portable Electric Air Compressor 2 permite ajustar 35–45 PSI exactos en segundos antes de bajar al parque.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-peso-y-manejo-infantil",
+      "heading": "Por qué 3 kilos de diferencia en la batería cambian el manejo para un niño",
+      "level": 2,
+      "paragraphs": [
+        "Un patinete eléctrico infantil con dos baterías de plomo-ácido de 12V y 4,5 Ah conectadas en serie (24V 4,5Ah, unos 108 Wh) dedica cerca de 4 kilogramos únicamente al bloque energético. Como resultado, el patinete completo suele pesar entre 11 y 14 kg, una cifra excesiva para un niño de 7 a 10 años que pesa 25–32 kg.",
+        "Cuando ese mismo patinete se fabrica con celdas de litio 18650 (por ejemplo, una configuración 6S2P de 21,6V y 5Ah, equivalente a 108 Wh), el paquete pesa alrededor de 1,2 kg. Reducir casi 3 kilos en la base permite que el menor gire con más agilidad, levante el patinete para salvar un bordillo y pueda empujarlo con el pie sin esfuerzo si se agota la carga lejos de casa."
+      ],
+      "bullets": [
+        "Menor inercia en frenadas de emergencia gracias a la reducción de masa total.",
+        "Centro de gravedad más equilibrado sin un bloque pesado bajo la plataforma."
+      ]
+    },
+    {
+      "id": "tiempo-carga-y-curva-entrega-potencia",
+      "heading": "Tiempos de carga de 10 horas frente a 3 horas y caída de velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías de plomo-ácido (SLA/AGM) admiten corrientes de carga muy lentas para evitar el desprendimiento de gases y el calentamiento de las placas internas. Un cargador típico de 24V 0,6A o 1A necesita entre 8 y 12 horas para completar una carga tras una tarde de parque.",
+        "Además, el plomo sufre un fenómeno acusado llamado efecto Peukert y caída de tensión bajo carga: a partir del minuto 15 o 20 de uso continuo, el patinete pierde brío y velocidad punta de forma progresiva hasta arrastrarse. El litio, en cambio, mantiene un voltaje mucho más plano durante casi toda la descarga y se recarga al 100% en 3 a 4 horas."
+      ],
+      "callout": {
+        "label": "Dato técnico de uso",
+        "text": "Un patinete infantil de plomo-ácido suele ofrecer unos 30–40 minutos de diversión real antes de notar caída clara de potencia, mientras que un pack de litio equivalente aprovecha mejor cada Wh útil."
+      }
+    },
+    {
+      "id": "sulfatacion-invierno-y-vida-util",
+      "heading": "El problema oculto del plomo: por qué mueren tras el invierno",
+      "level": 2,
+      "paragraphs": [
+        "La avería número uno en patinetes infantiles de plomo-ácido ocurre tras guardarlos en el trastero durante el otoño y el invierno. Si el niño deja el patinete con la batería descargada o a medio cargar y pasan 3 o 4 meses sin enchufarlo, se produce una sulfatación irreversible en las placas de plomo.",
+        "Al llegar la primavera, el cargador marca luz verde en 10 minutos pero el patinete apenas dura 2 minutos encendido. Aunque el litio también requiere cuidados (almacenarlo entre el 40% y el 60% de carga), su tasa de autodescarga mensual es muchísimo menor y el circuito BMS protege las celdas frente a descargas profundas accidentales."
+      ]
+    },
+    {
+      "id": "seguridad-bms-y-mantenimiento",
+      "heading": "Seguridad eléctrica, BMS y facilidad de reemplazo",
+      "level": 2,
+      "paragraphs": [
+        "Un mito habitual es pensar que el plomo-ácido es más seguro que el litio en productos infantiles. Es cierto que la química de plomo no presenta riesgo de embalamiento térmico si se perfora, pero un paquete de litio de calidad con celdas certificadas y placa BMS (Battery Management System) corta automáticamente la corriente ante cortocircuitos, sobretemperatura o cargadores defectuosos.",
+        "Eso sí: en patinetes muy económicos de plomo, sustituir las dos baterías de 12V 4,5Ah al cabo de dos años cuesta apenas 25–35 € en tiendas de electrónica estándar, mientras que un pack de litio específico con conector propietario puede costar entre 55 y 90 €."
+      ],
+      "table": {
+        "caption": "Coste total estimado a 3 años (compra + reemplazo de batería)",
+        "headers": [
+          "Tipo de patinete infantil",
+          "Precio inicial aprox.",
+          "Reemplazos en 3 años",
+          "Coste batería repuesto"
+        ],
+        "rows": [
+          [
+            "Plomo-ácido 24V (tipo Razor E100/E300)",
+            "120–170 €",
+            "1 o 2 cambios",
+            "25–40 € cada juego"
+          ],
+          [
+            "Litio 21.6V/24V (tipo Segway Zing / Xiaomi)",
+            "160–240 €",
+            "0 cambios (suele durar 3+ años)",
+            "60–90 € (si hiciera falta)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-elegir-plomo-o-litio",
+      "heading": "Cuándo compensa cada tecnología según la edad y el presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "El plomo-ácido solo tiene sentido hoy en día si compras un patinete tipo juguete de menos de 130 € para un uso muy ocasional en un patio privado o si ya tienes uno en casa y quieres cambiarle las baterías gastadas por 30 € para que tire un verano más.",
+        "Para cualquier uso regular en parques, paseos familiares o desplazamientos infantiles los fines de semana, elige siempre batería de litio. El menor peso hace el patinete mucho más seguro y manejable para el niño, y evitarás la frustración de esperar toda la noche para una carga que dura media hora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar un patinete eléctrico infantil",
+    "paragraphs": [
+      "Revisa siempre la ficha técnica buscando las siglas 'Li-Ion' o 'Litio' y evita anuncios ambiguos que solo indiquen 'batería recargable 24V' con pesos totales superiores a 11 kg, ya que suelen esconder dos bloques pesados de plomo-ácido.",
+      "Comprueba también que el modelo infantil limite la velocidad máxima entre 12 y 16 km/h según la edad del menor (o disponga de modos de aprendizaje), incluya freno mecánico trasero intuitivo y recuerda que en España los menores de 14–16 años (según ordenanza municipal) tienen restringida la circulación con VMP en vía pública, debiendo usarlos en recintos cerrados o parques autorizados con casco homologado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura una batería de plomo-ácido en un patinete infantil?",
+      "answer": "En uso normal suele durar entre 1 y 2 años (unos 200–300 ciclos de carga), aunque si se deja descargada durante el invierno puede quedar inservible en apenas 3 meses por sulfatación."
+    },
+    {
+      "question": "¿Se puede cambiar la batería de plomo-ácido de un patinete infantil por una de litio?",
+      "answer": "Técnicamente es posible instalando un pack de litio de 24V (6S o 7S según voltaje del controlador) con su propio BMS y cambiando obligatoriamente el cargador por uno específico de litio (25,2V o 29,4V). Nunca uses un cargador de plomo para cargar litio."
+    },
+    {
+      "question": "¿Por qué tarda tanto en cargar un patinete infantil de plomo?",
+      "answer": "Porque las baterías SLA/AGM requieren corrientes de carga bajas (0,5A–1A) para no generar gases internos ni dañar las placas, necesitando entre 8 y 12 horas frente a las 3–4 horas de una batería de litio equivalente."
+    },
+    {
+      "question": "¿Es más seguro el litio o el plomo para un niño?",
+      "answer": "En marcas reconocidas, el litio con BMS certificado es igual de seguro eléctricamente y mucho más seguro a nivel físico para el niño, porque reduce el peso del patinete en unos 3 kg facilitando el equilibrio y la frenada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-ninos-adolescentes",
+    "mejores-patinetes-electricos-ligeros-ciudad",
+    "gotrax-gxl-v2-vs-hiboy-s2",
+    "hiboy-s2-pro-vs-segway-ninebot-max-g30lp",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 271,
+  "slug": "patinetes-electricos-pure-electric-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Patinetes Eléctricos Pure Electric: Advance, Advance+ y Flex",
+  "metaDescription": "Ranking de patinetes electricos pure electric: comparamos Pure Advance y Pure Advance+ y más modelos reales en Amazon España y USA/Latam con tabla técnica.",
+  "primaryKeyword": "patinetes electricos pure electric",
+  "secondaryKeywords": [
+    "pure advance",
+    "pure advance+",
+    "pure advance flex",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía comercial de catálogo y gamas de marca: patinetes electricos pure electric en Amazon",
+  "amazonBrandsModels": [
+    "Pure Advance",
+    "Pure Advance+",
+    "Pure Advance Flex"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "500W / 710W pico",
+    "realRangeKm": "28–40 km reales",
+    "tireType": "10\" Tubeless antipinchazos",
+    "dgtStatus": "Homologado DGT (versiones ES)",
+    "weightKg": "16.0–16.2 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1474,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pure Electric revoluciona la ergonomía urbana con su serie Advance gracias a dos reposapiés laterales que permiten viajar de frente con el centro de gravedad más bajo y un peso contenido de apenas 16 kg. El Pure Advance cubre trayectos diarios de hasta 30 km reales, el Pure Advance+ amplía la batería hasta 432 Wh para alcanzar 38–40 km reales y el Pure Advance Flex añade un chasis ultracompacto que se pliega por la mitad para caber en cualquier maletero.",
+  "comparisonTable": {
+    "caption": "Comparativa de modelos Pure Electric Advance en Amazon",
+    "headers": [
+      "Modelo Pure Electric",
+      "Potencia nom. / pico",
+      "Batería (Wh)",
+      "Autonomía real",
+      "Resistencia agua",
+      "Peso y plegado"
+    ],
+    "rows": [
+      [
+        "Pure Advance",
+        "500W / 710W",
+        "345 Wh (36V 9.6Ah)",
+        "26–32 km",
+        "IP65 (lluvia intensa)",
+        "16.0 kg / plegado estándar"
+      ],
+      [
+        "Pure Advance+",
+        "500W / 710W",
+        "432 Wh (36V 12Ah)",
+        "35–42 km",
+        "IP65 (lluvia intensa)",
+        "16.2 kg / plegado estándar"
+      ],
+      [
+        "Pure Advance Flex",
+        "500W / 710W",
+        "345 Wh (36V 9.6Ah)",
+        "26–32 km",
+        "IP65 (lluvia intensa)",
+        "16.2 kg / plegado en 5 pasos compacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pure Advance+",
+      "badge": "Mejor Modelo de la Marca",
+      "bestFor": "Desplazamientos diarios bajo lluvia o viento con 35–40 km de autonomía real",
+      "priceRange": "799–899 € / $849–$949",
+      "keySpecs": [
+        "432 Wh (36V 12Ah) en chasis de solo 16.2 kg",
+        "Motor trasero de 500W nominales / 710W pico",
+        "Certificación IP65 real frente a lluvia y charcos",
+        "Estabilización activa de dirección e intermitentes"
+      ],
+      "pros": [
+        "Postura frontal con pies separados que aporta estabilidad y confort lumbar",
+        "Protección IP65 muy superior al estándar IPX4/IPX5 de la mayoría de rivales",
+        "Solo 16.2 kg con 432 Wh y neumáticos tubeless de 10 pulgadas"
+      ],
+      "cons": [
+        "Sin suspensión mecánica en ejes",
+        "Precio elevado frente a patinetes convencionales de potencia similar"
+      ],
+      "analysis": "El Pure Advance+ es el modelo más redondo de la firma británica porque combina su chasis ligero de 16.2 kg con una batería de 432 Wh capaz de superar los 35–40 km reales a 25 km/h. Al eliminar la plataforma central tradicional y situar dos estriberas laterales a ambos lados del eje central, el conductor viaja mirando completamente al frente, con los pies separados al ancho de los hombros. Esta postura baja el centro de gravedad, reduce la fatiga en tobillos y permite esquivar baches flexionando ambas piernas de forma natural. Sumado a su estanqueidad IP65 pensada para el clima británico, es una opción sobresaliente si usas el patinete todo el año sin importar el tiempo.",
+      "queryES": "Pure Advance Plus patinete electrico amazon espana",
+      "queryUS": "Pure Advance Plus electric scooter"
+    },
+    {
+      "name": "Pure Advance",
+      "badge": "Opción Urbana Equilibrada",
+      "bestFor": "Trayectos diarios de 10 a 20 km con presupuesto más ajustado",
+      "priceRange": "649–749 € / $699–$799",
+      "keySpecs": [
+        "345 Wh (36V 9.6Ah)",
+        "500W nominal / 710W pico",
+        "Neumáticos 10\" Tubeless",
+        "Peso de 16.0 kg e IP65"
+      ],
+      "pros": [
+        "Comparte exactamente el mismo motor de 710W pico y chasis que el Advance+",
+        "Estabilización de manillar que evita vibraciones si sueltas una mano",
+        "Freno delantero de tambor sellado + regenerativo trasero sin mantenimiento"
+      ],
+      "cons": [
+        "Autonomía real en torno a 26–32 km (justa para rutas muy largas)",
+        "No incluye suspensión delantera"
+      ],
+      "analysis": "El Pure Advance estándar ofrece exactamente la misma experiencia de conducción frontal, el mismo motor trasero de 500W/710W pico y la misma resistencia al agua IP65 que el Advance+, recortando únicamente la batería a 345 Wh. Para recorridos urbanos diarios de ida y vuelta inferiores a 20 km, es una compra más racional que te ahorra unos 150 € manteniendo intacta la ligereza de 16 kg y los intermitentes integrados.",
+      "queryES": "Pure Advance patinete electrico amazon espana",
+      "queryUS": "Pure Advance electric scooter"
+    },
+    {
+      "name": "Pure Advance Flex",
+      "badge": "Mejor Plegado Ultracompacto",
+      "bestFor": "Viajeros de metro, tren, autocaravana o pisos sin espacio de almacenaje",
+      "priceRange": "849–949 € / $899–$999",
+      "keySpecs": [
+        "Plegado integral hasta 62 x 57 x 30 cm",
+        "345 Wh (36V 9.6Ah) y 16.2 kg",
+        "Motor 500W nominal / 710W pico",
+        "Estriberas, puños y columna plegables"
+      ],
+      "pros": [
+        "Cabe literalmente dentro de una mochila grande, debajo de una mesa o en un maletero mini",
+        "Mantiene ruedas de 10 pulgadas tubeless pese a su tamaño plegado",
+        "Ideal para combinar con transporte público en hora punta"
+      ],
+      "cons": [
+        "El proceso de plegado completo requiere más pasos que un cierre rápido tradicional",
+        "Batería de 345 Wh (26–32 km reales) y precio premium"
+      ],
+      "analysis": "El Pure Advance Flex resuelve un problema que casi ningún otro patinete con ruedas de 10 pulgadas ha logrado: reducir su volumen plegado a la mitad. Gracias a que las dos estriberas laterales se pliegan hacia arriba, el manillar se abate y la columna central se parte en dos, ocupa apenas 62 cm de largo. Pesa 16.2 kg y conserva la misma mecánica de 710W pico e IP65 del Advance estándar. Si necesitas guardarlo en un armario de oficina, bajo el asiento del tren o en el maletero de un utilitario junto a maletas, no tiene competencia directa.",
+      "queryES": "Pure Advance Flex patinete electrico amazon espana",
+      "queryUS": "Pure Advance Flex electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "postura-frontal-vs-tradicional",
+      "heading": "La postura frontal de Pure Electric: ventajas reales frente a la tabla clásica",
+      "level": 2,
+      "paragraphs": [
+        "En un patinete convencional con plataforma central estrecha, el usuario se coloca de lado como en un monopatín. Esa postura obliga a girar el torso hacia delante y carga el peso de frenadas y aceleraciones sobre una sola pierna adelantada.",
+        "Pure Electric replanteó esa geometría sustituyendo la tabla por un chasis central muy fino con dos reposapiés abatibles a los lados. Al situar un pie a cada lado del eje longitudinal, viajas completamente de frente, repartiendo el peso de forma simétrica al 50/50. Esto mejora notablemente el equilibrio en giros cerrados a baja velocidad y reduce la tensión en rodillas y zona lumbar."
+      ],
+      "bullets": [
+        "Centro de gravedad más bajo: las estriberas quedan más cerca del suelo que una tabla con batería debajo.",
+        "Mayor visibilidad lateral al llevar los hombros paralelos al manillar.",
+        "Estabilizador activo de dirección que tiende a centrar el manillar suavemente."
+      ]
+    },
+    {
+      "id": "proteccion-ip65-lluvia",
+      "heading": "Certificación IP65: diseñados para rodar bajo lluvia real",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la gran mayoría de fabricantes se limitan a certificaciones IPX4 o IPX5 (salpicaduras leves), toda la serie Pure Advance cuenta con sellado IP65. Esto significa protección total contra entrada de polvo y resistencia a chorros de agua a baja presión desde cualquier ángulo.",
+        "En la práctica, la batería alojada en el tubo central vertical y la electrónica quedan mucho más alejadas de los charcos que en los patinetes que llevan el pack en la base inferior a 8 cm del asfalto. Aun así, conviene secar el conector de carga tras circular bajo lluvia intensa y evitar sumergir los rodamientos del motor."
+      ],
+      "callout": {
+        "label": "Detalle de seguridad",
+        "text": "Todos los Pure Advance integran intermitentes tanto en los extremos del manillar como en la parte trasera de los reposapiés, mejorando la visibilidad nocturna desde 360 grados."
+      }
+    },
+    {
+      "id": "motor-frenos-y-autonomia",
+      "heading": "Motor de 500W/710W, frenada y autonomía real en ciudad",
+      "level": 2,
+      "paragraphs": [
+        "Los tres modelos montan el mismo motor trasero de 500W nominales con picos de 710W. Aunque trabajan a 36V en lugar de 48V, el bajo peso del conjunto (16 kg frente a los 21–24 kg de muchos rivales) les permite acelerar con agilidad hasta 25 km/h y superar pendientes del 15–18% con solvencia.",
+        "En frenada combinan un freno de tambor delantero prácticamente libre de mantenimiento con freno regenerativo trasero. No tienen la mordida brusca de un doble disco hidráulico, pero ofrecen una detención progresiva y segura acorde a sus 16 kg de peso."
+      ]
+    },
+    {
+      "id": "plegado-flex-vs-estandar",
+      "heading": "Diferencias prácticas entre el plegado estándar y el Pure Advance Flex",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Pure Advance como el Advance+ pliegan las estriberas hacia arriba y abaten el mástil de dirección de forma rápida, quedando un perfil muy estrecho que cabe fácilmente pegado a la pared de un pasillo. Sin embargo, mantienen la longitud total del chasis.",
+        "El Pure Advance Flex añade una bisagra central reforzada en el cuerpo principal y puños plegables, reduciendo su longitud a la mitad en unos 15 segundos. Si tu prioridad es subir escaleras o meterlo en un maletero pequeño a diario, el Flex marca una diferencia enorme; si lo guardas en casa o garaje, el Advance+ ofrece más autonomía por menos dinero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Pure Electric elegir según tu trayecto y espacio",
+    "paragraphs": [
+      "Si buscas el mejor equilibrio general para ir a trabajar todo el año —incluso en ciudades lluviosas— y recorres entre 15 y 35 km al día, el Pure Advance+ es el modelo más recomendable gracias a sus 432 Wh reales con solo 16.2 kg.",
+      "Elige el Pure Advance básico si tus rutas son cortas (menos de 18 km diarios) y quieres ahorrar, o da el salto al Pure Advance Flex exclusivamente si necesitas el plegado ultracompacto para tren, autobús o maleteros reducidos. Comprueba siempre en Amazon que la unidad corresponde a la versión homologada DGT si circulas por España."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es difícil acostumbrarse a la postura frontal del Pure Advance?",
+      "answer": "No. La mayoría de usuarios se adapta en menos de 5 minutos, ya que la posición de pie con los pies separados al ancho de los hombros es mucho más natural que ir de lado en una tabla estrecha."
+    },
+    {
+      "question": "¿Los patinetes Pure Electric están homologados por la DGT?",
+      "answer": "Sí, los modelos distribuidos oficialmente en España cuentan con limitación a 25 km/h, placa de marcaje VMP, certificado de circulación DGT y sistema de doble freno independiente."
+    },
+    {
+      "question": "¿Cuál tiene más autonomía: Pure Advance+ o Pure Advance Flex?",
+      "answer": "El Pure Advance+ tiene mayor autonomía (35–42 km reales gracias a su batería de 432 Wh), mientras que el Pure Advance Flex y el Advance estándar montan 345 Wh para unos 26–32 km reales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": 197,
+  "slug": "como-balancear-calibrar-celdas-bateria-bms",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Cómo Balancear las Celdas de la Batería y Calibrar el BMS Correctamente",
+  "metaDescription": "Guía técnica en español sobre como balancear celdas bateria patinete bms: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como balancear celdas bateria patinete bms",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como balancear celdas bateria patinete bms",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "36V / 48V Li-Ion",
+    "realRangeKm": "Recupera 10–18% alcance",
+    "tireType": "Celdas 18650 / 21700",
+    "dgtStatus": "BMS con corte pasivo",
+    "weightKg": "Mantenimiento 0 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "9 min de lectura",
+  "wordCount": 1890,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para balancear las celdas de la batería de un patinete eléctrico y calibrar su BMS, deja el cargador conectado entre 2 y 3 horas adicionales después de que el LED pase a verde (fase de balanceo pasivo a 4,20 V por serie). Realiza este ciclo completo tras descargar la batería hasta el 15–20% cada 20 o 30 cargas para evitar cortes prematuros por caída de voltaje bajo carga.",
+  "comparisonTable": {
+    "caption": "Parámetros de voltaje y estado de balanceo en baterías VMP de 36V (10S) y 48V (13S)",
+    "headers": [
+      "Parámetro Técnico",
+      "Sistema 36V (10S)",
+      "Sistema 48V (13S)",
+      "Síntoma de Desbalanceo"
+    ],
+    "rows": [
+      [
+        "Voltaje máximo nominal (100%)",
+        "42,0 V (4,20 V/celda)",
+        "54,6 V (4,20 V/celda)",
+        "Cargador corta en 41,2 V o 53,5 V"
+      ],
+      [
+        "Diferencia máxima sana entre series",
+        "< 0,03 V (30 mV)",
+        "< 0,03 V (30 mV)",
+        "Desviación > 0,08 V en reposo"
+      ],
+      [
+        "Voltaje de corte seguro (0% útil)",
+        "31,0–32,0 V",
+        "40,3–41,6 V",
+        "Apagón súbito al subir cuesta con 25%"
+      ],
+      [
+        "Tiempo extra en verde para balanceo",
+        "120–180 minutos",
+        "150–240 minutos",
+        "BMS sin tiempo para disipar en resistencias"
+      ],
+      [
+        "Frecuencia recomendada de calibración",
+        "Cada 25 ciclos",
+        "Cada 25 ciclos",
+        "Lectura errática de porcentaje en pantalla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "BMS Inteligente 48V",
+      "bestFor": "Usuarios que buscan gestión térmica y balanceo automático de batería de 468 Wh",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "468 Wh (48V 10Ah)",
+        "400W / 1000W pico",
+        "BMS con 6 protecciones",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Arquitectura de 48V con menor caída de tensión en repechos",
+        "BMS conectado por Bluetooth con lectura de estado en app Mi Home",
+        "Ruedas tubeless de 10 pulgadas con menor resistencia a la rodadura"
+      ],
+      "cons": [
+        "Cargador de serie de 70W algo lento para cargas completas desde cero",
+        "Peso de 19 kg poco práctico para subir varios pisos sin ascensor"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) da un salto técnico notable respecto a los chasis tradicionales de 36V al incorporar un paquete de 48V y 468 Wh gestionado por un BMS de sexta generación. Esta arquitectura reduce la intensidad de corriente necesaria para entregar sus 1000W pico, lo que disminuye el estrés térmico sobre las celdas 18650 y minimiza la deriva de voltaje entre grupos en serie. Desde la aplicación oficial puedes supervisar la temperatura del pack y verificar que los ciclos de carga completa alcanzan la tensión nominal sin desequilibrios graves, convirtiéndolo en una referencia fiable para trayectos diarios de 20 a 30 kilómetros.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Imprescindible Mantenimiento",
+      "bestFor": "Reducir el esfuerzo del motor y el consumo de batería manteniendo la presión exacta",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI (10,3 Bar)",
+        "Batería 2000 mAh USB-C",
+        "Manómetro digital preciso",
+        "Válvula de acople rápido"
+      ],
+      "pros": [
+        "Evita pérdidas de aire al desenroscar gracias al adaptador rápido",
+        "Permite fijar 45–50 PSI exactos para optimizar la autonomía real",
+        "Compacto y rápido para revisar presión cada dos semanas"
+      ],
+      "cons": [
+        "La manguera se calienta tras hinchar varias ruedas seguidas",
+        "Requiere recarga periódica por USB-C si se guarda meses en la mochila"
+      ],
+      "analysis": "Aunque parezca un accesorio ajeno a la electrónica de la batería, rodar con neumáticos por debajo de 35 PSI multiplica la resistencia a la rodadura y obliga al controlador a exigir picos de amperaje continuos a las celdas. Esos picos aceleran el calentamiento interno y agravan el desbalanceo entre bloques en paralelo. El Xiaomi Portable Electric Air Compressor 2 permite clavar la presión recomendada (entre 45 y 50 PSI en ruedas de 10 pulgadas) con una precisión de 1 PSI, protegiendo tanto la carcasa del neumático como la salud química de la batería a largo plazo.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-desbalancean-celdas",
+      "heading": "Por qué se desbalancean las celdas de litio en un patinete eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Una batería de patinete eléctrico no es un bloque único, sino una matriz de celdas cilíndricas 18650 o 21700 conectadas en paralelo y en serie (por ejemplo, 10S3P en 36V o 13S4P en 48V). Aunque todas salgan de fábrica con la misma capacidad nominal, pequeñas tolerancias en su resistencia interna y diferencias térmicas dentro de la carcasa provocan que, tras decenas de descargas exigentes, unos grupos en paralelo se vacíen o carguen ligeramente distinto a otros.",
+        "Cuando un solo grupo cae por debajo de 3,00 V durante una aceleración fuerte o al subir una rampa del 12%, el BMS (Battery Management System) detecta riesgo de sobredescarga y corta la alimentación de golpe para evitar daños irreversibles. El usuario ve entonces el clásico fallo: la pantalla marcaba un 30% de batería, pero el patinete se apaga en seco y solo vuelve a encender al conectar el cargador unos segundos."
+      ],
+      "bullets": [
+        "Las celdas situadas cerca de la controladora sufren mayor temperatura y envejecen antes.",
+        "Las cargas parciales continuas sin llegar al 100% impiden que el BMS active el circuito de equilibrado.",
+        "Circular con neumáticos bajos de presión eleva el consumo de corriente y acentúa la caída de tensión (voltage sag)."
+      ]
+    },
+    {
+      "id": "como-funciona-balanceo-pasivo-bms",
+      "heading": "Cómo actúa el balanceo pasivo del BMS durante la carga",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de patinetes comerciales de Xiaomi, Segway Ninebot, NIU o SmartGyro utilizan un BMS con balanceo pasivo. Este sistema no transfiere energía de una celda a otra, sino que coloca pequeñas resistencias de derivación (bleed resistors) en paralelo con cada grupo en serie. Cuando una serie alcanza los 4,18–4,20 V antes que las demás, el BMS abre su transistor correspondiente para disipar ese excedente en forma de calor muy suave (apenas 30 a 60 mA).",
+        "Ese goteo lento permite que el resto de las series rezagadas sigan recibiendo corriente del cargador hasta igualarse todas en torno a 4,20 V. Por eso resulta un error desconectar el patinete justo en el instante en que el LED del cargador cambia de rojo a verde: en ese momento la corriente principal ha caído, pero la fase de nivelación entre series acaba de empezar o ni siquiera ha terminado."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Un balanceo pasivo estándar trabaja a unos 40–50 mA. Si una serie tiene un desfase de 150 mAh respecto al resto, necesitará más de 3 horas conectada tras el verde para igualarse por completo."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-balancear",
+      "heading": "Protocolo paso a paso para balancear y calibrar el BMS",
+      "level": 2,
+      "paragraphs": [
+        "Antes de iniciar el procedimiento, asegúrate de que el patinete esté a temperatura ambiente (entre 15 °C y 25 °C) y sobre una superficie firme lejos de materiales inflamables. Nunca intentes balancear una batería que acaba de llegar de un trayecto largo bajo el sol o que ha estado expuesta a temperaturas bajo cero; deja reposar el vehículo al menos 45 minutos para que la química interna se estabilice.",
+        "El objetivo no es solo igualar las tensiones superiores en 4,20 V, sino también reajustar el contador de culombios (coulomb counter) del BMS, responsable de calcular el porcentaje exacto que ves en el display. Un ciclo limpio de descarga moderada seguido de una carga ininterrumpida con sobremesa devuelve la coherencia entre el voltaje real y la lectura digital."
+      ],
+      "bullets": [
+        "Paso 1: Usa el patinete con normalidad hasta situar la batería entre el 15% y el 20% (evita bajar del 5% para no estresar las celdas).",
+        "Paso 2: Deja reposar la batería 30–45 minutos para que se enfríe y el voltaje se recupere.",
+        "Paso 3: Conecta el cargador original primero a la pared y luego al puerto del patinete.",
+        "Paso 4: Cuando el LED pase a verde, mantén el cargador enchufado entre 2 y 3 horas adicionales sin encender el patinete.",
+        "Paso 5: Desconecta primero el puerto del patinete y luego la toma de pared. Repite este proceso cada 25 o 30 ciclos."
+      ]
+    },
+    {
+      "id": "cuando-un-balanceo-no-basta",
+      "heading": "Cuándo el problema no se resuelve con un simple balanceo",
+      "level": 2,
+      "paragraphs": [
+        "Si tras realizar dos o tres ciclos completos de balanceo el patinete sigue apagándose con un 25% de carga o el voltaje total en vacío no supera los 40,5 V (en un sistema 36V) ni los 52,5 V (en uno de 48V), es muy probable que exista una celda muerta o una soldadura de níquel fracturada por vibraciones. En ese escenario, la resistencia interna de ese bloque paralelo ha subido tanto que ninguna resistencia de derivación podrá compensarlo.",
+        "En modelos compatibles con aplicaciones de diagnóstico Bluetooth (como Ninebot o Xiaomi mediante herramientas de telemetría), puedes revisar el voltaje individual de las 10 o 13 series. Si una serie muestra una diferencia superior a 0,15 V respecto a la media estando al 100%, conviene acudir a un taller especializado para comprobar las tiras de níquel o sustituir el grupo dañado antes de que degrade a las celdas vecinas."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según la lectura de desviación entre series",
+        "headers": [
+          "Desviación entre celdas (mV)",
+          "Estado de la batería",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "0 – 20 mV",
+            "Óptimo y equilibrado",
+            "Mantener regla 20–80% diaria y balanceo mensual"
+          ],
+          [
+            "25 – 70 mV",
+            "Desbalanceo leve por cargas cortas",
+            "Aplicar 2 ciclos seguidos con 3 horas extra en verde"
+          ],
+          [
+            "80 – 150 mV",
+            "Desgaste desigual acusado",
+            "Revisar carga completa y vigilar caída en cuestas"
+          ],
+          [
+            "> 150 mV o celda < 2,5 V",
+            "Fallo físico o celda degradada",
+            "No forzar carga; revisión en taller VMP especializado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "habitos-diarios-preservar-calibracion",
+      "heading": "Hábitos diarios para evitar que el BMS pierda la calibración",
+      "level": 2,
+      "paragraphs": [
+        "Para el uso cotidiano de lunes a viernes, la regla del 20–80% sigue siendo la estrategia más eficaz para duplicar la vida útil del litio, ya que reduce la oxidación del electrolito que ocurre al mantener las celdas a 4,20 V durante días. Sin embargo, abusar de cargas parciales durante meses sin tocar el 100% acaba desincronizando el estimador de autonomía del BMS.",
+        "Combina ambos mundos: carga hasta el 80–85% en tus trayectos rutinarios y reserva una carga completa con dos horas extra de balanceo cada tres o cuatro semanas. Asimismo, utiliza siempre cargadores con salida estable (42,0 V o 54,6 V verificados) y nunca dejes el patinete conectado toda la noche de forma sistemática tras alcanzar el verde si tu cargador no corta por completo la tensión flotante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un cargador o batería de repuesto",
+    "paragraphs": [
+      "Si sospechas que tu cargador original entrega un voltaje inferior al nominal y por eso el BMS nunca inicia el balanceo, mide la salida del conector con un multímetro antes de culpar a la batería. Un cargador de 36V en buen estado debe marcar exactamente entre 41,9 V y 42,1 V en vacío; si marca 41,2 V, las celdas jamás llegarán al umbral de equilibrado.",
+      "Al elegir un cargador alternativo o rápido, comprueba que la corriente no supere el límite admitido por el puerto de carga y el cableado interno del BMS (normalmente 2 A en patinetes urbanos ligeros y 3–4 A en chasis de 48V). Prioriza modelos con certificación CE real y sensor térmico integrado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es malo dejar el patinete enchufado 2 horas después de que se ponga verde?",
+      "answer": "No es perjudicial si se hace de forma puntual cada 20 o 30 ciclos para balancear las celdas. En esa fase la corriente de entrada es mínima (inferior a 100 mA) y el BMS la utiliza para igualar las series. Lo que sí conviene evitar es dejarlo conectado 10 o 12 horas cada noche por costumbre."
+    },
+    {
+      "question": "¿Puedo calibrar el BMS descargando la batería hasta el 0% absoluto?",
+      "answer": "No es recomendable llevar un patinete de litio al 0% real repetidamente, porque somete a las celdas más débiles a una caída de voltaje severa que acelera su degradación. Bajar hasta el 10–15% antes de una carga completa continua ya proporciona al BMS suficiente rango para recalibrar su lectura."
+    },
+    {
+      "question": "¿Cuántos ciclos dura una batería bien balanceada?",
+      "answer": "Una batería de celdas 18650 o 21700 de calidad (LG, Samsung, EVE o Lishen) sometida a cargas parciales habituales y balanceos mensuales conserva más del 80% de su capacidad original entre 500 y 800 ciclos completos, lo que equivale a unos 12.000 a 20.000 kilómetros urbanos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "por-que-patinete-no-enciende-cargador-luz-verde",
+    "cuanto-tarda-cargar-patinete-segun-amperios-cargador",
+    "como-alargar-vida-util-bateria-litio-regla-20-80",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

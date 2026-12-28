@@ -1,0 +1,270 @@
+{
+  "id": 241,
+  "slug": "cecotec-bongo-serie-y65",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Cecotec Bongo Serie Y65: Análisis, Autonomía y Homologación",
+  "metaDescription": "Análisis técnico de Cecotec Bongo Serie Y65: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "cecotec bongo serie y65 analisis",
+  "secondaryKeywords": [
+    "cecotec bongo serie y65",
+    "smartgyro speedway",
+    "segway ninebot max g2 e",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Cecotec Bongo Serie Y65 en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Cecotec Bongo Serie Y65",
+    "SmartGyro Speedway",
+    "Segway Ninebot MAX G2 E"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "500W / 1200W pico",
+    "realRangeKm": "38–46 km reales",
+    "tireType": "10\" Tubeless",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "23.5 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1663,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Cecotec Bongo Serie Y65 es un patinete eléctrico homologado por la DGT con motor trasero de 500 W nominales (1200 W pico), arquitectura de 48 V y batería de 624 Wh (48V 13Ah), capaz de ofrecer entre 38 y 46 km reales con fuerte empuje en pendientes del 15 %. Destaca por su relación potencia-precio y suspensión delantera SX2, aunque queda un paso por detrás del Segway Ninebot MAX G2 E en refinamiento de frenada electrónica y sellado frente a lluvia.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Cecotec Bongo Serie Y65 frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Motor (Nominal / Pico)",
+      "Batería (Wh)",
+      "Autonomía real",
+      "Suspensión",
+      "DGT y Peso"
+    ],
+    "rows": [
+      [
+        "Cecotec Bongo Serie Y65",
+        "500W / 1200W pico",
+        "624 Wh (48V 13Ah)",
+        "38–46 km",
+        "Delantera hidráulica + trasera",
+        "Homologado DGT | 23.5 kg"
+      ],
+      [
+        "SmartGyro Speedway",
+        "500W / 800W pico",
+        "624 Wh (48V 13Ah)",
+        "38–45 km",
+        "Doble suspensión completa",
+        "Homologado DGT | 22 kg"
+      ],
+      [
+        "Segway Ninebot MAX G2 E",
+        "450W / 900W pico",
+        "551 Wh (36V 15.3Ah)",
+        "45–52 km",
+        "Hidráulica del. + doble muelle tras.",
+        "Homologado DGT | 24.3 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec Bongo Serie Y65",
+      "badge": "Mejor Potencia-Precio",
+      "bestFor": "Usuarios que buscan 48V, 1200W pico y placa DGT sin superar los 600 €",
+      "priceRange": "499–599 € / $549–$649",
+      "keySpecs": [
+        "Motor trasero de 500W nominales / 1200W pico",
+        "Batería de 624 Wh (48V 13Ah) con autonomía real de 38–46 km",
+        "Ruedas de 10 pulgadas tubeless de alto perfil",
+        "Doble freno de disco + E-ABS y certificado VMP DGT"
+      ],
+      "pros": [
+        "Entrega de par muy contundente en salidas y cuestas de hasta 15 %",
+        "Batería de 48V 13Ah (624 Wh) generosa para su rango de precio",
+        "Doble freno de disco físico con buena mordida en bajadas largas"
+      ],
+      "cons": [
+        "Ajuste de fábrica de pinzas de freno y tornillería del mástil requiere revisión inicial",
+        "Protección IPX4 básica: evitar charcos profundos o lluvia intensa"
+      ],
+      "analysis": "El Cecotec Bongo Serie Y65 se posiciona en la franja media-alta como uno de los VMP homologados más agresivos en potencia pico por euro invertido. Al trabajar con sistema de 48 V y controladora de alta entrega hasta 1200 W pico, mantiene los 25 km/h en repechos donde otros patinetes de 36 V caen a 16-18 km/h. Su batería de 624 Wh permite completar entre 38 y 46 km reales en modo Sport alternado con Drive, dependiendo del desnivel y el peso del piloto. Incorpora neumáticos tubeless de 10 pulgadas que filtran bien el asfalto urbano junto con el sistema de amortiguación doble. Eso sí, conviene realizar una puesta a punto tras sacarlo de la caja: centrar los discos de freno, comprobar la presión a 48 PSI y verificar el apriete del cierre de plegado.",
+      "queryES": "cecotec bongo serie y65 patinete electrico amazon espana",
+      "queryUS": "cecotec bongo serie y65 electric scooter"
+    },
+    {
+      "name": "SmartGyro Speedway",
+      "badge": "Alternativa Española Clásica",
+      "bestFor": "Quienes prefieren doble amortiguación clásica y amplia red de repuestos en España",
+      "priceRange": "549–629 € / $599–$679",
+      "keySpecs": [
+        "Motor Brushless 500W nominales / 800W pico",
+        "Batería de 624 Wh (48V 13Ah)",
+        "Ruedas neumáticas de 10 pulgadas",
+        "Doble suspensión delantera y trasera + Homologado DGT"
+      ],
+      "pros": [
+        "Repuestos muy fáciles de encontrar en talleres españoles",
+        "Plataforma amplia con buena ergonomía para trayectos largos",
+        "Intermitentes laterales integrados en la base"
+      ],
+      "cons": [
+        "Menor potencia pico (800W frente a 1200W del Y65) en rampas muy pronunciadas",
+        "Mecanismo de plegado algo más ruidoso con el paso de los kilómetros"
+      ],
+      "analysis": "El SmartGyro Speedway comparte cifra exacta de batería (624 Wh a 48 V) con el Cecotec Bongo Serie Y65, ofreciendo una autonomía práctica prácticamente idéntica de unos 40 km reales. Su ventaja radica en la disponibilidad de recambios en España y una suspensión trasera de doble amortiguador muy cómoda sobre baches. Sin embargo, su pico de 800 W ofrece menos aceleración en salidas desde cero que el Bongo Y65.",
+      "queryES": "smartgyro speedway homologado dgt amazon espana",
+      "queryUS": "smartgyro speedway electric scooter"
+    },
+    {
+      "name": "Segway Ninebot MAX G2 E",
+      "badge": "Más Refinado y Fiable",
+      "bestFor": "Uso diario intensivo bajo cualquier clima con mínimo mantenimiento",
+      "priceRange": "699–799 € / $799–$899",
+      "keySpecs": [
+        "Motor trasero 450W nominales / 900W pico con control TCS",
+        "Batería de 551 Wh (36V 15.3Ah) con gestión BMS avanzada",
+        "Neumáticos 10\" Tubeless con gel RideyLONG",
+        "Resistencia IPX5 + cargador integrado + Homologado DGT"
+      ],
+      "pros": [
+        "Gestión electrónica de energía más eficiente (logra más km con menos Wh)",
+        "Neumáticos con gel autosellante y control de tracción TCS",
+        "Calidad de ensamblaje y estanqueidad IPX5 superior"
+      ],
+      "cons": [
+        "Precio entre 150 y 200 € superior al Cecotec Bongo Serie Y65",
+        "Freno delantero de tambor menos modulable que un buen disco bien ajustado"
+      ],
+      "analysis": "Aunque cuesta más, el Segway Ninebot MAX G2 E es el rival obligado si buscas durabilidad a largo plazo. Pese a tener 551 Wh frente a 624 Wh del Cecotec, su eficiencia electrónica logra exprimir hasta 50 km reales. Además, incluye gel antipinchazos de serie en las ruedas y sellado IPX5 frente a lluvia.",
+      "queryES": "segway ninebot max g2 e amazon espana",
+      "queryUS": "segway ninebot max g2 electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-plegado-ergonomia",
+      "heading": "Chasis, sistema de plegado y ergonomía en el Cecotec Bongo Serie Y65",
+      "level": 2,
+      "paragraphs": [
+        "El Cecotec Bongo Serie Y65 emplea un chasis de aleación de aluminio con plataforma ancha cubierta de lija antideslizante, lo que permite apoyar ambos pies en paralelo o en diagonal con comodidad. Su peso ronda los 23.5 kg, una cifra acorde a una batería de 48 V y doble suspensión, aunque poco amigable si debes subir más de un piso sin ascensor.",
+        "El mástil integra un sistema de plegado con pasador de seguridad mecánico que bloquea el manillar sobre el guardabarros trasero. Conviene revisar periódicamente el tornillo de tensión del cierre para evitar holguras laterales tras los primeros 300 kilómetros."
+      ],
+      "bullets": [
+        "Base amplia válida para calzado de talla grande",
+        "Mástil robusto con cableado semioculto en la zona frontal",
+        "Peso de 23.5 kg pensado para garaje, ascensor o planta baja"
+      ]
+    },
+    {
+      "id": "motor-48v-comportamiento-cuestas",
+      "heading": "Motor de 500W / 1200W pico y rendimiento real en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento del Serie Y65 es su combinación de motor trasero de 500 W nominales (limitado a 25 km/h según normativa VMP) con picos instantáneos de 1200 W alimentados a 48 V. En la práctica, trabajar a 48 V reduce el amperaje necesario para entregar la misma potencia que un sistema de 36 V, generando menos calentamiento en la controladora durante subidas largas.",
+        "Con un conductor de 80 kg, el patinete corona pendientes urbanas del 10 al 12 % manteniendo entre 21 y 24 km/h en modo Sport. En rampas exigentes del 15-18 % no se queda clavado, descendiendo de forma progresiva hasta los 15-17 km/h sin cortar por sobrecalentamiento."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si afrontas cuestas largas de más de 500 metros, evita salir desde parado en el tramo más inclinado. Toma un mínimo de inercia previa para reducir el pico de corriente en la controladora y alargar la vida de las celdas."
+      }
+    },
+    {
+      "id": "bateria-624wh-autonomia-real",
+      "heading": "Batería de 624 Wh y autonomía real medida en ciudad",
+      "level": 2,
+      "paragraphs": [
+        "La hoja técnica oficial habla de hasta 65 km de autonomía en condiciones ideales (modo Eco, llano y 65 kg de carga). En conducción real a 25 km/h con semáforos y desnivel urbano moderado, el consumo medio de un patinete de 23.5 kg ronda los 13.5-15 Wh por kilómetro.",
+        "Dividiendo los 624 Wh totales entre ese consumo real, la autonomía verificable se sitúa entre 38 y 46 km por carga completa. El tiempo de recarga con el cargador de serie de 2 A ronda las 6.5 horas desde el 10 % hasta el 100 %."
+      ],
+      "table": {
+        "caption": "Estimación de autonomía real del Cecotec Bongo Serie Y65 por modo y peso",
+        "headers": [
+          "Modo de conducción",
+          "Velocidad máxima",
+          "Piloto 70 kg (llano)",
+          "Piloto 85 kg (mixto/cuestas)"
+        ],
+        "rows": [
+          [
+            "Modo Peatón / Eco",
+            "6 / 15 km/h",
+            "52–58 km",
+            "44–48 km"
+          ],
+          [
+            "Modo Confort (D)",
+            "20 km/h",
+            "45–50 km",
+            "38–42 km"
+          ],
+          [
+            "Modo Sport (S)",
+            "25 km/h",
+            "42–46 km",
+            "35–39 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "frenos-suspension-neumaticos",
+      "heading": "Frenos de disco, suspensión SX2 y neumáticos tubeless de 10 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "En seguridad activa, el Serie Y65 monta doble freno de disco mecánico apoyado por freno electrónico E-ABS. Esta configuración ofrece una distancia de frenado corta y predecible si las pinzas están bien centradas y las pastillas alineadas respecto al rotor.",
+        "Las ruedas de 10 pulgadas tubeless sin cámara eliminan los pinchazos por pellizco, pero conviene saber que no incluyen gel autosellante de fábrica. Añadir 60 ml de líquido preventivo en cada rueda es una mejora barata y muy recomendable. Por su parte, la suspensión delantera y trasera absorbe con soltura juntas de asfalto y pequeños baches."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena el Cecotec Bongo Serie Y65",
+      "level": 2,
+      "paragraphs": [
+        "Merece mucho la pena si buscas un patinete homologado DGT con arquitectura de 48 V, mucha fuerza en cuestas y buena autonomía real por debajo de los 600 €, y cuentas con espacio en planta baja, ascensor o garaje.",
+        "No es tu patinete si necesitas subirlo a pulso varios pisos cada día, si ruedas habitualmente bajo lluvia intensa (su resistencia IPX4 es básica frente al IPX5/IPX6 de Segway o Pure) o si prefieres un producto que llegue perfectamente ajustado de fábrica sin necesitar cinco minutos de llave Allen."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el Cecotec Bongo Serie Y65",
+    "paragraphs": [
+      "Antes de confirmar el pedido, comprueba que la ficha del vendedor especifique claramente la homologación DGT con placa identificativa remachada en el chasis y certificado VMP incluido, ya que convivieron versiones anteriores sin certificar en el mercado de liquidación.",
+      "Si tu presupuesto llega a los 700-750 € y ruedas en ciudades lluviosas como Bilbao, Vigo o Madrid en invierno, el salto al Segway Ninebot MAX G2 E compensa por estanqueidad IPX5, gel en ruedas y control de tracción. Si tu prioridad es el presupuesto ajustado y la potencia bruta en subidas secas, el Bongo Serie Y65 es difícil de batir."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Cecotec Bongo Serie Y65 está homologado por la DGT?",
+      "answer": "Sí, la versión actual comercializada en España cumple con la normativa VMP de la DGT, incluye placa de marcaje metálica en el chasis, limitación a 25 km/h y certificado oficial."
+    },
+    {
+      "question": "¿Cuál es la autonomía real del Cecotec Bongo Serie Y65 en modo Sport?",
+      "answer": "Con un conductor de 75 a 85 kg circulando a 25 km/h en ciudad con algunas pendientes, la autonomía real se sitúa entre 38 y 46 km por carga completa."
+    },
+    {
+      "question": "¿Llevan gel antipinchazos las ruedas tubeless del Bongo Y65?",
+      "answer": "No de serie. Son neumáticos tubeless de 10 pulgadas sin cámara, por lo que es muy recomendable inyectar líquido sellante preventivo a través de la válvula para sellar pequeños clavos."
+    },
+    {
+      "question": "¿Se puede limitar o deslimitar la velocidad del Bongo Serie Y65?",
+      "answer": "No debe deslimitarse: al estar homologado como VMP por la DGT viene bloqueado electrónicamente a 25 km/h por firmware para cumplir la ley en vías públicas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": 98,
+  "slug": "por-que-se-apaga-patinete-subiendo-cuesta-bms",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Por Qué el Patinete Se Apaga de Golpe al Subir una Cuesta (Corte BMS)",
+  "metaDescription": "Guía técnica en español sobre patinete se apaga subiendo cuesta proteccion bms: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "patinete se apaga subiendo cuesta proteccion bms",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre patinete se apaga subiendo cuesta proteccion bms",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Corte LVC / OCP del BMS",
+    "realRangeKm": "Voltage sag bajo carga alta",
+    "tireType": "Afecta a 36V y baterías 2P",
+    "dgtStatus": "Protección de celdas 18650/21700",
+    "weightKg": "Solución: 48V + presión 50 PSI"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "10 min de lectura",
+  "wordCount": 1919,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un patinete eléctrico se apaga de golpe al subir una cuesta porque el sistema de gestión de batería (BMS) activa el corte de seguridad por caída de voltaje (LVC, Low Voltage Cutoff) o por sobrecorriente (OCP). Al exigir máxima potencia en pendiente, la resistencia interna de las celdas provoca un desplome momentáneo de la tensión (voltage sag); si una sola serie baja de 2,8–3,0 V, el BMS corta la salida de energía para evitar daños irreversibles o riesgo térmico, y el patinete no vuelve a encender hasta conectarlo al cargador.",
+  "comparisonTable": {
+    "caption": "Diagnóstico de causas técnicas por las que el BMS apaga el patinete en pendiente",
+    "headers": [
+      "Síntoma observado",
+      "Causa eléctrica probable",
+      "Umbral típico de corte",
+      "Solución o prevención"
+    ],
+    "rows": [
+      [
+        "Se apaga al 30–50 % de batería en rampa fuerte",
+        "Voltage sag en batería 36V pequeña (2P) o celdas envejecidas",
+        "Voltaje cae bajo ~30V (10S) o ~39V (13S)",
+        "Subir en modo D, no apurar bajo 30 % o pasar a 48V"
+      ],
+      [
+        "Se apaga incluso al 70–80 % y no enciende sin cargador",
+        "Grupo de celdas desequilibrado (una serie cae a < 2,8V)",
+        "Desequilibrio > 0,3 V entre paralelos",
+        "Dejar cargando 2–3 h extra tras luz verde para balanceo BMS"
+      ],
+      [
+        "Corte tras varios minutos subiendo a tope",
+        "Protección por sobretemperatura (OTP) en MOSFET o celdas",
+        "Celdas > 60 °C / Controladora > 85 °C",
+        "Detenerse 10 min en sombra y revisar presión de ruedas"
+      ],
+      [
+        "Se apaga de golpe y huele a plástico caliente",
+        "Conector XT30/XT60 flojo o soldadura fría en tira de níquel",
+        "Pico de resistencia y chisporroteo",
+        "Revisión en taller eléctrico; no forzar el encendido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Arquitectura 48V Anticorte",
+      "bestFor": "Usuarios cansados de cortes en cuestas con modelos antiguos de 36V",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Sistema de 48V 10Ah (468 Wh) con 1000W de potencia pico real",
+        "BMS inteligente con menor corriente por amperio frente a sistemas de 36V",
+        "Capacidad ascensional declarada hasta el 22 % de pendiente",
+        "Neumáticos 10\" Tubeless con gel antipinchazos y certificado VMP DGT"
+      ],
+      "pros": [
+        "Al trabajar a 48V requiere un 25 % menos de amperios para entregar los mismos vatios que un 36V",
+        "Sube pendientes del 12–15 % sin desplomes bruscos de voltaje ni apagones",
+        "Homologación oficial DGT con intermitentes y chasis reforzado"
+      ],
+      "cons": [
+        "Peso de 19 kg menos cómodo para subir escaleras a diario",
+        "Carga completa lenta (~8–9 horas con cargador de serie)"
+      ],
+      "analysis": "La diferencia entre sufrir cortes del BMS en cuestas o subir con holgura reside en la ley de Ohm: potencia (W) = voltaje (V) × corriente (A). Un patinete antiguo de 36V necesita exigir casi 28 amperios a la batería para generar 1.000 W en una rampa, disparando el calentamiento y la caída de voltaje. El Xiaomi Electric Scooter 4 Pro (2nd Gen), al dar el salto a una batería de 48V y 468 Wh, solo necesita unos 20 amperios para esa misma potencia pico, reduciendo drásticamente el estrés sobre las celdas y evitando el corte por bajo voltaje incluso cuando bajas del 40 % de carga.",
+      "queryES": "xiaomi electric scooter 4 pro 2nd gen amazon espana",
+      "queryUS": "xiaomi electric scooter 4 pro 2nd gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Reduce Amperios en Cuesta",
+      "bestFor": "Evitar sobreconsumo del motor y cortes BMS causados por ruedas bajas de presión",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Manómetro digital con ajuste exacto en PSI y Bar (hasta 150 PSI)",
+        "Autonomía USB-C de 2.000 mAh con parada automática",
+        "Boquilla de conexión rápida sin pérdida de aire",
+        "Apto para neumáticos de 8,5\" y 10\" con cámara o Tubeless"
+      ],
+      "pros": [
+        "Subir una cuesta con ruedas a 25 PSI exige hasta un 20 % más de corriente que a 50 PSI",
+        "Previene el calentamiento de la controladora y la caída de voltaje en subidas largas",
+        "Mantiene la presión óptima en menos de un minuto por rueda"
+      ],
+      "cons": [
+        "Requiere recarga periódica si se usa cada semana en varios vehículos",
+        "Algo ruidoso en interiores"
+      ],
+      "analysis": "Pocas averías eléctricas se previenen de forma tan barata como un corte por sobrecorriente o temperatura manteniendo las ruedas a su presión correcta. Cuando un neumático de 10 pulgadas baja de 50 PSI a 25 PSI, la huella de goma contra el asfalto se duplica y la resistencia a la rodadura se dispara. En una cuesta del 10 %, esa fricción extra obliga a la controladora a pedir varios amperios adicionales al BMS, acercando la batería al umbral de corte. Con el Xiaomi Portable Electric Air Compressor 2 revisas y ajustas ambas ruedas en 60 segundos.",
+      "queryES": "xiaomi portable electric air compressor 2 amazon espana",
+      "queryUS": "xiaomi portable electric air compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-voltage-sag-y-corte-bms",
+      "heading": "Qué es el voltage sag y por qué dispara el corte del BMS en pendientes",
+      "level": 2,
+      "paragraphs": [
+        "Todas las baterías de iones de litio (celdas 18650 o 21700) tienen una resistencia interna natural. Cuando estás detenido en un semáforo, un paquete de 36V al 40 % de carga puede marcar unos 36,5 V en reposo en la pantalla o en la aplicación. Sin embargo, en el instante en que aprietas el acelerador a fondo para subir una cuesta pronunciada, la controladora demanda entre 20 y 30 amperios de golpe.",
+        "Por pura física eléctrica (caída de tensión = intensidad × resistencia interna), el voltaje real de la batería se hunde temporalmente 3 o 4 voltios mientras dura el esfuerzo: es lo que se conoce como voltage sag. Si ese desplome momentáneo lleva la tensión por debajo del umbral de corte por bajo voltaje del BMS (Low Voltage Cutoff, situado habitualmente entre 29V y 31V en sistemas de 36V, o 39V en 48V), el BMS abre los MOSFET de descarga en milisegundos para proteger las celdas de una sobredescarga destructiva, apagando la pantalla y el motor de golpe."
+      ],
+      "callout": {
+        "label": "Por Qué No Enciende Hasta Enchufarlo",
+        "text": "Muchos BMS entran en estado de bloqueo (latch) tras un corte por bajo voltaje. Al conectar el cargador durante apenas unos segundos, el BMS detecta tensión externa en el puerto de carga, comprueba que las celdas han recuperado su voltaje en reposo y resetea la protección."
+      }
+    },
+    {
+      "id": "por-que-ocurre-mas-en-36v-y-baterias-2p",
+      "heading": "Por qué ocurre mucho más en patinetes de 36V, baterías pequeñas (2P) y en invierno",
+      "level": 2,
+      "paragraphs": [
+        "La arquitectura de la batería determina cuánta corriente soporta cada celda individual. Un patinete económico de 36V con batería de 5,2 Ah o 7,8 Ah suele tener configuración 10S2P o 10S3P (solo dos o tres celdas en paralelo por cada grupo en serie). Si la controladora pide 24 amperios en una cuesta, en una batería 2P cada celda debe entregar 12 amperios continuos, cerca del límite de muchas celdas estándar, multiplicando el voltage sag.",
+        "A esto se suma la temperatura ambiente: por debajo de 10 °C en invierno, la viscosidad del electrolito de litio aumenta y la resistencia interna de las celdas puede subir entre un 30 % y un 50 %. Un patinete que en julio subía la rampa del garaje sin problemas con un 35 % de batería, en enero puede apagarse de golpe en el mismo sitio."
+      ],
+      "bullets": [
+        "Baterías 48V 13S4P o 13S5P reparten la carga entre más celdas y trabajan con menos amperios.",
+        "El frío invernal dispara el voltage sag: guarda el patinete dentro de casa antes de salir.",
+        "Un conductor de 95 kg con mochila exige hasta un 35 % más de potencia en cuesta que uno de 65 kg."
+      ]
+    },
+    {
+      "id": "desequilibrio-de-celdas-y-desgaste-interno",
+      "heading": "Celdas desequilibradas o degradadas: el enemigo silencioso aunque marque 70 %",
+      "level": 2,
+      "paragraphs": [
+        "Si tu patinete se apaga en una cuesta cuando el marcador indica todavía tres o cuatro rayas de batería (60–80 %), el problema casi nunca es la capacidad total, sino un desequilibrio entre grupos en serie (por ejemplo, en una batería 10S hay 10 grupos conectados en serie). Basta con que uno solo de esos 10 grupos tenga una celda dañada o una soldadura de níquel con mal contacto para que su voltaje caiga a 2,7 V bajo esfuerzo mientras los otros nueve están a 3,6 V.",
+        "El BMS monitoriza cada grupo de forma individual: en cuanto el grupo más débil cruza el umbral mínimo de 2,8 V, corta todo el sistema. Puedes diagnosticarlo fácilmente conectando aplicaciones de lectura Bluetooth (en modelos Xiaomi/Ninebot compatibles con m365 Tools o similares) o midiendo en taller las 10 series con polímetro."
+      ]
+    },
+    {
+      "id": "sobrecorriente-ocp-y-temperatura-otp",
+      "heading": "Cortes por sobrecorriente (OCP) y sobretemperatura (OTP) en firmwares modificados",
+      "level": 2,
+      "paragraphs": [
+        "No todos los apagones en cuesta vienen del voltaje. Si alguien ha flasheado un firmware personalizado (CFW) aumentando el límite de amperios de la controladora por encima de los valores de fábrica (por ejemplo, subiendo de 25 A a 35 A en un Xiaomi o Ninebot), al subir una pendiente larga puede dispararse la protección de sobrecorriente (OCP) del BMS o la protección térmica (OTP) cuando los sensores NTC de la batería superan los 60–65 °C.",
+        "También ocurre en patinetes de serie si combinas tres factores agravantes al mismo tiempo: rueda trasera casi desinflada (20 PSI), pendiente superior al 12 % y calor veraniego de 35 °C sobre asfalto negro."
+      ]
+    },
+    {
+      "id": "como-evitar-que-se-apague-y-cuando-ir-al-taller",
+      "heading": "Cómo evitar el corte en cuesta hoy mismo y cuándo toca cambiar la batería",
+      "level": 2,
+      "paragraphs": [
+        "Si tu patinete ya tiene más de dos años o notas estos apagones ocasionales, aplica cuatro hábitos inmediatos que reducen el estrés eléctrico en subidas: mantén los neumáticos a 45–50 PSI, cambia al modo D (Estándar) antes de afrontar rampas largas para limitar la corriente pico, ayuda con dos o tres impulsos de pie al arrancar desde cero en cuesta y evita afrontar subidas exigentes cuando la batería baje del 35–40 %.",
+        "Para intentar recuperar un desequilibrio leve de celdas, realiza dos o tres ciclos dejando el patinete conectado al cargador durante 2 horas adicionales después de que el LED cambie a verde (esto da tiempo al circuito de balanceo pasivo del BMS a igualar los grupos). Si tras hacer esto el patinete sigue apagándose por encima del 60 % de carga en llano o en cuestas suaves, hay al menos un grupo de celdas degradado o una pestaña de níquel suelta y conviene llevar la batería a un técnico especializado antes de que derive en un fallo grave."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué especificaciones mirar para no volver a sufrir cortes en cuestas",
+    "paragraphs": [
+      "Si estás pensando en cambiar de patinete porque el actual se queda sin aliento o se apaga en las subidas de tu barrio, no mires únicamente los vatios pico anunciados en el título del producto. El dato técnico que evita el voltage sag es la combinación de voltaje nominal (48V mejor que 36V) y capacidad energética real en Wh (mínimo 450–550 Wh para rutas con desnivel).",
+      "Un patinete de 48V con 10 Ah o 12 Ah trabaja con menos amperios, calienta menos los conectores XT60 y mantiene el empuje constante incluso cuando la batería baja del 30 %. Combínalo siempre con un compresor portátil para llevar las ruedas a su presión exacta y tendrás un vehículo fiable en cualquier pendiente urbana."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es malo para la batería que el BMS corte el patinete en una cuesta?",
+      "answer": "El corte en sí es precisamente el mecanismo que salva las celdas de sufrir una descarga profunda irreversible o un sobrecalentamiento peligroso. Sin embargo, si ocurre de forma repetida significa que estás exigiendo más corriente de la que esa batería puede entregar en su estado actual, acelerando su degradación."
+    },
+    {
+      "question": "¿Por qué mi patinete no vuelve a encender después de apagarse en una cuesta hasta que lo enchufo?",
+      "answer": "Porque la mayoría de los BMS bloquean la salida de descarga (estado de protección latch) cuando detectan un corte por bajo voltaje o sobrecorriente. Al enchufar el cargador un instante, el BMS recibe la señal de reset y vuelve a habilitar el encendido."
+    },
+    {
+      "question": "¿Puedo arreglar el corte del BMS dejando el patinete cargando más tiempo?",
+      "answer": "Solo si la causa es un desequilibrio leve entre grupos de celdas. Dejar el cargador enchufado 2 horas después de que se ponga en verde permite al BMS balancear los grupos. Si hay una celda muerta o una soldadura rota, el balanceo no lo resolverá y requerirá reparación o sustitución de batería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

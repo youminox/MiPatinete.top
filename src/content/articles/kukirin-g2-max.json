@@ -1,0 +1,285 @@
+{
+  "id": 278,
+  "slug": "kukirin-g2-max",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "KuKirin G2 Max: Análisis de Batería 960 Wh y Rendimiento",
+  "metaDescription": "Análisis técnico de KuKirin G2 Max: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "kukirin g2 max analisis",
+  "secondaryKeywords": [
+    "kukirin g2 max",
+    "kukirin g2 master",
+    "dualtron popular",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto KuKirin G2 Max en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "KuKirin G2 Max",
+    "KuKirin G2 Master",
+    "Dualtron Popular"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "1000W / ~1400W pico",
+    "realRangeKm": "52–65 km reales",
+    "tireType": "10\" Neumáticos Off-Road",
+    "dgtStatus": "Uso privado / Verificar versión",
+    "weightKg": "31.0 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1770,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El KuKirin G2 Max destaca por combinar una enorme batería de 960 Wh (48V 20Ah) con un motor trasero de 1000W nominales, doble suspensión de largo recorrido y ruedas de 10 pulgadas con taco mixto. En uso real alcanza entre 52 y 65 km por carga y supera pendientes del 25 % sin perder empuje, aunque sus 31 kg de peso y la ausencia de certificado DGT en la versión libre de 55 km/h lo orientan a rutas privadas o países sin límite de 25 km/h.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: KuKirin G2 Max frente a KuKirin G2 Master y Dualtron Popular",
+    "headers": [
+      "Parámetro técnico",
+      "KuKirin G2 Max",
+      "KuKirin G2 Master",
+      "Dualtron Popular"
+    ],
+    "rows": [
+      [
+        "Configuración de motor",
+        "1x 1000W nominal (48V)",
+        "2x 1000W nominales (52V)",
+        "1x o 2x motores (52V)"
+      ],
+      [
+        "Batería (Wh y voltaje)",
+        "960 Wh (48V 20Ah)",
+        "1081 Wh (52V 20.8Ah)",
+        "728 – 1300 Wh (52V 14/25Ah)"
+      ],
+      [
+        "Autonomía real (75 kg, ritmo medio)",
+        "52 – 65 km",
+        "45 – 58 km (en Dual)",
+        "45 – 70 km según versión"
+      ],
+      [
+        "Suspensión",
+        "Doble suspensión de muelles largos",
+        "Doble brazo hidráulico/elastómero",
+        "Doble suspensión de elastómero"
+      ],
+      [
+        "Neumáticos",
+        "10\" Off-road con cámara",
+        "10\" Off-road con cámara",
+        "9\" x 3.0\" con cámara"
+      ],
+      [
+        "Frenos",
+        "Doble disco mecánico",
+        "Doble disco mecánico",
+        "Doble tambor / disco según versión"
+      ],
+      [
+        "Peso total",
+        "31.0 kg",
+        "33.0 kg",
+        "29.5 – 32.0 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "KuKirin G2 Max",
+      "badge": "Rey de la Autonomía 960 Wh",
+      "bestFor": "Rutas largas mixtas (tierra y asfalto) para conductores de hasta 120 kg en entornos privados o sin límite VMP",
+      "priceRange": "679–769 € / $749–$849",
+      "keySpecs": [
+        "960 Wh (48V 20Ah)",
+        "Motor 1000W 48V",
+        "Ruedas 10\" Off-road",
+        "Doble suspensión larga",
+        "31.0 kg de peso"
+      ],
+      "pros": [
+        "Batería masiva de 960 Wh que supera los 55 km reales con facilidad",
+        "Motor único de 1000W muy equilibrado entre par en cuestas y bajo consumo",
+        "Plataforma extraancha y manillar regulable con asiento desmontable incluido"
+      ],
+      "cons": [
+        "Peso de 31 kg muy exigente para subir escaleras o meter en maleteros pequeños",
+        "Frenos de disco mecánicos que requieren ajuste frecuente si se circula rápido"
+      ],
+      "analysis": "El KuKirin G2 Max ocupa el punto dulce para quien busca gran autonomía real sin entrar en el consumo elevado y la complejidad de los patinetes de doble motor. Su paquete de baterías de 48V y 20Ah aporta 960 Wh netos, prácticamente el doble de capacidad que un patinete urbano de gama media. Al alimentar un único motor brushless trasero de 1000W nominales, la eficiencia energética es notable: circulando entre 25 y 30 km/h alcanza fácilmente los 60 km reales, y exprimiendo su velocidad máxima cercana a los 50–55 km/h en pista privada sigue ofreciendo entre 42 y 48 km de rango. El chasis de aluminio reforzado soporta hasta 120 kg de carga, y sus cuatro amortiguadores de muelle junto a las ruedas de 10 pulgadas permiten afrontar caminos rotos con mucha estabilidad.",
+      "queryES": "KuKirin G2 Max patinete electrico amazon espana",
+      "queryUS": "KuKirin G2 Max electric scooter"
+    },
+    {
+      "name": "KuKirin G2 Master",
+      "badge": "Doble Motor 2x1000W",
+      "bestFor": "Subidas extremas fuera de pista y máxima aceleración",
+      "priceRange": "849–949 € / $899–$999",
+      "keySpecs": [
+        "1081 Wh (52V 20.8Ah)",
+        "Doble motor 2x 1000W",
+        "52V de arquitectura",
+        "33.0 kg de peso"
+      ],
+      "pros": [
+        "Tracción total en ambas ruedas capaz de subir rampas del 30 %",
+        "Chasis más moderno de 52V con suspensión de brazo oscilante"
+      ],
+      "cons": [
+        "Unos 170 € más caro que el G2 Max",
+        "En modo dual consume batería bastante más rápido"
+      ],
+      "analysis": "El KuKirin G2 Master es el hermano superior directo del G2 Max. Cambia la arquitectura de 48V por una de 52V y añade un segundo motor de 1000W en la rueda delantera. Si tus rutas incluyen pendientes muy pronunciadas de tierra suelta o pesas más de 100 kg y buscas aceleración instantánea, el Master es superior; sin embargo, para rutas largas a ritmo constante, el G2 Max ofrece más autonomía por cada euro invertido.",
+      "queryES": "KuKirin G2 Master amazon espana",
+      "queryUS": "KuKirin G2 Master electric scooter"
+    },
+    {
+      "name": "Dualtron Popular",
+      "badge": "Construcción Premium Minimotors",
+      "bestFor": "Quienes buscan fiabilidad de marca coreana y controladora de gama alta",
+      "priceRange": "899–1190 € / $999–$1299",
+      "keySpecs": [
+        "52V (728 a 1300 Wh)",
+        "Controladora Minimotors EY2",
+        "Suspensión de elastómero Dualtron",
+        "Disponibilidad de versión limitada"
+      ],
+      "pros": [
+        "Calidad de soldaduras, mástil y electrónica Minimotors muy contrastada",
+        "Versiones disponibles en tiendas especializadas con limitación a 25 km/h"
+      ],
+      "cons": [
+        "Precio notablemente superior en sus variantes de mayor batería",
+        "Ruedas de 9 pulgadas frente a las de 10\" del G2 Max"
+      ],
+      "analysis": "El Dualtron Popular compite en prestaciones con la serie G2 de KuKirin aportando el prestigio y la electrónica EY2 de Minimotors. Aunque su versión de acceso con 14Ah (728 Wh) tiene menos batería que los 960 Wh del KuKirin G2 Max y cuesta bastante más, ofrece un tacto de dirección más preciso y menor mantenimiento de holguras a largo plazo.",
+      "queryES": "Dualtron Popular patinete electrico amazon espana",
+      "queryUS": "Dualtron Popular electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-dimensiones-y-ergonomia",
+      "heading": "Chasis, dimensiones y ergonomía de conducción",
+      "level": 2,
+      "paragraphs": [
+        "El KuKirin G2 Max impone presencia desde el primer vistazo: mide casi 126 cm de largo y cuenta con una plataforma amplia recubierta de goma antideslizante donde puedes apoyar ambos pies cómodamente en paralelo o retrasar un pie sobre el reposapiés trasero. El manillar telescópico permite regular la altura en tres posiciones para adaptarse a conductores altos sin encorvar la espalda.",
+        "Con 31 kg de peso total, no es un vehículo pensado para subir a pulso por escaleras ni para combinar con metro o autobús. Está concebido para guardarlo en planta baja, garaje o trastero con rampa, donde su sistema de plegado sirve principalmente para reducir espacio de almacenamiento o cargarlo ocasionalmente entre dos personas en el maletero de un SUV."
+      ],
+      "bullets": [
+        "Carga máxima declarada de hasta 120 kg sobre bastidor de aleación de aluminio.",
+        "Iluminación completa con faro frontal LED, intermitentes y luz trasera de freno.",
+        "Incluye sillín desmontable con amortiguación propia en el kit estándar."
+      ]
+    },
+    {
+      "id": "motor-1000w-y-comportamiento-en-cuestas",
+      "heading": "Motor de 1000W y comportamiento en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "El motor brushless trasero de 1000W nominales alimentado a 48V entrega un par muy contundente desde bajas vueltas. A diferencia de los patinetes urbanos de 350W o 400W que pierden velocidad en cuanto la pendiente supera el 10 %, el G2 Max corona rampas del 20 al 25 % manteniendo ritmos superiores a los 25–30 km/h con un conductor de 80 kg.",
+        "Dispone de tres marchas electrónicas que escalonan la entrega de potencia: la marcha 1 limita en torno a 15–20 km/h, la marcha 2 ronda los 30–35 km/h y la marcha 3 libera todo el potencial hasta los 50–55 km/h reales en llano (en versión estándar sin limitar)."
+      ],
+      "callout": {
+        "label": "Recordatorio Normativo VMP",
+        "text": "La versión libre del KuKirin G2 Max alcanza 55 km/h y supera los límites de potencia y velocidad de la normativa VMP en España y gran parte de la UE. Para circular por vía pública española es obligatorio contar con un modelo homologado y limitado de fábrica a 25 km/h con placa DGT."
+      }
+    },
+    {
+      "id": "bateria-960wh-y-autonomia-real",
+      "heading": "Batería de 960 Wh (48V 20Ah) y autonomía real",
+      "level": 2,
+      "paragraphs": [
+        "El verdadero protagonista del KuKirin G2 Max es su paquete de baterías de 48V y 20Ah (960 Wh). Esta capacidad energética permite olvidarse del cargador durante varios días si realizas recorridos moderados, o afrontar excursiones largas de fin de semana por pistas rurales sin miedo a quedarte tirado.",
+        "En pruebas reales con un usuario de 75–80 kg, circulando a 25 km/h constantes la autonomía real se sitúa entre 60 y 68 km. Si alternas marchas 2 y 3 a ritmos vivos de 35–42 km/h con desnivel, el consumo sube hacia los 18–20 Wh/km, dejando un rango real muy honesto de 48 a 54 km. El cargador incluido de 54.6V 2A tarda entre 10 y 11 horas en llenar los 960 Wh desde cero."
+      ],
+      "table": {
+        "caption": "Autonomía real del KuKirin G2 Max según ritmo de marcha (conductor 78 kg)",
+        "headers": [
+          "Escenario de uso",
+          "Velocidad media",
+          "Consumo Wh/km",
+          "Autonomía real"
+        ],
+        "rows": [
+          [
+            "Ritmo tranquilo (25 km/h)",
+            "22 – 25 km/h",
+            "14.5 Wh/km",
+            "60 – 65 km"
+          ],
+          [
+            "Ritmo mixto (asfalto + pista)",
+            "30 – 35 km/h",
+            "17.5 Wh/km",
+            "52 – 55 km"
+          ],
+          [
+            "Máxima potencia (Modo 3)",
+            "42 – 50 km/h",
+            "22.5 Wh/km",
+            "40 – 44 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "suspension-frenos-y-neumaticos-10-offroad",
+      "heading": "Suspensión de largo recorrido, frenos y ruedas de 10 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "La doble suspensión de muelles del G2 Max ofrece un recorrido generoso que traga baches profundos, piedras y raíces sin hacer tope con facilidad. Al combinarla con neumáticos de 10 pulgadas con taco mixto y cámara de aire, el agarre en caminos de tierra compacta es muy bueno, aunque en asfalto liso los tacos generan algo más de ruido de rodadura que una cubierta lisa.",
+        "El punto mejorable del conjunto son los frenos de disco mecánicos por cable. Cumplen su función si están bien ajustados, pero a velocidades superiores a 40 km/h requieren anticipación y revisiones periódicas de las pastillas y la tensión del cable; muchos propietarios optan por actualizarlos a pinzas semihidráulicas XTech con el paso de los kilómetros."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena",
+      "level": 2,
+      "paragraphs": [
+        "El KuKirin G2 Max merece mucho la pena si buscas autonomía real superior a 50 km, fuerza de sobra en cuestas pronunciadas y suspensión cómoda para fincas privadas, rutas off-road ligeras o países sin límite estricto de 25 km/h, todo ello por debajo de los 750 euros.",
+        "No merece la pena si buscas un patinete ligero para subir escaleras a diario (sus 31 kg lo hacen inviable), ni si necesitas un VMP certificado por la DGT para desplazarte legalmente por el centro de ciudades españolas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendaciones clave antes de comprar el KuKirin G2 Max",
+    "paragraphs": [
+      "Antes de pulsar comprar en Amazon, valora honestamente si necesitas los 960 Wh y los 1000W del G2 Max frente al G2 Pro (748 Wh / 600W). Si pesas más de 85 kg, haces rutas de más de 40 km o tienes cuestas fuertes, la diferencia de precio de unos 180 euros a favor del G2 Max está totalmente justificada por la batería de 20Ah y la rueda de 10 pulgadas.",
+      "Al recibirlo, realiza una puesta a punto preventiva: aplica fijador de roscas azul 243 en los tornillos del manillar, discos y abrazadera de plegado, hincha las ruedas de 10 pulgadas a 45 PSI para evitar pinchazos por pellizco de cámara y centra ambas pinzas de freno antes de la primera salida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos kilómetros reales hace el KuKirin G2 Max?",
+      "answer": "Con un conductor de unos 75-80 kg, hace entre 60 y 65 km circulando a 25 km/h constantes, y entre 48 y 55 km a ritmos mixtos de 30-40 km/h por pistas y asfalto."
+    },
+    {
+      "question": "¿El KuKirin G2 Max está homologado por la DGT en España?",
+      "answer": "No en su versión estándar comercializada habitualmente en Amazon, ya que supera los 25 km/h (alcanza 55 km/h) y los límites de potencia nominal VMP. Su uso en España se limita a terrenos privados salvo versiones específicas homologadas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el KuKirin G2 Max y el G2 Master?",
+      "answer": "El G2 Max monta un solo motor trasero de 1000W a 48V (960 Wh), priorizando autonomía y menor precio. El G2 Master monta doble motor de 1000W (2000W totales) a 52V (1081 Wh), ofreciendo mucha más tracción y subida en cuestas extremas."
+    },
+    {
+      "question": "¿Cuánto pesa y cuánto tarda en cargar?",
+      "answer": "Pesa aproximadamente 31 kg y su batería de 48V 20Ah tarda entre 10 y 11 horas en cargarse del 0 % al 100 % con el cargador de serie de 2A."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

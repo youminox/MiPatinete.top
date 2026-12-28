@@ -1,0 +1,235 @@
+{
+  "id": 274,
+  "slug": "xiaomi-electric-scooter-5-pro-vs-4-pro-2nd-gen",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Xiaomi Scooter 5 Pro vs Xiaomi Scooter 4 Pro (2nd Gen)",
+  "metaDescription": "Comparativa directa Xiaomi Electric Scooter 5 Pro y Xiaomi Electric Scooter 4 Pro (2nd Gen): autonomía real, subida de cuestas, suspensión, peso y cuál.",
+  "primaryKeyword": "xiaomi scooter 5 pro vs 4 pro",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 5 pro",
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Xiaomi Electric Scooter 5 Pro y Xiaomi Electric Scooter 4 Pro (2nd Gen) en Amazon",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 5 Pro",
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "35–44 km reales",
+    "tireType": "10\" Tubeless",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "22.4 kg vs 19 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1700,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Xiaomi Electric Scooter 5 Pro supera al Xiaomi 4 Pro (2nd Gen) gracias a su doble suspensión delantera y trasera, el control de tracción electrónico (TCS) y una batería ligeramente mayor de 477 Wh frente a 468 Wh. Ambos comparten el mismo motor trasero de 400W/1000W pico, freno de tambor y homologación DGT, pero el 5 Pro pesa 22.4 kg frente a los 19 kg del 4 Pro (2nd Gen), por lo que el 4 Pro sigue siendo mejor si cargas el patinete a pulso.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Xiaomi Electric Scooter 5 Pro vs Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "headers": [
+      "Especificación",
+      "Xiaomi Electric Scooter 5 Pro",
+      "Xiaomi Electric Scooter 4 Pro (2nd Gen)"
+    ],
+    "rows": [
+      [
+        "Motor (nominal / pico)",
+        "400W / 1000W (tracción trasera)",
+        "400W / 1000W (tracción trasera)"
+      ],
+      [
+        "Batería y voltaje",
+        "477 Wh (46.8V 10.2Ah)",
+        "468 Wh (46.8V 10Ah)"
+      ],
+      [
+        "Autonomía real (75 kg, 25 km/h)",
+        "36 – 44 km",
+        "34 – 42 km"
+      ],
+      [
+        "Suspensión",
+        "Doble amortiguación (delantera y trasera)",
+        "Sin suspensión mecánica (chasis rígido)"
+      ],
+      [
+        "Control de tracción (TCS)",
+        "Sí (integrado)",
+        "No"
+      ],
+      [
+        "Neumáticos",
+        "10\" x 60 mm Tubeless",
+        "10\" x 60 mm Tubeless"
+      ],
+      [
+        "Frenos",
+        "Tambor delantero + E-ABS trasero",
+        "Tambor delantero + E-ABS trasero"
+      ],
+      [
+        "Peso total",
+        "22.4 kg",
+        "19.0 kg"
+      ],
+      [
+        "Homologación DGT",
+        "Sí (con placa identificativa)",
+        "Sí (con placa identificativa)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 5 Pro",
+      "badge": "Ganador en Confort y Seguridad",
+      "bestFor": "Trayectos urbanos diarios sobre asfalto irregular, adoquines y suelo húmedo",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "477 Wh (46.8V 10.2Ah)",
+        "400W / 1000W pico",
+        "Doble suspensión delantera y trasera",
+        "Control de tracción TCS",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Doble suspensión que elimina los golpes secos en muñecas y rodillas",
+        "Control de tracción TCS muy útil sobre pasos de cebra mojados",
+        "Faro delantero automático e intermitentes integrados de serie"
+      ],
+      "cons": [
+        "3.4 kg más pesado que el 4 Pro (2nd Gen), alcanzando los 22.4 kg",
+        "Tiempo de carga largo de unas 9 horas con cargador estándar"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 5 Pro representa la evolución lógica que muchos usuarios pedían desde la generación anterior: añadir amortiguación real en ambos ejes sin disparar el precio. Su horquilla delantera de doble resorte y el amortiguador trasero transforman por completo la experiencia sobre juntas de dilatación, adoquines y carriles bici deteriorados. En potencia y batería mantiene la base probada del sistema de 46.8V con 1000W de pico y 477 Wh, lo que garantiza subidas solventes en pendientes de hasta el 22 % y una autonomía real de entre 36 y 44 km. Además, la incorporación del control de tracción (TCS) gestionado por giroscopio y controladora reduce el riesgo de pérdida de adherencia trasera en días de lluvia o sobre pintura vial húmeda.",
+      "queryES": "Xiaomi Electric Scooter 5 Pro amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 5 Pro electric scooter"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Mejor Portabilidad Relativa",
+      "bestFor": "Usuarios que suben escaleras a diario y ruedan por asfalto liso",
+      "priceRange": "429–489 € / $479–$539",
+      "keySpecs": [
+        "468 Wh (46.8V 10Ah)",
+        "400W / 1000W pico",
+        "19 kg de peso",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "3.4 kg más ligero que el 5 Pro, más manejable en escaleras y maleteros",
+        "Misma potencia pico de 1000W y prácticamente idéntica autonomía real",
+        "Suele encontrarse entre 50 y 80 € más barato en ofertas de Amazon"
+      ],
+      "cons": [
+        "Ausencia total de suspensión mecánica delantera y trasera",
+        "Sin sistema TCS de control de tracción"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) comparte exactamente el mismo corazón motriz que su sucesor: motor trasero de 400W nominales con picos de 1000W y batería de casi 470 Wh bajo arquitectura de 46.8V. Esto significa que en aceleración, velocidad punta de 25 km/h y capacidad para coronar cuestas rinde prácticamente igual que el 5 Pro. Su gran baza frente al modelo nuevo es el peso de 19 kg gracias a un chasis rígido de acero al carbono sin brazos de suspensión. Si tu recorrido diario transcurre por carriles bici bien asfaltados y tienes que subir un tramo de escaleras al llegar a casa o la oficina, esos 3.4 kg menos y el ahorro económico lo convierten en una compra muy inteligente.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-clave-de-chasis-y-suspension",
+      "heading": "Chasis, suspensión y comodidad en asfalto real",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia más determinante entre ambos modelos no está en el motor, sino en cómo absorben las irregularidades del pavimento. El Xiaomi Electric Scooter 4 Pro (2nd Gen) confía toda la filtración a sus neumáticos tubeless de 10 pulgadas con 60 mm de anchura. Sobre asfalto recién pavimentado rueda muy fino, pero al cruzar adoquines, tapas de alcantarilla o bordillos rebajados, cada impacto sube directamente por el mástil hasta los codos.",
+        "El Xiaomi Electric Scooter 5 Pro soluciona este punto incorporando una suspensión delantera de doble muelle y un amortiguador trasero bajo la plataforma. No tiene el tacto hidráulico de patinetes de 900 euros, pero sí recorta drásticamente las vibraciones de alta frecuencia y evita que los pies pierdan apoyo en baches imprevistos."
+      ],
+      "bullets": [
+        "El 5 Pro añade recorrido de suspensión en ambos ejes manteniendo ruedas de 10\" tubeless.",
+        "El 4 Pro (2nd Gen) ofrece una plataforma ligeramente más baja al suelo por carecer de bieletas.",
+        "Ambos montan intermitentes integrados en los extremos del manillar con botón dedicado."
+      ]
+    },
+    {
+      "id": "rendimiento-en-cuestas-y-entrega-de-potencia",
+      "heading": "Motor de 1000W pico y rendimiento en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "En este apartado hay un empate técnico casi absoluto. Tanto el Xiaomi 5 Pro como el 4 Pro (2nd Gen) utilizan un motor brushless trasero de 400W nominales capaz de entregar hasta 1000W de potencia pico bajo arquitectura de 46.8V. Pasar de los antiguos sistemas de 36V a 46.8V permite sostener mejor el par motor cuando la batería baja del 40 %.",
+        "En subidas urbanas habituales del 10 al 15 %, ambos mantienen velocidades de entre 18 y 23 km/h con un conductor de 75 kg. En rampas extremas del 20 %, el 4 Pro (2nd Gen) puede ganar una fracción mínima en aceleración inicial por pesar 3.4 kg menos, aunque en la práctica resulta imperceptible en uso diario."
+      ]
+    },
+    {
+      "id": "bateria-wh-y-autonomia-comparada",
+      "heading": "Batería en Wh y autonomía real comparada",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, Xiaomi declara hasta 60 km de autonomía para ambos modelos bajo condiciones de laboratorio (conductor de 75 kg a 15 km/h constantes en llano). En la realidad del tráfico urbano, circulando en modo Sport a 25 km/h con frenadas y arrancadas en semáforos, las cifras reales se ajustan a su capacidad neta: 477 Wh en el 5 Pro frente a 468 Wh en el 4 Pro (2nd Gen).",
+        "Con apenas 9 Wh de diferencia (menos de un 2 % de capacidad extra), la autonomía práctica es prácticamente idéntica: entre 34 y 42 km reales en el 4 Pro (2nd Gen) y entre 36 y 44 km en el 5 Pro. Ambos incluyen el cargador estándar de 70W, por lo que una recarga completa desde cero requiere alrededor de 8.5 a 9 horas."
+      ],
+      "callout": {
+        "label": "Nota sobre Autonomía",
+        "text": "Si activas la recuperación de energía (KERS) en nivel medio desde la app Xiaomi Home, recuperarás en torno a un 4-6 % de autonomía en rutas con semáforos frecuentes sin que el patinete frene de golpe al soltar el acelerador."
+      }
+    },
+    {
+      "id": "seguridad-frenos-y-control-de-traccion-tcs",
+      "heading": "Seguridad activa: frenos y control de tracción TCS",
+      "level": 2,
+      "paragraphs": [
+        "Ambos patinetes apuestan por una combinación muy fiable para ciudad: freno de tambor mecánico en la rueda delantera y freno electrónico regenerativo E-ABS en el motor trasero. El freno de tambor sellado evita que el polvo, la lluvia o pequeños golpes doblen un disco, reduciendo el mantenimiento a un simple ajuste ocasional de la tuerca tensora del cable.",
+        "La ventaja exclusiva del Xiaomi 5 Pro en seguridad es el sistema TCS (Traction Control System). Mediante sensores integrados, la controladora detecta si la rueda trasera patina al acelerar sobre pasos de cebra mojados, grava suelta o baldosas húmedas, modulando el par al instante para evitar que la trasera se cruce."
+      ]
+    },
+    {
+      "id": "peso-portabilidad-y-veredicto-de-compra",
+      "heading": "Peso, portabilidad y veredicto final",
+      "level": 2,
+      "paragraphs": [
+        "Los 3.4 kg adicionales de la doble suspensión elevan el Xiaomi Electric Scooter 5 Pro hasta los 22.4 kg. Es un peso asumible para meterlo en el maletero de un coche o subir cuatro escalones en el portal, pero incómodo si tienes que subirlo a pulso por escaleras estrechas cada día o transportarlo en cercanías en hora punta.",
+        "El veredicto es claro: compra el Xiaomi Electric Scooter 5 Pro si valoras la comodidad lumbar, circulas por asfalto roto o zonas lluviosas donde el TCS marca la diferencia. Quédate con el Xiaomi Electric Scooter 4 Pro (2nd Gen) si tu ciudad tiene buenos carriles bici, buscas ahorrar entre 50 y 80 euros y necesitas mantener el peso por debajo de los 20 kg."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de elegir entre el 5 Pro y el 4 Pro (2nd Gen)",
+    "paragraphs": [
+      "Al comparar precios en Amazon España o tiendas oficiales, fíjate en que la diferencia económica entre ambos modelos suele oscilar entre 50 y 80 euros. Si el 5 Pro está rebajado por debajo de los 500 euros, la doble suspensión y el control de tracción TCS justifican de sobra ese pequeño sobreprecio frente al 4 Pro (2nd Gen), siempre que los 22.4 kg no sean un impedimento físico en tu vivienda.",
+      "Ambos modelos cuentan con certificación VMP de la DGT en sus versiones españolas, por lo que no tendrás diferencias legales ni de velocidad máxima (25 km/h). Nada más recibir cualquiera de los dos, recuerda comprobar la presión de los neumáticos tubeless de 10 pulgadas (entre 45 y 50 PSI) y vincular el patinete con la app Xiaomi Home para activar el firmware oficial y las opciones de bloqueo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Xiaomi Scooter 5 Pro sube mejor las cuestas que el 4 Pro (2nd Gen)?",
+      "answer": "En la práctica suben prácticamente igual. Ambos comparten un motor trasero de 400W nominales y 1000W de potencia pico con batería de 46.8V, capaces de superar pendientes de hasta el 20-22 % sin problemas para un usuario medio."
+    },
+    {
+      "question": "¿Cuánta diferencia real hay en comodidad gracias a la suspensión del 5 Pro?",
+      "answer": "Es muy notable en adoquines, grietas, juntas de acera y asfalto parcheado. El 5 Pro absorbe el golpe inicial en ambas ruedas, reduciendo la fatiga en muñecas y rodillas frente al chasis rígido del 4 Pro (2nd Gen)."
+    },
+    {
+      "question": "¿Los dos modelos están homologados por la DGT en España?",
+      "answer": "Sí, tanto el Xiaomi Electric Scooter 5 Pro como el Xiaomi Electric Scooter 4 Pro (2nd Gen) vendidos en distribución oficial española incluyen placa identificativa remachada y certificado VMP de la DGT."
+    },
+    {
+      "question": "¿Cuál requiere menos mantenimiento de frenos y ruedas?",
+      "answer": "El mantenimiento es idéntico en ambos: los dos montan freno de tambor delantero libre de ajustes de disco y neumáticos tubeless de 10 pulgadas. Solo requieren vigilar la presión de aire cada dos semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

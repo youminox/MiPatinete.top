@@ -1,0 +1,232 @@
+{
+  "id": 157,
+  "slug": "codigos-de-error-smartgyro-speedway-rockway-k2",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Códigos de Error SmartGyro (E01 a E09): Qué Significan y Cómo Actuar",
+  "metaDescription": "Guía técnica en español sobre codigos de error smartgyro e01 e02 e06 e07: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "codigos de error smartgyro e01 e02 e06 e07",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre codigos de error smartgyro e01 e02 e06 e07",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Sistemas 36V / 48V SmartGyro",
+    "realRangeKm": "Diagnóstico Display QS-S4 / Pro",
+    "tireType": "Controladora + Sensores Hall",
+    "dgtStatus": "Servicio Técnico VMP",
+    "weightKg": "Códigos E01–E09"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1638,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En los patinetes SmartGyro (Speedway, Rockway, Crossover y K2), los códigos de error más habituales en el display son E01 (fallo en el acelerador o su sensor Hall), E02 (maneta de freno activada o sensor bloqueado), E06 (subtensión crítica de batería o fallo en controladora), E07 (error en el motor o sensores Hall del motor) y E08/E09 (fallo de comunicación o sobrecalentamiento/controladora). Antes de sustituir piezas, el 60% de los casos se resuelven revisando conectores rápidos del mástil y el sensor de la maneta de freno.",
+  "comparisonTable": {
+    "caption": "Tabla de diagnóstico rápido para códigos de error en patinetes SmartGyro",
+    "headers": [
+      "Código",
+      "Componente Afectado",
+      "Causa Más Frecuente",
+      "Primera Comprobación Práctica",
+      "Gravedad"
+    ],
+    "rows": [
+      [
+        "E01",
+        "Acelerador (gatillo / puño)",
+        "Imán suelto, sensor Hall dañado o conector flojo en el manillar",
+        "Comprobar que el gatillo retorna al 100% y revisar conector de 3 pines",
+        "Baja / Media"
+      ],
+      [
+        "E02",
+        "Maneta de freno / Sensor corte",
+        "Maneta ligeramente pisada tras caída o sensor magnético desajustado",
+        "Soltar y mover ambas manetas de freno; revisar tornillo del sensor",
+        "Baja (muy común)"
+      ],
+      [
+        "E03 / E04",
+        "Controladora / Sensor de velocidad",
+        "Fallo interno de MOSFET o pérdida de lectura de señal",
+        "Apagar 5 minutos, revisar cableado principal bajo la base",
+        "Media / Alta"
+      ],
+      [
+        "E06",
+        "Batería / Voltaje bajo",
+        "Batería muy descargada, corte del BMS o parámetro P03 mal ajustado",
+        "Medir voltaje con polímetro y verificar que P03 coincida (36V o 48V)",
+        "Media / Alta"
+      ],
+      [
+        "E07",
+        "Motor / Sensores Hall o fases",
+        "Cable de motor pelado al salir del eje o humedad en el conector",
+        "Inspeccionar cableado del basculante trasero y conector de 5+3 pines",
+        "Media / Alta"
+      ],
+      [
+        "E08 / E09",
+        "Display / Comunicación / Controladora",
+        "Pin doblado en el cable troncal del mástil o fallo de placa",
+        "Desconectar y reconectar el cable verde/negro del mástil con cuidado",
+        "Alta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Alternativa Fiable con Diagnóstico en App",
+      "bestFor": "Usuarios que buscan mínima tasa de fallos eléctricos y repuestos directos",
+      "priceRange": "479–549 € / $549–$599",
+      "keySpecs": [
+        "Motor trasero 400W / 1000W pico",
+        "Batería 468 Wh (48V 10Ah)",
+        "Ruedas 10\" Tubeless con gel",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Cableado interno mucho más sellado frente a lluvia que en displays QS-S4 antiguos",
+        "Neumáticos tubeless con gel que reducen vibraciones dañinas para soldaduras",
+        "Diagnóstico claro mediante app Xiaomi Home"
+      ],
+      "cons": [
+        "Sin suspensión física delantera o trasera",
+        "Peso de 19 kg para subir escaleras"
+      ],
+      "analysis": "Si tu SmartGyro acumula averías eléctricas recurrentes por vibraciones o humedad en el cableado del manillar, el Xiaomi Electric Scooter 4 Pro (2nd Gen) representa una arquitectura más sellada y estable. Su sistema eléctrico de 48V con batería de 468 Wh integra conectores protegidos contra salpicaduras IPX4/IPX5 y gestiona los errores directamente desde la aplicación móvil sin depender de menús ocultos de parámetros P. Además, sus neumáticos tubeless de 10 pulgadas absorben mejor las vibraciones que suelen aflojar los conectores de las controladoras.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Prevención de Vibraciones",
+      "bestFor": "Mantener la presión óptima y evitar que los golpes dañen conectores y batería",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión digital hasta 150 PSI",
+        "Corte automático de precisión",
+        "Batería USB-C 2000 mAh",
+        "Válido para válvulas acodadas SmartGyro"
+      ],
+      "pros": [
+        "Evita rodar con ruedas bajas que transmiten golpes secos al chasis y batería",
+        "Boquilla flexible cómoda para válvulas de 90° en motores SmartGyro",
+        "Lectura exacta sin fugas al desconectar"
+      ],
+      "cons": [
+        "Requiere recarga periódica por USB-C si se usa con frecuencia",
+        "No sustituye al sellador si la cámara ya tiene un poro"
+      ],
+      "analysis": "Aunque parezca un accesorio puramente mecánico, rodar con la presión incorrecta en un SmartGyro Speedway o Rockway multiplica las vibraciones en el eje trasero y en la caja de la controladora. Esas sacudidas terminan aflojando conectores Hall o fatigando soldaduras de la batería (provocando errores E06 o E07). Mantener exactamente 45–50 PSI con el Xiaomi Portable Electric Air Compressor 2 protege tanto las cámaras como la electrónica interna.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-e01-e02-manillar",
+      "heading": "Errores E01 y E02: fallos en acelerador y manetas de freno",
+      "level": 2,
+      "paragraphs": [
+        "Los códigos E01 y E02 son los más frecuentes en SmartGyro Speedway, Rockway y K2, y casi siempre tienen solución sencilla sin cambiar la controladora. El error E01 indica que el display no recibe una señal válida de reposo del acelerador al encender el patinete. Puede ocurrir si enciendes el vehículo manteniendo pulsado el gatillo, si el muelle interno está sucio y no retorna a cero, o si el pequeño imán del sensor Hall se ha desplazado tras un golpe.",
+        "El error E02 aparece cuando el sistema detecta que una maneta de freno está activada de forma permanente. Cada maneta de freno lleva un microinterruptor o sensor magnético que corta la corriente del motor al frenar. Si el patinete ha sufrido una caída lateral, la maneta puede quedar ligeramente doblada o el cable del sensor tenso, dejando el circuito cerrado y bloqueando la aceleración por seguridad."
+      ],
+      "bullets": [
+        "Para E01: apaga el patinete, limpia el gatillo con aire comprimido y verifica que vuelve solo al tope.",
+        "Para E02: desconecta temporalmente los conectores de los sensores de freno (de 2 pines) uno a uno para identificar qué maneta genera el falso contacto."
+      ]
+    },
+    {
+      "id": "error-e06-voltaje-bateria",
+      "heading": "Error E06: subtensión de batería y desajuste del parámetro P03",
+      "level": 2,
+      "paragraphs": [
+        "El código E06 señala un problema de bajo voltaje detectado por el display o la controladora. En modelos de 48V (como Speedway o Rockway), la batería totalmente cargada marca 54.6V y el corte por descarga ronda los 39V–40V. Si aparece E06 justo tras conectar el cargador o después de tocar los menús ocultos del display, el culpable suele ser el parámetro P03.",
+        "Muchos displays tipo QS-S4 o equivalentes permiten configurar el voltaje nominal en el menú P03 (24V, 36V, 48V, 52V). Si accidentalmente se cambia a 60V en un patinete de 48V, la pantalla creerá que la batería está agotada y lanzará E06 de inmediato. Si el parámetro es correcto y el fallo persiste, conviene medir la tensión real en el puerto de descarga de la batería con un polímetro para descartar celdas desbalanceadas o un fallo del BMS."
+      ],
+      "callout": {
+        "label": "Advertencia Eléctrica",
+        "text": "Nunca abras la funda termorretráctil de la batería de litio ni manipules las celdas 18650 sin conocimientos de electrónica. Si el voltaje cae por debajo de 35V en un sistema de 48V, acude a un servicio técnico VMP."
+      }
+    },
+    {
+      "id": "error-e07-motor-sensores-hall",
+      "heading": "Error E07: fallo en el motor o en los sensores Hall",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el display muestra E07 (a veces acompañado de tirones o bloqueo de la rueda trasera), el problema está en la comunicación entre la controladora y el motor brushless. El cable grueso que sale del eje del motor contiene tres cables de fase (azul, verde, amarillo) y cinco cables finos para los sensores Hall (rojo, negro y tres de señal).",
+        "En patinetes con suspensión trasera como los SmartGyro Speedway y Rockway, la flexión continua del basculante puede rozar la funda del cable del motor contra el chasis o el disco de freno, cortando uno de los hilos finos. También es común que entre agua por el conector tras rodar bajo lluvia intensa, oxidando los pines."
+      ]
+    },
+    {
+      "id": "error-e08-e09-comunicacion-controladora",
+      "heading": "Errores E08 y E09: pérdida de datos entre display y controladora",
+      "level": 2,
+      "paragraphs": [
+        "Los códigos E08 y E09 apuntan a un fallo de comunicación serie (TX/RX) entre la pantalla del manillar y la placa controladora alojada bajo la base, o bien a un daño en los transistores MOSFET de potencia de la propia controladora. Antes de comprar una controladora nueva, revisa el conector multipin que sube por el interior del mástil plegable.",
+        "Al plegar y desplegar el patinete repetidamente, el cable troncal sufre tirones. Desenchufa el conector rápido con el patinete apagado, comprueba que ningún pin metálico esté doblado o sulfatado, aplica limpiacontactos dieléctrico residuo cero y vuelve a acoplarlo respetando las flechas de alineación."
+      ]
+    },
+    {
+      "id": "protocolo-reseteo-seguro",
+      "heading": "Protocolo paso a paso antes de llevar tu SmartGyro al taller",
+      "level": 2,
+      "paragraphs": [
+        "Seguir un orden lógico de descartes te ahorrará dinero en piezas innecesarias. Apaga siempre el patinete y desconecta el cargador antes de tocar cualquier conector. Si la avería surgió después de circular bajo lluvia, deja el patinete en un lugar seco y ventilado durante 24 horas antes de volver a encenderlo."
+      ],
+      "bullets": [
+        "1. Inspecciona manetas de freno y gatillo de acelerador para descartar E01 y E02.",
+        "2. Comprueba el conector del mástil y los pines de comunicación (E08/E09).",
+        "3. Verifica en el menú del display que el parámetro de voltaje (P03) coincide con tu batería (36V en K2 básico o 48V en Speedway/Rockway).",
+        "4. Revisa visualmente el cable que sale del eje del motor en busca de cortes o rozaduras (E07)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo reparar y cuándo renovar el patinete",
+    "paragraphs": [
+      "Resolver un fallo E01 o E02 suele costar menos de 20 euros si solo requiere cambiar un gatillo acelerador o un sensor de maneta. Incluso sustituir una controladora estándar de 48V en un SmartGyro Speedway o Rockway es una reparación viable y rentable si la batería conserva buena autonomía.",
+      "Por el contrario, si el código E06 se debe a una batería degradada con más de 500 ciclos o celdas muertas, el coste de un pack nuevo de 48V 13Ah–15Ah puede acercarse a la mitad del valor de un patinete moderno con homologación DGT y ruedas tubeless, momento en el que conviene valorar el salto a un modelo nuevo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo quitar el error E02 en un SmartGyro Speedway o Rockway?",
+      "answer": "El error E02 indica que el sensor de freno está activado. Comprueba que ninguna maneta esté enganchada o doblada tras un golpe. Si retornan bien, desconecta los cables de los sensores de freno en el manillar uno a uno para localizar cuál está enviando señal falsa y sustituirlo."
+    },
+    {
+      "question": "¿Qué significa el código E06 en SmartGyro?",
+      "answer": "Significa subtensión o voltaje insuficiente. Puede deberse simplemente a una batería descargada, a un fallo del BMS, o a que el parámetro P03 del display esté configurado en un voltaje superior al real de tu batería (por ejemplo, 60V en lugar de 48V)."
+    },
+    {
+      "question": "¿Puedo seguir circulando si aparece el error E07?",
+      "answer": "No es recomendable. El error E07 indica fallo en los sensores Hall o fases del motor. Forzar el acelerador en esa situación puede provocar un cortocircuito en los MOSFET de la controladora y encarecer la reparación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "codigos-de-error-cecotec-bongo-e1-a-e9",
+    "codigos-de-error-segway-ninebot-e10-a-e55",
+    "error-24-39-40-voltaje-temperatura-bateria-mosfet",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

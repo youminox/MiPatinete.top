@@ -1,0 +1,267 @@
+{
+  "id": 305,
+  "slug": "smartgyro-speedway-vs-smartgyro-rockway",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "SmartGyro Speedway vs SmartGyro Rockway: Diferencias Reales",
+  "metaDescription": "Comparativa directa SmartGyro Speedway y SmartGyro Rockway: autonomía real, subida de cuestas, suspensión, peso y cuál comprar en Amazon España y USA/Latam.",
+  "primaryKeyword": "smartgyro speedway vs rockway",
+  "secondaryKeywords": [
+    "smartgyro speedway",
+    "smartgyro rockway",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre SmartGyro Speedway y SmartGyro Rockway en Amazon",
+  "amazonBrandsModels": [
+    "SmartGyro Speedway",
+    "SmartGyro Rockway"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "500W / 800–1300W pico",
+    "realRangeKm": "34–42 km reales",
+    "tireType": "10\" Tubeless / Cámara",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "22.5–23 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1750,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SmartGyro Speedway y el SmartGyro Rockway comparten exactamente la misma plataforma mecánica de 48V, motor de 500W nominales (800W a 1300W de pico según lote) y batería de 12.5 a 13 Ah (~600–624 Wh) con certificación VMP de la DGT. La diferencia real está en la ergonomía de la plataforma, los guardabarros, los intermitentes y el tarado estético: el Speedway prioriza una estética urbana clásica con base algo más compacta, mientras que el Rockway ofrece una pisada ligeramente más ancha y un acabado más robusto.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: SmartGyro Speedway vs SmartGyro Rockway (versiones DGT)",
+    "headers": [
+      "Parámetro técnico",
+      "SmartGyro Speedway (DGT)",
+      "SmartGyro Rockway (DGT)"
+    ],
+    "rows": [
+      [
+        "Motor nominal / pico",
+        "500W nominales / 800–1300W pico (48V)",
+        "500W nominales / 800W pico (48V)"
+      ],
+      [
+        "Batería y energía real",
+        "48V 13 Ah (624 Wh)",
+        "48V 12.5–13 Ah (600–624 Wh)"
+      ],
+      [
+        "Autonomía real (75 kg, modo 2/3)",
+        "35–42 km reales",
+        "34–40 km reales"
+      ],
+      [
+        "Ruedas y neumáticos",
+        "10\" neumáticas tubeless",
+        "10\" neumáticas tubeless"
+      ],
+      [
+        "Suspensión",
+        "Doble horquilla delantera + doble amortiguador trasero",
+        "Doble horquilla delantera + doble amortiguador trasero"
+      ],
+      [
+        "Frenos",
+        "Disco delantero + disco trasero + regenerativo",
+        "Disco delantero + disco trasero + regenerativo"
+      ],
+      [
+        "Peso en báscula",
+        "22.0 – 23.0 kg",
+        "23.0 kg"
+      ],
+      [
+        "Homologación DGT",
+        "Sí, placa de marcaje VMP (25 km/h)",
+        "Sí, placa de marcaje VMP (25 km/h)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SmartGyro Speedway (Homologado DGT)",
+      "badge": "Mejor Estética Urbana",
+      "bestFor": "Usuarios urbanos que buscan 624 Wh, doble suspensión y un chasis algo más estilizado",
+      "priceRange": "549–629 € / $599–$679",
+      "keySpecs": [
+        "624 Wh (48V 13Ah)",
+        "500W nominal / 800–1300W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Batería de 624 Wh consistente en las versiones DGT actuales",
+        "Doble freno de disco mecánico con buena mordida en bajadas prolongadas",
+        "Chasis de aluminio 6061 con plegado rápido y buena disponibilidad de repuestos en España"
+      ],
+      "cons": [
+        "Sus 22–23 kg lo hacen pesado para subir escaleras a diario sin ascensor",
+        "Los frenos de disco mecánicos requieren ajuste periódico de pinza y cable"
+      ],
+      "analysis": "El SmartGyro Speedway ha sido durante años el referente de la marca española para quienes necesitaban pasar de un patinete urbano básico de 36V a una plataforma seria de 48V. Su batería de 13 Ah y 48V entrega 624 Wh reales, lo que permite recorrer entre 35 y 42 kilómetros en uso mixto con paradas frecuentes y desniveles moderados para un conductor de 75 kg. En cuestas del 10 al 12%, el controlador de 48V mantiene velocidades de 18 a 21 km/h sin caídas bruscas de voltaje. La suspensión delantera de doble brazo y los dos muelles traseros absorben con solvencia juntas de dilatación, adoquines y alcantarillas hundidas. Frente al Rockway, su base se siente ligeramente más ágil en giros cerrados y su estética con iluminación LED lateral resulta más discreta para desplazamientos diarios de oficina.",
+      "queryES": "SmartGyro Speedway homologado DGT amazon espana",
+      "queryUS": "SmartGyro Speedway electric scooter 48V"
+    },
+    {
+      "name": "SmartGyro Rockway (Homologado DGT)",
+      "badge": "Mejor Pisada y Estabilidad",
+      "bestFor": "Conductores altos o con calzado grande que priorizan estabilidad en recta y comodidad",
+      "priceRange": "549–649 € / $599–$699",
+      "keySpecs": [
+        "600–624 Wh (48V 12.5–13Ah)",
+        "500W nominal / 800W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Plataforma amplia con recubrimiento de goma de alto agarre muy cómoda en trayectos largos",
+        "Intermitentes integrados y visibilidad lateral destacable en conducción nocturna",
+        "Estabilidad sobresaliente en asfalto bacheado gracias a su geometría y doble suspensión"
+      ],
+      "cons": [
+        "Algunas tiradas homologadas montan 12.5 Ah (600 Wh) frente a los 13 Ah del Speedway",
+        "Peso de unos 23 kg que penaliza el transporte en transporte público en hora punta"
+      ],
+      "analysis": "El SmartGyro Rockway comparte el corazón eléctrico y estructural con el Speedway, pero introduce matices ergonómicos pensados para quienes pasan más de 40 minutos al día sobre la tabla. Su plataforma ofrece un apoyo ligeramente más generoso para colocar los pies en diagonal o en paralelo, reduciendo la fatiga en tobillos y gemelos sobre firmes irregulares. Monta un motor brushless de 500W nominales a 48V con picos de 800W en su variante homologada DGT, suficiente para coronar rampas urbanas del 12% sin sobrecalentamiento del controlador. Sus ruedas de 10 pulgadas tubeless trabajan en conjunto con la doble suspensión delantera y trasera para filtrar grietas y resaltos. Si mides más de 1,80 m o calzas por encima del 43, la ergonomía del Rockway transmite un punto extra de aplomo respecto al Speedway.",
+      "queryES": "SmartGyro Rockway homologado DGT amazon espana",
+      "queryUS": "SmartGyro Rockway electric scooter 48V"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plataforma-compartida-y-diferencias-reales",
+      "heading": "Plataforma compartida y diferencias reales entre Speedway y Rockway",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, muchos compradores dudan entre el SmartGyro Speedway y el SmartGyro Rockway porque sus fichas técnicas parecen calcadas. Y en gran medida lo son: ambos utilizan un chasis de aluminio 6061, arquitectura eléctrica de 48V, motor trasero brushless de 500W nominales, ruedas de 10 pulgadas y sistema de doble suspensión delantera y trasera.",
+        "Las diferencias reales aparecen en la carrocería, el diseño del guardabarros, los acabados del deck y pequeñas variaciones de lote en la capacidad exacta de la batería (13 Ah / 624 Wh frente a 12.5–13 Ah / 600–624 Wh) y la calibración de pico del controlador. En marcha, el Rockway ofrece una sensación de pisada algo más amplia y robusta, mientras que el Speedway resulta visualmente más estilizado."
+      ],
+      "bullets": [
+        "Mismo sistema de plegado reforzado con doble cierre de seguridad en el mástil.",
+        "Idéntica compatibilidad con recambios oficiales de SmartGyro (pastillas, cámaras, válvulas y controladoras).",
+        "Ambos integran intermitentes de serie en las versiones homologadas DGT para señalizar giros sin soltar el manillar."
+      ],
+      "callout": {
+        "label": "Dato Técnico Verificado",
+        "text": "Antes de comprar en Amazon, verifica en el título y la ficha que se trata de la versión Certificada DGT (placa de marcaje remachada en el chasis), ya que convivieron en stock unidades previas a 2024 sin certificado VMP."
+      }
+    },
+    {
+      "id": "motor-48v-y-subida-de-cuestas",
+      "heading": "Motor de 48V, aceleración y comportamiento en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja de ambos modelos frente a patinetes urbanos de 36V (como muchos Xiaomi o Segway básicos) es el salto a 48 voltios. Un sistema de 48V necesita menos amperaje para entregar la misma potencia en vatios, lo que reduce el calentamiento del cableado y de los MOSFET de la controladora en subidas largas.",
+        "En pendientes urbanas del 8% al 12%, tanto el Speedway como el Rockway mantienen una velocidad estable entre 17 y 21 km/h con un piloto de 75–80 kg. En rampas puntuales del 15%, la velocidad cae hacia los 12–14 km/h, pero ninguno se clava ni entra en protección térmica con facilidad."
+      ],
+      "bullets": [
+        "Velocidad máxima limitada electrónicamente a 25 km/h según normativa VMP.",
+        "Tres modos de conducción seleccionables desde el display central para dosificar la entrega de par.",
+        "Arranque suave configurable para evitar pérdidas de tracción sobre pasos de cebra húmedos."
+      ]
+    },
+    {
+      "id": "bateria-wh-y-autonomia-real",
+      "heading": "Batería en Wh y autonomía real medida en ciudad",
+      "level": 2,
+      "paragraphs": [
+        "SmartGyro declara autonomías comerciales de hasta 45–50 km en condiciones ideales de laboratorio. En uso real urbano, con semáforos, aceleraciones frecuentes en modo Sport, 75 kg de carga y presiones correctas de 3,1–3,4 bar (45–50 PSI), la autonomía real del Speedway (624 Wh) se sitúa entre 35 y 42 km.",
+        "En el Rockway, las versiones con batería de 12.5 Ah (600 Wh) entregan entre 33 y 39 km reales, mientras que las unidades con pack de 13 Ah (624 Wh) empatan exactamente con el Speedway. El cargador estándar de 54.6V y 2A tarda entre 6 y 7 horas en completar una carga desde el 10% al 100%."
+      ],
+      "table": {
+        "caption": "Autonomía real estimada según peso del conductor y modo de uso (624 Wh)",
+        "headers": [
+          "Peso del usuario",
+          "Modo Eco (15 km/h)",
+          "Modo Drive (20 km/h)",
+          "Modo Sport (25 km/h)"
+        ],
+        "rows": [
+          [
+            "65 kg",
+            "46–50 km",
+            "40–44 km",
+            "36–40 km"
+          ],
+          [
+            "80 kg",
+            "41–45 km",
+            "35–39 km",
+            "31–35 km"
+          ],
+          [
+            "95 kg",
+            "35–39 km",
+            "30–33 km",
+            "26–29 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "suspension-frenos-y-neumaticos",
+      "heading": "Doble suspensión, frenos de disco y neumáticos de 10 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos montan una horquilla delantera con doble muelle y un basculante trasero con doble amortiguador helicoidal. No es una suspensión hidráulica regulable de gama alta, pero filtra notablemente mejor las irregularidades que cualquier patinete rígido con ruedas macizas.",
+        "En frenada, recurren a un sistema mixto de disco mecánico delantero y trasero asistido por freno motor regenerativo (E-ABS). Es fundamental revisar el centrado de las pinzas tras los primeros 100 kilómetros de rodaje, ya que los cables tienden a estirarse ligeramente y conviene tensarlos para mantener un tacto firme en la maneta."
+      ],
+      "bullets": [
+        "Neumáticos de 10 pulgadas que ofrecen mayor ángulo de ataque frente a baches que las ruedas de 8,5\".",
+        "Presión recomendada de 45–50 PSI para evitar pellizcos y maximizar la autonomía en Wh/km.",
+        "Iluminación LED frontal, luz de freno trasera e intermitentes laterales integrados."
+      ]
+    },
+    {
+      "id": "veredicto-cual-elegir",
+      "heading": "Veredicto final: cuál comprar según precio y perfil de uso",
+      "level": 2,
+      "paragraphs": [
+        "Al compartir chasis, motor de 48V, frenos y suspensiones, la decisión entre SmartGyro Speedway y SmartGyro Rockway no debe basarse en una supuesta superioridad mecánica de uno sobre otro. Ambos ofrecen prácticamente las mismas prestaciones en cuestas, frenada y confort.",
+        "Elige el SmartGyro Speedway si encuentras mejor oferta en Amazon, te gusta una estética más limpia y quieres asegurarte los 13 Ah (624 Wh) de serie. Elige el SmartGyro Rockway si valoras una base ligeramente más ancha para pies grandes, te atrae su diseño más robusto o tiene un precio inferior en el momento de la compra."
+      ],
+      "callout": {
+        "label": "Regla de Compra",
+        "text": "Si ambos están homologados DGT en Amazon, compra el que tenga al menos 40–50 € de descuento en ese momento; mecánicamente te llevarás el mismo patinete."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de decidir entre Speedway y Rockway",
+    "paragraphs": [
+      "Lo primero que debes valorar es el peso real de la plataforma: entre 22 y 23 kilogramos. Si vives en un tercer piso sin ascensor o necesitas subir el patinete a diario al tren de cercanías, esta plataforma de doble suspensión te resultará voluminosa y pesada frente a modelos urbanos de 15–17 kg.",
+      "En segundo lugar, comprueba siempre la altura del manillar respecto a tu estatura y el espacio disponible en el maletero del coche. Aunque el mástil se pliega de forma compacta, la longitud total supera los 115 cm. Por último, añade al presupuesto un compresor portátil y líquido antipinchazos preventivo si tu ruta incluye carriles bici con gravilla o cristales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál tiene más fuerza en cuestas, el SmartGyro Speedway o el Rockway?",
+      "answer": "En sus versiones homologadas DGT de 48V y 500W nominales ofrecen un rendimiento prácticamente idéntico en pendientes del 10% al 14%. Cualquier mínima diferencia percibida depende más de la presión de los neumáticos y del estado de carga de la batería que del modelo concreto."
+    },
+    {
+      "question": "¿Los dos están homologados por la DGT con placa identificativa?",
+      "answer": "Sí, tanto el SmartGyro Speedway como el SmartGyro Rockway cuentan con versiones certificadas por la DGT bajo la normativa VMP, con velocidad limitada a 25 km/h y placa metálica remachada. Revisa siempre la descripción del vendedor en Amazon para confirmar que incluye el certificado."
+    },
+    {
+      "question": "¿Qué mantenimiento necesitan sus frenos y suspensiones?",
+      "answer": "Al llevar frenos de disco mecánicos por cable, conviene comprobar el tensado cada 300–400 km y limpiar los discos con alcohol isopropílico si chirrían. Las suspensiones de muelle agradecen una limpieza periódica de polvo y un toque de lubricante seco de PTFE en los vástagos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

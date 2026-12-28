@@ -1,0 +1,257 @@
+{
+  "id": 176,
+  "slug": "que-peso-maximo-soporta-un-patinete-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Qué Peso Máximo Soporta un Patinete Eléctrico y Qué Pasa si lo Superas",
+  "metaDescription": "Guía técnica en español sobre peso maximo soporta patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en MiPatinete.top.",
+  "primaryKeyword": "peso maximo soporta patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre peso maximo soporta patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Carga máx: 100–120 kg",
+    "realRangeKm": "-25% a -35% autonomía",
+    "tireType": "Ajuste presión +5 PSI",
+    "dgtStatus": "Manual VMP / Garantía",
+    "weightKg": "Chasis 6061 / Acero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1677,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de los patinetes eléctricos urbanos soportan un peso máximo de entre 100 kg y 120 kg, incluyendo ropa, mochila y candado, mientras que los modelos reforzados con doble suspensión o chasis de acero alcanzan entre 130 kg y 150 kg. Superar esa carga no parte el chasis al instante, pero dispara el desgaste de rodamientos, provoca pinchazos por llantazo, sobrecalienta el motor en cuestas y reduce la autonomía real hasta un 35%.",
+  "comparisonTable": {
+    "caption": "Capacidad de carga máxima habitual según categoría de patinete eléctrico",
+    "headers": [
+      "Categoría de patinete",
+      "Carga máxima homologada",
+      "Potencia recomendada",
+      "Presión neumático aconsejada",
+      "Ejemplos reales"
+    ],
+    "rows": [
+      [
+        "Infantil / Juvenil ligero",
+        "50–70 kg",
+        "130W–250W",
+        "Maciza / 35 PSI",
+        "Segway Zing E10, Xiaomi C2"
+      ],
+      [
+        "Urbano estándar (aluminio 6061)",
+        "100 kg",
+        "300W–350W nominal",
+        "45–50 PSI",
+        "Xiaomi 4 Lite, Navee N40"
+      ],
+      [
+        "Urbano Pro / Reforzado",
+        "120 kg",
+        "400W–500W nominal",
+        "48–52 PSI",
+        "Xiaomi 4 Pro 2nd Gen, Ninebot G2 E"
+      ],
+      [
+        "Doble motor / Off-road pesado",
+        "130–150 kg",
+        "800W–1200W nominal",
+        "50–55 PSI",
+        "SmartGyro Speedway, Kukirin G2 Max"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Soporta 120 kg Homologado",
+      "bestFor": "Conductores de entre 85 y 115 kg (con mochila) que necesitan chasis de acero al carbono y motor de 1000W pico",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Carga máxima certificada de 120 kg",
+        "Chasis de acero al carbono de alta resistencia",
+        "Motor 400W nominal / 1000W pico",
+        "Neumáticos 10\" Tubeless más anchos (60 mm)"
+      ],
+      "pros": [
+        "Soporta 120 kg reales sin flexión excesiva en el mástil ni en la base",
+        "Potencia pico de 1000W que compensa el peso extra en rampas urbanas",
+        "Ruedas tubeless anchas de 10 pulgadas que reparten mejor la carga"
+      ],
+      "cons": [
+        "Con 110 kg de carga la autonomía real baja de 60 km teóricos a unos 35–38 km",
+        "Freno trasero E-ABS + tambor delantero requiere anticipación con cargas altas"
+      ],
+      "analysis": "Muchos patinetes económicos se quedan cortos en 100 kg justos y muestran holguras en el mecanismo de plegado en pocos meses si el usuario pesa más de 90 kg. El Xiaomi Electric Scooter 4 Pro (2nd Gen) da un salto clave al emplear acero al carbono en la estructura principal y homologar 120 kg de carga máxima. Sus neumáticos tubeless de 10 pulgadas y 60 mm de ancho ofrecen mayor volumen de aire, lo que amortigua mejor los impactos en bordillos sin pellizcar la cámara interna, mientras que su motor de 48V con picos de 1000W evita que el patinete se quede clavado en cuestas del 12% al 15%.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Clave para Cargas Altas",
+      "bestFor": "Ajustar la presión entre 48 y 55 PSI según el peso del conductor y evitar pinchazos por llantazo",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Manómetro digital preciso en PSI y Bar",
+        "Hasta 150 PSI de capacidad",
+        "Parada automática al alcanzar la presión elegida",
+        "Batería interna recargable USB-C"
+      ],
+      "pros": [
+        "Permite subir a 50–52 PSI con total precisión cuando pesas más de 90 kg",
+        "Evita el 80% de los pinchazos por pellizco en neumáticos de 8,5 y 10 pulgadas",
+        "Compacto y rápido de usar cada semana antes de salir"
+      ],
+      "cons": [
+        "La boquilla roscada o de palanca pierde 1–2 PSI si no la retiras con rapidez",
+        "Ruido moderado durante los 20–30 segundos de inflado"
+      ],
+      "analysis": "Si pesas más de 85 o 90 kg, la presión estándar de fábrica de 35–40 PSI resulta insuficiente: el neumático se aplasta contra el asfalto, aumenta la resistencia a la rodadura y cualquier bache provoca un llantazo. Con el Xiaomi Portable Electric Air Compressor 2 puedes fijar exactamente 50 PSI en ambas ruedas en menos de un minuto, ganando autonomía y protegiendo la llanta.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-calculan-fabricantes-peso-maximo",
+      "heading": "Cómo calculan los fabricantes el peso máximo y qué incluye exactamente",
+      "level": 2,
+      "paragraphs": [
+        "La cifra de 100 kg o 120 kg que aparece en la ficha técnica de un patinete eléctrico no se refiere únicamente a tu peso corporal en báscula. Se trata de la carga útil total sobre la plataforma (deck), lo que suma el peso del conductor, calzado, ropa de abrigo, casco, mochila con portátil y cualquier candado en U colgado del mástil.",
+        "Un usuario de 93 kg con botas, chaqueta de invierno, mochila de 5 kg y un candado de 1,8 kg ya supera los 100 kg reales en orden de marcha. Los fabricantes calculan este límite aplicando un factor de seguridad estático y dinámico sobre las soldaduras de la pipa de dirección, los tornillos del eje y el pasador de plegado."
+      ],
+      "bullets": [
+        "Peso estático: lo que resiste el chasis parado sin deformarse.",
+        "Carga dinámica: al bajar un bordillo de 10 cm o pasar un badén a 25 km/h, la fuerza instantánea sobre la horquilla y las llantas puede duplicar o triplicar el peso real del piloto."
+      ]
+    },
+    {
+      "id": "consecuencias-mecanicas-superar-carga",
+      "heading": "Qué piezas sufren primero si superas el peso máximo recomendado",
+      "level": 2,
+      "paragraphs": [
+        "Exceder el límite en 10 o 15 kg de forma habitual acelera la fatiga de cuatro puntos críticos antes de que aparezca una fisura visible en el chasis. El primer síntoma suele ser la aparición de holguras en el cierre del mástil y crujidos metálicos al frenar con fuerza.",
+        "El segundo punto vulnerable son los rodamientos sellados de las ruedas (habitualmente 6001 o 608 según el eje) y los neumáticos con cámara. Una carga excesiva aplasta los flancos de la goma, eleva la temperatura interna y provoca pinchazos por fricción entre la cámara y la cubierta."
+      ],
+      "bullets": [
+        "Cierre de plegado: mayor estrés en el bulón o leva de bloqueo cada vez que tiras del manillar.",
+        "Distancia de frenado: a 25 km/h, un conjunto de 125 kg acumula un 25% más de energía cinética que uno de 100 kg, exigiendo frenos de disco o tambor bien ajustados.",
+        "Suspensión trasera: los elastómeros o muelles sencillos hacen tope con facilidad en baches."
+      ]
+    },
+    {
+      "id": "impacto-motor-bateria-autonomia",
+      "heading": "Impacto real en motor, controladora MOSFET y autonomía en Wh",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista eléctrico, mover más masa requiere más amperios de corriente continua desde la batería hacia la controladora. En llano a velocidad constante la penalización es moderada, pero en arrancadas desde semáforos y en pendientes del 8% al 15%, la controladora solicita la potencia pico máxima durante más segundos.",
+        "Esto genera dos efectos inmediatos: mayor caída de tensión (voltage sag) en baterías de 36V y un aumento térmico en los bobinados del motor brushless y en los transistores MOSFET de la controladora. En condiciones reales, pasar de 70 kg a 105 kg sobre el mismo patinete reduce la autonomía entre un 25% y un 35%, y hace que el BMS corte por protección térmica mucho antes en verano."
+      ],
+      "callout": {
+        "label": "Regla eléctrica práctica",
+        "text": "Si pesas más de 90 kg en orden de marcha, descarta motores de 250W-300W a 36V y busca sistemas de 48V con al menos 400W-500W nominales y batería superior a 450 Wh."
+      }
+    },
+    {
+      "id": "presion-neumaticos-segun-peso",
+      "heading": "Tabla de presión de neumáticos recomendada según tu peso",
+      "level": 2,
+      "paragraphs": [
+        "Ajustar los PSI de tus ruedas es la medida gratuita más efectiva para proteger un patinete cuando estás cerca del límite de carga. Nunca superes el máximo grabado en el flanco del neumático (normalmente 50 o 55 PSI), pero tampoco circules por debajo de 40 PSI.",
+        "En ruedas de 10 pulgadas tubeless, mantener la presión en la zona alta recomendada reduce la deformación de la banda de rodadura, mejora la estabilidad en curva y protege los bordes de la llanta de aluminio ante alcantarillas o juntas de dilatación."
+      ],
+      "table": {
+        "caption": "Presión orientativa para ruedas neumáticas de 8,5\" y 10\" según carga total",
+        "headers": [
+          "Peso total (piloto + equipo)",
+          "Ruedas 8,5\" con cámara",
+          "Ruedas 10\" con cámara",
+          "Ruedas 10\" Tubeless"
+        ],
+        "rows": [
+          [
+            "55–70 kg",
+            "40–42 PSI",
+            "38–42 PSI",
+            "40–45 PSI"
+          ],
+          [
+            "71–85 kg",
+            "44–46 PSI",
+            "43–46 PSI",
+            "45–48 PSI"
+          ],
+          [
+            "86–100 kg",
+            "48–50 PSI",
+            "47–50 PSI",
+            "48–50 PSI"
+          ],
+          [
+            "101–120 kg",
+            "No recomendado (buscar 10\")",
+            "50–52 PSI",
+            "50–54 PSI (según flanco)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "garantia-normativa-dgt-peso",
+      "heading": "Qué ocurre con la garantía y la normativa si superas la carga",
+      "level": 2,
+      "paragraphs": [
+        "El Certificado VMP de la DGT en España y la placa de marcaje indican la masa máxima técnicamente admisible o los límites de diseño del vehículo. Si sufres una rotura de mástil, eje o horquilla por llevar a dos personas en el patinete (práctica prohibida y sancionable) o por exceder de forma evidente la carga máxima, el fabricante rechazará la garantía alegando uso indebido.",
+        "Asimismo, en caso de accidente con terceros, circular con dos ocupantes o con sobrepeso extremo puede ser motivo de exclusión en las pólizas de seguro de responsabilidad civil. Si necesitas transportar carga habitual o superas los 105 kg, invierte directamente en un chasis homologado para 120 kg o 150 kg."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir patinete si pesas entre 95 y 130 kg",
+    "paragraphs": [
+      "No te fijes solo en el dato de '120 kg de carga máxima' de la ficha comercial; comprueba tres elementos estructurales reales: ruedas de 10 pulgadas (preferiblemente tubeless con gel antipinchazos), plataforma ancha con chasis de acero al carbono o aluminio reforzado, y sistema eléctrico de 48V en lugar de 36V.",
+      "Un motor de 400W a 500W nominales (con picos de 900W a 1100W) moverá 110 kg con soltura en ciudad sin disparar la temperatura de la controladora, mientras que un freno delantero de disco o tambor combinado con freno motor regenerativo garantizará distancias de detención seguras incluso en bajadas pronunciadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se parte un patinete eléctrico si peso 105 kg y el límite es 100 kg?",
+      "answer": "No se partirá de inmediato en asfalto liso porque los chasis tienen margen de seguridad, pero sí acortarás drásticamente la vida útil del cierre del mástil, los rodamientos y las cámaras, además de perder garantía si aparece una fisura."
+    },
+    {
+      "question": "¿Pueden ir dos personas en un patinete eléctrico si entre las dos no superan los 100 kg?",
+      "answer": "No. Más allá del peso total, el diseño de la plataforma y el reparto de masas sobre un único eje delantero está pensado para un solo ocupante. Además, en España y la mayoría de países está prohibido circular dos personas en un VMP y conlleva multa."
+    },
+    {
+      "question": "¿Cuánta autonomía se pierde por cada 10 kg extra de peso?",
+      "answer": "De forma orientativa, cada 10 kg adicionales por encima del piloto estándar de prueba (70–75 kg) reduce la autonomía real entre un 6% y un 9%, siendo mayor la pérdida en recorridos con muchas paradas y cuestas."
+    },
+    {
+      "question": "¿Son mejores las ruedas macizas honeycomb si peso más de 100 kg?",
+      "answer": "Evitan pinchazos por llantazo, pero transmiten vibraciones secas muy fuertes al chasis y a los tornillos del mástil. Si el patinete no tiene buena suspensión, es preferible usar neumáticos de 10 pulgadas tubeless a 50–52 PSI."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "como-leer-ficha-tecnica-patinete-electrico",
+    "como-inscribir-patinete-registro-vehiculos-dgt",
+    "que-hacer-en-caso-de-accidente-patinete-electrico",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}

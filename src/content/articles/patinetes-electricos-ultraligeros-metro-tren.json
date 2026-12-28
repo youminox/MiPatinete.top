@@ -1,0 +1,274 @@
+{
+  "id": 131,
+  "slug": "patinetes-electricos-ultraligeros-metro-tren",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "patinetes-infantiles-juveniles",
+  "title": "Mejores Patinetes Ultraligeros para Subir al Metro y Tren",
+  "metaDescription": "Ranking de patinetes electricos ultraligeros metro tren: comparamos NIU KQi Air y Gotrax GXL V2 y más modelos reales en Amazon España y USA/Latam con.",
+  "primaryKeyword": "patinetes electricos ultraligeros metro tren",
+  "secondaryKeywords": [
+    "niu kqi air",
+    "gotrax gxl v2",
+    "segway ninebot e2 plus e",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa comercial por subcategoría específica: patinetes electricos ultraligeros metro tren en Amazon",
+  "amazonBrandsModels": [
+    "NIU KQi Air",
+    "Gotrax GXL V2",
+    "Segway Ninebot E2 Plus E",
+    "Pure Advance Flex"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "300W–350W / 700W pico",
+    "realRangeKm": "18–35 km reales",
+    "tireType": "8.1\"–9.5\" Tubeless / Maciza",
+    "dgtStatus": "Verificar modelo DGT",
+    "weightKg": "11.9–14.6 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "10 min de lectura",
+  "wordCount": 2014,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor patinete eléctrico ultraligero para combinar con metro y tren es el NIU KQi Air gracias a sus 11,9 kg reales en fibra de carbono, frenada segura y 35 km de autonomía real. Si buscas una opción económica para trayectos cortos de última milla, el Segway Ninebot E2 Plus E (14,4 kg) y el Gotrax GXL V2 ofrecen plegado rápido por menos presupuesto, mientras el Pure Advance Flex destaca por plegarse al máximo para maleteros y pasillos estrechos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de patinetes ultraligeros para transporte intermodal (metro, tren y autobús)",
+    "headers": [
+      "Modelo",
+      "Peso real",
+      "Motor (Nom. / Pico)",
+      "Batería y autonomía real",
+      "Dimensiones plegado / Ruedas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "NIU KQi Air",
+        "11.9 kg",
+        "350W / 700W",
+        "451 Wh (48V) · 32–38 km",
+        "114 × 54 × 50 cm · 9.5\" Tubeless",
+        "Subir escaleras a diario sin fatiga"
+      ],
+      [
+        "Gotrax GXL V2",
+        "12.0 kg",
+        "250W / 350W",
+        "187 Wh (36V) · 12–16 km",
+        "112 × 43 × 49 cm · 8.5\" Cámara",
+        "Última milla muy corta y barata (EE. UU./Latam)"
+      ],
+      [
+        "Segway Ninebot E2 Plus E",
+        "14.4 kg",
+        "300W / 500W",
+        "220 Wh (21.6V) · 16–20 km",
+        "107 × 44.5 × 50 cm · 8.1\" Huecas",
+        "Estaciones con ascensor y presupuesto ajustado"
+      ],
+      [
+        "Pure Advance Flex",
+        "16.2 kg",
+        "500W / 710W",
+        "345 Wh (36V) · 25–30 km",
+        "62 × 30 × 54 cm (ultrafino) · 10\" Tubeless",
+        "Espacios mínimos en tren y maleteros pequeños"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "NIU KQi Air",
+      "badge": "Mejor Ultraligero Absoluto",
+      "bestFor": "Viajeros diarios que suben escaleras de metro y cargan el patinete a pulso",
+      "priceRange": "899–999 € / $949–$1,099",
+      "keySpecs": [
+        "11.9 kg con chasis de fibra de carbono",
+        "Motor trasero 350W / 700W pico",
+        "Batería 451 Wh (48V 9.4Ah)",
+        "Neumáticos 9.5\" Tubeless con gel antipinchazos"
+      ],
+      "pros": [
+        "Peso pluma real de 11.9 kg con batería grande de 451 Wh",
+        "Ruedas tubeless de 9.5 pulgadas muy superiores a las macizas de 8\"",
+        "Intermitentes integrados en manillar y freno de disco delantero + E-ABS"
+      ],
+      "cons": [
+        "Precio elevado frente a modelos de aluminio convencionales",
+        "Manillar ancho de 54 cm al cruzar tornos estrechos"
+      ],
+      "analysis": "El NIU KQi Air rompe la regla no escrita de que un patinete ligero debe tener batería diminuta y ruedas incómodas. Al fabricar el mástil, la horquilla y el chasis en fibra de carbono, NIU ha logrado bajar a 11.9 kg manteniendo una batería de 48V y 451 Wh capaz de entregar entre 32 y 38 km reales. Su motor trasero de 700W pico supera rampas de acceso a estaciones sin ahogarse, y los neumáticos tubeless de 9.5 pulgadas con sellante interno absorben juntas de acera sin sacrificar fiabilidad.",
+      "queryES": "NIU KQi Air patinete electrico amazon espana",
+      "queryUS": "NIU KQi Air electric scooter carbon fiber"
+    },
+    {
+      "name": "Segway Ninebot E2 Plus E",
+      "badge": "Mejor Económico Urbano",
+      "bestFor": "Trayectos cortos de 2 a 4 km hasta la estación de cercanías",
+      "priceRange": "299–349 € / $329–$379",
+      "keySpecs": [
+        "14.4 kg en aluminio automotriz",
+        "Motor delantero 300W / 500W pico",
+        "Batería 220 Wh (10.2Ah)",
+        "Ruedas 8.1\" huecas antipinchazos + DGT"
+      ],
+      "pros": [
+        "Cero mantenimiento de aire gracias a sus ruedas huecas internas",
+        "Certificado VMP de la DGT en España con placa identificativa",
+        "Plegado limpio y pantalla LED muy legible"
+      ],
+      "cons": [
+        "Autonomía real limitada a 16–20 km en modo Sport",
+        "Ruedas de 8.1 pulgadas algo secas sobre adoquines"
+      ],
+      "analysis": "Para quienes buscan un patinete de batalla que entre sin miedo en el presupuesto y cubra enlaces cortos entre casa, estación y oficina, el Segway Ninebot E2 Plus E cumple con nota. Sus 14.4 kg están en el límite superior de lo manejable en escaleras, pero su centro de gravedad bajo facilita sujetarlo por el mástil al subir al vagón. La versión española cuenta con homologación DGT, freno electrónico delantero más tambor trasero sellado y cubiertas huecas que eliminan el riesgo de llegar tarde al tren por un pinchazo.",
+      "queryES": "Segway Ninebot E2 Plus E amazon espana",
+      "queryUS": "Segway Ninebot E2 Plus electric scooter"
+    },
+    {
+      "name": "Gotrax GXL V2",
+      "badge": "Clásico Ligero Económico",
+      "bestFor": "Estudiantes y usuarios de EE. UU. o Latam con presupuesto ajustado",
+      "priceRange": "279–329 € / $279–$329",
+      "keySpecs": [
+        "12.0 kg muy fáciles de levantar",
+        "Motor 250W / 350W pico",
+        "Batería 36V 5.2Ah (187 Wh)",
+        "Ruedas neumáticas de 8.5 pulgadas"
+      ],
+      "pros": [
+        "Uno de los patinetes más ligeros por debajo de 330 dólares",
+        "Ruedas de aire de 8.5 pulgadas más cómodas que las macizas",
+        "Plegado sencillo mediante gancho en el guardabarros trasero"
+      ],
+      "cons": [
+        "Autonomía real muy justa (12–16 km)",
+        "No cuenta con certificado VMP DGT para España"
+      ],
+      "analysis": "El Gotrax GXL V2 sigue siendo una referencia en Norteamérica y Latinoamérica cuando la prioridad absoluta es gastar poco y cargar apenas 12 kg por las escaleras del metro. Su batería de 36V y 5.2Ah (187 Wh) está pensada estrictamente para trayectos de última milla en terreno llano, entregando unos 12 a 16 km reales antes de notar caída de voltaje. Aunque carece de homologación DGT en España y su motor de 250W sufre en cuestas largas, su ligereza y sus neumáticos con cámara de 8.5 pulgadas lo mantienen vigente para enlaces cortos.",
+      "queryES": "Gotrax GXL V2 patinete electrico amazon espana",
+      "queryUS": "Gotrax GXL V2 electric scooter"
+    },
+    {
+      "name": "Pure Advance Flex",
+      "badge": "Plegado Más Compacto",
+      "bestFor": "Trenes saturados, taquillas y maleteros muy pequeños",
+      "priceRange": "699–849 € / $799–$899",
+      "keySpecs": [
+        "16.2 kg con chasis plegable en 5 puntos",
+        "Motor 500W nominal / 710W pico",
+        "Batería 345 Wh (36V 9.6Ah)",
+        "Ruedas 10\" Tubeless + intermitentes"
+      ],
+      "pros": [
+        "Ocupa menos de la mitad de ancho y largo que un patinete clásico plegado",
+        "Postura frontal con reposapiés laterales muy estable",
+        "Ruedas de 10 pulgadas tubeless con buen agarre en mojado"
+      ],
+      "cons": [
+        "Pesa 16.2 kg, más pesado para cargar en tramos largos de escaleras",
+        "La postura de conducción con pies paralelos requiere adaptación"
+      ],
+      "analysis": "El Pure Advance Flex ataca el problema del transporte público desde la geometría y no solo desde la báscula. En lugar de una tabla estrecha larga, utiliza dos reposapiés abatibles que rodean la rueda trasera y un manillar con puños plegables, reduciendo el bulto plegado a apenas 62 × 30 × 54 cm. Cabe debajo de un asiento de tren o en el hueco mínimo de un vagón lleno sin molestar a otros viajeros. A cambio de sus 16.2 kg, ofrece ruedas de 10 pulgadas tubeless y 710W pico con excelente estabilidad.",
+      "queryES": "Pure Advance Flex patinete electrico amazon espana",
+      "queryUS": "Pure Advance Flex folding electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-real-vs-comodidad-subir-escaleras",
+      "heading": "La barrera de los 14 kg: cuánto peso aguantas subiendo escaleras de metro",
+      "level": 2,
+      "paragraphs": [
+        "Un patinete eléctrico de 19 kg parece manejable en la ficha técnica, pero tras caminar dos pasillos de transbordo y subir dos tramos de escaleras en hora punta, cada kilo extra se multiplica en el antebrazo. Por experiencia práctica en trayectos intermodales, la frontera real entre un VMP ágil y uno incómodo se sitúa entre los 12 y los 14,5 kg.",
+        "Por debajo de 12,5 kg puedes sujetar el mástil con una sola mano sin golpearte los tobillos contra la plataforma. Si tu estación cuenta con ascensores o escaleras mecánicas fiables, subir hasta 16 kg permite ganar ruedas de 10 pulgadas y mayor batería, pero si dependes de escaleras fijas, prioriza el peso pluma sobre la suspensión."
+      ],
+      "bullets": [
+        "11,5–12,5 kg: manejable con una mano incluso en transbordos largos.",
+        "13,0–14,5 kg: equilibrio razonable para tramos cortos de escaleras.",
+        "Más de 16 kg: solo recomendable si el volumen plegado es ultracompacto o hay ascensor."
+      ]
+    },
+    {
+      "id": "normativa-transporte-publico-vmp",
+      "heading": "Normativa en metro, cercanías y autobuses: qué debes comprobar antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en un patinete para transporte combinado, revisa las restricciones vigentes en tu ciudad. En España, varias redes de metro y autobuses urbanos (como Madrid, Barcelona o Sevilla) han aplicado vetos temporales o permanentes al acceso con patinetes eléctricos por seguridad de baterías, mientras que Renfe Cercanías y Media Distancia suelen exigir que el vehículo vaya plegado, apagado y sin superar dimensiones concretas.",
+        "En ciudades de Latinoamérica y Estados Unidos donde sí está permitido subirlos al metro o tren ligero, los revisores vigilan especialmente que el mástil quede bloqueado de forma firme y que las ruedas no manchen a otros pasajeros. Un cierre de plegado sin holgura y con gancho metálico evita que la tabla se abra al levantar el patinete."
+      ],
+      "callout": {
+        "label": "Nota importante sobre normativa",
+        "text": "Si viajas en España, verifica tanto la ordenanza de transporte de tu operador local como la obligatoriedad del certificado VMP con placa identificativa de la DGT para circular por la vía pública hasta la estación."
+      }
+    },
+    {
+      "id": "bateria-watt-hora-peso-equilibrio",
+      "heading": "Cómo consiguen bajar el peso: fibra de carbono frente a baterías recortadas",
+      "level": 2,
+      "paragraphs": [
+        "En un patinete eléctrico, la batería de litio y el motor en rueda concentran casi la mitad de la masa total. Por eso existen dos formas de fabricar un modelo ultraligero: reducir la capacidad energética hasta 180–220 Wh (como hacen los modelos económicos de 300 €) o mantener una batería seria de 450 Wh sustituyendo el aluminio por fibra de carbono y aleaciones de magnesio.",
+        "La diferencia en el uso diario es enorme. Con 200 Wh tendrás que cargar el patinete casi cada día y sufrirás caída de potencia por debajo del 30% de carga; con más de 400 Wh en 48V, puedes enlazar toda la semana laboral de trayectos cortos al metro con un solo enchufe semanal."
+      ]
+    },
+    {
+      "id": "ruedas-plegado-tornos-seguridad",
+      "heading": "Diámetro de rueda, manillar plegable y paso por tornos estrechos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores se fijan únicamente en los kilos y olvidan medir el ancho del manillar y el tamaño de las ruedas. Un manillar de 54 cm con puños fijos obliga a inclinar el patinete al cruzar tornos estrechos del metro o pasillos de autobús, mientras que los puños abatibles o las plataformas compactas pasan sin rozar a nadie.",
+        "Respecto a los neumáticos, las ruedas macizas de 8 pulgadas evitan pinchazos pero transmiten cada baldosa suelta a las muñecas y resbalan en andenes húmedos de mármol o terrazo. Siempre que tu presupuesto lo permita, opta por cubiertas tubeless de 9,5 o 10 pulgadas con gel sellante o, en su defecto, ruedas huecas de nueva generación que conservan cierta flexibilidad."
+      ]
+    },
+    {
+      "id": "mantenimiento-bisagra-plegado-transporte",
+      "heading": "Cuidado del sistema de plegado y frenos en uso intermodal intensivo",
+      "level": 2,
+      "paragraphs": [
+        "Plegar y desplegar el patinete cuatro veces al día somete la bisagra del mástil a mucho más desgaste que un uso recreativo de fin de semana. Revisa cada dos semanas el ajuste del pestillo de seguridad y la tensión del gancho trasero para impedir que el bloqueo falle cuando lo llevas colgado del brazo.",
+        "También conviene vigilar la alineación del disco de freno si el patinete apoya lateralmente dentro del tren. Un golpe accidental contra otro bulto puede doblar ligeramente un disco de 120 mm y generar roces constantes; por ello, en modelos de batalla diaria los frenos de tambor delanteros sellados ofrecen menor exposición a golpes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu patinete ultraligero según tu trayecto diario",
+    "paragraphs": [
+      "Calcula primero la distancia exacta entre tu casa, la parada y tu destino final. Si sumas menos de 8 km diarios en terreno llano y cuentas con presupuesto contenido, un modelo ligero de 220 Wh y ruedas antipinchazos te ahorrará dinero y averías de cámara. En cambio, si superas los 12 km al día o tienes que salvar pasarelas y cuestas hacia la estación, busca baterías de al menos 350–450 Wh y motores de 350W nominales.",
+      "Por último, evalúa el espacio real donde lo guardarás al llegar: debajo del escritorio, en una taquilla o en el maletero del coche. Si el volumen plegado te importa tanto como los kilos en la mano, un chasis plegable en múltiples ejes como el Pure Advance Flex o un manillar con puños abatibles marcará más diferencia que ahorrar medio kilo en la báscula."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el peso ideal para subir y bajar escaleras del metro todos los días?",
+      "answer": "El rango óptimo está entre 11,5 y 13,5 kg. Por encima de 15 kg, aunque el patinete tenga buen asa o gancho de plegado, resulta cansado en tramos de más de dos pisos o en transbordos largos en hora punta."
+    },
+    {
+      "question": "¿Se puede llevar cualquier patinete eléctrico en el tren o metro en España?",
+      "answer": "No. Cada operador y comunidad aplica sus propias normas. Varias redes de metro y autobuses urbanos prohíben actualmente el acceso de patinetes eléctricos, mientras que en trenes de Cercanías suele permitirse si van plegados y apagados. Consulta siempre la normativa vigente de tu operador local."
+    },
+    {
+      "question": "¿Son mejores las ruedas macizas o tubeless para un patinete ligero de transporte?",
+      "answer": "Para uso diario hacia la estación, las tubeless con gel antipinchazos (como las de 9,5\" o 10\") ofrecen mucha mejor adherencia en aceras mojadas y andenes lisos. Las macizas o huecas solo compensan si buscas el menor precio posible y cero revisiones de presión."
+    },
+    {
+      "question": "¿Cuánta autonomía real necesito para combinar patinete y transporte público?",
+      "answer": "Aunque tus trayectos diarios sumen solo 5 o 6 km, conviene elegir un patinete con al menos 20 km reales de autonomía homologada (unos 220–300 Wh) para no depender del cargador cada noche y evitar caídas bruscas de potencia en frío."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-ninos-adolescentes",
+    "mejores-patinetes-electricos-ligeros-ciudad",
+    "patinetes-electricos-adolescentes-12-a-16-anos",
+    "patinetes-electricos-ninos-6-a-10-anos",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

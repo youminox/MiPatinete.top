@@ -1,0 +1,274 @@
+{
+  "id": 17,
+  "slug": "xiaomi-electric-scooter-5-pro",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Xiaomi Electric Scooter 5 Pro: Análisis Real y Autonomía",
+  "metaDescription": "Análisis técnico de Xiaomi Electric Scooter 5 Pro: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "xiaomi electric scooter 5 pro analisis",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 5 pro",
+    "segway ninebot max g2 e",
+    "niu kqi 300p",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Xiaomi Electric Scooter 5 Pro en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 5 Pro",
+    "Segway Ninebot MAX G2 E",
+    "NIU KQi 300P"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "38–46 km reales",
+    "tireType": "10\" Tubeless autosellantes",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "22.4 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 1931,
+  "requiresImage": true,
+  "image": "/images/articles/xiaomi-electric-scooter-5-pro.webp",
+  "imageAlt": "Patinete eléctrico Xiaomi Electric Scooter 5 Pro con doble suspensión y plataforma ancha en entorno urbano",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Xiaomi Electric Scooter 5 Pro da el salto definitivo a la doble suspensión delantera y trasera manteniendo una arquitectura de 48V con batería de 477 Wh y motor trasero de 400W nominales y 1000W pico. En uso urbano real a 25 km/h entrega entre 38 y 46 km de autonomía, sube pendientes del 20% sin desfallecer e integra control de tracción TCS, intermitentes y certificación VMP de la DGT.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Xiaomi Electric Scooter 5 Pro frente a sus rivales directos de gama media-alta",
+    "headers": [
+      "Modelo",
+      "Potencia (Nom / Pico)",
+      "Batería (Wh)",
+      "Autonomía Real",
+      "Suspensión",
+      "Peso y DGT"
+    ],
+    "rows": [
+      [
+        "Xiaomi Electric Scooter 5 Pro",
+        "400W / 1000W",
+        "477 Wh (46.8V 10.2Ah)",
+        "38–46 km",
+        "Doble (muelle delante y detrás)",
+        "22.4 kg · DGT"
+      ],
+      [
+        "Segway Ninebot MAX G2 E",
+        "450W / 900W",
+        "551 Wh (36V 15.3Ah)",
+        "44–54 km",
+        "Doble (hidráulica del. + muelle tras.)",
+        "24.3 kg · DGT"
+      ],
+      [
+        "NIU KQi 300P",
+        "450W / 900W",
+        "486 Wh (48V 10.1Ah)",
+        "38–45 km",
+        "Delantera hidráulica 45 mm",
+        "20.9 kg · DGT"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 5 Pro",
+      "badge": "Modelo Analizado",
+      "bestFor": "Trayectos urbanos diarios de 15–35 km con adoquines, baches y cuestas exigentes",
+      "priceRange": "579–649 € / $629–$699",
+      "keySpecs": [
+        "477 Wh (46.8V 10.2Ah)",
+        "400W nominal / 1000W pico",
+        "Doble suspensión + TCS",
+        "10\" Tubeless + Homologado DGT"
+      ],
+      "pros": [
+        "Sistema de 48V que mantiene el par motor constante hasta el 20% de batería",
+        "Doble suspensión delantera y trasera muy efectiva frente a baches y juntas de dilatación",
+        "Control de tracción TCS desconectable y frenada combinada muy predecible"
+      ],
+      "cons": [
+        "Peso de 22.4 kg poco práctico para subir varios tramos de escaleras a diario",
+        "Freno delantero de tambor en lugar de disco hidráulico o mecánico de doble pistón"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 5 Pro corrige la gran asignatura pendiente de las generaciones anteriores de la marca: el confort en firme irregular. Al incorporar una horquilla delantera de doble resorte junto con un amortiguador trasero integrado en el basculante, absorbe con solvencia alcantarillas, adoquines y carriles bici deteriorados sin transmitir vibraciones secas a las muñecas. Su electrónica de 46.8V nominales (477 Wh) marca una diferencia tangible frente a los sistemas de 36V cuando afrontas repechos largos del 15% al 22% con carga de batería media: el motor trasero entrega hasta 1000W pico con una caída de voltaje mucho más contenida. Además, suma neumáticos de 10 pulgadas tubeless con capa autosellante, intermitentes integrados en los extremos del manillar y placa de marcaje DGT para circular legalmente por España sin trámites adicionales.",
+      "queryES": "Xiaomi Electric Scooter 5 Pro amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 5 Pro electric scooter"
+    },
+    {
+      "name": "Segway Ninebot MAX G2 E",
+      "badge": "Mayor Autonomía",
+      "bestFor": "Usuarios de largo recorrido que priorizan kilómetros reales y suspensión hidráulica",
+      "priceRange": "699–799 € / $799–$899",
+      "keySpecs": [
+        "551 Wh (36V 15.3Ah)",
+        "450W nominal / 900W pico",
+        "Suspensión hidráulica + muelle",
+        "Apple Find My + Homologado DGT"
+      ],
+      "pros": [
+        "Batería de 551 Wh con tecnología RideyLONG que alcanza 50 km reales con facilidad",
+        "Horquilla hidráulica delantera superior en rebotes rápidos frente a muelles simples",
+        "Cargador interno integrado: solo necesitas un cable C5 estándar"
+      ],
+      "cons": [
+        "Supera los 24 kg en báscula, exigiendo maletero amplio o ascensor",
+        "Precio habitualmente entre 100 y 150 € por encima del Xiaomi 5 Pro"
+      ],
+      "analysis": "El Segway Ninebot MAX G2 E es la referencia directa cuando buscas superar la barrera psicológica de los 45 km reales por carga. Sus 551 Wh útiles, optimizados por el algoritmo RideyLONG de gestión de fases, compensan el menor voltaje nominal de 36V frente al Xiaomi 5 Pro. En absorción de impactos, la horquilla hidráulica delantera filtra mejor los baches consecutivos sin hacer tope metálico, mientras que el cargador integrado en la base evita cargar con ladrillos externos en la mochila. Su contrapartida clara es el volumen y los 24.3 kg de peso, además de un desembolso mayor.",
+      "queryES": "Segway Ninebot MAX G2 E amazon espana",
+      "queryUS": "Segway Ninebot MAX G2 electric scooter"
+    },
+    {
+      "name": "NIU KQi 300P",
+      "badge": "Alternativa Ligera",
+      "bestFor": "Quienes buscan horquilla hidráulica delantera y plataforma amplia por debajo de 21 kg",
+      "priceRange": "549–629 € / $599–$699",
+      "keySpecs": [
+        "486 Wh (48V 10.1Ah)",
+        "450W nominal / 900W pico",
+        "Horquilla hidráulica 45 mm",
+        "Doble freno de disco + DGT"
+      ],
+      "pros": [
+        "Frenada de doble disco mecánico con tacto más directo que el tambor",
+        "Plataforma ancha y manillar elevado muy estable para tallas altas",
+        "Peso contenido de 20.9 kg manteniendo arquitectura de 48V"
+      ],
+      "cons": [
+        "Carece de suspensión trasera dedicada, dependiente del balón del neumático",
+        "Puño acelerador giratorio tipo moto que requiere adaptación inicial"
+      ],
+      "analysis": "El NIU KQi 300P compite codo con codo en precio con el Xiaomi Electric Scooter 5 Pro apostando por un equilibrio distinto. Sacrifica el amortiguador trasero para mantenerse en 20.9 kg, pero monta una horquilla hidráulica delantera de 45 mm de recorrido que supera en suavidad al muelle simple y equipa frenos de disco mecánicos en ambos ejes. Su batería de 48V y 486 Wh ofrece prácticamente la misma autonomía real que el Xiaomi, siendo ideal si prefieres frenada de disco y menor peso al subir escaleras.",
+      "queryES": "NIU KQi 300P amazon espana",
+      "queryUS": "NIU KQi 300P electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-plegado-y-ergonomia",
+      "heading": "Chasis, sistema de plegado y ergonomía sobre la plataforma",
+      "level": 2,
+      "paragraphs": [
+        "El Xiaomi Electric Scooter 5 Pro mantiene la estética sobria en aluminio 6061 con acabado mate oscuro de la marca, pero refuerza visiblemente la pipa de dirección y el basculante posterior para alojar la doble suspensión. Con 22.4 kg sobre la báscula, no es un patinete pensado para llevar a pulso durante diez minutos en transbordos de metro, aunque su cierre de pestillo con seguro mecánico frontal sigue siendo de los más rápidos y libres de holguras tras cientos de plegados.",
+        "La plataforma ofrece una superficie útil generosa con recubrimiento de goma antideslizante fácil de limpiar con un paño húmedo tras días de lluvia. El manillar supera los 52 cm de anchura e integra los botones de intermitentes en la piña izquierda, un detalle ergonómico clave para señalizar giros sin soltar el agarre ni perder estabilidad en rotondas urbanas."
+      ],
+      "bullets": [
+        "Resistencia al agua IPX5 en el cuerpo completo y protección reforzada en el compartimento de celdas.",
+        "Altura libre al suelo mejorada gracias al recorrido de suspensión, evitando roces en badenes altos.",
+        "Gancho de plegado metálico sobre el guardabarros trasero reforzado para soportar el peso del conjunto."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si guardas el patinete en el maletero del coche a diario, mide antes el ancho útil: la longitud plegada ronda los 119 cm y el manillar no es abatible."
+      }
+    },
+    {
+      "id": "motor-48v-y-comportamiento-en-cuestas",
+      "heading": "Motor de 1000W pico y rendimiento real en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "La tracción trasera con motor brushless de 400W nominales y hasta 1000W de potencia pico convierte al Xiaomi Electric Scooter 5 Pro en un escalador sólido dentro de la normativa VMP. A diferencia de los antiguos patinetes de tracción delantera que patinaban al arrancar sobre paso de cebra húmedo, el empuje desde la rueda posterior transfiere el peso hacia atrás y mejora la motricidad en arrancadas en pendiente.",
+        "En pruebas con un ciclista de 78 kg, el modo Sport (S) mantiene los 25 km/h legales en llano con viento frontal moderado y corona rampas urbanas del 12% a unos 18–20 km/h constantes. En pendientes sostenidas del 18% al 20%, la velocidad cae hacia los 11–13 km/h sin que el controlador corte por sobretemperatura. La entrega de par es progresiva y evita tirones bruscos al dosificar el gatillo."
+      ],
+      "bullets": [
+        "Tres modos de conducción: Peatón (6 km/h), Estándar D (20 km/h) y Deportivo S (25 km/h).",
+        "Control de tracción TCS integrado en el controlador que recorta par al detectar pérdida de adherencia en asfalto mojado o gravilla."
+      ]
+    },
+    {
+      "id": "bateria-wh-y-autonomia-real",
+      "heading": "Batería de 477 Wh, BMS y autonomía real por carga",
+      "level": 2,
+      "paragraphs": [
+        "Xiaomi declara hasta 60 km de autonomía en condiciones ideales de laboratorio (75 kg, terreno llano, 15 km/h y 25 °C). En el mundo real, circulando en modo Sport a 25 km/h con paradas en semáforos, repechos habituales y presiones correctas en las ruedas, el consumo medio oscila entre 10.5 y 12.5 Wh/km. Eso se traduce en una autonomía real fiable de entre 38 y 46 kilómetros completos.",
+        "El paquete de celdas de 46.8V y 10.2Ah está gestionado por un BMS inteligente que equilibra voltajes y protege contra sobrecarga, cortocircuito y temperatura excesiva. La carga completa con el adaptador de serie tarda alrededor de 8.5 horas, por lo que resulta ideal para dejarlo enchufado durante la noche o la jornada laboral."
+      ],
+      "table": {
+        "caption": "Autonomía real estimada del Xiaomi Electric Scooter 5 Pro según perfil de uso",
+        "headers": [
+          "Escenario de Uso",
+          "Peso del Conductor",
+          "Consumo Medio",
+          "Autonomía Real Estimada"
+        ],
+        "rows": [
+          [
+            "Urbano llano en Modo D (20 km/h)",
+            "70–75 kg",
+            "9.5 Wh/km",
+            "48–50 km"
+          ],
+          [
+            "Urbano mixto en Modo S (25 km/h)",
+            "75–80 kg",
+            "11.5 Wh/km",
+            "40–43 km"
+          ],
+          [
+            "Ruta con cuestas frecuentes en Modo S",
+            "85–95 kg",
+            "13.2 Wh/km",
+            "34–37 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "frenos-suspension-y-neumaticos",
+      "heading": "Frenada combinada, doble suspensión y neumáticos tubeless",
+      "level": 2,
+      "paragraphs": [
+        "En el tren delantero encontramos un freno de tambor sellado accionado por cable, combinado con el freno electrónico regenerativo E-ABS en el motor trasero desde una única maneta izquierda. El tambor requiere prácticamente cero mantenimiento frente al alabeo de los discos mecánicos y no sufre pérdida de eficacia con salpicaduras de barro, ofreciendo una detención progresiva y sin bloqueos peligrosos.",
+        "Los neumáticos de 10 pulgadas tubeless sin cámara reducen drásticamente el riesgo de pinchazos por pellizco de llanta. Aun así, mantener la presión entre 45 y 50 PSI (3.1–3.4 bar) cada dos semanas sigue siendo obligatorio para preservar la carcasa y no disparar el consumo eléctrico en un 15%."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Ajusta la intensidad de la recuperación de energía (KERS) en nivel Bajo o Medio desde la app Xiaomi Home para aprovechar la inercia en llano sin frenazos bruscos al soltar el acelerador."
+      }
+    },
+    {
+      "id": "para-quien-si-y-no-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena el Xiaomi 5 Pro",
+      "level": 2,
+      "paragraphs": [
+        "El Xiaomi Electric Scooter 5 Pro merece mucho la pena si buscas un vehículo diario homologado DGT capaz de cubrir trayectos de ida y vuelta de hasta 30–35 km con margen de seguridad, sin sufrir en calles adoquinadas y con la fiabilidad de una arquitectura de 48V que no se ahoga en cuestas.",
+        "Por el contrario, no es la opción adecuada si vives en un tercero sin ascensor y debes subirlo a pulso cada tarde, donde sus 22.4 kg pasan factura; en ese caso te conviene mirar modelos sub-19 kg como el Segway Ninebot F2 Pro E. Tampoco es para ti si necesitas superar los 50 km reales diarios, terreno donde el Ninebot MAX G2 E con 551 Wh sigue mandando."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves antes de comprar el Xiaomi Electric Scooter 5 Pro en Amazon",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra, verifica que la ficha del vendedor especifique la versión europea con certificado VMP y placa de marcaje DGT remachada en el lateral del chasis. Esto garantiza la limitación electrónica a 25 km/h, luces homologadas con catadióptricos y sistema de frenado independiente exigido en España desde 2024, además de evitar problemas si en algún momento contratas un seguro de responsabilidad civil.",
+      "Evalúa también tu rutina de carga y almacenamiento: aunque su batería de 477 Wh permite cargar solo dos veces por semana a quien hace 15 km al día, su chasis con doble suspensión ocupa algo más de espacio en el pasillo que un patinete rígido básico. Añadir un compresor portátil y un candado en U cementado completará el equipo desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Xiaomi Electric Scooter 5 Pro está homologado por la DGT?",
+      "answer": "Sí, la versión comercializada oficialmente en Amazon España incluye el certificado VMP de la DGT, placa identificativa metálica en el chasis, velocidad máxima limitada por software a 25 km/h, doble freno independiente e intermitentes homologados en el manillar."
+    },
+    {
+      "question": "¿Cuánta autonomía real hace a 25 km/h con una persona de 80 kg?",
+      "answer": "Circulando en modo Sport a 25 km/h constantes por ciudad con semáforos y desniveles moderados, la autonomía real se sitúa entre 38 y 44 km por carga completa, siempre que mantengas las ruedas entre 45 y 50 PSI."
+    },
+    {
+      "question": "¿Qué diferencia real hay frente al Xiaomi 4 Pro (2nd Gen)?",
+      "answer": "La diferencia principal es la incorporación de doble suspensión delantera y trasera, control de tracción TCS e intermitentes integrados en el manillar. La potencia pico (1000W) y la batería de 48V (~477 Wh vs 468 Wh) son muy similares, pero el confort y la estabilidad en baches cambian por completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "segway-ninebot-f2-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

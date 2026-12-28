@@ -1,0 +1,208 @@
+{
+  "id": 290,
+  "slug": "potencia-nominal-vs-potencia-pico-patinete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Potencia Nominal vs Potencia Pico en Patinetes: Qué Importa de Verdad",
+  "metaDescription": "Guía técnica en español sobre potencia nominal vs potencia pico patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "potencia nominal vs potencia pico patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre potencia nominal vs potencia pico patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "350W–500W / 700W–1000W pico",
+    "realRangeKm": "35–60 km según Wh",
+    "tireType": "10\" Tubeless (45–50 PSI)",
+    "dgtStatus": "Clave en ficha técnica VMP",
+    "weightKg": "16–22 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1451,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La potencia nominal indica los vatios que el motor del patinete puede entregar de forma continua sin sobrecalentarse ni dañar sus bobinados, mientras que la potencia pico (o máxima) refleja el empuje puntual que la controladora libera durante pocos segundos al arrancar o subir una cuesta. Para uso diario, la potencia nominal define la fiabilidad térmica en subidas largas, pero el pico —junto al voltaje de la batería— determina cuánto empuje sentirás en rampas cortas.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre potencia nominal y potencia pico en VMP urbanos",
+    "headers": [
+      "Parámetro",
+      "Potencia Nominal",
+      "Potencia Pico (Máxima)",
+      "Qué define en la práctica"
+    ],
+    "rows": [
+      [
+        "Duración de entrega",
+        "Continua (régimen térmico estable)",
+        "Temporal (3 a 15 segundos)",
+        "Resistencia al calentamiento en subidas largas"
+      ],
+      [
+        "Quién la limita",
+        "Diseño del motor (imanes y cobre)",
+        "Amperaje máximo de la controladora + BMS",
+        "Aceleración desde 0 km/h y rampas cortas"
+      ],
+      [
+        "Impacto en la velocidad",
+        "Determina si mantiene 25 km/h en llano/falso llano",
+        "Evita que caiga de golpe en pendientes del 15–20%",
+        "Comportamiento real en ciudad con desniveles"
+      ],
+      [
+        "Uso en marketing",
+        "Suele ser la cifra legal en ficha VMP (350W–500W)",
+        "Cifra comercial destacada (700W–1200W)",
+        "Comparar modelos sin dejarse engañar por el rótulo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia Equilibrada 48V",
+      "bestFor": "Usuarios urbanos que buscan buen par en cuestas sin pasarse de peso",
+      "priceRange": "479–549 € / $519–$599",
+      "keySpecs": [
+        "400W nominal / 1000W pico",
+        "Sistema 48V (468 Wh)",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Salto de 36V a 48V que permite entregar 1000W pico con menos calentamiento",
+        "Mantiene velocidades altas en pendientes urbanas del 12% al 18%",
+        "Neumáticos anchos de 60 mm con mejor huella de tracción"
+      ],
+      "cons": [
+        "Pesa 19 kg, algo más que la generación anterior",
+        "Sin suspensión mecánica delantera ni trasera"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) ilustra perfectamente por qué no basta con mirar la potencia nominal en la ficha. Aunque declara 400W nominales, su arquitectura eléctrica de 48V le permite alcanzar 1000W de potencia pico de forma limpia cuando afrontas una rampa del 15% o sales de un semáforo con 85 kg de carga. Frente a patinetes de 350W y 36V con picos de 600W, la diferencia en recuperación y estabilidad térmica en subidas urbanas es inmediata.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Mantenimiento Esencial",
+      "bestFor": "Evitar pérdidas de potencia y autonomía por ruedas bajas de presión",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI digitales",
+        "Batería USB-C integrada",
+        "Boquilla rápida sin pérdida",
+        "Válido para 45–50 PSI"
+      ],
+      "pros": [
+        "Permite clavar la presión exacta para reducir la resistencia a la rodadura",
+        "Previene pinchazos por pellizco que obligan al motor a trabajar forzado",
+        "Compacto y con pantalla digital precisa"
+      ],
+      "cons": [
+        "Hace algo de ruido al inflar en interiores",
+        "En válvulas traseras muy hundidas conviene usar alargador"
+      ],
+      "analysis": "De nada sirve tener 1000W de potencia pico si circulas con las ruedas a 25 PSI en lugar de 48 PSI. Una presión baja multiplica la deformación de la carcasa del neumático, aumentando la resistencia a la rodadura y obligando al motor a consumir más vatios en llano solo para mantener los 25 km/h. Con el compresor portátil Xiaomi Air Compressor 2 revisas la presión en menos de un minuto cada diez días, conservando toda la fuerza del motor para las cuestas y alargando la autonomía real.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-potencia-nominal",
+      "heading": "Qué es exactamente la potencia nominal de un motor brushless",
+      "level": 2,
+      "paragraphs": [
+        "La potencia nominal es la cantidad de trabajo eléctrico —medido en vatios (W)— que el motor del patinete puede transformar en movimiento de manera continuada sin superar su límite térmico de seguridad. En los motores hub sin escobillas (brushless) integrados en la rueda, este límite depende del grosor del hilo de cobre de los estatores, la calidad de los imanes de neodimio y la capacidad de la carcasa de aluminio para disipar calor hacia el aire.",
+        "Si un fabricante homologa un motor como 350W o 500W nominales, garantiza que puedes circular durante 20 o 30 minutos seguidos entregando esa potencia sin quemar el barniz aislante de las bobinas ni desmagnetizar los imanes. Es, por tanto, el dato que define la resistencia real del motor en recorridos exigentes."
+      ]
+    },
+    {
+      "id": "que-es-potencia-pico",
+      "heading": "Qué es la potencia pico y por qué depende de la controladora",
+      "level": 2,
+      "paragraphs": [
+        "La potencia pico representa el máximo instantáneo de vatios que el conjunto batería-controladora inyecta al motor en momentos puntuales, como al acelerar desde parado o al atacar la rampa de un garaje. Matemáticamente responde a la fórmula básica de potencia eléctrica: Voltaje (V) × Intensidad máxima (A).",
+        "Por ejemplo, una batería de 36V nominales (42V cargada al 100%) conectada a una controladora limitada a 17 amperios entregará un pico aproximado de 714W (42V × 17A). En cambio, un sistema de 48V (54.6V a plena carga) con 20 amperios de corte alcanzará casi 1092W de pico. Ese margen extra es el que evita que el patinete se clave a mitad de una cuesta."
+      ],
+      "bullets": [
+        "La potencia pico nunca es sostenible durante minutos: si se mantiene demasiado tiempo, los sensores de temperatura recortan la entrega (thermal throttling).",
+        "A medida que baja el porcentaje de batería, cae el voltaje real y con él disminuye también la potencia pico disponible.",
+        "Dos patinetes con 400W nominales pueden rendir muy distinto si uno funciona a 36V y el otro a 48V."
+      ]
+    },
+    {
+      "id": "que-importa-mas-segun-uso",
+      "heading": "Qué dato importa más según tu peso y el relieve de tu ciudad",
+      "level": 2,
+      "paragraphs": [
+        "Si te mueves por ciudades planas como Valencia, Sevilla o Buenos Aires y pesas menos de 75 kg, un motor de 350W nominales con 600–700W pico es suficiente para mantener 25 km/h con agilidad. Aquí importa más la eficiencia energética que una cifra de pico desorbitada.",
+        "Por el contrario, si pesas más de 90 kg o tu trayecto incluye subidas sostenidas superiores al 12%, debes fijarte en dos cosas a la vez: una potencia nominal de al menos 400W–500W (para que el motor no se caliente en cuestas largas) y una potencia pico de 900W o más respaldada por una batería de 48V."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Desconfía de anuncios que prometen 1200W en patinetes de 36V con baterías pequeñas de 7.5Ah: las celdas no pueden entregar tanta corriente sin sufrir una caída de tensión inmediata (voltage sag)."
+      }
+    },
+    {
+      "id": "par-motor-y-voltaje",
+      "heading": "El papel oculto del par motor (Nm) y el tamaño de rueda",
+      "level": 2,
+      "paragraphs": [
+        "Dos motores con idénticos vatios nominales y pico pueden comportarse diferente si cambia el diámetro de la rueda o el bobinado interno. Una rueda de 8.5 pulgadas ofrece más palanca mecánica (par) que una de 10 pulgadas con el mismo motor, aunque la de 10 pulgadas rueda mejor sobre baches y alcanza mayor velocidad punta con menor esfuerzo.",
+        "Por eso los fabricantes modernos compensan el paso a neumáticos de 10 pulgadas subiendo el voltaje de 36V a 48V y aumentando el par motor por encima de los 25–30 Nm. Así se conserva una aceleración viva sin renunciar a la comodidad de las ruedas grandes."
+      ]
+    },
+    {
+      "id": "como-cuidar-motor-controladora",
+      "heading": "Hábitos para no sobrecalentar el motor ni la controladora",
+      "level": 2,
+      "paragraphs": [
+        "El peor enemigo de un motor eléctrico es exigirle potencia pico a muy baja velocidad (menos de 6 km/h) en una cuesta muy empinada, porque en ese rango la eficiencia cae en picado y casi toda la energía se convierte en calor. Ayudar con un par de impulsos con el pie al arrancar en rampa reduce drásticamente el estrés térmico sobre los MOSFET de la controladora.",
+        "También conviene revisar la presión de los neumáticos semanalmente: rodar desinflado añade resistencia mecánica constante y obliga al sistema a trabajar cerca de su límite nominal durante todo el trayecto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para interpretar la ficha técnica antes de comprar",
+    "paragraphs": [
+      "Cuando compares dos patinetes en Amazon o en tienda especializada, coloca primero el voltaje (36V vs 48V) y la capacidad en Wh, después la potencia nominal y por último la potencia pico. Un sistema de 48V con 400W–500W nominales y 900W–1000W de pico ofrece el equilibrio ideal para ciudad con cuestas y usuarios de hasta 100 kg."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un patinete de 1000W pico sigue siendo legal para la DGT?",
+      "answer": "Sí, la normativa VMP de la DGT regula la velocidad máxima por construcción (25 km/h) y las especificaciones de seguridad del vehículo. Muchos patinetes homologados oficialmente declaran 400W o 500W de potencia nominal y alcanzan entre 900W y 1000W de pico puntual en subidas sin superar nunca los 25 km/h."
+    },
+    {
+      "question": "¿Por qué mi patinete pierde fuerza en cuestas cuando queda poca batería?",
+      "answer": "Porque la potencia pico es el resultado de multiplicar el voltaje actual de la batería por los amperios que deja pasar la controladora. Al bajar del 30% de carga, el voltaje cae varios voltios (por ejemplo, de 54.6V a 44V en un 48V), reduciendo directamente los vatios máximos disponibles."
+    },
+    {
+      "question": "¿Se puede quemar un motor por subir cuestas muy empinadas?",
+      "answer": "En patinetes modernos es difícil quemarlo porque el controlador y el BMS integran sensores de temperatura que cortan o reducen la potencia si detectan sobrecalentamiento. Aun así, forzar subidas largas a muy baja velocidad acorta la vida útil de los condensadores y cables de fase."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "id": 19,
+  "slug": "niu-kqi3-pro",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "NIU KQi3 Pro: Análisis Real, Frenada y Autonomía en Amazon",
+  "metaDescription": "Análisis técnico de NIU KQi3 Pro: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "niu kqi3 pro analisis opiniones",
+  "secondaryKeywords": [
+    "niu kqi3 pro",
+    "segway ninebot f2 pro e",
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto NIU KQi3 Pro en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "NIU KQi3 Pro",
+    "Segway Ninebot F2 Pro E",
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "350W / 700W pico",
+    "realRangeKm": "34–40 km reales",
+    "tireType": "9.5\" x 2.5\" Tubeless",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "20.3 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1772,
+  "requiresImage": true,
+  "image": "/images/articles/niu-kqi3-pro.webp",
+  "imageAlt": "Patinete eléctrico NIU KQi3 Pro con faro delantero Halo, plataforma ancha y doble freno de disco en plaza urbana",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El NIU KQi3 Pro destaca en la gama media por su estabilidad de marcha, su plataforma de 17 cm de ancho, doble freno de disco mecánico y una batería de 48V y 486 Wh que rinde entre 34 y 40 km reales. Aunque prescinde de suspensión mecánica y su motor de 350W (700W pico) es más moderado en rampas fuertes, compensa con neumáticos anchos de 9.5 x 2.5 pulgadas, un faro Halo sobresaliente y certificación DGT.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del NIU KQi3 Pro frente a sus rivales directos de gama media",
+    "headers": [
+      "Modelo",
+      "Potencia (Nom / Pico)",
+      "Batería (Wh)",
+      "Autonomía Real",
+      "Frenos y Neumáticos",
+      "Peso y DGT"
+    ],
+    "rows": [
+      [
+        "NIU KQi3 Pro",
+        "350W / 700W",
+        "486 Wh (48V 10.1Ah)",
+        "34–40 km",
+        "Doble disco mecánico · 9.5\"x2.5\" Tubeless",
+        "20.3 kg · DGT"
+      ],
+      [
+        "Segway Ninebot F2 Pro E",
+        "450W / 900W",
+        "460 Wh (36V 12.8Ah)",
+        "35–42 km",
+        "Disco del. + E-ABS · 10\" Tubeless gel",
+        "18.5 kg · DGT"
+      ],
+      [
+        "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+        "400W / 1000W",
+        "468 Wh (48V 9.75Ah)",
+        "37–44 km",
+        "Tambor del. + E-ABS · 10\" Tubeless",
+        "19.0 kg · DGT"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "NIU KQi3 Pro",
+      "badge": "Modelo Analizado",
+      "bestFor": "Usuarios que priorizan estabilidad postural, plataforma ancha, iluminación nocturna y doble freno de disco",
+      "priceRange": "479–569 € / $529–$619",
+      "keySpecs": [
+        "486 Wh (48V 10.1Ah)",
+        "350W nominal / 700W pico",
+        "Doble freno de disco + E-ABS",
+        "Plataforma 17 cm + Homologado DGT"
+      ],
+      "pros": [
+        "Chasis de aluminio aeroespacial con base de 17 cm y manillar de 54.2 cm muy estable",
+        "Doble freno de disco mecánico delantero y trasero con tacto firme y potente",
+        "Faro delantero Halo siempre encendido de gran alcance y visibilidad lateral"
+      ],
+      "cons": [
+        "Sin suspensión mecánica: las irregularidades secas pasan al chasis",
+        "Potencia pico de 700W más justa en rampas por encima del 16–18% frente a modelos de 900–1000W"
+      ],
+      "analysis": "El NIU KQi3 Pro hereda el lenguaje de diseño y la solidez constructiva de los ciclomotores eléctricos de la marca. Lo primero que llama la atención al subirte es la postura de conducción: su plataforma de 17 cm permite colocar los pies casi en paralelo, mientras que el mástil inclinado a 75 grados y el manillar de 54.2 cm transmiten un aplomo impropio de un patinete urbano de su precio. A nivel dinámico, el doble freno de disco mecánico asistido por frenada regenerativa detiene el conjunto con contundencia en menos metros que los sistemas con un solo tambor. Su batería de 48V y 486 Wh mantiene un voltaje saludable durante casi todo el ciclo de descarga, entregando entre 34 y 40 km reales por carga.",
+      "queryES": "NIU KQi3 Pro amazon espana",
+      "queryUS": "NIU KQi3 Pro electric scooter"
+    },
+    {
+      "name": "Segway Ninebot F2 Pro E",
+      "badge": "Más Cómodo y Ligero",
+      "bestFor": "Quienes circulan por asfalto bacheado y buscan suspensión delantera por debajo de 19 kg",
+      "priceRange": "499–579 € / $549–$629",
+      "keySpecs": [
+        "460 Wh (36V 12.8Ah)",
+        "450W nominal / 900W pico",
+        "Horquilla delantera 35 mm",
+        "18.5 kg + Apple Find My + DGT"
+      ],
+      "pros": [
+        "Horquilla delantera con muelle de 35 mm que filtra mucho mejor baches y adoquines",
+        "Pesa 1.8 kg menos que el NIU KQi3 Pro y suma control de tracción TCS e intermitentes",
+        "Motor de 900W pico con mayor solvencia en pendientes pronunciadas"
+      ],
+      "cons": [
+        "Plataforma más estrecha que la del KQi3 Pro",
+        "Solo monta disco mecánico delante (atrás frena por E-ABS)"
+      ],
+      "analysis": "El Segway Ninebot F2 Pro E supera al NIU KQi3 Pro en confort sobre firmes rotos gracias a su suspensión delantera y reduce el peso total hasta los 18.5 kg. Si tu trayecto diario incluye aceras rebajadas, adoquines o subidas frecuentes de escaleras, el Segway es más agradecido con las muñecas y la espalda, además de ofrecer mayor pico de potencia en cuestas.",
+      "queryES": "Segway Ninebot F2 Pro E amazon espana",
+      "queryUS": "Segway Ninebot F2 Pro electric scooter"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Mejor en Cuestas",
+      "bestFor": "Ciudades con desniveles constantes que exigen 1000W de potencia pico a 48V",
+      "priceRange": "469–549 € / $519–$589",
+      "keySpecs": [
+        "468 Wh (48V 9.75Ah)",
+        "400W nominal / 1000W pico",
+        "Tambor delantero + E-ABS",
+        "19.0 kg + Homologado DGT"
+      ],
+      "pros": [
+        "Mayor potencia pico (1000W) y par en arrancadas en cuesta",
+        "Menor peso (19 kg) y mantenimiento nulo en su freno de tambor delantero",
+        "Autonomía real ligeramente superior en recorridos mixtos"
+      ],
+      "cons": [
+        "Frenada máxima menos contundente que el doble disco del NIU",
+        "Plataforma más estrecha y faro delantero de menor anchura de haz"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) comparte la ausencia de suspensión con el NIU KQi3 Pro, pero monta un motor de 400W/1000W pico a 48V que marca diferencias claras cuando la pendiente supera el 15%. El NIU gana en ergonomía de plataforma y potencia de frenada bruta, mientras que Xiaomi se impone en escalada y ligereza.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-plataforma-y-plegado",
+      "heading": "Chasis ancho, geometría de 75 grados y sistema de plegado",
+      "level": 2,
+      "paragraphs": [
+        "Donde el NIU KQi3 Pro se desmarca de la competencia es en la calidad percibida de su bastidor. Fabricado en aluminio de grado aeroespacial, presenta una plataforma de 17 cm de anchura recubierta de goma gruesa y un manillar de 54.2 cm con ángulo de dirección de 75 grados. Esta geometría retrasa ligeramente el centro de gravedad y ofrece un aplomo direccional notable a 25 km/h.",
+        "El mecanismo de plegado patentado utiliza una palanca frontal robusta que bloquea el mástil sin holguras perceptibles. Con 20.3 kg de peso, no es el patinete más ligero para subir tres pisos sin ascensor, pero resulta manejable para meterlo en un maletero o salvar escalones puntuales en estaciones."
+      ],
+      "bullets": [
+        "Faro delantero Halo de alta potencia acompañado de luz diurna perimetral y piloto trasero de freno.",
+        "Certificación IP54 frente a polvo y salpicaduras ligeras de agua.",
+        "Carga máxima admitida de 100 kg según especificaciones oficiales del fabricante."
+      ],
+      "callout": {
+        "label": "Nota Ergonómica",
+        "text": "Si calzas más de un 44 o te gusta llevar los pies casi paralelos en lugar de en fila india, los 17 cm de base del NIU KQi3 Pro son de los más cómodos de la categoría."
+      }
+    },
+    {
+      "id": "motor-350w-y-subida-de-cuestas",
+      "heading": "Motor trasero de 350W / 700W pico y rendimiento en pendientes",
+      "level": 2,
+      "paragraphs": [
+        "El NIU KQi3 Pro equipa un motor sin escobillas en la rueda trasera de 350W nominales y 700W de potencia máxima pico. En ciudad llana o con falsos llanos, acelera de forma progresiva y silenciosa hasta alcanzar los 25 km/h legales con total suavidad, sin tirones bruscos en el gatillo de pulgar.",
+        "Su límite aparece en cuestas exigentes. Hasta el 10–12% de inclinación con un conductor de 75 kg sube con dignidad a 16–18 km/h. Sin embargo, en rampas sostenidas del 16% al 20% o con usuarios por encima de 85 kg, la velocidad cae hacia los 8–10 km/h, quedando claramente un peldaño por detrás de modelos de 900W a 1000W pico como el Segway F2 Pro E o el Xiaomi 4 Pro 2nd Gen."
+      ],
+      "bullets": [
+        "Modos de conducción: E-Save (ahorro), Sport (25 km/h) y Custom configurable desde la app NIU.",
+        "Control de crucero y arranque con patada inicial configurable mediante aplicación móvil."
+      ]
+    },
+    {
+      "id": "bateria-48v-y-autonomia-real",
+      "heading": "Batería de 48V 486 Wh y autonomía real por carga",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los grandes aciertos técnicos del KQi3 Pro es trabajar con una batería de 48V y 10.1Ah (486 Wh totales) frente a los 36V habituales de su rango de precio. Este mayor voltaje reduce la corriente necesaria para entregar la misma potencia, minimizando el calentamiento de celdas y manteniendo una respuesta consistente incluso por debajo del 30% de carga.",
+        "Aunque NIU homologa hasta 50 km teóricos en condiciones ideales, en uso urbano real a 25 km/h con paradas frecuentes el consumo ronda los 12–13 Wh/km. Eso arroja una autonomía real sólida de entre 34 y 40 kilómetros, suficiente para cubrir varios días de desplazamientos cortos con una carga completa de unas 6 horas."
+      ],
+      "table": {
+        "caption": "Autonomía real del NIU KQi3 Pro según condiciones de circulación",
+        "headers": [
+          "Escenario",
+          "Peso Usuario",
+          "Consumo Estimado",
+          "Autonomía Real"
+        ],
+        "rows": [
+          [
+            "Llano en modo E-Save (15–18 km/h)",
+            "70 kg",
+            "10.0 Wh/km",
+            "44–46 km"
+          ],
+          [
+            "Urbano mixto en modo Sport (25 km/h)",
+            "75–80 kg",
+            "12.5 Wh/km",
+            "35–39 km"
+          ],
+          [
+            "Trayecto con repechos y viento",
+            "85–95 kg",
+            "14.5 Wh/km",
+            "30–33 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "doble-freno-de-disco-y-neumaticos",
+      "heading": "Doble freno de disco mecánico y neumáticos anchos de 9.5 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "La seguridad en la detención es el mayor argumento de compra del NIU KQi3 Pro. Monta dos pinzas de freno de disco mecánico —una delante y otra detrás— accionadas por dos manetas independientes en el manillar, complementadas por freno regenerativo trasero. Esto permite dosificar la frenada con precisión quirúrgica y reducir la distancia de detención en emergencias.",
+        "Al carecer de suspensión mecánica, NIU confía la absorción de vibraciones a unos neumáticos tubeless extraanchos de 9.5 x 2.5 pulgadas. Tienen mayor huella de contacto y estabilidad en curva que una rueda estrecha de 8.5 pulgadas, filtrando rugosidades menores del asfalto, aunque no evitan sacudidas en baches profundos o adoquines."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Mantén los neumáticos tubeless entre 45 y 50 PSI y revisa cada 300 km el centrado de las pinzas de disco para evitar roces leves de pastillas tras golpes laterales."
+      }
+    },
+    {
+      "id": "para-quien-merece-la-pena-kqi3-pro",
+      "heading": "Para quién sí y para quién no merece la pena el NIU KQi3 Pro",
+      "level": 2,
+      "paragraphs": [
+        "El NIU KQi3 Pro es una compra excelente si circulas principalmente por carriles bici o asfalto en buen estado, valoras la estabilidad de una plataforma ancha, conduces a menudo de noche (su faro Halo es de los mejores del mercado) y quieres la tranquilidad del doble freno de disco.",
+        "En cambio, si tu ciudad tiene cuestas pronunciadas superiores al 15% o calles muy adoquinadas, te conviene priorizar la suspensión delantera del Segway Ninebot F2 Pro E o el motor de 1000W pico del Xiaomi Electric Scooter 4 Pro (2nd Gen)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el NIU KQi3 Pro en Amazon",
+    "paragraphs": [
+      "Al comprar en Amazon España, confirma que el título o la ficha técnica indiquen la versión europea homologada DGT con certificado VMP y limitación a 25 km/h. NIU comercializa también las variantes KQi3 Sport (batería menor de 365 Wh y un solo disco delantero) y KQi3 Max (motor más potente de 450W/900W y neumáticos autosellantes), por lo que conviene verificar que el modelo exacto sea el KQi3 Pro.",
+      "Ten presente también que sus 20.3 kg de peso y su manillar ancho de 54.2 cm requieren un mínimo de espacio en casa o en el maletero. Añadir un candado en U sólido que abrace el mástil triangular bajo el sistema de plegado te garantizará aparcarlo con seguridad en la calle."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El NIU KQi3 Pro está homologado por la DGT en España?",
+      "answer": "Sí, las unidades distribuidas oficialmente en Europa y Amazon España cuentan con el certificado VMP de la DGT, placa identificativa metálica en el chasis y limitación electrónica a 25 km/h."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el NIU KQi3 Pro y el KQi3 Max?",
+      "answer": "El KQi3 Max sube el motor a 450W nominales (900W pico), aumenta la batería a 608 Wh y equipa neumáticos con gel autosellante, mientras que el KQi3 Pro monta 350W (700W pico) y 486 Wh a un precio más económico."
+    },
+    {
+      "question": "¿Se nota mucho la falta de suspensión en el NIU KQi3 Pro?",
+      "answer": "En asfalto liso y carriles bici apenas se echa en falta gracias al balón ancho de 2.5 pulgadas de sus neumáticos, pero sobre adoquines, tapas de alcantarilla o grietas profundas sí transmite más vibración que un modelo con horquilla delantera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

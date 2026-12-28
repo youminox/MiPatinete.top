@@ -1,0 +1,289 @@
+{
+  "id": 289,
+  "slug": "patinetes-electricos-doble-motor-homologados",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Mejores Patinetes Eléctricos de Doble Motor Homologados",
+  "metaDescription": "Ranking de patinetes electricos doble motor homologados dgt: comparamos SmartGyro Crossover Dual Max y Cecotec Bongo GS65 2x2 y más modelos reales en.",
+  "primaryKeyword": "patinetes electricos doble motor homologados dgt",
+  "secondaryKeywords": [
+    "smartgyro crossover dual max",
+    "cecotec bongo gs65 2x2",
+    "dualtron aminia dual",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa comercial por subcategoría específica: patinetes electricos doble motor homologados dgt en Amazon",
+  "amazonBrandsModels": [
+    "SmartGyro Crossover Dual Max",
+    "Cecotec Bongo GS65 2x2",
+    "Dualtron Aminia Dual"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "2x 500W / hasta 2400W pico",
+    "realRangeKm": "40–65 km reales",
+    "tireType": "10\" Tubeless / All-Terrain",
+    "dgtStatus": "Homologado DGT (placa VMP)",
+    "weightKg": "24.5–31 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "10 min de lectura",
+  "wordCount": 2041,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores patinetes eléctricos de doble motor homologados por la DGT combinan dos motores brushless independientes —limitados electrónicamente a 25 km/h y con potencia nominal dentro del marco legal VMP— con baterías de 48V o 52V para subir pendientes del 20% al 25% sin perder velocidad. Modelos como el SmartGyro Crossover Dual Max, el Cecotec Bongo GS65 2x2 y el Dualtron Aminia Dual ofrecen tracción integral conectable, suspensión doble y placa de marcaje oficial lista para circular.",
+  "comparisonTable": {
+    "caption": "Comparativa de patinetes eléctricos de doble motor homologados DGT en Amazon",
+    "headers": [
+      "Modelo",
+      "Motores (Nominal / Pico)",
+      "Batería (V / Wh)",
+      "Pendiente máx.",
+      "Frenos y Suspensión",
+      "Peso"
+    ],
+    "rows": [
+      [
+        "SmartGyro Crossover Dual Max",
+        "2x 500W / 1600W pico",
+        "48V 15Ah (720 Wh)",
+        "22–25%",
+        "Doble disco + horquilla/trasera",
+        "27.5 kg"
+      ],
+      [
+        "Cecotec Bongo GS65 2x2",
+        "2x 400W / 1300W pico",
+        "48V 13Ah (624 Wh)",
+        "20%",
+        "Doble disco + E-ABS / doble",
+        "25.2 kg"
+      ],
+      [
+        "Dualtron Aminia Dual",
+        "2x 450W / 1450W pico",
+        "52V 15.6Ah (811 Wh)",
+        "25%",
+        "Tambor doble + goma elastómero",
+        "28.0 kg"
+      ],
+      [
+        "KuKirin G2 Master (versión DGT)",
+        "2x 500W / 2000W pico",
+        "52V 20.8Ah (1081 Wh)",
+        "25%",
+        "Doble disco mecánico / hidráulica",
+        "33.0 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SmartGyro Crossover Dual Max",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Usuarios con cuestas pronunciadas y tramos mixtos asfalto-tierra",
+      "priceRange": "749–849 € / $810–$910",
+      "keySpecs": [
+        "720 Wh (48V 15Ah)",
+        "Doble motor 1600W pico",
+        "Ruedas 10\" All-Terrain",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Botón Dual/Eco en el manillar para ahorrar batería en llano",
+        "Chasis de aluminio reforzado con estribera trasera y buena altura libre",
+        "Red de recambios y servicio técnico consolidado en España"
+      ],
+      "cons": [
+        "Peso elevado de 27.5 kg para subir escaleras a diario",
+        "Los frenos de disco mecánicos requieren ajuste periódico de pinzas"
+      ],
+      "analysis": "El SmartGyro Crossover Dual Max es la referencia más equilibrada cuando buscas tracción total legal para circular en España. Su sistema de doble motor entrega un par contundente desde parado gracias a las dos controladoras sincronizadas a 48V, permitiendo mantener los 25 km/h en rampas del 15% incluso con conductores de 90 kg. La batería de 720 Wh con celdas 18650 ofrece entre 40 y 50 km reales si alternas el modo de un solo motor en llano y activas la tracción dual únicamente en subidas. Sus neumáticos mixtos de 10 pulgadas con cámara absorben bien las juntas de dilatación, aunque conviene vigilar la presión a 45 PSI para evitar pinchazos por pellizco. Incluye intermitentes integrados, luz de freno y la placa identificativa VMP exigida por la DGT.",
+      "queryES": "SmartGyro Crossover Dual Max patinete electrico",
+      "queryUS": "SmartGyro Crossover Dual Max electric scooter"
+    },
+    {
+      "name": "Cecotec Bongo GS65 2x2",
+      "badge": "Más Ligero en Doble Motor",
+      "bestFor": "Desplazamientos urbanos con pendientes moderadas y presupuesto ajustado",
+      "priceRange": "599–699 € / $649–$759",
+      "keySpecs": [
+        "624 Wh (48V 13Ah)",
+        "Doble motor 2x400W",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Neumáticos tubeless de 10 pulgadas con menor riesgo de pinchazo",
+        "Peso contenido dentro de su categoría (25.2 kg)",
+        "Frenada combinada de doble disco más E-ABS regenerativo"
+      ],
+      "cons": [
+        "Menor capacidad de batería frente a rivales de 52V",
+        "Suspensión delantera algo firme para firmes muy rotos"
+      ],
+      "analysis": "El Cecotec Bongo GS65 2x2 democratiza la tracción integral homologada bajando la barrera de precio y peso frente a los modelos off-road puros. Con 624 Wh a 48V, consigue autonomías reales de 35 a 45 km en uso urbano con arranques frecuentes y desniveles de hasta el 20%. Su punto fuerte reside en las ruedas tubeless de 10 pulgadas, que prescinden de cámara interior y mejoran la estabilidad en paso por curva sobre asfalto mojado. Al activar ambos motores desde el cuadro de mandos, el reparto de tracción evita el patinaje de la rueda delantera en rampas de garaje pintadas o pasos de cebra húmedos. Es una opción pragmática para quienes necesitan fuerza extra en ciudad sin cargar con un patinete de más de 30 kilos.",
+      "queryES": "Cecotec Bongo GS65 2x2 patinete electrico",
+      "queryUS": "Cecotec Bongo GS65 2x2 electric scooter"
+    },
+    {
+      "name": "Dualtron Aminia Dual",
+      "badge": "Mejor Construcción y Batería",
+      "bestFor": "Trayectos largos diarios y usuarios exigentes con la rigidez del chasis",
+      "priceRange": "1.190–1.350 € / $1.290–$1.450",
+      "keySpecs": [
+        "811 Wh (52V 15.6Ah)",
+        "Doble motor 52V",
+        "Ruedas 9\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Arquitectura de 52V con entrega de par más eficiente y menos caída de voltaje",
+        "Sistema de plegado de doble collarín sin holguras en el mástil",
+        "Frenos de tambor sellados de bajísimo mantenimiento"
+      ],
+      "cons": [
+        "Precio notablemente superior a la media",
+        "Neumáticos de 9 pulgadas más sensibles a baches profundos"
+      ],
+      "analysis": "El Dualtron Aminia Dual traslada la ingeniería de Minimotors al formato legal VMP limitado a 25 km/h. Al trabajar a 52V en lugar de 48V, las controladoras necesitan menos amperaje para generar el mismo par motor, lo que reduce el calentamiento en subidas largas y mejora la eficiencia térmica de las celdas. Su batería de 811 Wh rinde entre 48 y 62 km reales con un conductor de 80 kg. A diferencia de otros patinetes con frenos de disco que rozan tras pasar por charcos o polvo, monta doble freno de tambor combinado con freno eléctrico regenerativo, ofreciendo una mordida progresiva y prácticamente libre de ajustes. La suspensión por cartuchos de elastómero filtra vibraciones de alta frecuencia con gran solidez estructural.",
+      "queryES": "Dualtron Aminia Dual patinete electrico",
+      "queryUS": "Dualtron Aminia Dual electric scooter"
+    },
+    {
+      "name": "KuKirin G2 Master (versión DGT)",
+      "badge": "Mayor Autonomía",
+      "bestFor": "Rutas interurbanas largas y caminos compactados",
+      "priceRange": "899–999 € / $970–$1.080",
+      "keySpecs": [
+        "1081 Wh (52V 20.8Ah)",
+        "Doble motor 52V",
+        "Ruedas 10\" Off-Road",
+        "Consultar placa DGT"
+      ],
+      "pros": [
+        "Batería enorme de más de 1 kWh para superar los 60 km reales",
+        "Suspensión hidráulica de largo recorrido muy cómoda",
+        "Plataforma ancha con excelente apoyo para pies grandes"
+      ],
+      "cons": [
+        "33 kg de peso que lo hacen poco manejable para transporte público",
+        "Imprescindible verificar la versión exacta con certificado VMP en el vendedor"
+      ],
+      "analysis": "El KuKirin G2 Master destaca por ofrecer una relación capacidad-precio difícil de igualar gracias a su pack de 52V y 20.8Ah (1081 Wh). En la variante adaptada con limitador a 25 km/h y documentación VMP, permite cubrir trayectos exigentes de más de 55 km reales sin sufrir ansiedad por la autonomía ni caídas de rendimiento cuando la batería baja del 30%. Su suspensión hidráulica absorbe adoquines y pistas de grava con aplomo, y la base ancha facilita retrasar el peso en frenadas fuertes. Conviene comprobar siempre antes de comprar en Amazon que la ficha especifique la versión homologada con placa física remachada en el chasis, ya que existen versiones internacionales sin limitación de fábrica.",
+      "queryES": "KuKirin G2 Master patinete electrico DGT",
+      "queryUS": "KuKirin G2 Master electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "legalidad-dgt-doble-motor",
+      "heading": "Cómo funciona la homologación DGT en patinetes de doble motor",
+      "level": 2,
+      "paragraphs": [
+        "La normativa española de Vehículos de Movilidad Personal (Manual de Características de los VMP de la DGT) exige que todo patinete comercializado desde enero de 2024 cuente con certificado de circulación, placa de marcaje metálica y limitación de fábrica a 25 km/h por construcción. Un error habitual es pensar que tener dos motores es ilegal; lo que regula la norma es la velocidad máxima, la seguridad estructural, el sistema de doble freno independiente y la imposibilidad de manipular la limitación de velocidad.",
+        "Para cumplir con el marco legal y pasar las pruebas de laboratorio (IDIADA o Applus), los fabricantes montan dos motores brushless en buje cuya potencia combinada nominal se declara dentro del umbral permitido tras la gestión electrónica de las controladoras, mientras que la potencia pico se reserva para vencer la inercia en subidas pronunciadas sin superar nunca los 25 km/h en llano."
+      ],
+      "bullets": [
+        "Verifica siempre la presencia de la placa remachada con número de certificado M-XXXX en el mástil o lateral del chasis.",
+        "Asegúrate de que el sistema de frenado actúe de forma independiente sobre ambos ejes (dos manetas).",
+        "Comprueba que incluye catadióptricos laterales, trasero y delantero, además de soporte para portamatrículas si aplica en tu municipio."
+      ],
+      "callout": {
+        "label": "Aviso Legal VMP",
+        "text": "Si compras un patinete de doble motor sin certificado VMP fabricado antes de 2024, podrá circular hasta enero de 2027 bajo régimen transitorio, pero a partir de esa fecha será obligatorio disponer de certificado oficial DGT."
+      }
+    },
+    {
+      "id": "ventajas-traccion-total-subidas",
+      "heading": "Por qué dos motores marcan la diferencia en cuestas y suelo mojado",
+      "level": 2,
+      "paragraphs": [
+        "En un patinete de un solo motor, toda la fuerza de tracción recae sobre un único punto de contacto con el suelo. Al subir una rampa del 18% con asfalto gastado o humedad, un motor trasero puede perder tracción o sobrecalentarse por exceso de amperaje sostenido, mientras que un motor delantero tiende a patinar al desplazarse el centro de gravedad hacia atrás.",
+        "La arquitectura 2x2 divide el esfuerzo eléctrico y mecánico entre ambas ruedas. Cada controladora gestiona la mitad de la corriente necesaria para mantener la velocidad de crucero, reduciendo la temperatura de los bobinados de cobre y de los MOSFET internos. En la práctica, esto se traduce en aceleraciones limpias, menor desgaste del neumático motriz y una capacidad real para coronar pendientes del 20% al 25% sin que la velocidad caiga a paso de peatón."
+      ]
+    },
+    {
+      "id": "consumo-bateria-single-vs-dual",
+      "heading": "Autonomía real: cuándo usar el modo Single y cuándo activar el Dual",
+      "level": 2,
+      "paragraphs": [
+        "Llevar ambos motores activos de forma permanente incrementa el consumo energético entre un 20% y un 35% en recorridos urbanos llanos, debido a las pérdidas por histéresis magnética y al doble flujo de corriente en los arranques. Por este motivo, prácticamente todos los modelos homologados incluyen un interruptor físico en el manillar para alternar entre tracción simple (Single) y tracción total (Dual).",
+        "La estrategia óptima consiste en circular en modo Single a 25 km/h en avenidas planas y carriles bici, reservando el botón Dual para incorporaciones rápidas, cuestas superiores al 8% o tramos de adoquín y gravilla. Así aprovecharás al máximo los vatios-hora (Wh) de la batería sin sacrificar empuje cuando el terreno lo exige."
+      ],
+      "table": {
+        "caption": "Impacto del modo Single vs Dual en la autonomía real (batería 720 Wh, piloto 80 kg)",
+        "headers": [
+          "Modo de uso",
+          "Consumo medio",
+          "Autonomía estimada",
+          "Escenario recomendado"
+        ],
+        "rows": [
+          [
+            "Single constante (llano)",
+            "14–16 Wh/km",
+            "45–51 km",
+            "Carril bici y avenidas planas"
+          ],
+          [
+            "Mixto inteligente (Single + Dual en cuestas)",
+            "17–19 Wh/km",
+            "38–42 km",
+            "Ciudad con desniveles del 10–18%"
+          ],
+          [
+            "Dual permanente (máxima potencia)",
+            "21–24 Wh/km",
+            "30–34 km",
+            "Rutas de montaña o usuario > 100 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peso-portabilidad-mantenimiento",
+      "heading": "Peso, frenos y mantenimiento específico de un chasis 2x2",
+      "level": 2,
+      "paragraphs": [
+        "Integrar dos motores brushless, una batería de alta descarga (mínimo 48V 13Ah) y doble suspensión eleva inevitablemente el peso en báscula por encima de los 25 kg. Antes de decidirte, mide el ascensor de tu edificio y evalúa si tendrás que cargar el patinete a pulso en algún tramo de escaleras.",
+        "En cuanto al mantenimiento, vigila especialmente la presión de los neumáticos cada dos semanas y revisa la tornillería del eje delantero y trasero tras los primeros 200 kilómetros. La entrega de par en ambas ruedas somete a mayor torsión a las tuercas de seguridad y a los cables que entran por el eje hueco del motor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu patinete de doble motor homologado según tu ruta",
+    "paragraphs": [
+      "Para acertar en la compra, empieza calculando la pendiente máxima de tu trayecto diario y tu peso vestido con mochila. Si pesas menos de 85 kg y tus cuestas rondan el 15%, un modelo de 48V como el Cecotec Bongo GS65 2x2 te dará tracción de sobra con un peso más manejable y ruedas tubeless sin cámara. Si superas los 95 kg o vives en ciudades con rampas continuas del 20% como Vigo, Toledo o zonas de montaña, prioriza baterías de 720 Wh o superiores en 48V/52V como el SmartGyro Crossover Dual Max o el Dualtron Aminia Dual.",
+      "El segundo filtro es el tipo de freno y neumático. Los frenos de disco mecánicos son fáciles de sustituir, pero requieren tensar el cable y alinear pastillas cada pocos cientos de kilómetros; los de tambor sellados del Aminia Dual apenas piden atención y no sufren con la lluvia. Por último, exige factura española con desglose de modelo exacto y comprueba el certificado VMP nada más abrir la caja para circular con total tranquilidad jurídica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es legal circular por España con un patinete eléctrico de doble motor?",
+      "answer": "Sí, siempre que el patinete esté homologado como VMP por la DGT, incluya su placa metálica de marcaje oficial y mantenga la limitación de velocidad máxima a 25 km/h por construcción. La normativa no prohíbe tener dos motores, sino superar los límites de velocidad o carecer de certificado de circulación."
+    },
+    {
+      "question": "¿Gasta el doble de batería un patinete 2x2 que uno de un solo motor?",
+      "answer": "No gasta el doble, porque la energía necesaria para vencer la gravedad y el rozamiento es la misma. Sin embargo, al entregar más par en aceleraciones y tener dos controladoras activas, el consumo sube entre un 20% y un 35% si llevas el modo Dual siempre encendido. Usando el modo Single en llano, el consumo se iguala al de un monomotor."
+    },
+    {
+      "question": "¿Qué voltaje es mejor para un doble motor: 48V o 52V?",
+      "answer": "Un sistema de 52V ofrece una curva de potencia más estable cuando la batería baja del 40% y trabaja con menor amperaje para entregar el mismo par, reduciendo el calor en cables y controladoras. No obstante, un buen sistema de 48V con batería de al menos 15Ah (720 Wh) es más que suficiente para uso urbano exigente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

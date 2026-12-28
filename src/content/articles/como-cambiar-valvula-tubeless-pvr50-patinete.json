@@ -1,0 +1,225 @@
+{
+  "id": 164,
+  "slug": "como-cambiar-valvula-tubeless-pvr50-patinete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neumaticos-camaras-antipinchazos",
+  "title": "Cómo Cambiar una Válvula Tubeless Rota o con Fuga en tu Patinete",
+  "metaDescription": "Guía técnica en español sobre como cambiar valvula tubeless rota patinete: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como cambiar valvula tubeless rota patinete",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como cambiar valvula tubeless rota patinete",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Válvula PVR50 / TR412",
+    "realRangeKm": "Orificio llanta 11.3 – 11.5 mm",
+    "tireType": "10\" Tubeless 45–50 PSI",
+    "dgtStatus": "Mantenimiento VMP",
+    "weightKg": "Repuesto < 15 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1730,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar una válvula tubeless rota (habitualmente modelo PVR50 curva o TR412 recta) en un patinete eléctrico debes desinflar la rueda, destalonar un lateral del neumático usando desmontables plásticos o sargentos, cortar la goma vieja desde el interior de la llanta, lubricar la válvula nueva con agua jabonosa y tirar de ella desde el exterior hasta que el labio asiente en el orificio. Finalmente, talona el neumático con un compresor de alto caudal.",
+  "comparisonTable": {
+    "caption": "Guía de compatibilidad de válvulas tubeless más usadas en patinetes de 10 pulgadas",
+    "headers": [
+      "Modelo de válvula",
+      "Geometría",
+      "Diámetro de orificio",
+      "Patinetes compatibles habituales",
+      "Particularidad"
+    ],
+    "rows": [
+      [
+        "PVR50 (Latón + goma)",
+        "Curva 45° / 90°",
+        "11.3 – 11.5 mm",
+        "Segway Ninebot G30 / G2, Xiaomi 4 Pro, KuKirin",
+        "Facilita el inflado en motores traseros anchos"
+      ],
+      [
+        "TR412 (Caucho corta)",
+        "Recta (22 mm)",
+        "11.3 – 11.5 mm",
+        "SmartGyro, Dualtron (llantas partidas), Kaabo",
+        "Más barata, pero requiere prolongador al inflar"
+      ],
+      [
+        "PVR40 / PVR60",
+        "Curva larga",
+        "11.3 – 11.5 mm",
+        "Motores hub de gran diámetro (1000W+)",
+        "Ojo: si sobresale demasiado puede golpear la pinza"
+      ],
+      [
+        "Válvula metálica atornillable",
+        "Recta o 90° con tuerca",
+        "8 mm o 11.5 mm",
+        "Llantas de aleación sin rebaba interna",
+        "No se rasga la goma, pero exige junta tórica intacta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Clave para Inflar y Comprobar Fugas",
+      "bestFor": "Inflar con precisión hasta 50 PSI y evitar forzar el cuello de goma de la válvula PVR50",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión máxima de 150 PSI con parada automática",
+        "Adaptador de conexión rápida incluido",
+        "Lectura digital exacta en PSI y Bar",
+        "Batería recargable USB-C de 2000 mAh"
+      ],
+      "pros": [
+        "Su boquilla rápida evita doblar o rasgar la base de goma de la válvula al desenroscar",
+        "Permite comprobar al instante si la presión cae tras 12 horas en reposo",
+        "Potencia suficiente para mantener ruedas tubeless de 10\" en su punto óptimo"
+      ],
+      "cons": [
+        "Para talonar desde cero un neumático muy duro puede requerir cincha previa",
+        "Ruido moderado durante el inflado"
+      ],
+      "analysis": "La mayoría de las roturas de válvulas PVR50 en patinetes tubeless no ocurren por un golpe contra un bordillo, sino por forzar el cuello de goma al enroscar y desenroscar bombas manuales o boquillas rígidas de gasolinera. El Xiaomi Portable Electric Air Compressor 2 incluye una manguera flexible y un cabezal de enganche rápido que reduce drásticamente la torsión sobre la válvula, protegiendo el sellado de goma frente a microfisuras.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Sistema Tubeless de Referencia",
+      "bestFor": "Usuarios que buscan neumáticos 10\" tubeless con gel autosellante de fábrica",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Neumáticos 10\" x 60 mm Tubeless con gel",
+        "468 Wh (48V 9.75Ah) y motor 400W / 1000W pico",
+        "Homologado DGT con placa identificativa",
+        "Freno de tambor delantero + E-ABS"
+      ],
+      "pros": [
+        "Llanta optimizada para válvulas tubeless estándar de fácil sustitución",
+        "Gel interno de fábrica que sella pequeños clavos sin desmontar la cubierta",
+        "Gran estabilidad gracias a sus neumáticos anchos de 60 mm"
+      ],
+      "cons": [
+        "Destalonar una cubierta tubeless con gel requiere algo más de maña y limpieza",
+        "Sin suspensión física"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) monta neumáticos tubeless de 10 pulgadas con capa interior autosellante. Conocer cómo sustituir su válvula PVR50 en caso de grieta por envejecimiento te permite alargar la vida útil de la rueda sin tener que acudir al taller ni cambiar la cubierta entera si el dibujo sigue en buen estado.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnosticar-fuga-en-valvula",
+      "heading": "Cómo confirmar si la pérdida de aire está en el obús, la goma o el asiento",
+      "level": 2,
+      "paragraphs": [
+        "Antes de destalonar un neumático tubeless (que siempre es la parte más laboriosa en un patinete eléctrico), asegúrate de que la fuga procede realmente de la base de goma de la válvula y no del pequeño obús metálico roscado en su interior. Mezcla agua con jabón lavavajillas en un pulverizador, infla la rueda a 45 PSI y rocía toda la válvula moviéndola suavemente hacia los lados con el dedo.",
+        "Si salen burbujas por el centro de la boquilla, el problema es simplemente un obús flojo o con la junta sucia por líquido antipinchazos: bastará con apretarlo o cambiarlo con una llave de obuses de 2 euros sin desmontar nada. Si las burbujas aparecen en la base donde la goma atraviesa el aluminio de la llanta, o al doblar el cuello aparece una grieta blanca en el caucho, entonces sí debes sustituir la válvula PVR50 completa."
+      ],
+      "bullets": [
+        "Burbujeo en la punta: obús flojo o sucio (reparación en 2 minutos sin desmontar).",
+        "Burbujeo en la base de la llanta al mover la válvula: caucho cuarteado o desgarrado (requiere cambio).",
+        "Burbujeo en el flanco del neumático: suciedad o gel seco en el talón de la llanta."
+      ]
+    },
+    {
+      "id": "herramientas-y-repuesto-necesario",
+      "heading": "Herramientas y repuesto exacto que necesitas antes de empezar",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar con neumáticos tubeless de 10 pulgadas exige algo más de fuerza que una bicicleta, porque los flancos llevan alambre de acero muy rígido para sellar sin cámara. No intentes usar destornilladores planos finos para hacer palanca contra la llanta: marcarás el aluminio de la garganta y provocarás fugas permanentes por el borde.",
+        "Asegúrate de comprar válvulas PVR50 (diámetro de asiento de 11.3–11.5 mm) y comprueba la orientación del codo. En motores traseros de patinete, el cuello curvado debe mirar hacia el lado opuesto al disco de freno o hacia fuera en ángulo para que la boquilla del inflador entre sin chocar con el basculante."
+      ],
+      "bullets": [
+        "1 o 2 válvulas tubeless PVR50 nuevas (compra un pack de 4 por si se daña una al tirar).",
+        "2 sargentos de carpintero o abrazaderas de presión para juntar los flancos del neumático.",
+        "3 desmontables de plástico reforzado o acero recubierto con protector de llanta.",
+        "Agua jabonosa concentrada, llave de obuses y un extractor de válvulas roscado (o alicates con paño)."
+      ]
+    },
+    {
+      "id": "paso-a-paso-desmontar-valvula-vieja",
+      "heading": "Paso a paso: destalonar un lateral sin sacar la rueda entera ni dañar el motor",
+      "level": 2,
+      "paragraphs": [
+        "La buena noticia es que no necesitas sacar todo el neumático de la llanta para cambiar una válvula rota, y en muchos casos ni siquiera hace falta desconectar el cable del motor si trabajas con cuidado junto al patinete elevado sobre un cajón estable. Retira primero el obús para vaciar el aire por completo y aprieta un sargento justo en la zona donde está la válvula hasta despegar ambos talones hacia el canal central de la llanta.",
+        "Una vez hundido el talón en el centro de la llanta, introduce un par de desmontables para sacar únicamente 15 o 20 centímetros de un solo flanco de la cubierta por encima del labio de aluminio, justo en el tramo de la válvula. Empuja el neumático hacia un lado con la mano o sujétalo con una brida gruesa para dejar acceso libre al interior del orificio. Desde dentro, corta la base de goma vieja con un cúter con mucho cuidado de no rayar el aluminio y extrae los restos."
+      ],
+      "callout": {
+        "label": "Precaución Mecánica",
+        "text": "Si tu patinete lleva gel antipinchazos de fábrica (como Ninebot G30/G2 o Xiaomi 4 Pro), limpia bien con alcohol isopropílico el borde del orificio de la llanta antes de meter la válvula nueva; los restos pegajosos impiden que el caucho selle bien."
+      }
+    },
+    {
+      "id": "instalar-y-talonar-valvula-pvr50",
+      "heading": "Instalación de la válvula PVR50 nueva y talonado de la cubierta",
+      "level": 2,
+      "paragraphs": [
+        "Moja generosamente la base cónica de la válvula PVR50 nueva con agua jabonosa (nunca uses grasa ni aceite mineral derivado del petróleo, porque degradan el caucho y pueden hacer que la válvula resbale hacia fuera con el tiempo). Introduce la válvula desde el interior de la llanta hacia el exterior orientando la curva exactamente en la posición original.",
+        "Enrosca un tirador de válvulas metálico en la punta (o protege la rosca con un tapón metálico y tira suavemente con unos alicates haciendo palanca sobre un taco de madera para no marcar la llanta) hasta oír y sentir un 'clac' seco cuando el segundo labio de goma encaja por fuera del aluminio. Limpia el jabón, vuelve a meter el flanco del neumático en su sitio y prepárate para talonar."
+      ],
+      "bullets": [
+        "Retira el obús temporalmente si usas un compresor de gasolinera o tanque de aire para que entre mayor caudal de golpe.",
+        "Rodea la banda de rodadura del neumático con una cincha o correa tensada para empujar los flancos contra las paredes de la llanta.",
+        "Cuando oigas dos chasquidos claros, los talones han asentado: vuelve a colocar el obús e infla a 45–50 PSI."
+      ]
+    },
+    {
+      "id": "errores-que-rompen-valvulas",
+      "heading": "Por qué se rompen las válvulas PVR50 y cómo evitar que vuelva a pasar",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de rotura prematura en válvulas tubeless es rodar con la rueda baja de presión (por debajo de 25 PSI). Cuando falta aire, el neumático se deforma en cada bache y puede llegar a girar ligeramente sobre la llanta o pellizcar el cuello de la válvula, desgarrando el caucho por la base en cuestión de días.",
+        "El segundo culpable es usar adaptadores de inflado largos de plástico rígido o dejar el tapón mal cerrado sin comprobar que la válvula no roza con la horquilla o la pinza de freno. Revisa la presión cada 15 días con un compresor digital con boquilla rápida y sustituye las válvulas cada vez que cambies de cubierta tubeless."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo cambiar tú mismo la válvula y cuándo llevar la rueda a un taller VMP",
+    "paragraphs": [
+      "Si tienes un compresor en casa o acceso a una estación de servicio con aire a presión y la válvula rota está en la rueda libre (sin motor), la reparación te llevará unos 25 minutos y menos de 5 euros en material.",
+      "Si el problema está en la rueda con motor brushless trasero, el neumático es extremadamente duro (como los CST con capa gruesa antipinchazos) y no dispones de sargentos ni compresor de caudal rápido, un taller especializado te cobrará entre 15 y 25 euros por sustituir la PVR50 y talonar con seguridad sin riesgo de dañar el cable de fase del motor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una cámara de aire temporalmente si se rompe la válvula tubeless?",
+      "answer": "Sí, como solución de emergencia o definitiva si la llanta está dañada en el orificio, puedes retirar por completo la válvula tubeless rota e instalar una cámara de aire de 10 pulgadas compatible con la medida de tu cubierta."
+    },
+    {
+      "question": "¿Qué medida de válvula PVR50 necesito para un Ninebot Max G30 o Xiaomi 4 Pro?",
+      "answer": "Ambos modelos utilizan válvulas tubeless estándar con diámetro de asiento de 11.3–11.5 mm, siendo la PVR50 curva la más recomendada por su ángulo corto que facilita el acceso del inflador sin chocar con el chasis."
+    },
+    {
+      "question": "¿Se puede usar líquido antipinchazos normal con una válvula nueva?",
+      "answer": "Sí, una vez instalada la válvula PVR50 y talonada la cubierta, puedes retirar el obús e introducir 50–60 ml de líquido sellante preventivo sin amoníaco, limpiando después la rosca antes de volver a cerrar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neumaticos-ruedas-antipinchazos-patinete",
+    "mejores-infladores-compresores-portatiles-patinete",
+    "valvula-recta-vs-valvula-curva-90-grados-camara",
+    "cuanta-autonomia-quita-rueda-maciza-vs-aire",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

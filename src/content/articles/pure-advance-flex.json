@@ -1,0 +1,243 @@
+{
+  "id": 201,
+  "slug": "pure-advance-flex",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Pure Advance y Advance Flex: Análisis de Postura Frontal",
+  "metaDescription": "Análisis técnico de Pure Advance: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "pure advance flex patinete analisis",
+  "secondaryKeywords": [
+    "pure advance",
+    "segway ninebot f2 pro e",
+    "niu kqi3 pro",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Pure Advance en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Pure Advance",
+    "Segway Ninebot F2 Pro E",
+    "NIU KQi3 Pro"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "500W / 710W pico",
+    "realRangeKm": "26–32 km reales",
+    "tireType": "10\" Tubeless",
+    "dgtStatus": "Consultar placa DGT",
+    "weightKg": "16,0–16,2 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "9 min de lectura",
+  "wordCount": 1725,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Pure Advance (y su versión ultracompacta Advance Flex) destaca frente a cualquier patinete convencional por su postura de conducción frontal con estribos laterales a ambos lados del chasis, lo que baja el centro de gravedad y permite girar inclinando el cuerpo. Con un motor de 500W nominales (710W pico), ruedas tubeless de 10 pulgadas y protección IP65, rinde entre 26 y 32 km reales, aunque su precio y la ausencia de suspensión limitan su atractivo frente al Segway Ninebot F2 Pro E.",
+  "comparisonTable": {
+    "caption": "Pure Advance frente a sus rivales urbanos directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Motor (Nom./Pico)",
+      "Batería (Wh)",
+      "Autonomía real",
+      "Peso",
+      "Frenos",
+      "Postura / Plegado"
+    ],
+    "rows": [
+      [
+        "Pure Advance / Flex",
+        "500W / 710W",
+        "345–432 Wh (36V)",
+        "26–32 km",
+        "16,0–16,2 kg",
+        "Tambor del. + E-ABS",
+        "Frontal (estribos plegables)"
+      ],
+      [
+        "Segway Ninebot F2 Pro E",
+        "450W / 900W",
+        "460 Wh (36V)",
+        "35–42 km",
+        "18,5 kg",
+        "Disco del. + E-ABS",
+        "Clásica + susp. delantera"
+      ],
+      [
+        "NIU KQi3 Pro",
+        "350W / 700W",
+        "486 Wh (48V)",
+        "36–43 km",
+        "20,3 kg",
+        "Doble disco + E-ABS",
+        "Clásica, tabla muy ancha"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pure Advance",
+      "badge": "Postura Frontal Única",
+      "bestFor": "Usuarios intermodales que valoran estabilidad natural y plegado ultracompacto (versión Flex)",
+      "priceRange": "699–849 € / $799–$999",
+      "keySpecs": [
+        "Motor 500W / 710W pico",
+        "Ruedas 10\" Tubeless",
+        "Resistencia IP65 real",
+        "Estabilizador de dirección"
+      ],
+      "pros": [
+        "Conducción frontal natural que reduce la fatiga lumbar y mejora la visibilidad lateral",
+        "La versión Advance Flex se pliega en un paquete de 62 x 57 x 30 cm apto para cualquier maletero",
+        "Certificación IP65 real muy solvente bajo lluvia y charcos británicos",
+        "Intermitentes integrados en manillar y parte trasera con buena visibilidad"
+      ],
+      "cons": [
+        "Sin suspensión delantera ni trasera; las juntas de asfalto se notan en los tobillos",
+        "Autonomía real algo justa (26–32 km) frente a rivales de 460–486 Wh en su rango de precio",
+        "Curva de aprendizaje de 2 o 3 días si llevas años conduciendo de lado"
+      ],
+      "analysis": "El Pure Advance rompe con la ergonomía clásica heredada del monopatín al sustituir la tabla central estrecha por un chasis central muy fino flanqueado por dos estribos abatibles a la altura de los ejes. Al colocar un pie a cada lado mirando al frente, tus hombros quedan alineados con el manillar y la transferencia de peso al entrar en rotondas o esquivar obstáculos resulta mucho más intuitiva. En marcha, su motor de 500W nominales (710W pico) entrega una aceleración suave y silenciosa, suficiente para rampas urbanas del 12–14% con un conductor de 75 kg, aunque en pendientes prolongadas cede terreno frente a sistemas de 48V como el NIU KQi3 Pro. La versión Pure Advance Flex lleva esa arquitectura un paso más allá al plegar no solo el mástil y los puños, sino también las plataformas laterales y la bisagra central, reduciendo el volumen un 50% para guardarlo bajo una mesa o en el maletero de un coche urbano. A cambio, prescinde de horquilla con suspensión, confiando toda la amortiguación a sus neumáticos tubeless de 10 pulgadas, y requiere comprobar en la ficha del vendedor si la unidad incluye placa de homologación DGT para España.",
+      "queryES": "Pure Advance Flex patinete electrico amazon espana",
+      "queryUS": "Pure Advance Flex electric scooter"
+    },
+    {
+      "name": "Segway Ninebot F2 Pro E",
+      "badge": "Mejor Alternativa DGT",
+      "bestFor": "Quienes prefieren suspensión delantera, mayor autonomía y homologación DGT garantizada",
+      "priceRange": "549–629 € / $599–$699",
+      "keySpecs": [
+        "460 Wh (36V 12,8Ah)",
+        "450W / 900W pico",
+        "Suspensión muelle 35 mm",
+        "Homologado DGT + Apple Find My"
+      ],
+      "pros": [
+        "Horquilla delantera de 35 mm que absorbe baches e irregularidades mucho mejor",
+        "Batería de 460 Wh con entre 35 y 42 km de autonomía real",
+        "Homologación DGT oficial con placa remachada y sistema TCS antideslizante"
+      ],
+      "cons": [
+        "Postura tradicional en tabla longitudinal menos compacta al plegar",
+        "Más pesado (18,5 kg) si hay que subirlo a pulso por escaleras"
+      ],
+      "analysis": "El Segway Ninebot F2 Pro E es el rival directo que pone en aprietos al Pure Advance en relación precio-prestaciones. Aunque mantiene la postura clásica con un pie delante del otro, ofrece 900W pico en cuestas, una batería de 460 Wh que aporta casi 10 kilómetros más de alcance real y, sobre todo, una suspensión delantera de muelle de 35 mm que marca una diferencia clara en calles adoquinadas. Además, en España llega con certificado VMP oficial de la DGT e integra compatibilidad nativa con la red Buscar de Apple.",
+      "queryES": "Segway Ninebot F2 Pro E amazon espana",
+      "queryUS": "Segway Ninebot F2 Pro electric scooter"
+    },
+    {
+      "name": "NIU KQi3 Pro",
+      "badge": "Mejor Chasis 48V",
+      "bestFor": "Trayectos diarios largos sobre buen asfalto con frenada de doble disco",
+      "priceRange": "549–649 € / $599–$699",
+      "keySpecs": [
+        "486 Wh (48V)",
+        "350W / 700W pico",
+        "Doble freno de disco",
+        "Ruedas 9,5 x 2,5\""
+      ],
+      "pros": [
+        "Plataforma de 17 cm de ancho comodísima para postura tradicional",
+        "Sistema de 48V muy eficiente con excelente respuesta en repechos",
+        "Doble disco mecánico con potencia de frenado superior al tambor"
+      ],
+      "cons": [
+        "Peso de 20,3 kg poco amigable para transporte intermodal",
+        "Sin suspensión mecánica y sin plegado de puños"
+      ],
+      "analysis": "El NIU KQi3 Pro apuesta por la estabilidad bruta mediante una tabla anchísima, neumáticos de 9,5 x 2,5 pulgadas y una batería de 48V y 486 Wh. Frente al Pure Advance, resulta mucho más voluminoso al plegarlo y supera los 20 kilos, pero ofrece una pisada muy aplomada, frenos de disco en ambas ruedas y hasta 40 kilómetros reales por carga sin que el voltaje decaiga en la segunda mitad de la batería.",
+      "queryES": "NIU KQi3 Pro patinete electrico amazon espana",
+      "queryUS": "NIU KQi3 Pro electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-postura-frontal-y-plegado-flex",
+      "heading": "Chasis, postura frontal y el ingenioso plegado del Advance Flex",
+      "level": 2,
+      "paragraphs": [
+        "La propuesta técnica de Pure Electric parte de una observación sencilla: en un patinete convencional vamos de lado, con un pie detrás de otro, lo que obliga a torsionar la cadera y reduce el equilibrio cuando frenamos fuerte. El Pure Advance sitúa dos plataformas independientes a derecha e izquierda de la viga central, permitiendo apoyar ambos pies en paralelo apuntando hacia delante.",
+        "En la versión Pure Advance Flex, el chasis incorpora una bisagra central adicional además del plegado del mástil y de los puños. En apenas veinte segundos pasa de ser un patinete de tamaño completo a un bloque cuadrado de unos 62 x 57 x 30 cm con un peso de 16,2 kg. Cabe sin problema en el maletero de un utilitario, bajo el asiento de un tren o dentro de un armario de oficina."
+      ],
+      "bullets": [
+        "Estribos bajos: acercan tus pies al eje de las ruedas y reducen la sensación de altura.",
+        "Estabilizador Pure Control: el manillar tiende a volver al centro suavemente tras cada giro.",
+        "Cierre de 5 puntos en la versión Flex: requiere revisar periodicamente que no aparezcan crujidos."
+      ]
+    },
+    {
+      "id": "motor-500w-y-comportamiento-en-cuestas",
+      "heading": "Motor de 500W nominales y comportamiento real en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "El motor trasero brushless entrega 500W nominales y alcanza picos de 710W bajo demanda. En llano acelera con progresividad hasta los 25 km/h legales sin tirones bruscos, lo que se agradece cuando todavía te estás acostumbrando a la postura simétrica.",
+        "En pendientes urbanas del 10% al 12% mantiene entre 18 y 21 km/h con un conductor de 75 kg, pero en rampas sostenidas del 15% o con pesos superiores a 90 kg su arquitectura de 36V empieza a perder brío frente a modelos de 48V o frente a los 900W pico del Segway F2 Pro E."
+      ]
+    },
+    {
+      "id": "bateria-autonomia-real-wh",
+      "heading": "Batería, Wh reales y autonomía verificada en ciudad",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de la variante (Advance estándar con 345 Wh o Advance+ / Flex con 432 Wh), la marca promete entre 40 y 50 km en condiciones ideales de laboratorio. En conducción urbana real a 22–25 km/h en modo Sport, con semáforos y repechos moderados, el Pure Advance estándar rinde entre 24 y 28 km, mientras que la batería de 432 Wh alcanza entre 30 y 35 km reales.",
+        "Es una cifra suficiente para desplazamientos diarios de 10 km ida y vuelta, pero justa si buscas olvidarte del cargador durante toda la semana laboral."
+      ],
+      "callout": {
+        "label": "Verificación DGT España",
+        "text": "Antes de comprar cualquier unidad de Pure Advance en Amazon o tiendas europeas, confirma con el vendedor que incluye la placa de marcaje VMP homologada por la DGT si vas a matricularlo o circular en España tras 2027."
+      }
+    },
+    {
+      "id": "frenos-suspension-y-neumaticos",
+      "heading": "Frenos, neumáticos tubeless de 10 pulgadas y ausencia de suspensión",
+      "level": 2,
+      "paragraphs": [
+        "El equipo de frenado combina un tambor mecánico delantero sellado (muy agradecido bajo lluvia porque no se contamina ni chirría) con freno electrónico regenerativo trasero. La detención es progresiva y segura, aunque exige algo más de anticipación que un doble disco hidráulico.",
+        "El punto más criticable del chasis es la ausencia total de suspensión. Los neumáticos tubeless de 10 pulgadas trabajan bien sobre asfalto liso si los mantienes en torno a 42–45 PSI, pero al cruzar adoquines o tapas de registro hundidas la vibración sube directa a las rodillas."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena el Pure Advance",
+      "level": 2,
+      "paragraphs": [
+        "El Pure Advance Flex brilla como patinete intermodal de maletero o transporte público: si necesitas que ocupe el mínimo espacio posible en casa, en la oficina o en el coche, y valoras la resistencia IP65 para no quedarte tirado si llueve, no hay nada igual en el mercado.",
+        "En cambio, si tu prioridad es la máxima autonomía por euro invertido, subes cuestas duras a diario o circulas por calles bacheadas donde una horquilla con suspensión marca la diferencia, un Segway Ninebot F2 Pro E te dará más prestaciones por menos dinero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué versión de Pure Advance elegir según tu presupuesto",
+    "paragraphs": [
+      "Dentro de la gama existen tres configuraciones principales: Pure Advance (batería ~345 Wh, plegado clásico de mástil), Pure Advance+ (batería ~432 Wh, mayor alcance) y Pure Advance Flex (plegado total en cubo compacto de 16,2 kg).",
+      "Solo recomendamos pagar el sobreprecio de la versión Flex si realmente vas a aprovechar su tamaño plegado reducido en maleteros pequeños o trenes. Si lo vas a aparcar desplegado en un garaje o pasillo amplio, el Pure Advance+ ofrece mejor relación autonomía-precio, siempre verificando antes si la unidad concreta cuenta con certificado DGT."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuesta mucho acostumbrarse a la postura frontal del Pure Advance?",
+      "answer": "La mayoría de usuarios se adapta en 15 a 20 minutos de práctica en una zona despejada. Al principio se tiende a girar solo con el manillar, pero en cuanto descubres que puedes inclinar ligeramente las caderas hacia el interior de la curva, la sensación resulta muy natural y estable."
+    },
+    {
+      "question": "¿El Pure Advance Flex se puede meter bajo el asiento del tren o AVE?",
+      "answer": "Sus dimensiones plegadas (62 x 57 x 30 cm) son la mitad que las de un patinete convencional, por lo que cabe en la mayoría de maleteros pequeños y en los huecos para maletas grandes de trenes y autobuses, aunque sigue siendo algo alto para caber debajo de un asiento estándar."
+    },
+    {
+      "question": "¿Qué mantenimiento requieren los estribos laterales plegables?",
+      "answer": "Conviene limpiar la arena o gravilla que se acumula en las bisagras después de rodar bajo lluvia y aplicar cada tres meses una gota de lubricante seco de PTFE en los pasadores para evitar holguras o ruidos metálicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": 69,
+  "slug": "suspension-delantera-monorim-v4",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Suspensión Delantera Monorim V4 para Xiaomi y Ninebot: Análisis",
+  "metaDescription": "Análisis técnico de Monorim V4 Delantera: materiales, compatibilidad real, pros, contras y alternativas en Amazon España y USA/Latam.",
+  "primaryKeyword": "suspension monorim v4 xiaomi ninebot",
+  "secondaryKeywords": [
+    "monorim v4 delantera",
+    "monorim mr1 trasera",
+    "amortiguador exa form",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Monorim V4 Delantera en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Monorim V4 Delantera",
+    "Monorim MR1 Trasera",
+    "Amortiguador EXA Form"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Recorrido real: 35–40 mm",
+    "realRangeKm": "Muelles 70 kg y >70 kg",
+    "tireType": "Compatible 8.5\" y 10\"",
+    "dgtStatus": "Modificación mecánica",
+    "weightKg": "Peso kit: ~2.1 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "10 min de lectura",
+  "wordCount": 1969,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La suspensión delantera Monorim V4 es la actualización mecánica más fiable y extendida para eliminar las vibraciones secas en patinetes Xiaomi (M365, 1S, Essential, Pro 2, Mi 3) y variantes Ninebot compatibles. Su brazo basculante de aleación de aluminio 6061 con doble muelle intercambiable absorbe baches de hasta 4 cm sin holguras laterales, protegiendo las muñecas, el mástil de plegado y las soldaduras de la batería.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Monorim V4 Delantera frente a soluciones traseras y amortiguadores de aire",
+    "headers": [
+      "Componente / Kit",
+      "Posición / Función",
+      "Material principal",
+      "Tipo de amortiguación",
+      "Compatibilidad clave",
+      "Peso añadido"
+    ],
+    "rows": [
+      [
+        "Monorim V4 Delantera",
+        "Horquilla delantera completa",
+        "Aluminio 6061 + acero",
+        "Muelle helicoidal (2 durezas)",
+        "Xiaomi M365/1S/Pro2/Mi3 y Ninebot G30 (versión G30)",
+        "~2.1 kg"
+      ],
+      [
+        "Monorim MR1 Trasera",
+        "Basculante trasero",
+        "Aluminio mecanizado",
+        "Muelle / compatible EXA",
+        "Xiaomi M365, 1S, Essential, Pro 2, Mi 3",
+        "~1.8 kg"
+      ],
+      [
+        "Amortiguador EXA Form 291R / A5",
+        "Mejora de cartucho (upgrade)",
+        "Aluminio CNC anodizado",
+        "Aire doble cámara o hidráulico",
+        "Sustituye al muelle de serie en kits Monorim",
+        "~0.35 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Monorim V4 Delantera",
+      "badge": "Estándar de Referencia",
+      "bestFor": "Usuarios de Xiaomi M365/1S/Pro 2/Mi 3 o Ninebot Max que circulan por adoquines y asfalto roto",
+      "priceRange": "89–115 € / $95–$125",
+      "keySpecs": [
+        "Brazos en aluminio 6061 reforzado",
+        "2 muelles (amarillo <70 kg / azul >70 kg)",
+        "Compatible con ruedas de 8.5\" y 10\"",
+        "Incluye extensión de guardabarros y tornillería"
+      ],
+      "pros": [
+        "Elimina el golpe seco en las muñecas al bajar bordillos pequeños o cruzar juntas de dilatación",
+        "Reduce drásticamente la fatiga del mecanismo de plegado del mástil",
+        "Permite instalar posteriormente un amortiguador hidráulico o de aire EXA Form de 150 mm"
+      ],
+      "cons": [
+        "Añade unos 2.1 kg en el tren delantero, restando agilidad al cargar el patinete a pulso",
+        "Requiere montaje cuidadoso con fijatornillos (Loctite azul) para evitar ruidos tras 500 km"
+      ],
+      "analysis": "La cuarta generación de la horquilla Monorim V4 corrige todos los puntos débiles que tenían las versiones V1 y V2. El cambio más importante reside en el eje superior reforzado y en los casquillos de fricción mejorados, que eliminan la molesta holgura lateral al frenar con el E-ABS delantero. En uso real sobre adoquines o carril bici deteriorado, la diferencia frente a la horquilla rígida de aluminio de serie es abismal: el neumático mantiene mucho mejor el contacto con el suelo en lugar de rebotar, lo que también mejora la tracción del motor delantero en salidas sobre pavimento irregular. Viene de serie con dos muelles codificados por color (amarillo para pilotos por debajo de 70 kg y azul para pesos entre 70 y 110 kg), además de soportes para montar ruedas de 10 pulgadas sin que roce el guardabarros. Eso sí, el montaje exige paciencia, llaves Allen de calidad y apretar bien el tornillo central del vástago para que la dirección gire suave sin juego axial.",
+      "queryES": "Monorim V4 suspension delantera xiaomi amazon espana",
+      "queryUS": "Monorim V4 front suspension Xiaomi Ninebot"
+    },
+    {
+      "name": "Monorim MR1 Trasera",
+      "badge": "Complemento Trasero",
+      "bestFor": "Quienes ya montan suspensión delantera y buscan equilibrar el chasis en ambos ejes",
+      "priceRange": "95–120 € / $105–$130",
+      "keySpecs": [
+        "Basculante trasero con pinza de freno reubicada",
+        "Compatible con freno de disco original y XTech",
+        "Muelle helicoidal de alta carga",
+        "Requiere perforar el chasis en modelos Xiaomi"
+      ],
+      "pros": [
+        "Completa la absorción de impactos en la rueda que soporta el 65% del peso del cuerpo",
+        "Mantiene la estabilidad geométrica cuando se combina con la V4 delantera",
+        "Mejora el confort en trayectos largos superiores a 10 km diarios"
+      ],
+      "cons": [
+        "Instalación bastante más compleja que la V4 (exige taladrar el chasis trasero en Xiaomi)",
+        "Aumenta el peso total y requiere reajustar la tensión del cable de freno trasero"
+      ],
+      "analysis": "Mientras que la Monorim V4 se instala aprovechando los anclajes originales de la horquilla delantera sin taladrar nada, la Monorim MR1 trasera implica una intervención mecánica más seria. Al ser la rueda trasera la que soporta la mayor parte de la carga del piloto, combinar la V4 delante con la MR1 detrás transforma un patinete rígido en un vehículo mucho más estable sobre badenes. Sin embargo, para el 80% de los usuarios urbanos que no quieren perforar el cuadro de aluminio, empezar únicamente por la V4 delantera ya aporta el 70% de la mejora en comodidad.",
+      "queryES": "Monorim MR1 suspension trasera xiaomi amazon espana",
+      "queryUS": "Monorim MR1 rear suspension Xiaomi"
+    },
+    {
+      "name": "Amortiguador EXA Form",
+      "badge": "Upgrade Hidráulico / Aire",
+      "bestFor": "Usuarios exigentes de Monorim V4 que quieren eliminar el rebote seco del muelle básico",
+      "priceRange": "35–55 € / $38–$60",
+      "keySpecs": [
+        "Longitudes de 150 mm o 165 mm (entre ojos)",
+        "Versión A5 de aire doble cámara o 291R hidráulico",
+        "Ajuste preciso según peso del conductor",
+        "Cuerpo en aluminio mecanizado CNC"
+      ],
+      "pros": [
+        "Controla el rebote (extensión) para que la horquilla no haga tope metálico al extenderse",
+        "En la versión A5 de aire permite regular la dureza exacta con una bomba de suspensión",
+        "Reduce ruidos y chirridos propios de los muelles helicoidales sin aceite"
+      ],
+      "cons": [
+        "Requiere bomba de alta presión (hasta 200 PSI) en el modelo A5-RR1 de aire",
+        "Hay que verificar la medida exacta (150 mm estándar en V4) antes de comprar"
+      ],
+      "analysis": "El único punto mejorable de la Monorim V4 de serie es que su amortiguador es un muelle helicoidal sin retención hidráulica en extensión: tras comprimir un bache fuerte, el muelle devuelve la rueda hacia abajo con brusquedad. Sustituir ese muelle por un amortiguador EXA Form 291R (con hidráulico interno) o un EXA Form A5 de aire de 150 mm convierte la Monorim V4 en una suspensión de tacto progresivo, silenciosa y sin efecto catapulta.",
+      "queryES": "Amortiguador EXA Form 150mm monorim amazon espana",
+      "queryUS": "EXA Form 150mm shock absorber Monorim"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-materiales-monorim-v4",
+      "heading": "Arquitectura, materiales y mejoras reales de la versión V4",
+      "level": 2,
+      "paragraphs": [
+        "La Monorim V4 sustituye por completo la horquilla rígida original del patinete por un sistema de paralelogramo deformable con pivote inferior. Está fabricada en aleación de aluminio 6061 para los brazos laterales y acero de alta resistencia en el tubo de dirección y los ejes pasantes, logrando soportar cargas dinámicas de hasta 120 kg sin flexión lateral apreciable.",
+        "Frente a las copias baratas sin marca que abundan en internet, la V4 original destaca por sus casquillos autolubricados en los puntos de giro y un diseño del guardabarros delantero que evita que la suciedad salpique directamente sobre el eje del amortiguador. Además, incluye los adaptadores de altura necesarios para pasar de ruedas de 8.5 pulgadas a neumáticos de 10 pulgadas sin que el paso de rueda quede comprometido."
+      ],
+      "bullets": [
+        "Recorrido útil aproximado de 35 a 40 mm, suficiente para absorber juntas de acera, alcantarillas y adoquines.",
+        "Incluye dos muelles intercambiables: amarillo (pilotos de 50 a 70 kg) y azul (pilotos de 70 a 110 kg).",
+        "Sistema modular: el soporte del amortiguador acepta cartuchos de 150 mm estándar si más adelante quieres montar un EXA Form."
+      ]
+    },
+    {
+      "id": "compatibilidad-xiaomi-ninebot-detalles",
+      "heading": "Compatibilidad exacta con Xiaomi y Ninebot: qué versión comprar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir el kit al carrito, es fundamental comprobar la referencia exacta porque Monorim comercializa variantes distintas según el diámetro del tubo de dirección y la anchura del motor delantero. La versión estándar de Monorim V4 (V4 M365) es compatible directa con Xiaomi M365, M365 Pro, 1S, Essential, Pro 2 y Mi Electric Scooter 3.",
+        "Si tienes un Segway Ninebot Max G30, G30LP o G30E II, necesitas específicamente la variante Monorim V4 G30 (o V4 N9), ya que la horquilla y el eje del motor de Ninebot son más anchos y el cable del motor entra por un lateral diferente. En modelos más recientes como el Xiaomi 4 Pro o el Xiaomi 4 Ultra, no utilices la V4 estándar porque sus geometrías de dirección son distintas (y el 4 Ultra ya incorpora doble suspensión de serie)."
+      ],
+      "callout": {
+        "label": "Nota Legal DGT",
+        "text": "En España, si tu patinete cuenta con certificado VMP y placa de marcaje DGT, ten en cuenta que modificar la horquilla delantera altera la ficha técnica homologada del vehículo. En patinetes anteriores a 2024 sin certificado VMP sigue siendo una mejora mecánica muy habitual, pero conviene conservar la horquilla original."
+      }
+    },
+    {
+      "id": "comportamiento-urbano-frenada-cuestas",
+      "heading": "Comportamiento en asfalto roto, frenada y estabilidad del mástil",
+      "level": 2,
+      "paragraphs": [
+        "El beneficio más inmediato de la Monorim V4 no es solo la comodidad en las manos, sino la protección estructural del patinete. En una horquilla rígida, cada golpe seco transmite toda la energía cinética directamente al cierre del mástil de plegado y a las soldaduras de las tiras de níquel de la batería dentro de la tabla. Al filtrar ese impacto inicial, el patinete cruje mucho menos con el paso de los meses.",
+        "Durante frenadas intensas con el freno eléctrico delantero (KERS / E-ABS) combinado con el freno trasero, la horquilla basculante se comprime ligeramente transfiriendo peso hacia delante, lo que aumenta el agarre del neumático delantero sobre asfalto liso o húmedo. Eso sí, el peso adicional de unos 2.1 kg en el morro hace que levantar la rueda delantera para subir un escalón requiera algo más de esfuerzo."
+      ]
+    },
+    {
+      "id": "instalacion-mantenimiento-anti-holguras",
+      "heading": "Instalación correcta y mantenimiento para evitar ruidos y holguras",
+      "level": 2,
+      "paragraphs": [
+        "El 90% de las críticas negativas sobre holguras o ruidos metálicos en la Monorim V4 proceden de un montaje apresurado sin fijador de roscas. Al sustituir la horquilla original, hay que transferir el rodamiento inferior de la dirección (pista de bolas) con cuidado para no doblar la jaula metálica y ajustar la tuerca superior hasta eliminar cualquier juego sin llegar a bloquear el giro del manillar.",
+        "Para que la suspensión funcione en silencio durante miles de kilómetros:"
+      ],
+      "bullets": [
+        "Aplica una gota de fijatornillos medio (tipo Loctite 243 azul) en todos los tornillos laterales del basculante y del eje del motor.",
+        "Engrasa los casquillos del pivote principal con grasa de litio o teflón PTFE cada 1.000 km.",
+        "Revisa el apriete del tornillo central del vástago tras los primeros 100 km de rodaje, cuando las piezas se hayan asentado."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-merece-la-pena",
+      "heading": "Para quién merece la pena la Monorim V4 (y cuándo no instalarla)",
+      "level": 2,
+      "paragraphs": [
+        "La Monorim V4 merece totalmente la pena si realizas trayectos diarios de más de 5 km por ciudad con adoquines, pasos elevados, aceras irregulares o si llevas ruedas macizas honeycomb (que transmiten el doble de vibraciones que una cubierta de aire). También es una compra muy inteligente si ya has cambiado a ruedas de 10 pulgadas y quieres llevar el confort al nivel de un patinete de gama alta.",
+        "Por el contrario, no te recomendamos instalarla si subes el patinete a pulso por tres pisos sin ascensor todos los días (sumarás más de 2 kg al conjunto), si solo ruedas por carril bici perfectamente asfaltado o si no tienes herramientas básicas ni paciencia para realizar un ajuste mecánico preciso en la dirección."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la configuración correcta de Monorim V4",
+    "paragraphs": [
+      "Al comprar la Monorim V4, verifica primero tres datos: el modelo exacto de tu patinete (Xiaomi clásico vs. Ninebot G30), el color del kit si te importa la estética (negro con muelle rojo es el más discreto) y el peso del piloto para montar el muelle correcto desde el primer día. Si pesas menos de 70 kg y dejas el muelle azul puesto, notarás la horquilla demasiado dura en baches pequeños.",
+      "Si tu presupuesto lo permite y buscas una experiencia superior desde el montaje inicial, considera añadir un amortiguador hidráulico o de aire EXA Form de 150 mm. Te ahorrarás desmontar el eje central meses después y disfrutarás de una retención de rebote mucho más controlada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Monorim V4 sirve para ruedas de 10 pulgadas en un Xiaomi?",
+      "answer": "Sí. La Monorim V4 incluye espaciadores y un soporte de guardabarros diseñado para dejar espacio libre suficiente tanto para neumáticos originales de 8.5 pulgadas como para conversiones a ruedas de 10 pulgadas sin rozamientos."
+    },
+    {
+      "question": "¿Cuánto peso añade la suspensión delantera Monorim V4 al patinete?",
+      "answer": "El kit completo pesa alrededor de 2.1 kg netos tras retirar la horquilla rígida original de aluminio, por lo que el peso total del patinete aumenta aproximadamente entre 1.6 y 1.8 kg reales."
+    },
+    {
+      "question": "¿Qué muelle debo montar en la Monorim V4 según mi peso?",
+      "answer": "El kit incluye dos muelles: el muelle amarillo está calibrado para usuarios de hasta 70 kg (ofrece un tacto más blando y sensible), mientras que el muelle azul está pensado para conductores de entre 70 y 110 kg para evitar que haga tope."
+    },
+    {
+      "question": "¿Es difícil instalar la Monorim V4 en casa?",
+      "answer": "No requiere taladrar el chasis ni cortar cables en los modelos Xiaomi compatibles, pero sí exige entre 45 y 90 minutos, llaves Allen, llave fija y cuidado al recolocar los rodamientos de la dirección y el cable del motor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "mejores-frenos-hidraulicos-pastillas-patinete",
+    "freno-hidraulico-xtech-hb-100-zoom",
+    "cargador-42v-2a-xiaomi-ninebot",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": 150,
+  "slug": "mantenimiento-limpieza-almohadillas-casco-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-protecciones-visibilidad",
+  "title": "Cómo Limpiar el Interior del Casco y Cuidar su Batería LED Integrada",
+  "metaDescription": "Guía técnica en español sobre como limpiar casco patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en MiPatinete.top.",
+  "primaryKeyword": "como limpiar casco patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como limpiar casco patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Equipamiento de protección VMP",
+    "realRangeKm": "Autonomía LED: 10–36 h",
+    "tireType": "Calota ABS/PC + EPS",
+    "dgtStatus": "Certificación EN 1078 / NTA 8776",
+    "weightKg": "280–450 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "11 min de lectura",
+  "wordCount": 2114,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar un casco de patinete eléctrico con luz LED sin dañar su electrónica ni el poliestireno expandido (EPS), desmonta las almohadillas interiores de velcro y lávalas a mano con agua tibia y jabón neutro (máximo 30 °C). Limpia la calota exterior con un paño de microfibra humedecido, evitando alcohol o disolventes que degradan el EPS, y mantén la batería Li-Po del módulo LED entre el 30 % y el 80 % si no lo vas a usar durante semanas.",
+  "comparisonTable": {
+    "caption": "Guía rápida de limpieza según cada componente del casco VMP",
+    "headers": [
+      "Componente del casco",
+      "Producto recomendado",
+      "Producto prohibido",
+      "Frecuencia aconsejada"
+    ],
+    "rows": [
+      [
+        "Almohadillas desmontables",
+        "Agua tibia (<30 °C) + jabón neutro o champú suave",
+        "Lejía, suavizante y secadora",
+        "Cada 2–4 semanas en uso diario"
+      ],
+      [
+        "Correas de nailon y hebilla",
+        "Cepillo suave con agua jabonosa sin mojar el LED",
+        "Alcohol, acetona o desengrasantes fuertes",
+        "Cada 1–2 meses"
+      ],
+      [
+        "Interior de EPS (corcho)",
+        "Paño húmedo bien escurrido o spray higienizante sin alcohol",
+        "Disolventes, amoniaco o agua a presión",
+        "Cada 2 meses"
+      ],
+      [
+        "Calota exterior (ABS / Policarbonato)",
+        "Microfibra con agua y gota de lavavajillas neutro",
+        "Estropajos abrasivos o limpiacristales con amoniaco",
+        "Semanal o tras lluvia"
+      ],
+      [
+        "Módulo LED y puerto USB-C",
+        "Pincel seco o aire comprimido suave; tapa de goma cerrada",
+        "Sumergir en agua o limpiar contactos con objetos metálicos",
+        "Revisión mensual del sellado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Estabilidad y frenada",
+      "bestFor": "Desplazamientos urbanos seguros con iluminación trasera y delantera de serie",
+      "priceRange": "449–549 € / $499–$579",
+      "keySpecs": [
+        "468 Wh (48V / 10 Ah)",
+        "400W / 1000W pico",
+        "Intermitentes integrados en manillar",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Intermitentes integrados que complementan la señalización del casco LED",
+        "Ruedas de 10 pulgadas tubeless más estables sobre asfalto húmedo",
+        "Freno delantero de tambor + E-ABS trasero libre de mantenimiento"
+      ],
+      "cons": [
+        "Peso de 19 kg menos cómodo para subir escaleras",
+        "Sin suspensión dedicada en eje delantero"
+      ],
+      "analysis": "Un casco con iluminación LED trasera a la altura de la cabeza multiplica tu visibilidad entre coches, pero su eficacia se duplica cuando el propio patinete cuenta con intermitentes y luz de freno bien situada. El Xiaomi Electric Scooter 4 Pro (2nd Gen) integra intermitentes en los extremos del manillar y un chasis sólido que reduce vibraciones, haciendo mucho más cómodos los trayectos nocturnos.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Seguridad diaria",
+      "bestFor": "Garantizar agarre correcto de los neumáticos antes de cada salida",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión máx. 150 PSI",
+        "Batería 2000 mAh USB-C",
+        "Corte automático al llegar al objetivo",
+        "Modo específico para patinetes"
+      ],
+      "pros": [
+        "Evita pérdidas de adherencia en curvas por rodar bajo de presión",
+        "Muy preciso entre 40 y 55 PSI",
+        "Cabe en cualquier mochila junto al casco y guantes"
+      ],
+      "cons": [
+        "Nivel sonoro moderado al inflar",
+        "La boquilla requiere cuidado en válvulas cortas"
+      ],
+      "analysis": "La seguridad en patinete eléctrico empieza por el casco, pero se consolida en el contacto del neumático con el asfalto. Llevar las ruedas a la presión exacta recomendada por el fabricante evita reventones y mejora la distancia de frenado en mojado, complementando el mantenimiento periódico de tu equipamiento de protección.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-productos-agresivos-en-casco",
+      "heading": "Por qué ciertos productos destruyen la capacidad de absorción del casco",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los cascos urbanos homologados bajo la norma EN 1078 o NTA 8776 combinan una carcasa exterior de policarbonato o ABS con un núcleo interno de poliestireno expandido (EPS). Ese núcleo es el encargado de comprimirse y disipar la energía cinética en caso de impacto contra el suelo o un vehículo.",
+        "El uso de alcohol isopropílico, acetona, gasolina o limpiadores multiusos con amoniaco reseca y cristaliza las microcélulas del EPS. Aunque a simple vista parezca limpio, el material pierde elasticidad y puede fracturarse de forma frágil en lugar de absorber el golpe. Del mismo modo, aplicar agua muy caliente o secar el casco junto a un radiador deforma la estructura interna.",
+        "Otro error frecuente es aplicar ceras o abrillantadores para coche sobre la calota mate o brillante. Muchos de estos productos contienen siliconas y destilados de petróleo que atacan las uniones adhesivas entre la lámina exterior de policarbonato y el corcho interior, además de volver resbaladiza la superficie del dial occipital."
+      ],
+      "bullets": [
+        "Nunca utilices sprays desinfectantes con base alcohólica directamente sobre el interior rígido.",
+        "Evita dejar el casco dentro del maletero del coche en verano: temperaturas superiores a 55 °C degradan el adhesivo entre calota y EPS."
+      ]
+    },
+    {
+      "id": "limpieza-almohadillas-y-correas-paso-a-paso",
+      "heading": "Limpieza paso a paso de almohadillas, correas y calota",
+      "level": 2,
+      "paragraphs": [
+        "El sudor acumulado en las almohadillas frontales y laterales genera bacterias, mal olor e irritación en la frente, además de deteriorar la espuma viscoelástica. Antes de retirarlas, haz una foto rápida con el móvil a su posición exacta para volver a colocarlas sin dudas sobre los puntos de velcro.",
+        "Sumerge únicamente las almohadillas en un recipiente con agua tibia (nunca por encima de 30 °C) y unas gotas de jabón neutro o champú suave. Masajea con los dedos sin retorcerlas con fuerza para no despegar el tejido de la espuma, aclara con agua limpia y presiona suavemente entre dos toallas para retirar el exceso de humedad.",
+        "Para la calota exterior, utiliza un paño de microfibra humedecido con agua y una mínima cantidad de lavavajillas neutro para eliminar mosquitos, polvo de frenado urbano y restos de lluvia ácida. Si el casco tiene rejillas de ventilación con malla antiinsectos, pásales un pincel suave en seco antes de humedecer para evitar que el barro se compacte dentro de los canales."
+      ],
+      "callout": {
+        "label": "Secado seguro",
+        "text": "Deja secar las almohadillas al aire libre y a la sombra durante 12 horas. El sol directo o el secador de pelo encogen el velcro y despegan el forro textil de la espuma."
+      }
+    },
+    {
+      "id": "como-limpiar-correas-y-visera-sin-mojar-led",
+      "heading": "Cómo higienizar las correas y el sistema MIPS sin dañar la electrónica",
+      "level": 2,
+      "paragraphs": [
+        "Las correas de sujeción bajo la barbilla no suelen ser desmontables y absorben gran cantidad de sudor y protector solar. Para limpiarlas sin mojar el circuito LED trasero, coloca el casco boca abajo sobre una toalla, humedece un cepillo de dientes suave en agua con jabón neutro y frota únicamente la cinta textil desde la hebilla hacia arriba.",
+        "Si tu casco incorpora sistema de protección rotacional MIPS (la lámina amarilla interior que desliza unos milímetros), limpia su superficie con un paño húmedo bien escurrido. No fuerces los anclajes elásticos que sujetan la lámina al EPS ni introduzcas agua en el dial de ajuste occipital donde suele alojarse la batería del piloto LED.",
+        "Si utilizas una visera desmontable o pantalla transparente tipo urbano contra el viento, límpiala únicamente con agua limpia y microfibra específica para lentes. Los limpiacristales domésticos rayan o agrietan el tratamiento antivaho interior de los visores de policarbonato en apenas unas semanas."
+      ],
+      "bullets": [
+        "Enjuaga las correas pasando un paño húmedo limpio para retirar restos de jabón que puedan causar rozaduras.",
+        "Comprueba que la hebilla magnética o de trinquete cierre con un clic firme y sin arena en el mecanismo."
+      ]
+    },
+    {
+      "id": "cuidado-bateria-led-integrada-casco",
+      "heading": "Cuidado de la batería Li-Po del módulo LED integrado",
+      "level": 2,
+      "paragraphs": [
+        "Los cascos inteligentes y urbanos con luz trasera, luz de freno por acelerómetro o intermitentes (como modelos de Livall, Lumos o Unit 1) integran pequeñas baterías de polímero de litio (Li-Po) de entre 350 mAh y 1000 mAh a 3.7V. Su principal enemigo no es el uso diario, sino las descargas profundas prolongadas y la humedad en el puerto de carga.",
+        "Después de circular bajo lluvia, revisa siempre que la junta de goma del puerto USB-C o Micro-USB esté seca antes de enchufar el cable. Cargar con humedad residual provoca corrosión galvánica en los pines de cobre y deja inoperativa la placa de carga en pocos meses.",
+        "Si guardas el casco durante el verano o varias semanas sin usar el patinete, deja la batería LED en torno al 50 % de carga y realiza una comprobación cada mes y medio. Una celda Li-Po abandonada al 0 % cae por debajo de su voltaje mínimo de seguridad (3.0V) y el circuito de protección bloquea la recarga de forma permanente."
+      ],
+      "table": {
+        "caption": "Buenas prácticas de carga y almacenamiento para baterías LED de casco",
+        "headers": [
+          "Situación de uso",
+          "Nivel de carga recomendado",
+          "Cargador adecuado",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Uso diario urbano",
+            "Recargar al bajar del 20 %",
+            "5V / 1A (puerto estándar o cargador móvil básico)",
+            "No dejar conectado toda la noche tras llegar al 100 %"
+          ],
+          [
+            "Almacenamiento (>1 mes sin uso)",
+            "Entre 40 % y 60 %",
+            "Revisar cada 6–8 semanas",
+            "Evitar guardar al 0 % para no bloquear la celda Li-Po"
+          ],
+          [
+            "Conducción bajo lluvia",
+            "Cargar solo tras secado completo",
+            "Cable USB-C seco",
+            "Verificar cierre estanco de la tapa de silicona"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-sustituir-almohadillas-o-casco",
+      "heading": "Cuándo cambiar las almohadillas y cuándo jubilar el casco completo",
+      "level": 2,
+      "paragraphs": [
+        "Si tras lavarlos notas que los acolchados han perdido grosor o el velcro ya no adhiere bien, la mayoría de fabricantes venden kits de recambio originales por 10 € a 18 €. Renovar las almohadillas devuelve el ajuste firme original, fundamental para que el casco no se desplace hacia atrás en una frenada brusca.",
+        "Sin embargo, ningún mantenimiento compensa un casco con vida útil agotada. Debes sustituir el casco completo inmediatamente después de sufrir cualquier caída con impacto en la cabeza —aunque no veas grietas externas— o cada 3 a 5 años de uso intensivo por la degradación natural de los polímeros frente a los rayos UV.",
+        "También conviene revisar periódicamente la rueda de ajuste trasero y las uniones de las correas al EPS: si notas holguras que impiden fijar el casco con estabilidad al mover la cabeza, o si el módulo LED ha perdido estanqueidad por una grieta en su carcasa plástica, es momento de reemplazar el casco por una unidad nueva certificada."
+      ]
+    },
+    {
+      "id": "almacenamiento-diario-y-transporte-en-mochila",
+      "heading": "Cómo guardar y transportar el casco para no dañar el EPS ni los LED",
+      "level": 2,
+      "paragraphs": [
+        "Tan importante como la limpieza mensual es la forma en que manipulas el casco entre trayectos. Colgar el casco del manillar mediante la correa mientras empujas el patinete o llevarlo suelto en una mochila apretada junto a un candado en U de acero endurecido provoca microabolladuras en el EPS y arañazos profundos en el difusor plástico del piloto LED trasero.",
+        "En la oficina o en casa, guárdalo en un estante ventilado lejos de ventanas con sol directo y nunca sobre radiadores o fuentes de calor. Si necesitas transportarlo a diario cuando bajas al metro o entras en clase, utiliza una bolsa textil transpirable o un gancho específico con funda acolchada; evitarás que las llaves o el cargador del patinete marquen la calota y prolongarás tanto la estética exterior como la integridad de las soldaduras del módulo luminoso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al elegir un casco LED fácil de mantener",
+    "paragraphs": [
+      "Antes de comprar un casco para patinete eléctrico, comprueba que las almohadillas interiores estén fijadas con velcro desmontable y no pegadas con adhesivo directo al EPS. Esa simple característica marca la diferencia entre poder lavarlo cómodamente cada mes o acumular olores irreversibles tras el primer verano.",
+      "Valora también que el puerto de carga sea USB-C con tapón de silicona grueso, que la batería ofrezca al menos 12 horas reales en modo intermitente y que el casco cuente con certificación europea EN 1078 (o NTA 8776 si buscas mayor cobertura occipital), garantizando visibilidad nocturna y protección estructural fiable.",
+      "Por último, comprueba la disponibilidad de recambios de acolchado y mando remoto en Amazon o en la web oficial de la marca: marcas consolidadas en movilidad urbana mantienen stock de kits higiénicos durante años para alargar la vida útil del casco sin complicaciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede meter el casco de patinete eléctrico en la lavadora o lavavajillas?",
+      "answer": "No, bajo ningún concepto. El centrifugado, la temperatura del agua y los detergentes agresivos dañan la estructura interna de EPS, despegan las uniones térmicas de la calota y destruyen por completo el módulo LED, el acelerómetro de frenada y la batería integrada. Solo debes lavar a mano y con jabón neutro las almohadillas desmontables de velcro."
+    },
+    {
+      "question": "¿Cómo quitar el mal olor del casco sin lavarlo entero?",
+      "answer": "Desmonta las almohadillas para lavarlas con jabón neutro y ventila el casco boca arriba en un lugar seco y aireado tras cada trayecto, evitando guardarlo húmedo en un cajón o taquilla cerrada. Puedes aplicar un spray higienizante específico para equipamiento deportivo sin alcohol en el forro interior y cepillar suavemente las cintas tras espolvorear un poco de bicarbonato seco."
+    },
+    {
+      "question": "¿Puedo usar el cargador rápido de mi móvil (67W o 120W) para cargar el LED del casco?",
+      "answer": "Si el cargador cumple el protocolo USB Power Delivery estándar entregará 5V por defecto, pero muchos cascos económicos sin chip de negociación funcionan mejor y se calientan mucho menos con cargadores sencillos de 5V y 1A o 2A, o directamente desde el puerto USB de un ordenador, alargando la vida útil de su pequeña batería Li-Po."
+    },
+    {
+      "question": "¿Qué hago si el puerto USB-C del casco ha cogido óxido por la lluvia?",
+      "answer": "Desconecta el cable de inmediato y no intentes forzar la carga para evitar un cortocircuito en la placa. Limpia los contactos del puerto con un bastoncillo ligeramente humedecido en limpiador de contactos dieléctrico sin residuo y deja secar completamente antes de volver a probar con un cable nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-patinete-electrico-homologados",
+    "casco-urbano-vs-casco-integral-segun-velocidad",
+    "como-subir-bordillos-rebajados-rampas-patinete",
+    "por-que-nunca-soltar-una-mano-manillar-patinete",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

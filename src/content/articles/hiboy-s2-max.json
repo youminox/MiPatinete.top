@@ -1,0 +1,265 @@
+{
+  "id": 91,
+  "slug": "hiboy-s2-max",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-infantiles-juveniles",
+  "title": "Hiboy S2 Max: Análisis de Autonomía 65 km y Ruedas 10\"",
+  "metaDescription": "Análisis técnico de Hiboy S2 Max: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "hiboy s2 max analisis",
+  "secondaryKeywords": [
+    "hiboy s2 max",
+    "segway ninebot max g2 e",
+    "niu kqi3 pro",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Hiboy S2 Max en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Hiboy S2 Max",
+    "Segway Ninebot MAX G2 E",
+    "NIU KQi3 Pro"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "500W / 750W pico",
+    "realRangeKm": "38–45 km reales",
+    "tireType": "10\" neumáticas (aire)",
+    "dgtStatus": "Sin placa DGT (Uso US/Latam/privado)",
+    "weightKg": "18.5 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "10 min de lectura",
+  "wordCount": 1893,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Hiboy S2 Max es un patinete urbano de largo alcance muy popular en Amazon Estados Unidos y Latinoamérica gracias a su motor de 500W nominales, sus ruedas neumáticas de 10 pulgadas y un peso contenido de 18,5 kg. Su batería de 417,6 Wh (36V 11.6Ah) ofrece entre 38 y 45 km reales frente a los 65 km teóricos declarados. Destaca por su relación precio-potencia en llano, aunque carece de suspensión mecánica y en España no cuenta con certificado DGT para circular en vía pública.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Hiboy S2 Max frente a Segway Ninebot MAX G2 E y NIU KQi3 Pro",
+    "headers": [
+      "Modelo",
+      "Motor (Nominal / Pico)",
+      "Batería (Wh) y Autonomía Real",
+      "Suspensión y Neumáticos",
+      "Frenos y Peso",
+      "Estatus DGT España"
+    ],
+    "rows": [
+      [
+        "Hiboy S2 Max",
+        "500W / ~750W pico (36V)",
+        "417.6 Wh (38–45 km reales)",
+        "Sin suspensión + 10\" aire",
+        "Tambor delantero + E-ABS · 18.5 kg",
+        "No certificado (hasta 30 km/h US)"
+      ],
+      [
+        "Segway Ninebot MAX G2 E",
+        "450W / 900W pico (36V)",
+        "551 Wh (45–55 km reales)",
+        "Doble suspensión hidráulica/muelle + 10\" Tubeless gel",
+        "Tambor delantero + E-ABS · 24.3 kg",
+        "Homologado DGT (25 km/h)"
+      ],
+      [
+        "NIU KQi3 Pro",
+        "350W / 700W pico (48V)",
+        "486 Wh (38–44 km reales)",
+        "Sin suspensión + 9.5\" x 2.5\" Tubeless",
+        "Doble disco mecánico + E-ABS · 20.3 kg",
+        "Homologado DGT (25 km/h)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hiboy S2 Max",
+      "badge": "Mejor Potencia-Precio US/Latam",
+      "bestFor": "Usuarios jóvenes y adultos en EE. UU., Latinoamérica o recintos privados que buscan 500W ligeros",
+      "priceRange": "399–479 € / $429–$499",
+      "keySpecs": [
+        "Motor brushless de 500W nominales con velocidad máx. de 19 mph (30 km/h)",
+        "Batería de 417.6 Wh (36V 11.6Ah) con gestión BMS",
+        "Ruedas neumáticas de 10 pulgadas rellenas de aire",
+        "Freno de tambor delantero + frenado regenerativo trasero"
+      ],
+      "pros": [
+        "Peso muy equilibrado de 18,5 kg para su tamaño de ruedas y motor de 500W",
+        "Chasis robusto inspirado en la plataforma Ninebot G30 con buen ancho de base",
+        "Freno de tambor delantero sellado que no requiere ajustes constantes de pinza"
+      ],
+      "cons": [
+        "No incluye suspensión delantera ni trasera; los baches secos pasan a las muñecas",
+        "Sin certificación VMP de la DGT (supera los 25 km/h en versión estándar US)",
+        "La autonomía real ronda los 40 km, lejos de los 65 km de catálogo"
+      ],
+      "analysis": "El Hiboy S2 Max nació para competir directamente con el clásico Ninebot MAX G30 ofreciendo un motor de 500W nominales a un precio sensiblemente inferior. En aceleración desde parado y cruceros de 25–30 km/h en llano se siente vivo y silencioso, manteniendo un chasis de aluminio 6061 muy bien rematado que no cruje ni flexa bajo pilotos de hasta 100 kg. Sus neumáticos de 10 pulgadas absorben las irregularidades menores del asfalto mucho mejor que los neumáticos macizos de 8,5 pulgadas del Hiboy S2 estándar. Sin embargo, su batería de 417,6 Wh a 36V limita la autonomía real a unos 38–45 km a ritmo vivo, y la ausencia de suspensión hace que en calles muy rotas sea recomendable vigilar la presión alrededor de 42–45 PSI para ganar confort sin arriesgar un llantazo.",
+      "queryES": "Hiboy S2 Max patinete electrico",
+      "queryUS": "Hiboy S2 Max electric scooter amazon"
+    },
+    {
+      "name": "Segway Ninebot MAX G2 E",
+      "badge": "Rey en Confort y Autonomía",
+      "bestFor": "Quienes circulan por España o Europa y buscan suspensión completa y homologación DGT",
+      "priceRange": "699–799 € / $799–$899",
+      "keySpecs": [
+        "Batería de 551 Wh con hasta 55 km de autonomía real",
+        "Doble suspensión (hidráulica delantera + doble muelle trasero)",
+        "Motor de 450W nominales / 900W pico con control de tracción TCS",
+        "Homologado DGT con placa metálica e intermitentes"
+      ],
+      "pros": [
+        "Comodidad de marcha muy superior gracias a la doble suspensión de largo recorrido",
+        "Neumáticos tubeless con capa de gel autosellante y 551 Wh de batería"
+      ],
+      "cons": [
+        "Pesa 24,3 kg, casi 6 kg más que el Hiboy S2 Max",
+        "Precio notablemente más elevado"
+      ],
+      "analysis": "Si comparamos el Hiboy S2 Max con el Segway Ninebot MAX G2 E, la diferencia principal está en el confort, la capacidad energética y el cumplimiento normativo europeo. El MAX G2 E aporta 133 Wh extra de batería, doble suspensión efectiva y una potencia pico de 900W que escala mejor en pendientes fuertes, además de contar con certificación DGT oficial en España. El Hiboy S2 Max gana claramente en ligereza (18,5 kg frente a 24,3 kg) y en precio de adquisición.",
+      "queryES": "Segway Ninebot MAX G2 E amazon espana",
+      "queryUS": "Segway Ninebot MAX G2"
+    },
+    {
+      "name": "NIU KQi3 Pro",
+      "badge": "Alternativa 48V Homologada",
+      "bestFor": "Usuarios urbanos que valoran frenada de doble disco y plataforma muy ancha",
+      "priceRange": "499–599 € / $549–$649",
+      "keySpecs": [
+        "Batería de 486 Wh en arquitectura de 48V",
+        "Motor trasero de 350W nominales / 700W pico",
+        "Ruedas de 9,5\" x 2,5\" tubeless de perfil ancho",
+        "Doble freno de disco mecánico + regenerativo"
+      ],
+      "pros": [
+        "Sistema eléctrico de 48V que entrega mejor par sostenido con batería media-baja",
+        "Manillar amplio y plataforma muy espaciosa con excelente estabilidad"
+      ],
+      "cons": [
+        "Tampoco cuenta con suspensión mecánica",
+        "Los frenos de disco requieren reajustes periódicos de pastillas"
+      ],
+      "analysis": "El NIU KQi3 Pro es una alternativa directa para quien le gusta la estética limpia del Hiboy S2 Max pero necesita homologación DGT en España y una batería algo mayor (486 Wh a 48V). Sus neumáticos de 9,5 pulgadas son más anchos de lo habitual (2,5 pulgadas), lo que aporta una pisada muy segura en curvas, y su doble freno de disco detiene el patinete en menos metros que un tambor delantero único.",
+      "queryES": "NIU KQi3 Pro DGT amazon espana",
+      "queryUS": "NIU KQi3 Pro electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-plataforma-y-plegado",
+      "heading": "Chasis de aluminio, plataforma antideslizante y plegado",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la serie S2 básica con ruedas de 8,5 pulgadas, el Hiboy S2 Max adopta una estructura mucho más sólida en aleación de aluminio aeroespacial con cableado completamente guiado por el interior del mástil. Su plataforma recubierta de goma texturizada ofrece espacio suficiente para calzados grandes y se limpia fácilmente con un paño húmedo tras circular por suelo mojado.",
+        "El mecanismo de plegado emplea una palanca frontal con anillo de seguridad giratorio y un gancho en el manillar que encaja en el guardabarros trasero. Con 18,5 kg en báscula, no es un patinete ultraligero de bolsillo, pero sigue siendo manejable para subir un tramo corto de escaleras o guardarlo en el maletero de un coche compacto."
+      ],
+      "bullets": [
+        "Carga máxima admitida por fabricante: 100 kg (220 lbs).",
+        "Resistencia al agua IPX4: soporta salpicaduras ligeras, pero no lluvia intensa ni charcos profundos.",
+        "Soporte de aluminio con pata de cabra lateral estable."
+      ]
+    },
+    {
+      "id": "motor-500w-y-subida-cuestas",
+      "heading": "Motor de 500W nominales y respuesta en pendientes",
+      "level": 2,
+      "paragraphs": [
+        "El buje trasero alberga un motor sin escobillas de 500W nominales alimentado a 36V. En aceleración urbana se comporta con energía desde los primeros metros y alcanza sus 30 km/h (19 mph) en pocos segundos en terreno llano. La tracción trasera evita que la rueda pierda adherencia al arrancar sobre pintura vial o adoquines.",
+        "En cuestas moderadas del 10% al 12% mantiene ritmos cercanos a los 18–20 km/h con un piloto de 75 kg. Al ser un sistema de 36V en lugar de 48V, cuando la carga de la batería cae por debajo del 30% y afrontas rampas exigentes del 15% o superiores, se aprecia una reducción lógica de empuje (sag de voltaje) que obliga a subir en torno a 12–14 km/h."
+      ],
+      "callout": {
+        "label": "Aviso Normativo España",
+        "text": "El Hiboy S2 Max alcanza 30 km/h de serie y no figura en el listado de VMP certificados por la DGT. En España solo puede utilizarse en recintos privados; para vía pública en España elige un modelo homologado DGT limitado a 25 km/h."
+      }
+    },
+    {
+      "id": "bateria-417wh-y-autonomia-real",
+      "heading": "Batería de 417,6 Wh: la verdad sobre los 65 km de autonomía",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos que más dudas genera en la ficha comercial del Hiboy S2 Max es su cifra de hasta 65 km (40,4 millas) de autonomía máxima. Físicamente, una batería de 36V y 11.6Ah almacena 417,6 Wh de energía. Para recorrer 65 km con 417,6 Wh habría que consumir apenas 6,4 Wh por kilómetro, algo solo alcanzable en circuito plano a 15 km/h constantes en modo Eco con un piloto muy ligero.",
+        "En uso real cotidiano —circulando a 22–28 km/h con paradas en cruces, viento y ligeros repechos— el consumo medio se sitúa entre 9,5 y 11 Wh/km. Esto arroja una autonomía real muy honesta de 38 a 45 kilómetros por carga, suficiente para cubrir toda la semana laboral si tu trayecto diario es de 6 a 8 km."
+      ],
+      "table": {
+        "caption": "Autonomía real estimada del Hiboy S2 Max según peso del usuario y velocidad",
+        "headers": [
+          "Modo / Ritmo",
+          "Piloto de 65 kg",
+          "Piloto de 80 kg",
+          "Piloto de 95 kg"
+        ],
+        "rows": [
+          [
+            "Eco (15 km/h)",
+            "50–55 km",
+            "44–48 km",
+            "38–42 km"
+          ],
+          [
+            "Drive (22 km/h)",
+            "42–46 km",
+            "37–41 km",
+            "32–36 km"
+          ],
+          [
+            "Sport (28–30 km/h)",
+            "35–39 km",
+            "31–35 km",
+            "26–30 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ruedas-10-pulgadas-y-frenado",
+      "heading": "Neumáticos de 10 pulgadas, ausencia de suspensión y frenos",
+      "level": 2,
+      "paragraphs": [
+        "El confort del Hiboy S2 Max descansa íntegramente en sus neumáticos de 10 pulgadas con cámara de aire. Frente a las ruedas macizas de otros modelos de la marca, el colchón de aire absorbe vibraciones pequeñas y mejora el agarre en curvas húmedas. No obstante, al no contar con horquilla delantera con muelles, los baches secos o bordillos mal rebajados se sienten directamente en las manos.",
+        "El equipo de frenado combina un tambor mecánico en la rueda delantera y un freno regenerativo electrónico en la trasera, accionados desde una única maneta izquierda (o maneta independiente según lote). El tambor delantero está sellado contra polvo y agua, ofreciendo una frenada progresiva sin el chirrido habitual de los discos baratos, aunque en bajadas largas conviene anticipar ligeramente la distancia de detención."
+      ]
+    },
+    {
+      "id": "para-quien-si-o-no-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena el Hiboy S2 Max",
+      "level": 2,
+      "paragraphs": [
+        "El Hiboy S2 Max es una compra muy inteligente en Estados Unidos, México, Colombia o Chile (y para fincas privadas) si buscas un patinete fiable de 500W, con buena autonomía real de unos 40 km y un peso razonable de 18,5 kg por debajo de los 500 dólares. Su estética sobria y su mantenimiento sencillo lo hacen muy agradecido para jóvenes y adultos.",
+        "No merece la pena si resides en España y necesitas circular legalmente por ciudad —donde la ausencia de placa DGT te expone a multas e inmovilización— ni si tus rutas diarias discurren por calles adoquinadas o muy bacheadas donde una suspensión delantera (como la del Xiaomi Electric Scooter 5 o el Segway MAX G2) marca una diferencia abismal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Hiboy S2 Max y sus alternativas según tu país",
+    "paragraphs": [
+      "Antes de decidir la compra del Hiboy S2 Max, el primer filtro debe ser la legislación local de tu ciudad. Si compras desde España o la Unión Europea con normativas estrictas de 25 km/h y certificación obligatoria, prioriza siempre modelos con ficha VMP y placa remachada como el NIU KQi3 Pro, el Xiaomi Electric Scooter 5 o el Segway Ninebot MAX G2 E.",
+      "Si vives en un país sin restricción de certificado VMP o con límite de 20 mph (32 km/h) y tu presupuesto ronda los 450 dólares, el Hiboy S2 Max ofrece una combinación difícil de igualar en peso y potencia de 500W. Recuerda revisar la presión de sus ruedas de 10 pulgadas cada diez días (45–50 PSI) y añadir líquido sellante preventivo en las cámaras para minimizar el riesgo de pinchazos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Hiboy S2 Max tiene ruedas macizas o con aire?",
+      "answer": "El Hiboy S2 Max monta neumáticos de 10 pulgadas con aire (cámara interna), a diferencia del Hiboy S2 y S2 Pro que utilizan ruedas macizas honeycomb de 8,5 pulgadas. Esto mejora mucho la comodidad y el agarre, aunque requiere vigilar la presión."
+    },
+    {
+      "question": "¿Se puede limitar el Hiboy S2 Max a 25 km/h desde la aplicación?",
+      "answer": "La aplicación Hiboy permite ajustar la velocidad máxima de los modos de conducción, pero limitar un patinete por software no lo convierte en un vehículo certificado por la DGT en España, ya que carece de placa de marcaje metálica y registro oficial."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse por completo la batería de 417,6 Wh?",
+      "answer": "Con el cargador de serie de 42V 1.5A/2A incluido en la caja, una carga completa desde el 0% hasta el 100% tarda entre 6 y 7 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-ninos-adolescentes",
+    "mejores-patinetes-electricos-ligeros-ciudad",
+    "hiboy-s2-pro",
+    "niu-kqi-air",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

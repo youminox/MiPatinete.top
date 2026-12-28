@@ -1,0 +1,291 @@
+{
+  "id": 275,
+  "slug": "kukirin-g2-pro",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "KuKirin G2 Pro: Análisis de Potencia, Suspensión y Uso",
+  "metaDescription": "Análisis técnico de KuKirin G2 Pro: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "kukirin g2 pro analisis",
+  "secondaryKeywords": [
+    "kukirin g2 pro",
+    "kukirin g2 max",
+    "smartgyro speedway",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto KuKirin G2 Pro en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "KuKirin G2 Pro",
+    "KuKirin G2 Max",
+    "SmartGyro Speedway"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "600W / ~1000W pico",
+    "realRangeKm": "38–48 km reales",
+    "tireType": "9\" Neumáticos mixtos",
+    "dgtStatus": "Verificar versión / Uso privado",
+    "weightKg": "26.7 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1756,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El KuKirin G2 Pro es un patinete eléctrico todoterreno ligero equipado con un motor trasero de 600W nominales (48V), batería de 720–748 Wh (15–15.6Ah), doble suspensión de muelles largos y frenos de disco delantero y trasero. Ofrece una autonomía real de 38 a 48 km y una excelente capacidad en pistas de tierra y cuestas del 20 %, aunque sus 26.7 kg y la ausencia generalizada de certificado DGT en la versión libre obligan a revisar la normativa local antes de comprar.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: KuKirin G2 Pro frente a KuKirin G2 Max y SmartGyro Speedway",
+    "headers": [
+      "Parámetro técnico",
+      "KuKirin G2 Pro",
+      "KuKirin G2 Max",
+      "SmartGyro Speedway"
+    ],
+    "rows": [
+      [
+        "Motor nominal",
+        "600W (48V trasero)",
+        "1000W (48V trasero)",
+        "800W nominal / 500W DGT"
+      ],
+      [
+        "Batería (Wh)",
+        "720 – 748 Wh (48V 15/15.6Ah)",
+        "960 Wh (48V 20Ah)",
+        "624 Wh (48V 13Ah)"
+      ],
+      [
+        "Autonomía real (75 kg, ritmo mixto)",
+        "38 – 48 km",
+        "52 – 65 km",
+        "35 – 42 km"
+      ],
+      [
+        "Suspensión",
+        "Doble suspensión de muelles",
+        "Doble suspensión de largo recorrido",
+        "Doble amortiguación delantera/trasera"
+      ],
+      [
+        "Neumáticos",
+        "9\" x 3.0\" con cámara (mixtos)",
+        "10\" Off-road con cámara",
+        "10\" Tubeless"
+      ],
+      [
+        "Frenos",
+        "Doble disco mecánico (120 mm)",
+        "Doble disco mecánico",
+        "Doble disco mecánico"
+      ],
+      [
+        "Peso aproximado",
+        "26.7 kg",
+        "31.0 kg",
+        "22.5 kg"
+      ],
+      [
+        "Certificado DGT (España)",
+        "No en versión estándar libre",
+        "No en versión estándar libre",
+        "Sí (versión Speedway DGT)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "KuKirin G2 Pro",
+      "badge": "Mejor Potencia-Precio Offroad",
+      "bestFor": "Rutas mixtas de asfalto y pistas de tierra compacta en entornos privados o países sin límite 25 km/h",
+      "priceRange": "479–569 € / $549–$629",
+      "keySpecs": [
+        "720–748 Wh (48V 15/15.6Ah)",
+        "Motor 600W 48V",
+        "Doble suspensión de muelles",
+        "Frenos de doble disco",
+        "26.7 kg de peso"
+      ],
+      "pros": [
+        "Relación capacidad de batería / precio difícil de igualar por debajo de 550 €",
+        "Suspensión con buen recorrido y plataforma amplia de aluminio",
+        "Incluye juego completo de luces LED, intermitentes y opción de sillín desmontable"
+      ],
+      "cons": [
+        "Peso elevado de 26.7 kg poco práctico para transporte multimodal",
+        "La versión estándar sin limitar a 25 km/h no cumple normativa VMP DGT en España"
+      ],
+      "analysis": "El KuKirin G2 Pro se ha consolidado como uno de los modelos más vendidos de Amazon en el segmento de patinetes robustos por debajo de los 550 euros. Su arquitectura de 48V combinada con un motor brushless de 600W nominales entrega una aceleración contundente desde parado y permite mantener velocidades de crucero de 35 a 45 km/h en circuitos privados o territorios donde la legislación admite mayor potencia. Su batería de 15 a 15.6Ah (según lote 2024/2025) supera los 720 Wh reales, ofreciendo casi un 50 % más de energía almacenada que un patinete urbano convencional de 470 Wh. Las suspensiones de muelle en ambos ejes absorben con soltura pistas de grava, caminos rurales y asfalto muy deteriorado, mientras que los frenos de disco de 120 mm garantizan detenciones seguras si se ajustan correctamente desde el primer día.",
+      "queryES": "KuKirin G2 Pro patinete electrico amazon espana",
+      "queryUS": "KuKirin G2 Pro electric scooter"
+    },
+    {
+      "name": "KuKirin G2 Max",
+      "badge": "Mayor Autonomía y Empuje",
+      "bestFor": "Conductores de más de 85 kg o rutas largas de hasta 60 km",
+      "priceRange": "679–769 € / $749–$849",
+      "keySpecs": [
+        "960 Wh (48V 20Ah)",
+        "Motor 1000W 48V",
+        "Ruedas 10\" Off-road",
+        "31 kg de peso"
+      ],
+      "pros": [
+        "Batería enorme de 960 Wh para rutas largas sin ansiedad de carga",
+        "Motor de 1000W muy superior en pendientes pronunciadas"
+      ],
+      "cons": [
+        "31 kg muy pesados para mover a pulso",
+        "Precio unos 200 € superior al G2 Pro"
+      ],
+      "analysis": "El KuKirin G2 Max da un salto importante respecto al G2 Pro tanto en capacidad energética (960 Wh frente a ~748 Wh) como en potencia bruta (1000W frente a 600W) y tamaño de rueda (10 pulgadas frente a 9). Es la opción adecuada si pesas más de 90 kg, buscas superar cuestas exigentes fuera de asfalto o necesitas más de 50 km reales por carga, asumiendo un peso de 31 kg bastante más aparatoso.",
+      "queryES": "KuKirin G2 Max amazon espana",
+      "queryUS": "KuKirin G2 Max electric scooter"
+    },
+    {
+      "name": "SmartGyro Speedway",
+      "badge": "Alternativa Homologada DGT",
+      "bestFor": "Quienes buscan doble suspensión y estética robusta 100 % legal en España",
+      "priceRange": "549–629 € / $599–$679",
+      "keySpecs": [
+        "624 Wh (48V 13Ah)",
+        "500W nominales DGT",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Certificado VMP DGT con placa identificativa oficial para circular en España",
+        "Neumáticos 10\" Tubeless con menor riesgo de pinchazos que las cámaras del G2 Pro"
+      ],
+      "cons": [
+        "Menor batería (624 Wh) que el KuKirin G2 Pro",
+        "Velocidad limitada estrictamente a 25 km/h por normativa"
+      ],
+      "analysis": "Si te atrae la doble suspensión y la plataforma ancha del KuKirin G2 Pro pero vas a circular por vía pública en España, el SmartGyro Speedway en su versión homologada DGT es la alternativa directa. Monta batería de 48V y 624 Wh, ruedas tubeless de 10 pulgadas y un peso más contenido de 22.5 kg, cumpliendo al 100 % con la normativa de tráfico española.",
+      "queryES": "SmartGyro Speedway DGT amazon espana",
+      "queryUS": "SmartGyro Speedway electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-plegado-y-calidad-constructiva",
+      "heading": "Chasis, plegado y calidad constructiva",
+      "level": 2,
+      "paragraphs": [
+        "El KuKirin G2 Pro está construido sobre un bastidor de aleación de aluminio reforzado con una plataforma ancha de unos 20 cm recubierta de goma antideslizante. A diferencia de los patinetes urbanos minimalistas, su estética apuesta por líneas angulosas, guardabarros envolventes y un sistema de iluminación lateral en la base que mejora la visibilidad nocturna.",
+        "El mecanismo de plegado emplea un cierre robusto con pasador de seguridad que bloquea el mástil sin holguras iniciales, aunque conviene revisar y aplicar fijador azul 243 en los tornillos del manillar y de la abrazadera tras las primeras salidas. Con 26.7 kg en báscula, es un patinete pensado para guardar en garaje o planta baja."
+      ],
+      "bullets": [
+        "Manillar regulable en altura para adaptarse a usuarios de 1.60 m a 1.95 m.",
+        "Mástil robusto con display central LCD legible bajo luz solar.",
+        "Incluye asiento desmontable en la mayoría de packs comerciales de Amazon."
+      ]
+    },
+    {
+      "id": "motor-600w-y-comportamiento-en-cuestas",
+      "heading": "Motor de 600W y comportamiento en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "El motor brushless de 600W nominales alimentado a 48V ofrece una respuesta ágil y lineal en sus tres modos de conducción. En terreno llano y fuera de vía pública limitada, la versión libre alcanza hasta 45 km/h en marcador (unos 40–42 km/h reales por GPS con un conductor de 75 kg).",
+        "En pendientes del 15 al 20 %, el G2 Pro mantiene una velocidad estable de entre 20 y 25 km/h sin que la controladora corte por sobrecalentamiento. No tiene la fuerza brutal de un doble motor ni los 1000W del G2 Max, pero supera con mucha holgura a cualquier patinete urbano estándar de 350W."
+      ],
+      "callout": {
+        "label": "Aviso Legal Importante (España / UE)",
+        "text": "En España, un VMP para circular por vía pública debe estar limitado de fábrica a 25 km/h, contar con certificado VMP y placa de marcaje DGT, y no llevar sillín instalado. El KuKirin G2 Pro estándar supera los 25 km/h y está destinado a recintos privados salvo que adquieras una versión expresamente homologada."
+      }
+    },
+    {
+      "id": "bateria-748wh-y-autonomia-real",
+      "heading": "Batería de 48V 15.6Ah (748 Wh) y autonomía real",
+      "level": 2,
+      "paragraphs": [
+        "La batería es uno de los puntos fuertes del KuKirin G2 Pro. Con celdas de litio configuradas en 48V y 15Ah/15.6Ah (720 a 748 Wh según revisión), dispone de una reserva energética muy superior a la media de su precio. Mientras un patinete de 36V y 10Ah se queda en 360 Wh, aquí disponemos de más del doble.",
+        "La autonomía real depende enormemente de la velocidad elegida: si ruedas a 25 km/h constantes en modo 1 o 2, puedes alcanzar entre 45 y 50 km reales. Si exprimes el modo 3 a 38–42 km/h por pistas con desnivel, la resistencia aerodinámica dispara el consumo y el rango real se sitúa entre 32 y 38 km."
+      ],
+      "table": {
+        "caption": "Autonomía real del KuKirin G2 Pro según velocidad y terreno (conductor 75 kg)",
+        "headers": [
+          "Modo / Ritmo",
+          "Velocidad real",
+          "Consumo Wh/km",
+          "Autonomía real"
+        ],
+        "rows": [
+          [
+            "Modo 1 (Eco · asfalto)",
+            "20 – 25 km/h",
+            "14.5 Wh/km",
+            "46 – 50 km"
+          ],
+          [
+            "Modo 2 (Medio · mixto)",
+            "28 – 32 km/h",
+            "17.5 Wh/km",
+            "38 – 42 km"
+          ],
+          [
+            "Modo 3 (Sport · offroad)",
+            "38 – 42 km/h",
+            "22.0 Wh/km",
+            "30 – 34 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "suspension-frenos-y-neumaticos-9-pulgadas",
+      "heading": "Suspensión, frenos de disco y neumáticos de 9 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "El conjunto de suspensión combina dos amortiguadores de muelle en la horquilla delantera y otros dos en el basculante trasero. Filtra correctamente baches profundos, raíces y piedras sueltas, aunque conviene ajustar la precarga si pesas menos de 65 kg para que no resulte demasiado firme.",
+        "Los neumáticos son de 9 x 3.0 pulgadas con cámara de aire y dibujo mixto (taco bajo). Su anchura aporta buen agarre en tierra, pero al llevar cámara interna son más sensibles a pinchazos por llantazo si circulas por debajo de 40 PSI. En frenada, los discos mecánicos de 120 mm cumplen bien, aunque requieren un ajuste inicial de las pinzas y revisión periódica del cableado."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena",
+      "level": 2,
+      "paragraphs": [
+        "El KuKirin G2 Pro merece mucho la pena si buscas un patinete divertido, con buena batería de 48V y doble suspensión para fincas privadas, caminos rurales, campings o países donde no exista restricción de 25 km/h y certificado VMP obligatorio. Su relación prestaciones-precio por debajo de 550 euros es excelente.",
+        "En cambio, no te lo recomendamos si necesitas un vehículo para desplazarte a diario por calles céntricas de España bajo normativa DGT (donde te expones a multas e inmovilización si no está homologado), ni si debes subirlo por escaleras con frecuencia debido a sus 26.7 kg."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar el KuKirin G2 Pro en Amazon",
+    "paragraphs": [
+      "Al tratarse de un modelo con varias revisiones anuales, verifica en la ficha del vendedor que corresponda a la versión actualizada con batería de 48V 15Ah o 15.6Ah, frenos de disco de 120 mm e intermitentes integrados. Si resides en España y tu uso será exclusivamente urbano en vía pública, valora alternativas homologadas por la DGT como el SmartGyro Speedway o el NIU KQi 300P para evitar sanciones.",
+      "Nada más desembalar el patinete, dedica 15 minutos a revisar la presión de las cámaras de 9 pulgadas (45 PSI recomendados), centrar las pinzas de freno para evitar roces en los discos y comprobar el apriete de todos los tornillos del mástil con una llave Allen y fijador de roscas azul."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El KuKirin G2 Pro está homologado por la DGT para circular en España?",
+      "answer": "La versión estándar comercializada habitualmente en Amazon supera los 25 km/h y no incluye placa ni certificado VMP de la DGT, por lo que su uso en España queda restringido a terrenos privados salvo que el vendedor ofrezca una variante específica certificada y limitada."
+    },
+    {
+      "question": "¿Cuántos kilómetros reales hace el KuKirin G2 Pro con una carga?",
+      "answer": "Con un conductor de 75 kg, hace entre 45 y 50 km a ritmos suaves de 25 km/h, y entre 32 y 38 km si circulas a máxima potencia (38-42 km/h) o por pistas de tierra con pendientes."
+    },
+    {
+      "question": "¿Es obligatorio instalar el sillín que viene en la caja?",
+      "answer": "No, el asiento es completamente desmontable mediante cuatro tornillos en la plataforma trasera. Puedes usarlo de pie como un patinete convencional o montar el sillín para recorridos largos en recintos privados."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse la batería de 748 Wh?",
+      "answer": "Con el cargador de serie de 54.6V 2A, una carga completa del 0 % al 100 % tarda entre 7 y 8 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

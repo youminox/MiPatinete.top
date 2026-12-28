@@ -1,0 +1,225 @@
+{
+  "id": 303,
+  "slug": "niu-kqi-300p-vs-segway-ninebot-f2-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "NIU KQi 300P vs Segway Ninebot F2 Pro: Suspensión Cara a Cara",
+  "metaDescription": "Comparativa directa NIU KQi 300P y Segway Ninebot F2 Pro E: autonomía real, subida de cuestas, suspensión, peso y cuál comprar en Amazon España y USA/Latam.",
+  "primaryKeyword": "niu kqi 300p vs segway f2 pro",
+  "secondaryKeywords": [
+    "niu kqi 300p",
+    "segway ninebot f2 pro e",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre NIU KQi 300P y Segway Ninebot F2 Pro E en Amazon",
+  "amazonBrandsModels": [
+    "NIU KQi 300P",
+    "Segway Ninebot F2 Pro E"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "450W / 900W (ambos 48V)",
+    "realRangeKm": "35–42 km reales",
+    "tireType": "10.5\" vs 10\" Tubeless",
+    "dgtStatus": "Ambos Homologados DGT",
+    "weightKg": "20.9 kg vs 18.5 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1456,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El NIU KQi 300P gana en absorción de baches, acelerador giratorio ergonómico, anchura de plataforma y ruedas de 10.5 pulgadas, siendo más cómodo en asfalto roto. El Segway Ninebot F2 Pro E vence en ligereza (18.5 kg frente a 20.9 kg), freno de disco de mantenimiento sencillo combinado con E-ABS, control de tracción TCS, Apple Find My y mejor relación precio-disponibilidad en Amazon España.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: NIU KQi 300P vs Segway Ninebot F2 Pro E",
+    "headers": [
+      "Especificación",
+      "NIU KQi 300P",
+      "Segway Ninebot F2 Pro E"
+    ],
+    "rows": [
+      [
+        "Potencia nominal / pico",
+        "450W nominal / 900W pico (48V)",
+        "450W nominal / 900W pico (48V / 36V sistema)"
+      ],
+      [
+        "Batería",
+        "486 Wh (48V 10.4Ah)",
+        "460 Wh (36V 12.8Ah)"
+      ],
+      [
+        "Autonomía real (25 km/h)",
+        "35–42 km",
+        "34–40 km"
+      ],
+      [
+        "Suspensión delantera",
+        "Horquilla hidráulica doble tubo (45 mm recorrido)",
+        "Horquilla de muelle (35 mm recorrido)"
+      ],
+      [
+        "Neumáticos",
+        "10.5\" x 2.5\" Tubeless autorreparables",
+        "10\" Tubeless autorreparables con gel"
+      ],
+      [
+        "Frenos",
+        "Doble disco mecánico + regenerativo",
+        "Disco delantero + E-ABS trasero"
+      ],
+      [
+        "Acelerador y extras",
+        "Acelerador de puño giratorio, intermitentes, foco Halo",
+        "Acelerador de pulgar, TCS, Apple Find My, bocina"
+      ],
+      [
+        "Peso y DGT",
+        "20.9 kg / Homologado DGT",
+        "18.5 kg / Homologado DGT"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "NIU KQi 300P",
+      "badge": "Mejor Suspensión y Ergonomía",
+      "bestFor": "Conductores que buscan máxima comodidad en asfalto roto, plataforma ancha y puño de moto",
+      "priceRange": "599–699 € / $649–$749",
+      "keySpecs": [
+        "486 Wh (48V 10.4Ah)",
+        "Motor trasero 450W nominal / 900W pico",
+        "Horquilla hidráulica delantera de 45 mm",
+        "Ruedas 10.5\" Tubeless anchas + doble freno de disco",
+        "Homologado DGT (20.9 kg)"
+      ],
+      "pros": [
+        "Horquilla hidráulica claramente más suave y progresiva que la suspensión de muelle del F2 Pro",
+        "Neumáticos de 10.5 x 2.5 pulgadas con pisada ancha y muy estable en curva",
+        "Acelerador giratorio tipo moto que evita fatiga en el pulgar en trayectos largos"
+      ],
+      "cons": [
+        "2.4 kg más pesado que el F2 Pro (20.9 kg)",
+        "Sin control de tracción TCS ni compatibilidad nativa con Apple Find My"
+      ],
+      "analysis": "El NIU KQi 300P traslada la sensación de solidez de un scooter urbano de NIU al formato VMP. Su chasis de aluminio con mástil inclinado a 75 grados y plataforma extra ancha ofrece una postura natural muy relajada, reforzada por el acelerador giratorio en el puño derecho. En marcha, la combinación de neumáticos tubeless de 10.5 pulgadas y horquilla hidráulica de 45 mm filtra mucho mejor las irregularidades secas que la horquilla de muelle del F2 Pro. Además, su batería de 48V (486 Wh) y su doble freno de disco aportan una respuesta sólida en subidas y bajadas.",
+      "queryES": "NIU KQi 300P patinete electrico DGT amazon espana",
+      "queryUS": "NIU KQi 300P electric scooter"
+    },
+    {
+      "name": "Segway Ninebot F2 Pro E",
+      "badge": "Más Ligero y Tecnológico",
+      "bestFor": "Quienes combinan patinete con escaleras o transporte y valoran TCS + Apple Find My",
+      "priceRange": "529–629 € / $599–$699",
+      "keySpecs": [
+        "460 Wh (36V 12.8Ah)",
+        "Motor trasero 450W nominal / 900W pico",
+        "Suspensión delantera de muelle (35 mm)",
+        "Ruedas 10\" Tubeless con gel antipinchazos",
+        "18.5 kg + TCS + Apple Find My + Homologado DGT"
+      ],
+      "pros": [
+        "Pesa 18.5 kg, muy manejable para tener suspensión y 460 Wh",
+        "Incluye control de tracción TCS, bocina electrónica y Apple Find My",
+        "Precio habitualmente 70–100 € más bajo en ofertas de Amazon"
+      ],
+      "cons": [
+        "Horquilla delantera de muelle más seca y ruidosa en topes que la hidráulica del NIU",
+        "Acelerador de pulgar menos ergonómico en rutas de más de 30 minutos"
+      ],
+      "analysis": "El Segway Ninebot F2 Pro E es el rey del equilibrio urbano por debajo de los 19 kg. Con 18.5 kg sobre la báscula, se siente mucho más ágil para subir un tramo de escaleras o meterlo en el coche que el KQi 300P. Su motor entrega los mismos 900W de pico y mantiene muy bien el tipo en cuestas del 15–18%, respaldado por el sistema de control de tracción TCS que evita derrapes en suelo húmedo. Aunque su horquilla delantera de muelle es más básica que la hidráulica del NIU, cumple de sobra para suavizar juntas y adoquines ligeros, y su ecosistema electrónico (Apple Find My, CodeLock y límite de carga) es superior.",
+      "queryES": "Segway Ninebot F2 Pro E homologado DGT amazon espana",
+      "queryUS": "Segway Ninebot F2 Pro electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "suspension-hidraulica-vs-muelle",
+      "heading": "Suspensión delantera: horquilla hidráulica de NIU vs muelle de Segway",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos modelos montan únicamente suspensión en el eje delantero (ninguno lleva amortiguador trasero), el funcionamiento interno marca una diferencia palpable. El NIU KQi 300P equipa una horquilla hidráulica de doble tubo con 45 mm de recorrido que controla tanto la compresión como el rebote.",
+        "El Segway Ninebot F2 Pro E utiliza una suspensión telescópica de muelle de 35 mm. Funciona bien para absorber grietas y adoquines suaves, pero ante un bache profundo o un resalto brusco tiende a rebotar con mayor sequedad. Si sumamos las ruedas más anchas de 10.5 pulgadas del NIU, el KQi 300P ofrece un confort de marcha claramente superior."
+      ]
+    },
+    {
+      "id": "motor-48v-cuestas-autonomia",
+      "heading": "Potencia en cuestas y autonomía real: 486 Wh (48V) vs 460 Wh (36V)",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel ambos declaran 450W nominales y 900W de pico, y en la práctica sus prestaciones en pendiente son muy parejas: ambos suben rampas del 15% sin desfallecer y rondan los 35–42 km de autonomía real a 25 km/h.",
+        "La ventaja técnica cae ligeramente del lado del NIU KQi 300P gracias a su batería de 48V (486 Wh), que mantiene algo mejor la entrega de par cuando la carga baja del 30%, mientras que el F2 Pro E (36V, 460 Wh) compensa con 2.4 kg menos de peso total que mover en cada subida."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si pesas más de 85 kg y tu ruta tiene varias cuestas seguidas al final del día, la arquitectura de 48V del NIU KQi 300P sufre menos caída de voltaje en el último cuarto de batería."
+      }
+    },
+    {
+      "id": "ergonomia-acelerador-frenos",
+      "heading": "Ergonomía, acelerador giratorio y sistema de frenado",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los detalles que más enamora o divide a los usuarios es el acelerador. El NIU KQi 300P incorpora un acelerador de puño giratorio (similar al de una motocicleta o scooter), mucho más cómodo para mantener velocidad constante sin cansar el dedo pulgar.",
+        "En frenos, el NIU confía en doble disco mecánico con frenada regenerativa trasera, lo que da mucha mordida en seco pero exige ajustar cables periódicamente. El Segway F2 Pro E usa un disco delantero combinado con freno electrónico trasero E-ABS, ofreciendo una frenada muy dosificable y menos piezas mecánicas que mantener en la rueda motriz."
+      ]
+    },
+    {
+      "id": "peso-plegado-portabilidad",
+      "heading": "Peso y portabilidad diaria: 18.5 kg frente a 20.9 kg",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un segundo piso sin ascensor o subes el patinete al tren de cercanías, el Segway Ninebot F2 Pro E gana por goleada. Sus 18.5 kg están en el límite razonable para transportarlo a pulso con una mano durante unos metros.",
+        "El NIU KQi 300P sube hasta los 20.9 kg y tiene una plataforma más ancha y larga. Es un patinete pensado para rodar con máxima estabilidad y guardarlo en planta baja, garaje o ascensor, no para ir cargándolo por escaleras."
+      ]
+    },
+    {
+      "id": "app-seguridad-dgt",
+      "heading": "Conectividad, antirrobo y certificación DGT",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el NIU KQi 300P como el Segway Ninebot F2 Pro E cuentan con homologación VMP de la DGT, placa identificativa, intermitentes en el manillar y neumáticos tubeless autorreparables.",
+        "Sin embargo, la app de Segway-Ninebot es más avanzada en seguridad y cuidado de batería: permite activar Apple Find My, bloquear con PIN (CodeLock), activar el control de tracción TCS y limitar la carga diaria al 85%. La app de NIU es correcta para estadísticas, bloqueo básico y modos de conducción, pero carece de Find My y TCS."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar: NIU KQi 300P o Segway Ninebot F2 Pro E",
+    "paragraphs": [
+      "Elige el NIU KQi 300P si no tienes que subir escaleras con él, buscas la mejor suspensión delantera de este rango de peso, prefieres acelerador de puño giratorio y quieres una pisada más ancha y estable sobre asfalto irregular.",
+      "Elige el Segway Ninebot F2 Pro E si necesitas mantener el peso en 18.5 kg, valoras funciones inteligentes como Apple Find My y control de tracción TCS para días húmedos, o encuentras su habitual mejor precio en Amazon España."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es más cómodo en adoquines: NIU KQi 300P o Segway F2 Pro?",
+      "answer": "El NIU KQi 300P es más cómodo gracias a su horquilla hidráulica de 45 mm de recorrido y sus neumáticos más anchos de 10.5 x 2.5 pulgadas, que absorben mejor los impactos secos que la suspensión de muelle de 35 mm del F2 Pro."
+    },
+    {
+      "question": "¿Cuál sube mejor las cuestas entre el KQi 300P y el F2 Pro?",
+      "answer": "Están muy igualados porque ambos alcanzan 900W pico. El NIU KQi 300P mantiene algo mejor la fuerza con batería baja gracias a su sistema de 48V, mientras que el F2 Pro compensa con 2.4 kg menos de peso."
+    },
+    {
+      "question": "¿Los dos modelos están homologados por la DGT en España?",
+      "answer": "Sí, tanto el NIU KQi 300P (versión europea) como el Segway Ninebot F2 Pro E cuentan con certificado VMP de la DGT, placa metálica remachada e intermitentes de serie."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el NIU KQi 300P y el 300X?",
+      "answer": "El KQi 300P monta motor de 450W/900W y batería de 486 Wh, mientras que el KQi 300X sube a 500W/1000W y batería de 608 Wh para lograr unos 10 km extra de autonomía real."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": 41,
+  "slug": "como-atar-patinete-electrico-correctamente-calle",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-antirrobo-seguridad",
+  "title": "Dónde y Cómo Atar tu Patinete Eléctrico para que No lo Roben en 10 s",
+  "metaDescription": "Guía técnica en español sobre como atar patinete electrico en la calle sin robo: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como atar patinete electrico en la calle sin robo",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como atar patinete electrico en la calle sin robo",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Acero templado >= 13 mm",
+    "realRangeKm": "Punto de anclaje: cuello o puente",
+    "tireType": "Cero holgura interior en U-Lock",
+    "dgtStatus": "Apagar NFC / App + Alarma",
+    "weightKg": "Peso candado 1,2–1,8 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1575,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para atar un patinete eléctrico en la calle sin que lo roben en segundos, pasa siempre un candado en U de acero templado (mínimo 13 mm) o unas esposas de acero laminado por una estructura cerrada del chasis —como el triángulo del cuello de dirección o el hueco entre la base y la horquilla— abrazando un aparcabicis grueso anclado al suelo. Nunca uses cables trenzados ni cadenas finas (se cortan en 3 segundos con cizalla silenciosa) y deja el mínimo espacio libre dentro del arco para impedir el uso de palancas.",
+  "comparisonTable": {
+    "caption": "Resistencia real de los sistemas antirrobo habituales en patinetes eléctricos",
+    "headers": [
+      "Tipo de candado",
+      "Grosor mínimo útil",
+      "Tiempo frente a cizalla",
+      "Tiempo frente a radial",
+      "Veredicto para vía pública"
+    ],
+    "rows": [
+      [
+        "Cable de acero trenzado",
+        "8 – 12 mm",
+        "2 – 5 segundos",
+        "1 segundo",
+        "Inútil (solo disuasorio visual)"
+      ],
+      [
+        "Candado plegable básico",
+        "5 mm láminas",
+        "20 – 45 segundos (remaches)",
+        "15 – 25 segundos",
+        "Solo paradas cortas con vigilancia"
+      ],
+      [
+        "Candado en U (U-Lock) acero templado",
+        "13 – 16 mm",
+        "Resiste cizalla manual",
+        "45 – 90 segundos (2 cortes)",
+        "Recomendado como anclaje principal"
+      ],
+      [
+        "Esposas de acero (Street Cuff)",
+        "Acero laminado reforzado",
+        "Resiste cizalla manual",
+        "35 – 60 segundos",
+        "Excelente para geometrías sin hueco"
+      ],
+      [
+        "Candado de disco + alarma 110 dB",
+        "Pasador 6 – 10 mm",
+        "Inaccesible si va al disco",
+        "20 – 30 segundos",
+        "Ideal como segundo candado disuasorio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kryptonite Evolution Mini-7",
+      "badge": "Estándar Oro U-Lock",
+      "bestFor": "Anclar el cuello del chasis a aparcabicis urbanos sin dejar holgura",
+      "priceRange": "59–79 € / $69–$89",
+      "keySpecs": [
+        "Arco de acero templado MAX-Performance de 13 mm",
+        "Doble cerrojo endurecido (requiere doble corte)",
+        "Cilindro de discos resistente a ganzúa y taladro",
+        "Nivel de seguridad Kryptonite 7/10 + cable flex 120 cm"
+      ],
+      "pros": [
+        "Tamaño compacto (8,2 x 17,8 cm) que impide meter gatos hidráulicos o palancas",
+        "Doble cierre en ambos extremos del arco: cortar un lado no basta para abrirlo",
+        "Incluye soporte para fijarlo al mástil durante la marcha"
+      ],
+      "cons": [
+        "Pesa 1,59 kg con el cable auxiliar",
+        "Su arco corto exige acercar bien el patinete a postes finos o barras de aparcabicis"
+      ],
+      "analysis": "El Kryptonite Evolution Mini-7 es la referencia práctica para asegurar patinetes urbanos en España. Sus 13 mm de acero endurecido resultan inmunes a las cizallas de mano convencionales que caben en una mochila, obligando al ladrón a usar una amoladora angular ruidosa y realizar dos cortes completos gracias a su doble cerrojo. El formato compacto Mini-7 es clave: al quedar ceñido entre el cuello del patinete y la barra metálica, no deja espacio para introducir barras de uña ni realizar torsiones.",
+      "queryES": "Kryptonite Evolution Mini 7 amazon espana",
+      "queryUS": "Kryptonite Evolution Mini 7 u lock"
+    },
+    {
+      "name": "Master Lock Street Cuff 8290",
+      "badge": "Mejor para Chasis Sin Hueco",
+      "bestFor": "Patinetes con mástil grueso y poco espacio en el puente de dirección",
+      "priceRange": "75–95 € / $79–$99",
+      "keySpecs": [
+        "Acero laminado endurecido de grado militar",
+        "Longitud total 55 cm con 9 eslabones pivotantes",
+        "Cierre por botón pulsador sin llave",
+        "Recubrimiento de vinilo antiarañazos"
+      ],
+      "pros": [
+        "Abrazadera giratoria que se adapta a cualquier cuello o tija sin necesidad de hueco interior",
+        "Sin punto de apoyo fijo para hacer palanca con el propio patinete",
+        "Se pliega por la mitad y cabe en una bolsa de manillar de 2–3 L"
+      ],
+      "cons": [
+        "Peso elevado de 1,45 kg",
+        "La cerradura requiere mantenerla lubricada con grafito o PTFE si llueve a menudo"
+      ],
+      "analysis": "Muchos patinetes modernos integran baterías anchas y carenados cerrados que impiden pasar una U rígida por el puente de dirección. El Master Lock Street Cuff 8290 resuelve ese problema físico mediante dos grilletes de acero laminado unidos por eslabones pivotantes de 55 cm. Una abrazadera se cierra firmemente sobre el cuello o la base inferior del patinete y la otra sobre la señal o aparcabicis, bloqueando cualquier intento de deslizamiento o giro del patinete.",
+      "queryES": "Master Lock Street Cuff 8290 amazon espana",
+      "queryUS": "Master Lock Street Cuff 8290"
+    }
+  ],
+  "sections": [
+    {
+      "id": "punto-de-anclaje-en-el-patinete",
+      "heading": "El punto exacto del patinete donde debes cerrar el candado",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro para no perder tu patinete en 10 segundos es anclarlo siempre a un bucle cerrado e inseparable de la estructura portante. En la mayoría de patinetes (Xiaomi, Ninebot, NIU, Cecotec), el punto más seguro es el triángulo o cuello diagonal que une la plataforma de los pies con el tubo de dirección.",
+        "Si tu modelo tiene suspensión delantera abierta o hueco en la horquilla trasera que forma un lazo cerrado sólido, también puedes aprovecharlo. Lo que nunca debes hacer es rodear simplemente el mástil recto vertical o la rueda delantera si esta se desmonta con cuatro tornillos Allen."
+      ],
+      "bullets": [
+        "Chasis con triángulo abierto (ej. Xiaomi / Segway Max): pasa la U por el hueco interior del cuello.",
+        "Chasis macizo sin hueco: usa unas esposas Street Cuff ajustadas al cuello inclinado o añade un anclaje en la base.",
+        "Nunca lo ates de forma que el candado quede apoyado en el suelo, donde un martillo o cizalla gana apoyo."
+      ]
+    },
+    {
+      "id": "donde-aparcar-y-que-mobiliario-evitar",
+      "heading": "Dónde aparcar: aparcabicis homologados frente a trampas urbanas",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve gastar 80 euros en acero templado si lo atas a un elemento fácil de burlar. Las señales de tráfico bajas permiten levantar el patinete por encima del disco superior en apenas cinco segundos. Las vallas peatonales atornilladas o las barras de hierro hueco oxidadas ceden con un simple corte o desenroscando dos tuercas.",
+        "Busca siempre aparcabicis en forma de U invertida gruesa cementados al pavimento, en zonas con tránsito peatonal constante, buena iluminación y, a poder ser, frente a escaparates o cámaras de comercios."
+      ],
+      "callout": {
+        "label": "Prueba del tirón antes de irte",
+        "text": "Antes de alejarte, tira con fuerza del aparcabicis o poste para comprobar que no está suelto en su base cementada: algunos ladrones aflojan los pernos de anclaje con antelación y los tapan con pegatinas."
+      }
+    },
+    {
+      "id": "regla-del-espacio-cero-en-u-lock",
+      "heading": "La técnica del 'espacio mínimo' contra palancas y gatos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cierres un candado en U, intenta rellenar el máximo espacio posible del interior del arco con el propio chasis del patinete y el poste. Cuanto más aire vacío quede dentro de la U, más fácil resulta introducir una palanca metálica o un pequeño gato hidráulico de botella para reventar el cuerpo de la cerradura.",
+        "Orienta siempre el bombín de la llave mirando hacia el suelo o hacia el interior de la rueda. Esta posición dificulta enormemente la introducción de ganzúas, taladros o pegamento, además de proteger el mecanismo de la lluvia."
+      ]
+    },
+    {
+      "id": "doble-capa-antirrobo-fisico-y-electronico",
+      "heading": "Estrategia de doble capa: candado físico + bloqueo electrónico",
+      "level": 2,
+      "paragraphs": [
+        "Ningún candado es indestructible frente a una amoladora a batería si el ladrón tiene tiempo ilimitado. La clave de la seguridad urbana es multiplicar el tiempo y el ruido necesarios para que el robo deje de ser rentable.",
+        "Combina tu U-Lock principal con una alarma de vibración de 110 dB escondida bajo la base o un candado de disco con sirena en la rueda trasera. Además, activa siempre el bloqueo electrónico desde la app oficial o mediante tarjeta NFC: aunque consigan llevárselo, no podrán encenderlo ni revenderlo con facilidad."
+      ],
+      "bullets": [
+        "Capa 1: U-Lock o Street Cuff al cuello del chasis + aparcabicis.",
+        "Capa 2: Alarma de vibración oculta o candado de disco en rueda trasera.",
+        "Capa 3: Bloqueo por app/NFC + localizador GPS o AirTag camuflado dentro del mástil."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-paradas-cortas",
+      "heading": "El mito de los 'solo entro dos minutos a por el pan'",
+      "level": 2,
+      "paragraphs": [
+        "Más de la mitad de los robos de patinetes eléctricos en ciudades españolas ocurren en paradas de menos de cinco minutos frente a farmacias, panaderías o supermercados, confiando únicamente en el bloqueo electrónico de la app o en un cable fino de 10 euros.",
+        "Un patinete bloqueado por software pesa entre 15 y 20 kg: cualquier persona puede cogerlo en brazos, meterlo en una furgoneta o simplemente irse empujándolo como un patinete sin motor. Si pierdes contacto visual directo durante más de 10 segundos, átalo siempre con acero templado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué candado comprar según tu rutina diaria",
+    "paragraphs": [
+      "Invierte en seguridad aproximadamente el 10% del valor de tu patinete. Si conduces un VMP de 450–600 €, un candado de 15 € es un regalo para los ladrones; apunta a modelos certificados Sold Secure Silver o Gold (o nivel 7/10 en adelante) de marcas contrastadas como Kryptonite, Abus o Master Lock.",
+      "Si tu trayecto incluye paradas rápidas de 10–15 minutos en zonas comerciales, unas esposas Master Lock Street Cuff o un Kryptonite Evolution Mini-7 combinados con una alarma de 110 dB disuadirán al 99% de los ladrones oportunistas. Para estancias de varias horas en estaciones o campus, añade siempre un segundo candado de distinto tipo (por ejemplo, disco + U-Lock) para obligar a usar dos herramientas diferentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el bloqueo por Bluetooth de la app de Xiaomi o Segway para dejarlo sin candado?",
+      "answer": "No. El bloqueo electrónico solo frena ligeramente el motor eléctrico y pita si lo mueven, pero cualquiera puede levantar los 16–20 kg del patinete y llevárselo caminando o cargarlo en un coche en menos de cinco segundos."
+    },
+    {
+      "question": "¿Puedo atar el patinete por el radio de la rueda?",
+      "answer": "No es recomendable. La rueda trasera o delantera puede desmontarse con herramientas básicas en un par de minutos dejando el resto del patinete libre, o bien el ladrón puede doblar la llanta si es fina. Ata siempre el cuadro o cuello estructural."
+    },
+    {
+      "question": "¿Cuál es la mejor hora y lugar para evitar robos en la calle?",
+      "answer": "Aparca siempre a plena vista en aceras anchas con paso constante de peatones, frente a cristaleras de cafeterías o supermercados, y evita callejones oscuros o aparcamientos aislados donde un ladrón pueda usar una radial durante 40 segundos sin llamar la atención."
+    },
+    {
+      "question": "¿Merece la pena esconder un AirTag o localizador GPS dentro del patinete?",
+      "answer": "Sí, como complemento tras el robo. Colócalo dentro de la tapa inferior del deck o en el interior del tubo del mástil (donde no haya interferencias completas de metal cerrado) para poder localizar el vehículo junto a la policía si superan el candado físico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-antirrobo-patinete-electrico",
+    "mejores-alarmas-localizadores-gps-patinete",
+    "candado-kryptonite-evolution-mini-7",
+    "candado-master-lock-street-cuff",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

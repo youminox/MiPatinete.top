@@ -1,0 +1,205 @@
+{
+  "id": 229,
+  "slug": "cuando-cambiar-pastillas-freno-purgar-hidraulicos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Cuándo Cambiar las Pastillas de Freno y Cómo Purgar Frenos Hidráulicos",
+  "metaDescription": "Guía técnica en español sobre como cambiar pastillas freno patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como cambiar pastillas freno patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como cambiar pastillas freno patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Grosor mín. ferodo 0.8–1.0 mm",
+    "realRangeKm": "Revisión cada 500 km",
+    "tireType": "Pastillas resina / semi-metálicas",
+    "dgtStatus": "Seguridad crítica VMP",
+    "weightKg": "Aceite mineral (NUTT / ZOOM)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1319,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes cambiar las pastillas de freno de un patinete eléctrico cuando el espesor del material de fricción (ferodo) baje de 0,8 a 1 mm, antes de que la placa metálica raye el disco, o si chirrían y pierden mordida por contaminación de aceite. En frenos hidráulicos (NUTT, ZOOM o Logan), si la maneta se hunde hasta el puño con tacto esponjoso tras comprobar que hay pastilla suficiente, toca purgar el circuito con aceite mineral para eliminar burbujas de aire.",
+  "comparisonTable": {
+    "caption": "Síntomas de mantenimiento en frenos de patinete eléctrico y solución exacta",
+    "headers": [
+      "Síntoma observado",
+      "Causa probable",
+      "Solución técnica",
+      "Urgencia"
+    ],
+    "rows": [
+      [
+        "Ruido metálico abrasivo al frenar",
+        "Ferodo agotado (< 0,5 mm); roza el metal",
+        "Sustituir pastillas de inmediato (y disco si está rayado)",
+        "Crítica (inmediata)"
+      ],
+      [
+        "Maneta dura pero el patinete no frena y chirría agudo",
+        "Pastillas cristalizadas o contaminadas con grasa/agua",
+        "Lijar suave o cambiar pastillas + limpiar disco con alcohol isopropílico",
+        "Alta"
+      ],
+      [
+        "Maneta esponjosa que toca el puño (freno hidráulico)",
+        "Aire en el latiguillo o falta de fluido",
+        "Purgado del circuito con kit de jeringas y aceite mineral",
+        "Alta"
+      ],
+      [
+        "Recorrido largo en freno de disco mecánico",
+        "Desgaste normal de pastilla o estiramiento de cable",
+        "Acercar pastilla fija y tensar cable desde pinza/maneta",
+        "Media"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Freno Tambor Sin Purgado",
+      "bestFor": "Quienes prefieren olvidarse de cambiar pastillas y purgar circuitos en ciudad",
+      "priceRange": "499–549 € / $529–$589",
+      "keySpecs": [
+        "Freno de tambor delantero sellado",
+        "Freno E-ABS regenerativo trasero",
+        "400W nominal / 1000W pico",
+        "Ruedas 10\" Tubeless"
+      ],
+      "pros": [
+        "El tambor sellado protege las zapatas de lluvia, barro y polvo durante miles de kilómetros",
+        "Cero riesgo de doblar un disco en bordillos o aparcamientos"
+      ],
+      "cons": [
+        "Menor potencia bruta en descensos largos a alta velocidad que un hidráulico doble",
+        "Ajuste más sencillo mediante tuerca en el cable"
+      ],
+      "analysis": "Si vienes de sufrir desajustes constantes en frenos de disco mecánicos económicos o no quieres lidiar con purgados hidráulicos, el Xiaomi Electric Scooter 4 Pro (2nd Gen) apuesta por la combinación más práctica en patinetes urbanos de 25 km/h: freno de tambor delantero sellado más E-ABS trasero. Al ir cerrado contra la suciedad de la calzada, las zapatas internas duran fácilmente entre 2.500 y 4.000 km sin perder eficacia bajo la lluvia.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Kit de Purgado Frenos Hidráulicos + Aceite Mineral (ZOOM / NUTT)",
+      "badge": "Herramienta Esencial Hidráulicos",
+      "bestFor": "Propietarios de patinetes potentes con pinzas hidráulicas NUTT, ZOOM o Logan",
+      "priceRange": "18–26 € / $19–$29",
+      "keySpecs": [
+        "Embudo para maneta + jeringa de purgado",
+        "Adaptadores metálicos M5/M6 compatibles ZOOM y NUTT",
+        "Bote de aceite mineral rojo/azul (no DOT)",
+        "Bloque separador de pistones"
+      ],
+      "pros": [
+        "Devuelve el tacto firme en 15 minutos sin pagar mano de obra en taller",
+        "Permite hacer sangrado rápido desde la maneta con el embudo"
+      ],
+      "cons": [
+        "Requiere trabajar con cuidado para no manchar el disco ni las pastillas con aceite"
+      ],
+      "analysis": "Tener un kit específico de purgado con aceite mineral en casa ahorra visitas frecuentes al taller en patinetes de gama media-alta. La mayoría de frenos hidráulicos montados en VMP (como NUTT, ZOOM HB-876 o XOD) utilizan aceite mineral, nunca líquido DOT de coche o moto. Un simple sangrado superior con el embudo elimina las microburbujas tras un cambio de pastillas o una caída.",
+      "queryES": "kit purgado frenos hidraulicos aceite mineral zoom nutt amazon espana",
+      "queryUS": "hydraulic brake bleed kit mineral oil scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-cambiar-pastillas-freno",
+      "heading": "Cuándo cambiar las pastillas de freno: señales visuales y acústicas",
+      "level": 2,
+      "paragraphs": [
+        "En un patinete eléctrico urbano con ruedas pequeñas de 8,5 o 10 pulgadas, el disco gira más revoluciones por kilómetro que en una bicicleta y va muy cerca del suelo, expuesto a arena, agua y sal de invierno. Conviene inspeccionar las pastillas con una linterna cada 400–500 km.",
+        "El límite de seguridad está en 0,8 a 1 mm de espesor útil del ferodo (la capa rugosa pegada a la placa metálica). Si apuras hasta llegar al metal, escucharás un raspado metálico seco y en pocas frenadas rayarás el disco de acero, obligándote a cambiar también el rotor."
+      ],
+      "bullets": [
+        "Pastillas de resina (orgánicas): más silenciosas y progresivas, duran unos 600–1.000 km.",
+        "Pastillas semi-metálicas: resisten mejor lluvia y bajadas largas, duran 1.000–1.500 km pero desgastan algo más el disco."
+      ]
+    },
+    {
+      "id": "como-cambiar-pastillas-paso-a-paso",
+      "heading": "Cómo cambiar las pastillas paso a paso sin dañar los pistones",
+      "level": 2,
+      "paragraphs": [
+        "1. Desmonta la pinza de freno quitando los dos tornillos Allen de fijación al soporte (o saca el pasador/clip superior si tu pinza permite extraerlas por arriba). 2. Retira las pastillas viejas junto con el muelle separador metálico.",
+        "3. Antes de meter las nuevas (que son mucho más gruesas), empuja los pistones hacia el interior de la pinza usando un desmontable de plástico ancho —nunca un destornillador metálico directamente sobre pistones cerámicos o de aluminio—. 4. Coloca las pastillas nuevas con su muelle, atornilla la pinza y céntrala apretando la maneta mientras aprietas los tornillos."
+      ],
+      "callout": {
+        "label": "Precaución Crítica",
+        "text": "Si tu freno es hidráulico, jamás aprietes la maneta sin las pastillas y el disco (o un separador plástico) colocados entre medias: los pistones saldrán demasiado y perderás aceite."
+      }
+    },
+    {
+      "id": "como-saber-si-necesitas-purgar-hidraulicos",
+      "heading": "Cómo saber si tus frenos hidráulicos necesitan purgado",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios confunden unas pastillas gastadas con falta de purgado. Si ves que la maneta tiene cada vez más recorrido pero al apretar fuerte sigue teniendo tacto sólido, revisa primero el grosor de las pastillas y gira el pequeño tornillo de alcance de la maneta.",
+        "En cambio, si la maneta se siente blanda, elástica o 'esponjosa', mejora momentáneamente si la bombeas tres veces seguidas, o se hunde hasta tocar el puño después de haber tumbado el patinete en el maletero, hay aire dentro del circuito hidráulico y es obligatorio purgar."
+      ]
+    },
+    {
+      "id": "proceso-purgado-aceite-mineral",
+      "heading": "Cómo purgar frenos hidráulicos de patinete con seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero es confirmar qué fluido usa tu pinza: el 95 % de los frenos hidráulicos de patinete (NUTT, ZOOM, Logan, Shimano) funcionan con aceite mineral. Usar líquido DOT 4 o DOT 5.1 destruirá las juntas tóricas internas en cuestión de días.",
+        "Para un purgado completo: retira las pastillas para no contaminarlas y pon un bloque separador entre los pistones; coloca la maneta en horizontal y enrosca el embudo con un poco de aceite mineral; conecta la jeringa cargada sin burbujas al puerto de purga inferior de la pinza, abre un cuarto de vuelta el tornillo y empuja el aceite suave hacia arriba hasta que dejen de salir burbujas por el embudo. Cierra abajo, bombea la maneta para sacar microburbujas y tapa arriba."
+      ]
+    },
+    {
+      "id": "rodaje-pastillas-nuevas-y-limpieza-disco",
+      "heading": "Rodaje obligatorio de pastillas nuevas y limpieza del disco",
+      "level": 2,
+      "paragraphs": [
+        "Unas pastillas recién estrenadas no frenan al 100 % en el primer metro. Necesitan transferir una fina capa uniforme de material al rotor. Busca una recta despejada y realiza entre 10 y 15 frenadas suaves de 20 km/h a 5 km/h sin llegar a bloquear la rueda ni detenerte por completo.",
+        "Si alguna vez salpica aceite o lubricante de cadena sobre el disco, limpia el rotor inmediatamente con alcohol isopropílico o limpiador específico de frenos y un papel limpio; nunca toques la pista de frenado con los dedos desnudos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué repuestos tener siempre en casa",
+    "paragraphs": [
+      "Tener un par de juegos de pastillas de repuesto compatibles con tu pinza (cuestan entre 6 y 12 € el par en Amazon) evita quedarte sin patinete o arruinar el disco un domingo.",
+      "Si llevas frenos hidráulicos, añade un bote pequeño de aceite mineral compatible y un embudo de purgado: el mantenimiento preventivo te llevará menos de veinte minutos cada año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar líquido de frenos DOT 4 de coche en mi patinete?",
+      "answer": "Solo si en la tapa de la maneta pone explícitamente 'Use DOT 4'. En la inmensa mayoría de patinetes (ZOOM, NUTT, XOD, Logan) el sistema funciona con aceite mineral; echar líquido DOT corroerá los retenes y provocará fugas."
+    },
+    {
+      "question": "¿Por qué chirrían mis pastillas nuevas si el disco está limpio?",
+      "answer": "Suele ocurrir por falta de rodaje inicial o porque la pinza está ligeramente desalineada respecto al disco. Afloja un poco los dos tornillos de la pinza, mantén apretada la maneta de freno para que se autocentre y vuelve a apretar los tornillos alternando poco a poco."
+    },
+    {
+      "question": "¿Cuánto cuesta cambiar pastillas o purgar frenos en un taller VMP?",
+      "answer": "En España el cambio de pastillas suele costar entre 15 y 25 € por eje (material incluido), mientras que un purgado completo de freno hidráulico ronda los 25 a 40 € por circuito."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "como-ajustar-freno-tambor-delantero-ninebot-niu",
+    "como-ajustar-freno-disco-mecanico-roza-no-frena",
+    "seguridad-cargar-bateria-patinete-casa-incendios",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

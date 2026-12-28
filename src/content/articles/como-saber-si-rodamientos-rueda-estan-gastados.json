@@ -1,0 +1,225 @@
+{
+  "id": 243,
+  "slug": "como-saber-si-rodamientos-rueda-estan-gastados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Cómo Detectar Rodamientos de Rueda Oxidados y Cambiarlos Paso a Paso",
+  "metaDescription": "Guía técnica en español sobre como cambiar rodamientos rueda patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como cambiar rodamientos rueda patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como cambiar rodamientos rueda patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Rodamientos 6001-2RS / 608-2RS",
+    "realRangeKm": "Vida útil 3,000–6,000 km",
+    "tireType": "Sellado goma doble (2RS)",
+    "dgtStatus": "Mantenimiento VMP",
+    "weightKg": "0.02 kg c/u"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1658,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sabrás que los rodamientos de tu patinete eléctrico están oxidados o gastados si al girar la rueda en vacío escuchas un roce metálico arenoso, notas vibración en el eje al apoyar el dedo sobre la horquilla o detectas holgura lateral al mover la rueda con la mano. Para cambiarlos necesitas extraer el eje, golpear con un botador desde el lado opuesto y montar rodamientos nuevos con doble sello de goma (2RS, tipo SKF 6001-2RS o 608-2RS) asentándolos siempre por la pista exterior.",
+  "comparisonTable": {
+    "caption": "Referencias habituales de rodamientos y síntomas de desgaste en patinetes eléctricos",
+    "headers": [
+      "Referencia rodamiento",
+      "Medidas (Int x Ext x Ancho)",
+      "Ubicación habitual",
+      "Síntoma principal de fallo",
+      "Sello recomendado"
+    ],
+    "rows": [
+      [
+        "6001-2RS",
+        "12 x 28 x 8 mm",
+        "Motor delantero/trasero Xiaomi y Ninebot",
+        "Zumbido continuo y frenado del motor",
+        "2RS (doble goma)"
+      ],
+      [
+        "6002-2RS",
+        "15 x 32 x 9 mm",
+        "Motores de 500W–1000W (Cecotec, SmartGyro)",
+        "Holgura axial y crujido bajo carga",
+        "2RS (doble goma)"
+      ],
+      [
+        "608-2RS",
+        "8 x 22 x 7 mm",
+        "Rueda libre (sin motor) en modelos ligeros",
+        "Chirrido agudo y bloqueo tras lluvia",
+        "2RS (doble goma)"
+      ],
+      [
+        "6000-2RS",
+        "10 x 26 x 8 mm",
+        "Rueda trasera libre Xiaomi M365/1S/Pro",
+        "Roce arenoso al girar en el aire",
+        "2RS (doble goma)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Mejor Sellado Urbano",
+      "bestFor": "Conductores que buscan un VMP homologado DGT con mejor protección contra humedad en ejes",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Motor trasero 400W nominales / 1000W pico con sellado mejorado",
+        "Batería 468 Wh (48V 9.75Ah) con autonomía real de 40–48 km",
+        "Neumáticos de 10 pulgadas tubeless de 60 mm de ancho",
+        "Freno delantero de tambor + E-ABS trasero y certificado DGT"
+      ],
+      "pros": [
+        "Freno de tambor delantero sellado que protege mejor el buje frente a agua y polvo",
+        "Arquitectura de 48V con excelente respuesta en pendientes urbanas",
+        "Neumáticos anchos que reducen vibraciones transmitidas a los rodamientos"
+      ],
+      "cons": [
+        "Peso de 19 kg menos cómodo para subir escaleras sin ascensor",
+        "No incluye suspensión mecánica adicional"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) resuelve dos puntos críticos que castigaban los rodamientos en generaciones anteriores: incorpora neumáticos de 10 pulgadas tubeless que filtran mejor los impactos secos y traslada el motor a la rueda trasera mientras protege el buje delantero con un freno de tambor cerrado. Este diseño reduce la entrada directa de salpicaduras y arena hacia las pistas de rodadura, alargando la vida útil de los rodamientos 6001-2RS incluso en inviernos húmedos.",
+      "queryES": "xiaomi electric scooter 4 pro 2nd gen amazon espana",
+      "queryUS": "xiaomi electric scooter 4 pro 2nd gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Complemento Esencial",
+      "bestFor": "Mantener la presión exacta de los neumáticos y evitar golpes secos sobre los rodamientos",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Sensor digital con precisión de ±1 PSI hasta 150 PSI",
+        "Boquilla de liberación rápida para no perder aire al desconectar",
+        "Batería interna recargable por USB-C con 25 % más velocidad de inflado",
+        "Modos preconfigurados incluyendo modo patinete eléctrico"
+      ],
+      "pros": [
+        "Evita rodar bajo de presión, principal causa de golpes que marcan los rodamientos",
+        "Cabe en cualquier mochila o bolso de manillar",
+        "Parada automática exacta al alcanzar los PSI programados"
+      ],
+      "cons": [
+        "La manguera se calienta ligeramente tras inflar varias ruedas seguidas",
+        "En válvulas traseras muy metidas en el motor requiere el adaptador extensor"
+      ],
+      "analysis": "Aunque parezca un accesorio de neumáticos, el Xiaomi Portable Electric Air Compressor 2 protege directamente la salud de los rodamientos del eje. Circular con 25 PSI en lugar de 48 PSI hace que cada bache golpee la llanta casi en seco, transmitiendo impactos radiales que marcan las bolas de acero de los rodamientos. Mantener la presión exacta cada 15 días alarga tanto la vida de la cubierta como la del buje.",
+      "queryES": "xiaomi portable electric air compressor 2 amazon espana",
+      "queryUS": "xiaomi portable electric air compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuatro-pruebas-rapidas-diagnostico",
+      "heading": "Las 4 pruebas rápidas para detectar rodamientos gastados u oxidados",
+      "level": 2,
+      "paragraphs": [
+        "Un rodamiento en buen estado gira en silencio absoluto y sin saltos. Cuando el agua de lluvia o el lavado a presión supera el retén lateral, la grasa interna se emulsiona y aparece óxido en las pistas de acero. Antes de desmontar nada, realiza estas cuatro comprobaciones con el patinete apoyado en un taburete para dejar las ruedas en el aire.",
+        "Primero, gira la rueda lentamente con la mano mientras apoyas la yema del dedo en la horquilla: si sientes una microvibración rugosa o clics regulares, las bolas han perdido su esfericidad. Segundo, sujeta el neumático por arriba y por abajo e intenta balancearlo lateralmente; cualquier juego o claqueteo indica desgaste interno. Tercero, escucha si hay un zumbido agudo a partir de 15 km/h que desaparece al frenar ligeramente. Cuarto, comprueba si la rueda se frena sola en menos de tres vueltas tras darle impulso."
+      ],
+      "bullets": [
+        "Sonido arenoso al girar en vacío = suciedad o inicio de oxidación",
+        "Holgura lateral al empujar la llanta = pistas deformadas o jaula rota",
+        "Frenado prematuro en rueda libre = grasa seca o bolas gripadas",
+        "Manchas de óxido marrón alrededor del eje = entrada de agua confirmada"
+      ]
+    },
+    {
+      "id": "por-que-se-estropean-los-rodamientos",
+      "heading": "Por qué se oxidan antes de tiempo: agua, lavado a presión y ruedas macizas",
+      "level": 2,
+      "paragraphs": [
+        "El enemigo número uno de los rodamientos en un VMP es la lanza de agua a presión de los lavaderos de coches. Muchos patinetes salen de fábrica con rodamientos de sellado básico tipo ZZ (chapa metálica con una pequeña rendija) en lugar de 2RS (labio de goma hermético). El chorro a presión atraviesa esa rendija, lava la grasa de litio y deja el acero desnudo frente a la humedad.",
+        "El segundo factor es montar ruedas macizas o circular con la presión por debajo de 30 PSI. Las sacudidas secas generan micro-hendiduras en la pista exterior (fenómeno conocido como falso brinelling), haciendo que el rodamiento empiece a zumbar aunque no tenga ni una gota de óxido."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca laves el patinete con manguera a presión apuntando al eje de las ruedas. Limpia el buje con un paño húmedo y aplica una fina película de grasa marina o PTFE en el exterior del retén para crear una barrera hidrófuga."
+      }
+    },
+    {
+      "id": "diferencia-2rs-vs-zz-skf",
+      "heading": "Qué rodamiento comprar: 2RS frente a ZZ y marcas fiables",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar repuestos verás dos terminaciones principales tras el código numérico (como 6001 o 608): ZZ y 2RS. Los rodamientos ZZ montan escudos metálicos sin contacto; giran muy sueltos pero no bloquean el agua ni el polvo fino. Para un patinete eléctrico urbano debes elegir siempre la versión 2RS, equipada con doble sello de goma nitrílica en contacto con la pista interior.",
+        "Invertir 8 o 12 € en rodamientos de marcas industriales como SKF, FAG, NTN o NSK en lugar de lotes genéricos sin marca multiplica por tres la durabilidad. Asegúrate de comprobar la referencia grabada en el sello viejo o mide con calibre el diámetro interior, exterior y grosor antes de pedir."
+      ]
+    },
+    {
+      "id": "paso-a-paso-como-cambiar-rodamientos",
+      "heading": "Cómo cambiar los rodamientos paso a paso sin dañar la tapa del motor",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar rodamientos en una rueda libre trasera es sencillo: retira los embellecedores plásticos, suelta las tuercas del eje, extrae el disco de freno si estorba y golpea suavemente desde el lado contrario con un botador cilíndrico apoyado en la pista interior del rodamiento viejo hasta que salga.",
+        "En la rueda motora el proceso exige más cuidado porque el cable de alimentación sale por un extremo del eje. Marca con rotulador la posición de la tapa lateral del motor respecto al aro, retira los tornillos Torx o Allen perimetrales y extrae el estator de cobre con cuidado de no pellizcar los sensores Hall. Una vez fuera los rodamientos viejos, limpia el alojamiento con alcohol isopropílico."
+      ],
+      "bullets": [
+        "Paso 1: Desconecta la batería o asegúrate de que el patinete esté apagado",
+        "Paso 2: Usa un botador o vaso de carraca del diámetro exacto de la pista exterior al instalar el nuevo",
+        "Paso 3: NUNCA golpees la pista interior ni las tapas de goma al meter un rodamiento nuevo",
+        "Paso 4: Sella la tapa del motor con un cordón fino de silicona negra neutra si llevaba junta"
+      ]
+    },
+    {
+      "id": "errores-frecuentes-montaje",
+      "heading": "Errores críticos al montar rodamientos nuevos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en reparaciones caseras es empujar el rodamiento nuevo golpeando el aro interior con un martillo. Esa fuerza axial se transmite a través de las bolas de acero y marca las pistas nuevas antes siquiera de rodar un metro, dejándolo igual de ruidoso que el viejo.",
+        "Utiliza siempre un vaso de llave de carraca que coincida exactamente con el diámetro del aro exterior (por ejemplo, un vaso de 21 mm o 22 mm para un 6001) o prensa con un tornillo pasante y arandelas anchas. Si metes el rodamiento nuevo en el congelador durante 30 minutos antes del montaje, el metal se contraerá unas micras y entrará mucho más suave en su alojamiento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo cambiar solo los rodamientos y cuándo revisar el conjunto de rueda",
+    "paragraphs": [
+      "Si el eje de acero no presenta surcos profundos y la llanta no tiene golpes, sustituir los dos rodamientos de la rueda cuesta menos de 15 € en piezas y devuelve el silencio y la suavidad original al patinete. Aprovecha la operación para revisar también el estado de las pastillas de freno y la alineación del disco.",
+      "Por el contrario, si el rodamiento se gripó por completo y giró solidario desgastando el alojamiento de aluminio de la tapa del motor, tendrás holgura permanente aunque pongas un rodamiento nuevo; en ese caso necesitarás fijador de rodamientos tipo Loctite 603 o sustituir la tapa lateral."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta cambiar los rodamientos de un patinete eléctrico en taller?",
+      "answer": "En un taller especializado en VMP en España suele costar entre 25 y 45 € en rueda libre y entre 45 y 70 € en rueda motora debido al desmontaje del motor y sellado de la tapa."
+    },
+    {
+      "question": "¿Puedo echar WD-40 a un rodamiento que hace ruido para arreglarlo?",
+      "answer": "No es recomendable. El WD-40 multiusos es un limpiador y desplazador de humedad, no una grasa consistente; disolverá la poca grasa interna que quede y el rodamiento se gripará más rápido a los pocos días."
+    },
+    {
+      "question": "¿Cada cuántos kilómetros hay que cambiar los rodamientos de un patinete?",
+      "answer": "Con rodamientos 2RS de buena calidad y evitando charcos profundos o lavado a presión, suelen durar entre 3,000 y 6,000 km sin problemas."
+    },
+    {
+      "question": "¿Qué rodamientos lleva el Xiaomi M365, 1S y Pro 2?",
+      "answer": "En la rueda trasera libre suelen montar dos rodamientos 6000-2RS (10x26x8 mm) o 608-2RS según versión/lote, mientras que la rueda motora delantera monta dos 6001-2RS (12x28x8 mm)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "como-quitar-holgura-crujidos-mastil-plegado",
+    "cuando-cambiar-pastillas-freno-purgar-hidraulicos",
+    "como-ajustar-freno-tambor-delantero-ninebot-niu",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

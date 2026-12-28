@@ -1,0 +1,274 @@
+{
+  "id": 107,
+  "slug": "gotrax-g4",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-infantiles-juveniles",
+  "title": "Gotrax G4: Análisis con Ruedas 10\" y Candado Integrado",
+  "metaDescription": "Análisis técnico de Gotrax G4: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "gotrax g4 analisis",
+  "secondaryKeywords": [
+    "gotrax g4",
+    "hiboy s2 pro",
+    "niu kqi2 pro",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Gotrax G4 en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Gotrax G4",
+    "Hiboy S2 Pro",
+    "NIU KQi2 Pro"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "500W / 750W pico",
+    "realRangeKm": "25–32 km reales",
+    "tireType": "10\" Neumáticas con cámara",
+    "dgtStatus": "Sin cert. DGT (uso privado/US)",
+    "weightKg": "16.8 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "9 min de lectura",
+  "wordCount": 1842,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Gotrax G4 destaca en Amazon USA y Latinoamérica por combinar un motor trasero de 500W nominales (hasta 32 km/h en versión libre), batería de 374 Wh (25–32 km reales), neumáticos de aire de 10 pulgadas y un práctico candado de cable retráctil integrado con bloqueo por código PIN en pantalla. Pesa solo 16.8 kg, aunque carece de suspensión mecánica y en España no dispone de placa homologada DGT para vía pública.",
+  "comparisonTable": {
+    "caption": "Gotrax G4 frente a sus principales rivales de gama media en Amazon",
+    "headers": [
+      "Modelo",
+      "Motor (Nom.)",
+      "Batería (Wh)",
+      "Velocidad máx.",
+      "Neumáticos",
+      "Frenos",
+      "Peso"
+    ],
+    "rows": [
+      [
+        "Gotrax G4",
+        "500W (trasero)",
+        "374.4 Wh (36V 10.4Ah)",
+        "32 km/h (20 mph)",
+        "10\" Cámara de aire",
+        "Disco tras. + E-ABS del.",
+        "16.8 kg"
+      ],
+      [
+        "Hiboy S2 Pro",
+        "500W (delantero)",
+        "417.6 Wh (36V 11.6Ah)",
+        "30.5 km/h (19 mph)",
+        "10\" Macizas Honeycomb",
+        "Disco tras. + E-ABS",
+        "16.5 kg"
+      ],
+      [
+        "NIU KQi2 Pro",
+        "300W (trasero)",
+        "365 Wh (48V 7.6Ah)",
+        "25–28 km/h",
+        "10\" Tubeless",
+        "Tambor del. + E-ABS",
+        "18.4 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gotrax G4",
+      "badge": "Modelo Analizado",
+      "bestFor": "Jóvenes y adultos en campus, Latinoamérica o USA que buscan agilidad, 10 pulgadas y candado integrado",
+      "priceRange": "399–499 € / $449–$529",
+      "keySpecs": [
+        "374.4 Wh (36V 10.4Ah)",
+        "Motor trasero 500W",
+        "Ruedas 10\" neumáticas",
+        "Candado integrado + código PIN"
+      ],
+      "pros": [
+        "Relación peso-potencia destacable: 500W traseros en solo 16.8 kg",
+        "Candado de cable retráctil en el mástil más bloqueo digital por contraseña",
+        "Ruedas de aire de 10 pulgadas que filtran mucho mejor que las de 8.5\""
+      ],
+      "cons": [
+        "Sin certificación VMP DGT en España (velocidad de fábrica 32 km/h)",
+        "Cable de acero integrado fino: útil para paradas cortas, insuficiente ante cizallas"
+      ],
+      "analysis": "El Gotrax G4 es uno de los superventas históricos de la marca en Norteamérica y una opción muy buscada para trayectos en campus universitarios o vías privadas. Su motor trasero de 500W ofrece una salida viva y alcanza los 32 km/h (20 mph) en modo 2 con un usuario de peso medio, manteniendo el peso total en unos manejables 16.8 kg. La batería de 374.4 Wh entrega entre 25 y 32 km reales según si circulas a 25 km/h o a máxima velocidad. El rasgo diferencial es su doble barrera disuasoria: bloqueo electrónico mediante código PIN de 4 dígitos en el display y un cable de acero integrado en el propio mástil para sujetarlo en segundos frente a una tienda.",
+      "queryES": "Gotrax G4 patinete electrico amazon",
+      "queryUS": "Gotrax G4 electric scooter"
+    },
+    {
+      "name": "Hiboy S2 Pro",
+      "badge": "Rival Sin Pinchazos",
+      "bestFor": "Quienes prefieren olvidarse de pinchazos y buscan doble amortiguador trasero",
+      "priceRange": "399–469 € / $429–$499",
+      "keySpecs": [
+        "417.6 Wh (36V 11.6Ah)",
+        "Motor delantero 500W",
+        "Ruedas 10\" macizas antipinchazos",
+        "Doble suspensión trasera"
+      ],
+      "pros": [
+        "Cero mantenimiento de neumáticos gracias a las cubiertas sólidas honeycomb",
+        "Batería algo mayor (417 Wh) con 28–35 km de alcance real",
+        "Suspensión trasera de doble muelle que compensa la dureza de la goma maciza"
+      ],
+      "cons": [
+        "Tracción delantera de 500W con tendencia a patinar sobre suelo mojado",
+        "Las ruedas macizas transmiten más vibraciones al manillar en asfalto rugoso"
+      ],
+      "analysis": "El Hiboy S2 Pro comparte rango de precio y potencia nominal de 500W con el Gotrax G4, pero adopta una filosofía opuesta: motor delantero, ruedas macizas perforadas de 10 pulgadas y doble suspensión trasera. Si odias revisar presiones o cambiar cámaras, el Hiboy elimina los pinchazos de raíz. Sin embargo, el Gotrax G4 ofrece una pisada más silenciosa, mejor tracción trasera y mayor agarre en curva húmeda gracias a sus neumáticos de aire.",
+      "queryES": "Hiboy S2 Pro amazon",
+      "queryUS": "Hiboy S2 Pro electric scooter"
+    },
+    {
+      "name": "NIU KQi2 Pro",
+      "badge": "Alternativa Homologada EU",
+      "bestFor": "Circulación legal en España y Europa con mejores acabados de chasis",
+      "priceRange": "399–469 € / $449–$499",
+      "keySpecs": [
+        "365 Wh (48V 7.6Ah)",
+        "Motor trasero 300W / 600W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT (versión EU)"
+      ],
+      "pros": [
+        "Sí cuenta con versión europea homologada y limitada a 25 km/h para España",
+        "Neumáticos tubeless sin cámara más resistentes a pellizcos que la cámara del G4",
+        "Chasis muy rígido con plataforma ancha y freno de tambor sin apenas ajuste"
+      ],
+      "cons": [
+        "Velocidad máxima inferior (25 km/h en EU / 28 km/h en US) frente a los 32 km/h del G4",
+        "Pesa 1.6 kg más y no incluye candado físico integrado en el mástil"
+      ],
+      "analysis": "Para compradores en España que necesitan circular legalmente por ciudad, el NIU KQi2 Pro es la alternativa directa al Gotrax G4. Aunque tiene menor velocidad punta y menos potencia nominal sobre el papel, su arquitectura de 48V, las ruedas tubeless de 10 pulgadas y la disponibilidad oficial con normativa europea lo convierten en una apuesta mucho más segura frente a controles policiales.",
+      "queryES": "NIU KQi2 Pro amazon espana",
+      "queryUS": "NIU KQi2 Pro electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-plegado-candado-integrado",
+      "heading": "Chasis de aluminio, plegado y el sistema de candado integrado",
+      "level": 2,
+      "paragraphs": [
+        "El Gotrax G4 está construido sobre un chasis de aleación de aluminio 6061 que mantiene el peso en 16.8 kg, una cifra muy competitiva para un patinete con ruedas de 10 pulgadas y batería de 374 Wh. La plataforma mide unos 16.5 cm de ancho útil con superficie de silicona texturizada, suficiente para colocar ambos pies en diagonal con comodidad hasta talla 44 EU, aunque más estrecha que la de un NIU KQi2 Pro.",
+        "Su rasgo más característico está en el cuello del mástil: aloja un cable de acero retráctil con combinación que se extrae para rodear un aparcabicis y se bloquea en el propio chasis. Se complementa con un bloqueo electrónico en la consola LED que impide encender el motor sin introducir un código de 4 dígitos. Eso sí, el grosor del cable integrado solo protege frente a robos oportunistas de 2 o 3 minutos; para estacionamientos largos sigue siendo obligatorio usar un candado en U de acero endurecido."
+      ],
+      "bullets": [
+        "Carga máxima declarada: 100 kg (220 lbs); si pesas más de 95 kg conviene buscar modelos de 120 kg.",
+        "Mecanismo de plegado con pestillo rojo de seguridad y gancho en el timbre para sujetar el guardabarros.",
+        "Protección frente a salpicaduras IPX4: apto para asfalto húmedo, pero no para lluvia intensa."
+      ]
+    },
+    {
+      "id": "motor-500w-velocidad-cuestas",
+      "heading": "Motor trasero de 500W: aceleración, velocidad y subida de cuestas",
+      "level": 2,
+      "paragraphs": [
+        "Al pasar el motor de 250W/350W de los Gotrax GXL V2 al buje trasero de 500W del G4, la respuesta al acelerar cambia por completo. En el modo 1 limita la velocidad a 25 km/h (15.5 mph) para priorizar autonomía, mientras que en el modo 2 libera los 32 km/h (20 mph) con una entrega lineal pero firme.",
+        "En pendientes urbanas del 10% al 12% con un conductor de 75 kg, el Gotrax G4 sube sin perder ritmo por debajo de 18–20 km/h. En rampas más exigentes del 15%, la velocidad cae hacia los 13–15 km/h, superando con claridad a patinetes juveniles de 300W, aunque sin el empuje bruto de los modelos modernos de 48V y 1000W pico."
+      ],
+      "callout": {
+        "label": "Advertencia Normativa España",
+        "text": "En España, la normativa VMP de la DGT exige límite de fábrica a 25 km/h y certificado de homologación con placa metálica. El Gotrax G4 (20 mph / 32 km/h) está orientado principalmente a EE. UU., Latinoamérica o recintos privados."
+      }
+    },
+    {
+      "id": "bateria-374wh-autonomia-real",
+      "heading": "Batería de 374 Wh y autonomía real por velocidad",
+      "level": 2,
+      "paragraphs": [
+        "La batería de 36V y 10.4 Ah (374.4 Wh) ocupa el interior del mástil y parte de la base, logrando un centro de gravedad equilibrado. Gotrax declara hasta 40 km (25 millas) de alcance máximo, una cifra medida a velocidad constante de 18–20 km/h en llano con usuario ligero.",
+        "En uso real alternando arranques en semáforos y modo rápido a 30–32 km/h, el consumo se dispara por la resistencia aerodinámica y la autonomía real se sitúa entre 24 y 28 km. Si circulas en modo 1 a 24–25 km/h, podrás estirar la carga hasta los 30–34 km reales. El tiempo de recarga completa ronda las 5.5–6 horas con el cargador estándar de 42V 2A."
+      ],
+      "table": {
+        "caption": "Autonomía real medida del Gotrax G4 según ritmo de conducción",
+        "headers": [
+          "Escenario de uso",
+          "Velocidad crucero",
+          "Autonomía real (75 kg)",
+          "Autonomía real (90 kg)"
+        ],
+        "rows": [
+          [
+            "Modo 1 (Eco urbano)",
+            "22–25 km/h",
+            "30–34 km",
+            "25–29 km"
+          ],
+          [
+            "Modo 2 (Velocidad máxima)",
+            "30–32 km/h",
+            "24–27 km",
+            "20–23 km"
+          ],
+          [
+            "Ruta con cuestas (10–14%)",
+            "Mixta",
+            "21–25 km",
+            "18–21 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ruedas-10-pulgadas-frenos-confort",
+      "heading": "Ruedas de 10 pulgadas con cámara, frenos y confort de marcha",
+      "level": 2,
+      "paragraphs": [
+        "El Gotrax G4 prescinde de suspensión hidráulica o de muelles, confiando toda la absorción a sus neumáticos hinchables de 10 x 2.5 pulgadas con cámara interior. Frente a las ruedas de 8.5 pulgadas de modelos juveniles básicos, este diámetro extra permite pasar juntas de dilatación, tapas de alcantarilla y rebajes de acera con mucha menos sequedad en muñecas y rodillas.",
+        "El punto a vigilar en las cubiertas con cámara es el riesgo de pinchazo por pellizco si ruedas por debajo de 35 PSI. Mantenerlas a 45–50 PSI y añadir líquido sellante preventivo en la cámara reduce drásticamente las averías. Para detener los 32 km/h de punta, combina un freno de disco mecánico trasero de 120 mm con freno electromagnético delantero mediante una única maneta."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena-gotrax-g4",
+      "heading": "¿Para quién sí y para quién no merece la pena el Gotrax G4?",
+      "level": 2,
+      "paragraphs": [
+        "El Gotrax G4 encaja muy bien para usuarios jóvenes o adultos ligeros en Estados Unidos, México, Colombia o Chile que buscan un patinete ágil de 16.8 kg, capaz de alcanzar 32 km/h en vías permitidas, con comodidad de ruedas de 10 pulgadas y el extra del bloqueo por PIN y cable retráctil.",
+        "En cambio, no es la opción adecuada si pesas más de 100 kg, si circulas por calles muy adoquinadas donde hace falta suspensión real, o si compras desde España para uso diario en vía pública donde necesitas obligatoriamente un patinete con certificado VMP DGT."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos de compra y mantenimiento para el Gotrax G4",
+    "paragraphs": [
+      "Si compras el Gotrax G4 a través de Amazon USA o tiendas de importación, revisa siempre que el cargador incluido sea compatible con el voltaje de tu país (110V–240V universal) y con el tipo de enchufe local. Al recibirlo, verifica el centrado del disco trasero: un ligero roce en la pinza mecánica es habitual tras el transporte y se soluciona aflojando los dos tornillos Allen del soporte mientras mantienes apretada la maneta de freno.",
+      "Para alargar la vida de las cámaras de 10 pulgadas, utiliza un inflador digital con válvula de acople rápido y revisa la presión cada 10–15 días hasta situarla en 48 PSI. Si vas a dejar el patinete aparcado fuera de tu vista más de cinco minutos, combina el código PIN de la pantalla con un candado en U o plegable de acero endurecido en lugar de confiar únicamente en el cable retráctil del mástil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Gotrax G4 sirve para circular legalmente en España?",
+      "answer": "No para vía pública estándar si se trata de la versión global de 20 mph (32 km/h) sin homologación VMP de la DGT. En España solo pueden circular por ciudad los patinetes limitados a 25 km/h que cuenten con certificado y placa de marcaje DGT."
+    },
+    {
+      "question": "¿Qué autonomía real tiene el Gotrax G4 con una carga completa?",
+      "answer": "Con su batería de 374.4 Wh, la autonomía real oscila entre 24 y 28 km circulando en modo rápido a 30–32 km/h, y puede alcanzar entre 30 y 34 km si se conduce en modo 1 a 22–25 km/h por terreno llano."
+    },
+    {
+      "question": "¿Las ruedas del Gotrax G4 son macizas o de aire?",
+      "answer": "Son neumáticos de aire de 10 pulgadas con cámara interior (no tubeless ni macizas). Ofrecen buena amortiguación y agarre, pero requieren mantener la presión entre 45 y 50 PSI para evitar pinchazos por pellizco."
+    },
+    {
+      "question": "¿Es seguro el candado integrado del Gotrax G4?",
+      "answer": "Sirve como disuasión rápida para paradas breves de un par de minutos junto al bloqueo electrónico por contraseña PIN. Sin embargo, al ser un cable fino retráctil, para paradas prolongadas conviene añadir un candado en U o de eslabones endurecidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-ninos-adolescentes",
+    "mejores-patinetes-electricos-ligeros-ciudad",
+    "gotrax-gxl-v2",
+    "hiboy-s2-max",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

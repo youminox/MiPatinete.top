@@ -1,0 +1,207 @@
+{
+  "id": 133,
+  "slug": "error-24-39-40-voltaje-temperatura-bateria-mosfet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Errores 24, 39 y 40: Voltaje Anómalo y Sobretemperatura de Batería",
+  "metaDescription": "Guía técnica en español sobre error 24 39 40 patinete xiaomi bateria temperatura: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "error 24 39 40 patinete xiaomi bateria temperatura",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre error 24 39 40 patinete xiaomi bateria temperatura",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "350W–400W / 1000W pico",
+    "realRangeKm": "40–55 km reales",
+    "tireType": "10\" Tubeless",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1638,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos 24, 39 y 40 en patinetes Xiaomi y Ninebot señalan protecciones críticas de energía y calor: el error 24 indica voltaje del sistema fuera de rango (cargador erróneo, sobretensión regenerativa o BMS descompensado), el error 39 apunta a sobretemperatura o fallo del sensor NTC de la batería, y el error 40 advierte de exceso térmico en la controladora o los MOSFETs.",
+  "comparisonTable": {
+    "caption": "Diagnóstico técnico rápido de los códigos 24, 39 y 40 en patinetes Xiaomi / Ninebot",
+    "headers": [
+      "Código",
+      "Significado técnico",
+      "Causa más frecuente",
+      "Acción inmediata segura"
+    ],
+    "rows": [
+      [
+        "Error 24",
+        "Voltaje de batería anómalo (bajo o sobrevoltaje)",
+        "Cargador de 48V en patinete de 36V, KERS al 100% bajando cuesta o celda caída",
+        "Desenchufar, dejar reposar y medir voltaje en bornes con multímetro"
+      ],
+      [
+        "Error 39",
+        "Temperatura anómala de batería o fallo de termistor",
+        "Carga al sol en verano, ruta exigente o cable NTC cortado en el pack",
+        "Apagar 45 min a la sombra; si persiste en frío, revisar sonda NTC"
+      ],
+      [
+        "Error 40",
+        "Sobretemperatura de controladora / MOSFETs",
+        "Subida prolongada a baja velocidad, freno motor intenso o mosfet dañado",
+        "Detener marcha para refrigerar; revisar pasta térmica y fase motor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Arquitectura 48V Más Fría",
+      "bestFor": "Quienes suben cuestas largas y quieren evitar errores térmicos 39/40",
+      "priceRange": "479–549 € / $520–$599",
+      "keySpecs": [
+        "Sistema eléctrico de 48V (menor amperaje por vatio)",
+        "Motor trasero 400W nominal / 1000W pico",
+        "Batería 468 Wh con gestión térmica BMS",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Trabajar a 48V reduce las pérdidas por calor en cables y MOSFETs",
+        "Motor trasero con mejor disipación en pendientes sostenidas",
+        "BMS actualizado con protección frente a sobrecargas regenerativas"
+      ],
+      "cons": [
+        "Cargador específico de 54.6V no intercambiable con modelos de 36V",
+        "Peso de 19 kg"
+      ],
+      "analysis": "Gran parte de los errores 40 en patinetes antiguos de 36V aparecen al exigir 700–800W en una cuesta larga, porque la corriente sube por encima de 22 amperios y dispara el calor en los MOSFETs. El Xiaomi Electric Scooter 4 Pro (2nd Gen) resuelve ese cuello de botella pasando a una arquitectura de 48V (10Ah, 468 Wh) y motor trasero. Al entregar la misma potencia con menos amperaje, tanto la placa controladora como las celdas trabajan varios grados más frescas bajo carga continua.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Reduce Carga Térmica",
+      "bestFor": "Disminuir la resistencia a la rodadura y el consumo en amperios",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI con corte digital automático",
+        "Batería interna USB-C de 2000 mAh",
+        "Lectura precisa para neumáticos de 8.5\" y 10\"",
+        "Válvula rápida antirretorno"
+      ],
+      "pros": [
+        "Evita que el motor trabaje forzado por ruedas deshinchadas",
+        "Reduce la temperatura de batería y controladora en verano",
+        "Mejora la autonomía real hasta un 15%"
+      ],
+      "cons": [
+        "No diagnostica fallos eléctricos por sí mismo",
+        "Ruido moderado al inflar"
+      ],
+      "analysis": "Aunque parezca un accesorio puramente mecánico, rodar con las ruedas a 25 PSI en lugar de 48 PSI obliga al motor a demandar un 20–30% más de corriente continua en llano, disparando la temperatura de los MOSFETs y provocando cortes por error 40 en días calurosos. Mantener la presión óptima con el Xiaomi Portable Electric Air Compressor 2 reduce la resistencia a la rodadura y alivia directamente el estrés térmico del sistema eléctrico.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-24-voltaje-anomalo-sistema",
+      "heading": "Error 24: qué provoca el voltaje anómalo y cómo comprobar el cargador y el BMS",
+      "level": 2,
+      "paragraphs": [
+        "El código 24 salta cuando la controladora detecta que la tensión de entrada supera o cae por debajo de la ventana segura programada para el pack de baterías. En un sistema estándar de 36V (10S), el voltaje operativo oscila entre 30V en descarga profunda y 42V al 100%; si la placa lee 44V o cae por debajo de 28V, bloquea la tracción para evitar dañar condensadores o celdas.",
+        "Las dos causas más comunes son humanas y evitables: conectar por error un cargador de 48V (54.6V de salida) en un patinete de 36V, o iniciar una bajada pronunciada con el freno regenerativo (KERS) activado cuando la batería está al 100%, inyectando corriente en celdas que ya no admiten más carga. Si ocurre en llano con carga media, suele delatar un grupo paralelo desbalanceado o una soldadura de níquel suelta."
+      ],
+      "bullets": [
+        "Comprueba la etiqueta de tu cargador: 42V es para baterías de 36V; 54.6V es para baterías de 48V.",
+        "Si vives en lo alto de una cuesta, desactiva el KERS fuerte o carga solo al 85–90% antes de salir.",
+        "Si el error persiste tras reiniciar, mide la tensión en reposo con un multímetro en el conector XT30/XT60."
+      ]
+    },
+    {
+      "id": "error-39-temperatura-bateria-ntc",
+      "heading": "Error 39: sobretemperatura de batería frente a sensor NTC roto",
+      "level": 2,
+      "paragraphs": [
+        "El error 39 protege las celdas de litio 18650 o 21700 cuando la sonda térmica interna (termistor NTC de 10 kΩ) registra temperaturas fuera del umbral seguro, normalmente por encima de 55–60 °C o por debajo de -10 °C. Cargar el patinete nada más terminar una ruta exigente en agosto a 38 °C de temperatura ambiente es la vía más rápida para disparar este aviso.",
+        "Para distinguir un recalentamiento real de una avería electrónica, deja el patinete apagado en una habitación fresca durante una hora. Si al encenderlo en frío el error 39 sigue activo desde el primer segundo, la batería no está caliente: se ha soltado o cortado el cable fino del sensor NTC por vibraciones dentro de la caja, o el BMS está leyendo un circuito abierto."
+      ],
+      "callout": {
+        "label": "Regla de oro de carga",
+        "text": "Espera siempre entre 20 y 30 minutos tras llegar de ruta antes de enchufar el cargador. Cargar celdas calientes acelera la degradación del electrolito y dispara los códigos 39."
+      }
+    },
+    {
+      "id": "error-40-temperatura-controladora-mosfet",
+      "heading": "Error 40: calentamiento de la controladora y fatiga de los MOSFETs",
+      "level": 2,
+      "paragraphs": [
+        "El código 40 no señala la batería, sino el corazón de potencia del patinete: la placa controladora (ESC) y sus transistores MOSFET, encargados de conmutar la corriente hacia las tres fases del motor. Cuando subes una rampa prolongada a baja velocidad, el motor pierde eficiencia de refrigeración y los MOSFETs soportan picos sostenidos de 20 a 30 amperios.",
+        "Si la silicona térmica o la almohadilla que une los transistores al chasis de aluminio está reseca o mal asentada, la temperatura de la placa supera los 80 °C y salta el error 40. En casos extremos —sobre todo en patinetes modificados con firmware sin límite de amperaje— un MOSFET puede quedarse en cortocircuito permanente, haciendo que la rueda quede frenada incluso con el patinete apagado."
+      ]
+    },
+    {
+      "id": "diagnostico-diferencial-app-multimetro",
+      "heading": "Cómo diagnosticar con app de telemetría y multímetro sin abrir a ciegas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar recambios caros, conecta una aplicación compatible (como la app oficial de la marca o lectores de telemetría BMS) si el patinete mantiene encendido el Bluetooth. Observa las tres lecturas clave: el voltaje total, la diferencia entre la celda más alta y la más baja (no debería superar 0.05V en reposo), y las temperaturas reportadas por los dos sensores de batería y el sensor de la controladora.",
+        "Si ves una lectura absurda como -40 °C o 120 °C nada más encender en frío, tienes un sensor NTC desconectado o en corto. Si la pantalla ni siquiera enciende o el error vuelve al instante tras desconectar la batería durante diez minutos, toca abrir la tapa inferior e inspeccionar visualmente si hay humedad, conectores sulfatados o pistas quemadas en la controladora."
+      ]
+    },
+    {
+      "id": "prevencion-termica-verano-cuestas",
+      "heading": "Medidas prácticas para evitar errores 24, 39 y 40 en verano y rutas con pendiente",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de estos bloqueos térmicos se previenen con hábitos sencillos. En cuestas largas, evita ir a medio gas manteniendo el motor por debajo de 12 km/h durante varios minutos; si la pendiente supera el 12–15%, ayuda con un par de impulsos o sube en tramos para que el flujo de aire enfríe la base de aluminio.",
+        "Mantén siempre las cubiertas en su presión correcta, utiliza exclusivamente cargadores originales con corte automático, y si alguna vez has circulado bajo lluvia intensa, guarda el patinete en vertical o en lugar seco antes de cargarlo para que la condensación no falsee las lecturas del BMS."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo reparar el componente y cuándo sustituir batería o controladora",
+    "paragraphs": [
+      "Si el error 40 solo aparece tras subidas muy duras en verano y desaparece al enfriar, suele bastar con renovar la pasta o almohadilla térmica entre los MOSFETs y el cuerpo de aluminio de la controladora, limpiando el polvo acumulado en la base. En cambio, si el motor ofrece resistencia mecánica al girar la rueda a mano con el patinete apagado, hay al menos un MOSFET quemado y toca cambiar la placa controladora completa.",
+      "Ante un error 24 o 39 persistente en baterías con más de 3 años o 5.000 km, nunca puentees las protecciones del BMS ni compres packs genéricos sin certificación ni termistores reales. Un pack de celdas desbalanceado o sin control térmico supone un riesgo eléctrico serio durante la carga nocturna."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo seguir circulando si sale el error 24, 39 o 40 y luego desaparece?",
+      "answer": "Si fue un episodio puntual por calor extremo en una cuesta o por bajar con KERS al 100%, puedes seguir usándolo tras dejarlo enfriar y corrigiendo el hábito. Pero si el código reaparece en llano o en frío, detén el uso hasta diagnosticar el voltaje y los sensores."
+    },
+    {
+      "question": "¿El error 40 significa que se ha quemado el motor del patinete?",
+      "answer": "No necesariamente. El error 40 indica sobretemperatura en la placa controladora (MOSFETs), no en el bobinado del motor. En muchos casos se soluciona dejando enfriar, revisando la presión de las ruedas o sustituyendo la controladora si un transistor entró en corto."
+    },
+    {
+      "question": "¿Por qué sale el error 24 justo después de cargar el patinete?",
+      "answer": "Suele ocurrir si se ha utilizado un cargador con voltaje incorrecto o defectuoso que entrega más de 42V (en sistemas de 36V), o si una celda del pack ha llegado al límite superior antes que el resto y el BMS corta por sobrevoltaje de grupo."
+    },
+    {
+      "question": "¿Es peligroso cargar la batería si ha dado error 39?",
+      "answer": "Sí. No conectes el cargador mientras persista un error 39, ya que indica que el BMS detecta temperatura excesiva o no puede leer el termistor de seguridad. Deja reposar el patinete en un lugar fresco y ventilado y comprueba si el aviso desaparece antes de cargar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "lubricantes-limpiadores-frenos-patinete",
+    "guardabarros-traseros-soportes-reforzados",
+    "discos-de-freno-110mm-120mm-140mm-patinete",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": 68,
+  "slug": "como-aplicar-liquido-antipinchazos-dosis-correcta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neumaticos-camaras-antipinchazos",
+  "title": "Cómo y Cuánto Líquido Antipinchazos Echar en Ruedas de 8.5\" y 10\"",
+  "metaDescription": "Guía técnica en español sobre cuanto liquido antipinchazos echar patinete: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "cuanto liquido antipinchazos echar patinete",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre cuanto liquido antipinchazos echar patinete",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Dosis: 60–90 ml / rueda",
+    "realRangeKm": "Sellado hasta 3–4 mm",
+    "tireType": "Cámara 8.5\" / Tubeless 10\"",
+    "dgtStatus": "Compatible VMP DGT",
+    "weightKg": "Presión 45–55 PSI"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1813,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La dosis correcta de líquido antipinchazos para patinete eléctrico es de 60 ml por rueda en neumáticos de 8.5 pulgadas con cámara y entre 75 ml y 90 ml en ruedas de 10 pulgadas (tubeless o con cámara reforzada). Aplicar menos de 50 ml impide cubrir toda la banda de rodadura, mientras que superar los 120 ml provoca desequilibrios dinámicos, vibraciones en el manillar a más de 20 km/h y obstrucción del obús de la válvula Schrader.",
+  "comparisonTable": {
+    "caption": "Dosis recomendada de sellante antipinchazos según medida y tipo de neumático VMP",
+    "headers": [
+      "Medida de rueda",
+      "Tipo de neumático",
+      "Dosis exacta (ml)",
+      "Presión óptima (PSI / Bar)",
+      "Sellado máximo"
+    ],
+    "rows": [
+      [
+        "8.5\" x 2.0\" (50/75-6.1)",
+        "Con cámara de butilo",
+        "60 ml",
+        "45–50 PSI (3.1–3.4 Bar)",
+        "Hasta 3 mm (clavos finos)"
+      ],
+      [
+        "9\" x 2.0\" / 9.5\"",
+        "Con cámara / Tubeless",
+        "70 ml",
+        "45–50 PSI (3.1–3.4 Bar)",
+        "Hasta 3.5 mm"
+      ],
+      [
+        "10\" x 2.125\" / 2.5\"",
+        "Con cámara reforzada",
+        "80 ml",
+        "48–52 PSI (3.3–3.6 Bar)",
+        "Hasta 4 mm"
+      ],
+      [
+        "10\" x 2.5\" / 60/70-6.5",
+        "Tubeless sin cámara",
+        "85–90 ml",
+        "50–55 PSI (3.4–3.8 Bar)",
+        "Hasta 4–5 mm"
+      ],
+      [
+        "10\" con gel autosellante",
+        "Tubeless de fábrica",
+        "No requiere (o 40 ml refuerzo)",
+        "48–52 PSI (3.3–3.6 Bar)",
+        "Gel interno integrado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Herramienta Esencial",
+      "bestFor": "Talonar cubiertas tubeless y mantener 50 PSI exactos tras aplicar el sellante",
+      "priceRange": "39–49 € / $42–$52",
+      "keySpecs": [
+        "Hasta 150 PSI (10.3 Bar)",
+        "Batería 2000 mAh USB-C",
+        "Parada automática digital",
+        "Boquilla rápida Schrader"
+      ],
+      "pros": [
+        "Lectura digital precisa en PSI y Bar sin fugas al desconectar",
+        "Caudal un 25% mayor que la versión 1S para inflar rápido tras sellar",
+        "Incluye adaptador rápido de rosca corta ideal para válvulas traseras estrechas"
+      ],
+      "cons": [
+        "Algo ruidoso (alrededor de 78 dB) en espacios cerrados",
+        "No sustituye a un compresor de taller para talonar un tubeless nuevo desde cero"
+      ],
+      "analysis": "Aplicar líquido antipinchazos sin controlar la presión al milímetro reduce a la mitad su eficacia. Un neumático de 8.5 o 10 pulgadas por debajo de 35 PSI flexa demasiado en los flancos, pellizca la cámara contra la llanta y abre microfugas donde el sellante no puede trabajar. El Xiaomi Portable Electric Air Compressor 2 resuelve este problema gracias a su sensor digital con parada automática en el valor exacto que programes (por ejemplo, 50 PSI) y su boquilla de conexión rápida. Al desconectarlo apenas pierde 0.5 PSI, evitando que el aire de retorno arrastre gotas de líquido sellante hacia el obús de la válvula.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia sin Pinchazos",
+      "bestFor": "Quienes prefieren ruedas de 10 pulgadas con tecnología antipinchazos de serie",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Motor 400W / 1000W pico",
+        "Batería 468 Wh (48V 10Ah)",
+        "Ruedas 10\" Tubeless DuraGel",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Neumáticos de 10 pulgadas más anchos (60 mm) y estables que los de 8.5\"",
+        "Sistema DuraGel integrado de fábrica sin tener que manipular válvulas",
+        "Chasis de acero al carbono robusto y frenos de tambor + E-ABS sin mantenimiento"
+      ],
+      "cons": [
+        "Peso de 19 kg que exige esfuerzo para subir escaleras",
+        "Sin suspensión mecánica delantera ni trasera"
+      ],
+      "analysis": "Si ya has sufrido varios pinchazos en ruedas de 8.5 pulgadas con cámara fina, dar el salto a un patinete con neumáticos tubeless anchos de 10 pulgadas supone un cambio radical en fiabilidad. El Xiaomi Electric Scooter 4 Pro (2nd Gen) monta cubiertas de 60 mm de ancho con capa interior sellante, lo que reduce drásticamente el riesgo de reventón por llantazo. Aun así, tras 2.000 o 3.000 km de uso urbano, comprobar la presión semanalmente con un compresor digital sigue siendo indispensable para conservar tanto la integridad del flanco como la autonomía real de sus 468 Wh.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-dosis-exacta",
+      "heading": "Por qué la dosis exacta marca la diferencia entre sellar o vibrar",
+      "level": 2,
+      "paragraphs": [
+        "El líquido antipinchazos funciona por centrifugado y coagulación mecánica: al girar la rueda, el fluido se distribuye en una película continua por el interior de la banda de rodadura. Cuando un cristal o un clavo fino perfora la goma y comienza a escapar aire a 50 PSI, la diferencia de presión empuja las fibras y polímeros del sellante hacia el orificio, formando un tapón elástico en cuestión de segundos.",
+        "Echar menos cantidad de la recomendada deja zonas sin cobertura suficiente, especialmente en los hombros del neumático. Por el contrario, sobrepasar los 100 ml en una rueda pequeña de patinete genera un charco móvil en el fondo de la cubierta que descompensa el equilibrado de la rueda. A partir de 20 km/h notarás un rebote rítmico en el manillar o en la tabla trasera, además de un aumento innecesario de la masa rotacional."
+      ],
+      "bullets": [
+        "Ruedas de 8.5\" con cámara: 60 ml es el punto de equilibrio entre cobertura y ligereza.",
+        "Ruedas de 10\" con cámara o tubeless: entre 75 ml y 90 ml debido al mayor diámetro y anchura (2.125\" a 2.5\").",
+        "Nunca mezcles sellantes de base látex con sellantes de base glicol en la misma cámara, ya que reaccionan y forman grumos sólidos."
+      ]
+    },
+    {
+      "id": "tipos-liquido-antipinchazos-compatibilidad",
+      "heading": "Látex vs. glicol y fibras: qué fórmula elegir para tu patinete",
+      "level": 2,
+      "paragraphs": [
+        "No todos los líquidos antipinchazos del mercado sirven igual para un VMP. En ciclismo de montaña se popularizó el látex líquido porque sella rápido en cubiertas tubeless de baja presión (25–30 PSI). Sin embargo, en un patinete eléctrico trabajamos a 45–55 PSI dentro de volúmenes de aire muy pequeños y con llantas que se calientan bastante en frenadas prolongadas.",
+        "Las fórmulas con base de glicol y fibras sintéticas (como Slime o similares específicos para cámara y tubeless de alta presión) no se secan en 3 meses como el látex puro, permanecen activas entre 12 y 24 meses y se limpian con agua si alguna vez necesitas cambiar la cámara. El látex sin amoniaco sigue siendo una excelente opción para neumáticos tubeless puros de 10 pulgadas sin gel previo, siempre que recuerdes reponer unos 30 ml cada 6 meses."
+      ],
+      "callout": {
+        "label": "Advertencia de Válvula",
+        "text": "Evita cualquier sellante que contenga amoniaco en llantas de aluminio o motores hub: a medio plazo corroe la base metálica de la válvula Schrader y provoca fugas imposibles de reparar sin cambiar la válvula completa."
+      }
+    },
+    {
+      "id": "paso-a-paso-aplicar-sellante-sin-manchar",
+      "heading": "Cómo aplicar el líquido paso a paso sin atascar el obús",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al introducir el sellante es intentar inyectarlo con el obús puesto o dejar la válvula en la parte más baja de la llanta. Si el líquido se acumula en el cuello de la válvula y vuelves a enroscar el obús sin limpiar la rosca, el muelle interno quedará pegado y perderás aire de forma lenta cada noche.",
+        "Sigue este orden preciso para completar la operación en menos de 15 minutos con herramientas básicas:"
+      ],
+      "bullets": [
+        "1. Coloca la válvula en posición lateral (a las 4 o a las 8 de un reloj), nunca abajo del todo.",
+        "2. Desinfla por completo la rueda presionando el pin central y desenrosca el obús con el extractor metálico que suele venir en el tapón del bote.",
+        "3. Agita el envase durante 30 segundos para suspender las fibras y conecta el tubo dosificador a la válvula.",
+        "4. Introduce exactamente los 60 ml (8.5\") u 80–90 ml (10\") de forma gradual, dejando salir el aire residual si hace vacío.",
+        "5. Limpia el interior de la boquilla con un bastoncillo seco o un chorro breve de aire, enrosca el obús sin forzar y gira la rueda 20 segundos antes de inflar a 50 PSI."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-pinchaste-y-mantenimiento",
+      "heading": "Qué hacer si pinchas con líquido ya aplicado y cuándo renovarlo",
+      "level": 2,
+      "paragraphs": [
+        "Si escuchas un chasquido metálico o notas un clavo clavado mientras ruedas, no lo extraigas inmediatamente si estás lejos de casa salvo que esté golpeando el guardabarros. Si el objeto ya salió y notas que sale aire con espuma o líquido, gira la rueda de inmediato colocando el pinchazo mirando hacia el suelo.",
+        "La gravedad acumulará el sellante justo sobre la perforación. Mantén la rueda así 30 segundos, vuelve a darle aire hasta alcanzar al menos 45 PSI y rueda a velocidad moderada durante un par de kilómetros para que la presión y la fuerza centrífuga consoliden el tapón. Ten en cuenta que los cortes laterales en el flanco o los pellizcos dobles por circular con poca presión (mordedura de serpiente) no pueden sellarse con líquido."
+      ],
+      "callout": {
+        "label": "Frecuencia de Renovación",
+        "text": "En sellantes de látex, repón 30 ml cada 6 meses. En sellantes de fibras con glicol, la vida útil efectiva ronda los 18 a 24 meses antes de perder viscosidad."
+      }
+    },
+    {
+      "id": "errores-frecuentes-llantas-tubeless",
+      "heading": "Errores críticos al usar antipinchazos en ruedas de patinete",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran botes genéricos de coche o bicicleta de 250 ml y vacían medio envase en una rueda trasera de 8.5 pulgadas. Además de provocar vibraciones en el motor hub trasero, el exceso de líquido acaba filtrándose por la unión entre la cubierta y la llanta si alguna vez desinflas la rueda por completo.",
+        "Otro fallo clásico es echar líquido adicional en cubiertas que ya traen gel autosellante de fábrica (como los modelos DuraGel o los neumáticos CST con capa azul interior). Aunque no es incompatible en pequeñas dosis cuando el gel original se ha degradado tras dos años, añadirlo en una rueda nueva solo suma peso innecesario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el kit antipinchazos adecuado para tu patinete",
+    "paragraphs": [
+      "Antes de comprar un bote de líquido sellante, verifica si tus neumáticos llevan cámara de aire (típico en Xiaomi M365, 1S, Essential, 3 y Cecotec Bongo serie A) o si son tubeless sin cámara (Ninebot Max G30, G2, Xiaomi 4 Pro y modelos de gama media-alta). Busca siempre envases con graduación visible en mililitros y tubo transparente flexible: inyectar a ojo con botellas opacas es la causa número uno de sobredosificación.",
+      "Complementa el mantenimiento con un inflador digital portátil que permita programar la presión exacta. Mantener las ruedas entre 48 y 52 PSI según tu peso corporal reduce los pinchazos por pellizco en un 80% y protege la autonomía real de la batería."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto líquido antipinchazos hay que echar en una rueda de 8.5 pulgadas?",
+      "answer": "La dosis exacta para una rueda de 8.5 x 2.0 pulgadas con cámara de aire es de 60 ml por neumático. Si aplicas menos de 50 ml no cubrirás toda la circunferencia interior, y si pasas de 90 ml notarás vibraciones en el manillar al superar los 20 km/h."
+    },
+    {
+      "question": "¿Cuánto líquido lleva una rueda de 10 pulgadas de patinete eléctrico?",
+      "answer": "Para neumáticos de 10 pulgadas (tanto con cámara como tubeless) la cantidad recomendada oscila entre 75 ml y 90 ml por rueda, dependiendo de si el perfil es de 2.125 o de 2.5 pulgadas de ancho."
+    },
+    {
+      "question": "¿El líquido antipinchazos estropea el motor si va en la rueda motriz?",
+      "answer": "No, siempre que respetes la dosis correcta y utilices un sellante sin amoniaco. El líquido queda confinado dentro de la cámara o del neumático tubeless sellado contra la llanta, sin entrar en contacto con los bobinados ni los imanes del motor hub."
+    },
+    {
+      "question": "¿Se puede usar líquido antipinchazos en ruedas que ya llevan gel de fábrica?",
+      "answer": "En neumáticos nuevos con capa de gel autosellante integrada no hace falta añadir líquido extra. Solo conviene reforzar con unos 40 ml de sellante compatible cuando la cubierta supera los 2 años de uso o ha sufrido varios pinchazos previos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neumaticos-ruedas-antipinchazos-patinete",
+    "mejores-infladores-compresores-portatiles-patinete",
+    "xiaomi-portable-electric-air-compressor-2",
+    "bosch-easypump-inflador-patinete",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

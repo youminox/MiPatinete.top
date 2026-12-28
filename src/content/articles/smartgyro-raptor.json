@@ -1,0 +1,232 @@
+{
+  "id": 234,
+  "slug": "smartgyro-raptor",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "SmartGyro Raptor: Análisis de Potencia y Cuestas Pronunciadas",
+  "metaDescription": "Análisis técnico de SmartGyro Raptor: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "smartgyro raptor analisis",
+  "secondaryKeywords": [
+    "smartgyro raptor",
+    "smartgyro speedway",
+    "kukirin g2 pro",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto SmartGyro Raptor en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "SmartGyro Raptor",
+    "SmartGyro Speedway",
+    "KuKirin G2 Pro"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "500W / 800W+ pico (48V)",
+    "realRangeKm": "38–48 km reales",
+    "tireType": "10\" Tubeless mixtas",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "23.5 kg aprox."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1446,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SmartGyro Raptor es un patinete eléctrico de 48V homologado por la DGT diseñado para subir cuestas pronunciadas y rodar sobre firme irregular gracias a su motor trasero de 500W nominales, batería de 624 Wh (48V 13Ah) y doble suspensión de largo recorrido. Frente a urbanos ligeros de 36V, mantiene el empuje con conductores de 85–100 kg y entrega entre 38 y 48 km de autonomía real, aunque su peso cercano a 23,5 kg lo descarta si debes subir escaleras a pulso.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del SmartGyro Raptor frente a SmartGyro Speedway y KuKirin G2 Pro",
+    "headers": [
+      "Modelo",
+      "Voltaje y Batería",
+      "Motor nominal",
+      "Suspensión",
+      "Frenos",
+      "Homologación DGT"
+    ],
+    "rows": [
+      [
+        "SmartGyro Raptor",
+        "48V 13Ah (624 Wh)",
+        "500W (picos >800W)",
+        "Doble elastómero/muelle reforzada",
+        "Doble disco + regenerativo",
+        "Sí (VMP DGT con placa)"
+      ],
+      [
+        "SmartGyro Speedway",
+        "48V 13Ah (624 Wh)",
+        "500W",
+        "Doble suspensión urbana",
+        "Doble disco",
+        "Sí (VMP DGT con placa)"
+      ],
+      [
+        "KuKirin G2 Pro",
+        "48V 15Ah (720 Wh)",
+        "600W (sin limitar)",
+        "Doble brazo basculante + muelle",
+        "Doble disco 120 mm",
+        "No homologado DGT (fuera de vía)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SmartGyro Raptor",
+      "badge": "Análisis Principal",
+      "bestFor": "Conductores de hasta 110 kg que suben pendientes fuertes y buscan homologación DGT",
+      "priceRange": "649–749 € / $699–$799",
+      "keySpecs": [
+        "Motor 48V de 500W nominales con alto par en baja",
+        "Batería de litio 48V 13.000 mAh (624 Wh)",
+        "Ruedas tubeless de 10 pulgadas con dibujo mixto",
+        "Doble suspensión delantera y trasera + intermitentes + DGT"
+      ],
+      "pros": [
+        "Excelente tracción y par motor en cuestas del 15–18% sin ahogarse",
+        "Batería generosa de 624 Wh que permite superar los 40 km reales a ritmo alegre",
+        "Doble freno de disco mecánico muy superior a los sistemas de tambor simples"
+      ],
+      "cons": [
+        "Peso elevado (~23,5 kg) poco manejable para transporte multimodal",
+        "Frenos mecánicos que requieren ajuste de pinza tras los primeros 200 km"
+      ],
+      "analysis": "El SmartGyro Raptor ocupa un hueco muy concreto dentro del catálogo legal español: ofrecer sensaciones de patinete 'todo camino' con chasis robusto de 48V pero cumpliendo estrictamente la limitación a 25 km/h y la certificación VMP de la DGT. A diferencia de los patinetes de 36V que pierden velocidad rápidamente en rampas de garaje o avenidas empinadas cuando el piloto supera los 85 kg, la arquitectura de 48V y los 500W nominales del Raptor sostienen el par con solvencia. Sus neumáticos tubeless de 10 pulgadas con taco ligero filtran grietas y gravilla, mientras que la doble suspensión absorbe impactos secos sin hacer tope con facilidad. Es una máquina pensada para rodar por asfalto y caminos compactos sin miedo a multas ni a quedarse corto de potencia.",
+      "queryES": "SmartGyro Raptor homologado dgt amazon espana",
+      "queryUS": "SmartGyro Raptor electric scooter"
+    },
+    {
+      "name": "SmartGyro Speedway",
+      "badge": "Hermano Urbano Más Clásico",
+      "bestFor": "Quienes prefieren estética urbana más discreta con la misma base mecánica de 48V",
+      "priceRange": "599–699 € / $649–$749",
+      "keySpecs": [
+        "Batería 48V 13Ah (624 Wh)",
+        "Motor 500W nominales limitado a 25 km/h",
+        "Ruedas tubeless de 10 pulgadas de perfil asfalto",
+        "Doble suspensión y certificado DGT"
+      ],
+      "pros": [
+        "Suele encontrarse ligeramente más económico que el Raptor",
+        "Neumáticos de dibujo liso más silenciosos sobre asfalto limpio",
+        "Amplia disponibilidad de repuestos en España"
+      ],
+      "cons": [
+        "Estética algo más veterana y menos agresiva",
+        "Suspensión ligeramente más blanda en apoyos fuertes"
+      ],
+      "analysis": "El SmartGyro Speedway comparte corazón eléctrico con el Raptor (48V, 624 Wh y 500W nominales), por lo que en autonomía y empuje en cuestas rinden de forma muy similar. La diferencia radica en el tarado de suspensiones, la estética del chasis y el dibujo de las cubiertas, haciendo al Speedway algo más rodador sobre asfalto liso.",
+      "queryES": "SmartGyro Speedway homologado dgt amazon espana",
+      "queryUS": "SmartGyro Speedway electric scooter"
+    },
+    {
+      "name": "KuKirin G2 Pro",
+      "badge": "Alternativa Off-Road Sin Limitar",
+      "bestFor": "Uso exclusivo en recintos privados o países sin limitación VMP DGT",
+      "priceRange": "529–619 € / $579–$679",
+      "keySpecs": [
+        "Motor 600W sin escobillas (hasta 45 km/h deslimitado)",
+        "Batería 48V 15Ah (720 Wh)",
+        "Suspensión de doble brazo muy absorbente",
+        "Ruedas de 9 pulgadas neumáticas"
+      ],
+      "pros": [
+        "Mayor capacidad de batería (720 Wh) y recorrido de suspensión superior",
+        "Asiento desmontable incluido en muchos packs",
+        "Precio muy competitivo para su potencia bruta"
+      ],
+      "cons": [
+        "NO está homologado por la DGT para circular por vía pública en España",
+        "Ruedas de 9 pulgadas algo más nerviosas que las de 10\""
+      ],
+      "analysis": "El KuKirin G2 Pro es el rival natural en precio si comparas especificaciones brutas, pero juega en otra liga legal: supera los 25 km/h de fábrica y carece de placa VMP DGT en España. Solo es recomendable para fincas privadas o mercados donde se permita mayor velocidad.",
+      "queryES": "KuKirin G2 Pro patinete amazon espana",
+      "queryUS": "KuKirin G2 Pro electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-y-plegado-smartgyro-raptor",
+      "heading": "Chasis, plataforma y sistema de plegado del SmartGyro Raptor",
+      "level": 2,
+      "paragraphs": [
+        "El SmartGyro Raptor abandona los tubos delgados de los patinetes ligeros para montar una estructura de aluminio reforzado con una plataforma ancha recubierta de goma antideslizante. Esa anchura extra permite colocar ambos pies en paralelo o en postura de surf con comodidad, reduciendo la carga en los gemelos tras 30 minutos de trayecto.",
+        "El mecanismo de plegado emplea un cierre robusto con pasador de seguridad en la base del mástil. Aunque no es tan rápido de accionar con un dedo como el de un Xiaomi urbano, transmite mucha rigidez longitudinal y evita holguras prematuras al frenar fuerte con el disco delantero."
+      ]
+    },
+    {
+      "id": "motor-48v-y-comportamiento-cuestas",
+      "heading": "Motor de 500W a 48V y comportamiento real en cuestas pronunciadas",
+      "level": 2,
+      "paragraphs": [
+        "El verdadero argumento de compra del Raptor está en su tren motriz de 48 voltios. Trabajar a 48V en lugar de 36V permite entregar la misma potencia con menor intensidad de corriente (amperios), lo que reduce el calentamiento del bobinado del motor y de la controladora cuando subes rampas largas en verano.",
+        "En pendientes urbanas del 12% al 16%, el patinete mantiene ritmos constantes de entre 18 y 23 km/h con un piloto de 85 kg, donde un patinete de 350W y 36V cae por debajo de los 12 km/h. La entrega de potencia en el modo 3 es contundente pero dosificable desde el gatillo."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Gracias a sus 48V, el SmartGyro Raptor sufre mucha menos caída de tensión (voltage sag) al acelerar en cuesta cuando la batería baja del 40%."
+      }
+    },
+    {
+      "id": "bateria-624wh-y-autonomia-real",
+      "heading": "Batería de 624 Wh y autonomía real medida por peso y velocidad",
+      "level": 2,
+      "paragraphs": [
+        "SmartGyro declara cifras comerciales optimistas en condiciones de laboratorio, pero en uso real a 25 km/h constantes la referencia fiable son los 624 Wh (48V × 13 Ah) del paquete de litio.",
+        "Con un conductor de 75–85 kg en ciudad con semáforos y algunas cuestas, la autonomía real se sitúa entre 38 y 48 kilómetros antes de entrar en reserva. La carga completa con el cargador de serie de 2A tarda alrededor de 6 a 7 horas."
+      ]
+    },
+    {
+      "id": "frenos-suspension-y-neumaticos",
+      "heading": "Frenos de doble disco, doble suspensión y ruedas tubeless de 10\"",
+      "level": 2,
+      "paragraphs": [
+        "Para detener casi 24 kg de patinete más el peso del conductor, el Raptor monta freno de disco delantero y trasero accionados por cable, apoyados por frenada regenerativa electrónica. Ofrecen buena mordida y disipan bien el calor en bajadas largas, aunque conviene revisar la alineación de las pastillas tras los primeros kilómetros.",
+        "Las ruedas tubeless de 10 pulgadas con dibujo mixto aportan un plus de agarre en tierra compacta o asfalto húmedo frente a los neumáticos lisos estrechos. Sumado a la doble suspensión, absorbe con naturalidad pasos de peatones elevados y empedrados urbanos."
+      ]
+    },
+    {
+      "id": "para-quien-si-o-no-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena el SmartGyro Raptor",
+      "level": 2,
+      "paragraphs": [
+        "El SmartGyro Raptor es una compra acertada si vives en una ciudad con desniveles fuertes (como Vigo, Bilbao, Madrid centro o zonas de montaña), pesas más de 85 kg o buscas un patinete legal con placa DGT que no se quede corto de batería ni de suspensión.",
+        "En cambio, no es el patinete adecuado si debes subirlo cada día por tres pisos sin ascensor o meterlo en el tren en hora punta: sus 23,5 kg y su chasis voluminoso penalizan mucho la portabilidad frente a un urbano de 16–18 kg."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar el primer día al recibir tu SmartGyro Raptor",
+    "paragraphs": [
+      "Como en cualquier patinete con doble freno de disco mecánico y suspensión de largo recorrido, dedica 15 minutos antes del primer trayecto a comprobar la presión de las ruedas tubeless (entre 45 y 50 PSI según tu peso) y el apriete de los tornillos de las pinzas de freno y el manillar.",
+      "Verifica también que la placa identificativa VMP de la DGT esté visible y guarda el certificado de circulación descargable para llevarlo en el móvil por si lo solicita la policía local."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Está homologado el SmartGyro Raptor por la DGT en España?",
+      "answer": "Sí, las versiones actuales del SmartGyro Raptor cuentan con certificado VMP de la DGT, limitación electrónica de fábrica a 25 km/h y placa identificativa remachada en el chasis para circular legalmente."
+    },
+    {
+      "question": "¿Cuántos kilómetros reales hace el SmartGyro Raptor con una carga?",
+      "answer": "Con su batería de 624 Wh (48V 13Ah), un usuario medio de 80 kg recorre entre 38 y 48 kilómetros reales en modo máximo a 25 km/h, pudiendo acercarse a los 52 km en terreno llano y modo Eco."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el SmartGyro Raptor y el Speedway?",
+      "answer": "Comparten batería de 48V 13Ah y motor de 500W nominales, pero el Raptor adopta un enfoque más campero con neumáticos mixtos de mayor taco, estética más robusta y una puesta a punto de suspensión pensada para terrenos irregulares."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

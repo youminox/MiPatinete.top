@@ -1,0 +1,211 @@
+{
+  "id": 148,
+  "slug": "cuanta-autonomia-quita-rueda-maciza-vs-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neumaticos-camaras-antipinchazos",
+  "title": "Cuánta Autonomía y Velocidad Quitan las Ruedas Macizas Frente a Aire",
+  "metaDescription": "Guía técnica en español sobre ruedas macizas quitan autonomia velocidad patinete: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "ruedas macizas quitan autonomia velocidad patinete",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre ruedas macizas quitan autonomia velocidad patinete",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Impacto en consumo Wh/km",
+    "realRangeKm": "-12% a -20% autonomía",
+    "tireType": "Maciza Honeycomb vs Tubeless",
+    "dgtStatus": "Aplica a todo VMP",
+    "weightKg": "+300g a +500g por rueda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1362,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cambiar las cubiertas de aire por ruedas macizas o tipo honeycomb reduce la autonomía real de un patinete eléctrico entre un 12 % y un 20 % (unos 4 a 7 km menos en una batería media de 400 Wh) y resta entre 1 y 2 km/h de velocidad punta en llano o ligera pendiente. Esto ocurre por el mayor peso rotacional de la goma sólida, su mayor resistencia a la rodadura por histéresis y la pérdida de diámetro efectivo bajo carga.",
+  "comparisonTable": {
+    "caption": "Impacto medido de neumáticos de aire (48 PSI) vs ruedas macizas en un VMP de 350W–400W",
+    "headers": [
+      "Parámetro de rendimiento",
+      "Neumático Tubeless / Cámara (48 PSI)",
+      "Rueda Maciza Honeycomb",
+      "Rueda Maciza Sólida Cerrada"
+    ],
+    "rows": [
+      [
+        "Peso por cubierta (10 pulgadas)",
+        "480–550 gramos",
+        "820–950 gramos",
+        "950–1.150 gramos"
+      ],
+      [
+        "Pérdida de autonomía real",
+        "Referencia base (100 %)",
+        "-12 % a -16 %",
+        "-16 % a -22 %"
+      ],
+      [
+        "Velocidad punta en llano",
+        "25,0 km/h",
+        "23,8 – 24,5 km/h",
+        "23,0 – 24,0 km/h"
+      ],
+      [
+        "Consumo medio (Wh/km)",
+        "12,5 Wh/km",
+        "14,3 Wh/km",
+        "15,2 Wh/km"
+      ],
+      [
+        "Agarre en asfalto mojado",
+        "Alto (deformación progresiva)",
+        "Medio-Bajo",
+        "Bajo (precaución en pintura)"
+      ],
+      [
+        "Riesgo de pinchazo",
+        "Muy bajo en Tubeless con gel",
+        "0 % (Nulo)",
+        "0 % (Nulo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Mejor Alternativa Tubeless",
+      "bestFor": "Evitar pinchazos sin sufrir las pérdidas de autonomía y agarre de las ruedas macizas",
+      "priceRange": "449–529 € / $499–$579",
+      "keySpecs": [
+        "Neumáticos 10\" Tubeless con capa interna autosellante",
+        "Batería 468 Wh (48V 10Ah)",
+        "Motor 400W / 1000W pico",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Sella automáticamente pinchazos de hasta 3 mm sin desmontar la rueda",
+        "Conserva el 100 % de la autonomía y la velocidad punta de diseño",
+        "Agarre muy superior en frenadas de emergencia y días de lluvia"
+      ],
+      "cons": [
+        "Requiere vigilar la presión de aire cada 2–3 semanas",
+        "Si sufres un corte lateral grande, hay que sustituir la cubierta"
+      ],
+      "analysis": "Antes de pasarte a las ruedas macizas por miedo a pinchar, la solución técnicamente más eficiente es utilizar neumáticos tubeless con gel autosellante como los que monta de serie el Xiaomi Electric Scooter 4 Pro (2nd Gen). Al no llevar cámara interna, eliminan el 90 % de los pinchazos por pellizco en bordillos y sellan clavos finos al instante, todo ello manteniendo el balón de aire que protege las soldaduras de la batería y entrega el máximo rendimiento por vatio-hora.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Claves para Máxima Autonomía",
+      "bestFor": "Mantener 45–50 PSI y lograr más autonomía que cualquier rueda maciza",
+      "priceRange": "35–45 € / $40–$50",
+      "keySpecs": [
+        "Inflado de precisión hasta 150 PSI",
+        "Lectura digital en tiempo real",
+        "Boquilla rápida antidesinflado",
+        "Batería recargable USB-C"
+      ],
+      "pros": [
+        "Un neumático a 48 PSI consume hasta un 20 % menos que uno desinflado a 25 PSI",
+        "Ahorra tiempo y desplazamientos a gasolineras con boquillas incompatibles",
+        "Indispensable para conservar el sellado de cubiertas tubeless"
+      ],
+      "cons": [
+        "Exige dedicar un minuto cada dos semanas al mantenimiento"
+      ],
+      "analysis": "Paradójicamente, muchos usuarios cambian a ruedas macizas porque pinchan constantemente por llevar sus ruedas de aire por debajo de 25 PSI. Con el Xiaomi Portable Electric Air Compressor 2 mantienes la presión exacta entre 45 y 50 PSI sin perder aire al desconectar la válvula, logrando la menor resistencia a la rodadura posible y alargando la autonomía entre cargas.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-por-que-consumen-mas-bateria",
+      "heading": "Por qué las ruedas macizas consumen más batería (3 causas físicas)",
+      "level": 2,
+      "paragraphs": [
+        "El descenso de autonomía al montar gomas macizas no es un mito de taller, sino física pura aplicada a la rodadura. El primer factor es la histéresis del caucho: mientras un neumático de aire utiliza la compresión elástica del gas para recuperar su forma tras pisar el asfalto casi sin pérdidas, una rueda maciza de goma o poliuretano deforma todo su volumen sólido en cada giro y disipa esa energía en forma de calor.",
+        "El segundo factor es el peso rotacional no suspendido. Una cubierta de 10 pulgadas con cámara pesa alrededor de 550 gramos; una maciza equivalente supera fácilmente el kilo. Acelerar casi medio kilo extra en el borde exterior de cada rueda tras cada semáforo exige picos de corriente mucho más altos a la controladora y a la batería."
+      ],
+      "bullets": [
+        "Mayor histéresis: el caucho sólido absorbe energía mecánica y la convierte en calor en lugar de devolver el impulso.",
+        "Peso extra en rotación: +800 g a +1 kg totales situados justo en el perímetro de las llantas.",
+        "Menor diámetro efectivo: muchas macizas de 8,5\" u 10\" tienen menos perfil que un neumático inflado a 50 PSI, reduciendo el desarrollo final."
+      ]
+    },
+    {
+      "id": "perdida-velocidad-punta-y-aceleracion",
+      "heading": "Cuánta velocidad punta y aceleración se pierden realmente",
+      "level": 2,
+      "paragraphs": [
+        "En llano y con la batería recién cargada, un patinete limitado electrónicamente a 25 km/h puede seguir acercándose a los 23,5–24,5 km/h con ruedas macizas si el motor tiene potencia sobrada (400W o más). Sin embargo, en modelos justos de 250W o 300W, la velocidad real medida por GPS suele caer entre 1,5 y 2,5 km/h.",
+        "Donde más se nota la merma es en las salidas desde parado y en las cuestas: el motor necesita entregar más amperios para vencer la inercia de unas llantas más pesadas, lo que acelera la caída de voltaje de la batería (voltage sag) y hace que el patinete entre antes en modo de protección o reduzca su velocidad en el último tercio de carga."
+      ]
+    },
+    {
+      "id": "danos-ocultos-chasis-bateria-vibraciones",
+      "heading": "El daño oculto: vibraciones sobre la batería y las soldaduras",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de perder 5 kilómetros de autonomía, el mayor riesgo técnico de instalar ruedas macizas en un patinete diseñado para aire (como un Xiaomi M365, Pro 2 o Scooter 4) es la transmisión directa de impactos secos hacia la electrónica interna.",
+        "Sin el colchón de aire ni una suspensión dedicada que absorba las juntas del pavimento, cada golpe seco viaja directo a las pletinas de níquel que unen las celdas 18650 o 21700 de la batería. Con el paso de los meses, estas microvibraciones pueden fracturar puntos de soldadura por puntos, provocar fallos aleatorios de apagado en marcha o generar holguras irreversibles en la bisagra del mástil."
+      ],
+      "callout": {
+        "label": "Advertencia de Taller",
+        "text": "Si decides montar ruedas macizas en un patinete sin suspensión, revisa los tornillos del mástil y del guardabarros trasero cada 300 km y aplica fijador de roscas medio (azul) para evitar que se aflojen por las vibraciones."
+      }
+    },
+    {
+      "id": "soluciones-intermedias-sin-perder-autonomia",
+      "heading": "Alternativas para no pinchar sin sacrificar autonomía ni confort",
+      "level": 2,
+      "paragraphs": [
+        "Si estás harto de pinchar, pasar directamente a goma maciza suele ser el último recurso, no el primero. Hoy existen soluciones mucho más equilibradas que conservan la eficiencia del aire:",
+        "En primer lugar, los neumáticos tubeless con gel autosellante interno ofrecen casi la misma inmunidad frente a clavos pequeños sin perder ni un kilómetro de alcance. En segundo lugar, si tu patinete lleva cámara tradicional, instalar una cámara reforzada de butilo grueso (2 mm) junto con líquido antipinchazos preventivo (como Slime o Joe's No-Flats) y mantener la presión a 48–50 PSI reduce los pinchazos en más de un 85 %."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo sí merece la pena montar ruedas macizas y cuándo evitarlas",
+    "paragraphs": [
+      "Monta ruedas macizas (preferiblemente tipo honeycomb perforadas) únicamente si circulas a diario por polígonos industriales llenos de virutas metálicas, zonas con muchas espinas o cristales, y tu trayecto diario no supera el 60 % de la autonomía real de tu patinete.",
+      "Evítalas si tu ruta te exige llegar justo al límite de batería, si pesas más de 85 kg, si llueve con frecuencia en tu ciudad o si tu patinete no dispone de suspensión delantera y trasera para filtrar los golpes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos kilómetros pierdo si pongo ruedas macizas en un Xiaomi?",
+      "answer": "En un patinete como un Xiaomi Scooter 3 o 4 con unos 25 km de autonomía real en aire, pasar a dos ruedas macizas reduce el alcance real en unos 3,5 a 5 km por carga (entre un 14 % y un 20 % menos), especialmente en ciudad con muchas arrancadas."
+    },
+    {
+      "question": "¿Es mejor poner rueda maciza solo atrás o en ambas ruedas?",
+      "answer": "Si quieres minimizar la pérdida de autonomía y vibraciones en el manillar, muchos usuarios montan cubierta maciza únicamente en la rueda trasera (la que más pincha por soportar el peso y los bordillos) y mantienen neumático de aire delante para conservar agarre direccional y comodidad en las muñecas."
+    },
+    {
+      "question": "¿Las ruedas honeycomb quitan menos autonomía que las macizas cerradas?",
+      "answer": "Sí, ligeramente. Al tener huecos transversales pesan entre 150 y 200 gramos menos que una rueda maciza completamente cerrada y ceden un poco más sobre el asfalto, reduciendo la pérdida de autonomía a un 12–16 % frente al 16–22 % de una maciza sólida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neumaticos-ruedas-antipinchazos-patinete",
+    "mejores-infladores-compresores-portatiles-patinete",
+    "como-usar-prolongador-valvula-sin-perder-aire",
+    "cuando-cambiar-cubiertas-desgaste-patinete",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

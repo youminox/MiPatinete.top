@@ -1,0 +1,245 @@
+{
+  "id": 151,
+  "slug": "donde-encontrar-numero-serie-vin-patinete-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-antirrobo-seguridad",
+  "title": "Dónde Encontrar el Número de Serie y Placa VMP de tu Patinete Eléctrico",
+  "metaDescription": "Guía técnica en español sobre donde esta numero de serie patinete xiaomi ninebot: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "donde esta numero de serie patinete xiaomi ninebot",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre donde esta numero de serie patinete xiaomi ninebot",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Identificación VMP obligatoria",
+    "realRangeKm": "Válido para seguro y DGT",
+    "tireType": "Chasis aluminio 6061 grabado",
+    "dgtStatus": "Placa marcaje VMP / Certificado",
+    "weightKg": "Aplica a todos los VMP"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1604,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El número de serie (S/N) o bastidor de un patinete eléctrico Xiaomi, Ninebot, Cecotec o SmartGyro se encuentra grabado con láser o en una etiqueta metálica en el lateral inferior de la plataforma (deck), debajo de la base junto a la tapa de batería o en el cuello de unión entre la horquilla y el chasis. En los modelos homologados DGT posteriores a 2024 verás además una placa de marcaje metálica remachada con el número de certificado VMP.",
+  "comparisonTable": {
+    "caption": "Ubicación exacta del número de serie y placa VMP según marca",
+    "headers": [
+      "Marca",
+      "Ubicación del S/N en chasis",
+      "Placa VMP DGT",
+      "Consulta digital en App"
+    ],
+    "rows": [
+      [
+        "Xiaomi (1S, Pro 2, 4 Pro, 5)",
+        "Lateral derecho/izquierdo inferior del deck o bajo la base",
+        "Remachada en el lateral del deck o cuello (modelos 2024+)",
+        "App Xiaomi Home > Ajustes > Información del dispositivo"
+      ],
+      [
+        "Segway-Ninebot (G30, G2, E2, F2)",
+        "Debajo de la plataforma o en el lateral del chasis",
+        "Placa metálica remachada en el lateral izquierdo",
+        "App Segway-Ninebot > Ajustes > Información básica"
+      ],
+      [
+        "Cecotec Bongo (A, D, Z)",
+        "Pegatina metálica bajo el deck o lateral del cuello",
+        "Placa VMP remachada en modelos certificados",
+        "Solo en modelos con app (ej. Serie A Connected)"
+      ],
+      [
+        "SmartGyro (Ziro, Speedway, Crossover)",
+        "Lateral del chasis o bajo el estribo delantero",
+        "Placa remachada en el cuello del chasis",
+        "No disponible en mayoría de modelos (grabado físico)"
+      ],
+      [
+        "NIU (KQi2, KQi3, KQi 100)",
+        "Base inferior del deck y cuello frontal",
+        "Placa de certificación en lateral de plataforma",
+        "App NIU > Información del vehículo (VIN)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Homologado DGT",
+      "bestFor": "Usuarios que necesitan placa de marcaje VMP oficial y trazabilidad en app",
+      "priceRange": "449–549 € / $499–$579",
+      "keySpecs": [
+        "Placa VMP oficial DGT remachada",
+        "Número de serie vinculado en Xiaomi Home",
+        "468 Wh (48V / 10 Ah)",
+        "400W nominal / 1000W pico"
+      ],
+      "pros": [
+        "Cumple íntegramente el Manual de Características VMP de la DGT",
+        "Permite consultar el S/N desde la app aunque la pegatina inferior se raye",
+        "Soporte trasero preparado para portamatrícula identificativa"
+      ],
+      "cons": [
+        "Peso de 19 kg menos ágil para subir a pisos sin ascensor",
+        "Sin suspensión hidráulica"
+      ],
+      "analysis": "Si vas a contratar un seguro de responsabilidad civil o registrar tu patinete en ordenanzas municipales, contar con un modelo que incluya placa de marcaje remachada de fábrica y número de serie legible en software evita cualquier problema en controles policiales. El Xiaomi Electric Scooter 4 Pro (2nd Gen) integra ambos sistemas de identificación junto a una plataforma de 48V muy equilibrada para uso diario.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Imprescindible en ruta",
+      "bestFor": "Mantener presión óptima y evitar averías mecánicas",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI digitales",
+        "Batería interna USB-C",
+        "Diseño compacto portátil",
+        "Válvula rápida sin fugas"
+      ],
+      "pros": [
+        "Evita pinchazos que obligan a dejar el patinete aparcado en la calle",
+        "Ajuste automático exacto entre 45 y 50 PSI",
+        "Incluye luz LED de emergencia para pinchazos nocturnos"
+      ],
+      "cons": [
+        "No sustituye a un candado físico para proteger el vehículo",
+        "Ruido perceptible al inflar en garajes cerrados"
+      ],
+      "analysis": "Además de anotar el número de serie para prevenir robos, reducir al mínimo las paradas imprevistas en la vía pública es clave para la seguridad de tu patinete. Llevar un compresor portátil permite corregir una pérdida de presión al instante sin tener que dejar el patinete candado lejos de casa.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-numero-serie-y-placa-vmp",
+      "heading": "Diferencia entre número de serie (S/N), VIN y placa de marcaje VMP",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común confundir el número de serie del fabricante con el número de certificado VMP exigido por la Dirección General de Tráfico en España. El número de serie (S/N o VIN en marcas como NIU) es un código alfanumérico único de entre 12 y 17 caracteres que identifica tu unidad concreta desde que sale de fábrica, imprescindible para tramitar garantías, seguros o denuncias por robo.",
+        "La placa de marcaje VMP, en cambio, es una chapa metálica remachada en el chasis que acredita que ese modelo ha superado las pruebas de homologación de la DGT (Resolución de 12 de enero de 2022). En ella figuran la velocidad máxima (25 km/h), el número de certificado (por ejemplo, B10XX), la marca, el modelo, el año de fabricación y un número de serie único."
+      ],
+      "bullets": [
+        "Si tu patinete es anterior a enero de 2024 y no lleva placa DGT, conserva igualmente el S/N y la factura: podrá circular hasta el 22 de enero de 2027.",
+        "A partir del 22 de enero de 2027 en España solo podrán circular patinetes con placa de marcaje y certificado VMP oficial."
+      ]
+    },
+    {
+      "id": "donde-buscar-numero-serie-fisico",
+      "heading": "Los 4 puntos del chasis donde los fabricantes graban el código",
+      "level": 2,
+      "paragraphs": [
+        "La exposición al agua, el barro y los roces contra bordillos hace que muchas pegatinas inferiores se deterioren con el tiempo. Por eso la mayoría de marcas graban el código con láser directamente sobre el aluminio 6061 del bastidor o lo remachan en zonas menos expuestas.",
+        "Antes de dar el código por perdido, limpia bien con un paño húmedo y revisa con la linterna del móvil estas cuatro ubicaciones habituales:"
+      ],
+      "bullets": [
+        "Lateral inferior de la plataforma (deck): el punto más frecuente en Xiaomi y Segway-Ninebot; suele estar en el perfil derecho o izquierdo.",
+        "Cara inferior del patinete: junto a la pata de cabra o cerca de los tornillos de la tapa de batería.",
+        "Cuello de dirección (pipa): la pieza inclinada que une la base con la bisagra de plegado.",
+        "Caja original y factura: si aún conservas el embalaje, la etiqueta lateral de código de barras incluye el S/N exacto."
+      ]
+    },
+    {
+      "id": "como-ver-numero-serie-desde-app",
+      "heading": "Cómo consultar el número de serie desde la aplicación móvil",
+      "level": 2,
+      "paragraphs": [
+        "Si la pegatina inferior se ha despegado o rayado tras subir bordillos, en los patinetes con conectividad Bluetooth puedes recuperar el número de serie electrónico directamente desde la controladora. Este código interno coincide con el S/N de fábrica salvo que se haya sustituido la placa base por una no oficial.",
+        "En Xiaomi Home entra en la ficha de tu patinete, pulsa los tres puntos superiores y accede a 'Información del dispositivo' o 'Número de serie'. En la app de Segway-Ninebot aparece dentro de 'Ajustes > Información básica', junto a la versión de firmware de la controladora (ESC) y del BMS."
+      ],
+      "callout": {
+        "label": "Consejo antirrobo",
+        "text": "Haz hoy mismo una fotografía nítida al número de serie físico, otra a la placa VMP y una captura de pantalla de la app. Guárdalas en la nube junto a la factura de compra para agilizar cualquier denuncia policial."
+      }
+    },
+    {
+      "id": "uso-numero-serie-seguro-y-robo",
+      "heading": "Para qué te pedirán el S/N: seguro, registro municipal y denuncias",
+      "level": 2,
+      "paragraphs": [
+        "Al contratar un seguro de responsabilidad civil para patinete eléctrico (cada vez más habitual y obligatorio en ordenanzas como Madrid o Barcelona para flotas, y con previsión de obligatoriedad general), la aseguradora te exigirá el número de serie exacto para vincular la póliza al vehículo y evitar fraudes.",
+        "En caso de sustracción, presentar una denuncia ante la Policía Nacional o Guardia Civil sin el número de serie reduce enormemente las posibilidades de recuperación. Cuando los agentes interceptan patinetes en controles o inspeccionan tiendas de segunda mano, cotejan el bastidor grabado en el aluminio con la base de datos de objetos denunciados."
+      ],
+      "table": {
+        "caption": "Documentación recomendable para acreditar propiedad de tu patinete",
+        "headers": [
+          "Documento / Dato",
+          "Dónde conseguirlo",
+          "Utilidad principal"
+        ],
+        "rows": [
+          [
+            "Número de serie (S/N)",
+            "Grabado en chasis, app o caja",
+            "Denuncia por robo y alta en seguro"
+          ],
+          [
+            "Certificado VMP",
+            "Web de la marca o placa remachada",
+            "Acreditar homologación DGT en controles"
+          ],
+          [
+            "Factura nominal",
+            "Tienda física o pedido de Amazon",
+            "Demostrar propiedad ante policía y garantía"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-el-numero-serie-esta-borrado",
+      "heading": "Qué hacer si el código grabado está ilegible o has cambiado la controladora",
+      "level": 2,
+      "paragraphs": [
+        "Si compraste el patinete de segunda mano y el número de serie inferior está lijado o arrancado de forma intencionada, desconfía de inmediato: es uno de los indicios más claros de vehículo robado. No compres ningún patinete sin verificar que su S/N físico coincide con el de la app y con la factura original del vendedor.",
+        "Si el desgaste es puramente accidental por rozaduras en tu propio patinete, puedes recuperar el código en la factura de compra o en el historial de la aplicación oficial si lo vinculaste el primer día. Como medida extra, algunos usuarios graban discretamente sus iniciales o DNI en el interior del mástil bajo el puño o dentro del compartimento de la batería."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo proteger tu patinete más allá del número de serie",
+    "paragraphs": [
+      "Tener localizado y guardado el número de serie es reactivo: te ayuda a reclamar o denunciar después de un incidente, pero no impide que te roben el patinete. Para evitar pérdidas, combina el registro documental con un candado en U de acero endurecido (nivel de seguridad mínimo 8/10) anclado al cuello del chasis y nunca a piezas desmontables como el manillar.",
+      "Si vas a adquirir un patinete nuevo, asegúrate de que incluya la placa metálica de marcaje VMP remachada de fábrica y verifica su código en el listado oficial de modelos certificados de la DGT."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El número de serie de la caja es siempre igual al del patinete?",
+      "answer": "Sí, en patinetes nuevos precintados la etiqueta lateral de la caja refleja exactamente el mismo número de serie grabado en el chasis y almacenado en la controladora. Si los números no coinciden, es posible que la unidad haya sido reacondicionada o manipulada."
+    },
+    {
+      "question": "¿Dónde está el número de serie en un Xiaomi Mi Electric Scooter 1S o Pro 2?",
+      "answer": "En los modelos Xiaomi 1S, Essential, Pro 2 y Mi Scooter 3 encontrarás una pegatina blanca/plateada en el lateral izquierdo o debajo de la plataforma (deck), muy cerca de la rueda trasera. También puedes consultarlo conectando el patinete a la aplicación Xiaomi Home."
+    },
+    {
+      "question": "¿Puedo circular si se me ha despegado la pegatina del número de serie?",
+      "answer": "Si el patinete es anterior a 2024 y no lleva placa remachada, guarda la factura y una foto del código en el móvil. En los patinetes homologados DGT, la identificación válida es la placa metálica remachada en el chasis, que no se despega con el agua ni el roce habitual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-antirrobo-patinete-electrico",
+    "kryptonite-evolution-vs-abus-bordo-patinete",
+    "candados-kryptonite-patinete-electrico",
+    "anclajes-suelo-pared-garaje-patinete",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

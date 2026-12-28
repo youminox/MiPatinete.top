@@ -1,0 +1,219 @@
+{
+  "id": 304,
+  "slug": "como-desvincular-patinete-segunda-mano-bluetooth",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Cómo Desvincular un Patinete de Segunda Mano de Xiaomi o Ninebot",
+  "metaDescription": "Guía técnica en español sobre como desvincular patinete xiaomi ninebot segunda mano: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como desvincular patinete xiaomi ninebot segunda mano",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como desvincular patinete xiaomi ninebot segunda mano",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Desvinculación de cuenta Mi / Segway",
+    "realRangeKm": "Reseteo Bluetooth BLE",
+    "tireType": "Apple Find My (iOS)",
+    "dgtStatus": "Checklist compra segunda mano",
+    "weightKg": "Diagnóstico previo de batería"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1369,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para desvincular un patinete Xiaomi o Segway-Ninebot de segunda mano, el propietario anterior debe abrir su app oficial (Xiaomi Home o Segway-Ninebot), entrar en los ajustes del patinete y pulsar «Eliminar dispositivo» o «Desvincular». El reseteo físico de botones en el manillar borra la caché Bluetooth local, pero NO elimina el vínculo en los servidores de la marca ni desactiva Apple Find My si estaba activado.",
+  "comparisonTable": {
+    "caption": "Diferencia entre desvinculación en la nube y reseteo físico Bluetooth",
+    "headers": [
+      "Método",
+      "Qué borra realmente",
+      "¿Permite vincular a nuevo dueño?",
+      "Cuándo usarlo"
+    ],
+    "rows": [
+      [
+        "Eliminar en app Xiaomi Home",
+        "Vínculo de cuenta Mi en servidor + historial",
+        "Sí, libera el número de serie al instante",
+        "Siempre antes de cerrar una compraventa"
+      ],
+      [
+        "Desvincular en app Segway-Ninebot",
+        "Vínculo de cuenta Segway + CodeLock",
+        "Sí, permite registro del comprador",
+        "Siempre antes de entregar el patinete"
+      ],
+      [
+        "Eliminar en Apple Buscar (Find My)",
+        "Rastreo asociado al Apple ID anterior",
+        "Sí, imprescindible en F2 y MAX G2",
+        "Si el vendedor usaba iPhone con Find My"
+      ],
+      [
+        "Reseteo con freno + gas + encendido",
+        "Solo caché Bluetooth BLE temporal",
+        "No si sigue ligado a otra cuenta en la nube",
+        "Cuando falla el emparejamiento tras desvincular"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Alternativa Nueva con Garantía",
+      "bestFor": "Quienes prefieren estrenar patinete homologado DGT sin riesgos de bloqueos ni baterías degradadas",
+      "priceRange": "479–549 € / $519–$599",
+      "keySpecs": [
+        "468 Wh (48V 10Ah) a estrenar",
+        "400W nominal / 1000W pico",
+        "Ruedas 10\" Tubeless de 60 mm",
+        "Homologado DGT con garantía oficial"
+      ],
+      "pros": [
+        "Cero riesgo de bloqueos de cuenta o baterías castigadas",
+        "Homologación DGT vigente con placa remachada y factura a tu nombre",
+        "Neumáticos y frenos sin desgaste previo"
+      ],
+      "cons": [
+        "Inversión inicial superior a un modelo básico usado",
+        "No incluye suspensión mecánica"
+      ],
+      "analysis": "Si estás valorando comprar un patinete de segunda mano y el vendedor pone excusas para desvincularlo o te pide un precio cercano al de uno nuevo, merece la pena comparar con el Xiaomi Electric Scooter 4 Pro (2nd Gen). Estrenar vehículo te garantiza batería al 100% de salud, placa DGT oficial, factura para contratar seguro y vinculación limpia desde el primer minuto en Xiaomi Home.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen DGT amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Básico al Comprar Usado",
+      "bestFor": "Recuperar la presión correcta de neumáticos tras comprar un patinete de segunda mano",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI con lectura digital",
+        "Batería USB-C portátil",
+        "Boquilla rápida sin fugas",
+        "Parada automática exacta"
+      ],
+      "pros": [
+        "Permite comprobar en el acto si la rueda pierde aire o mantiene 45–50 PSI",
+        "Evita pinchazos inmediatos al empezar a usar un patinete que llevaba meses parado",
+        "Útil para todo tipo de válvulas de patinete y bicicleta"
+      ],
+      "cons": [
+        "Requiere cargar su batería periódicamente",
+        "Puede necesitar extensor en válvulas muy hundidas"
+      ],
+      "analysis": "La mayoría de patinetes de segunda mano llevan semanas o meses guardados con las ruedas casi desinfladas. Llevar el Xiaomi Portable Electric Air Compressor 2 cuando vas a probar o recoger un patinete usado te permite inflar las ruedas a 45 PSI en un minuto y detectar posibles fugas en la válvula o llanta antes de pagar.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-basta-reseteo-fisico",
+      "heading": "Por qué el truco de los botones no desvincula una cuenta en la nube",
+      "level": 2,
+      "paragraphs": [
+        "Existe mucha confusión en foros sobre la combinación de freno, acelerador y botón de encendido. Esa secuencia únicamente reinicia el módulo Bluetooth BLE del manillar para resolver bloqueos de conexión puntual, pero no borra la propiedad del número de serie en los servidores de Xiaomi o Segway.",
+        "Cuando un patinete está ligado a una cuenta Mi o Segway-Ninebot, el servidor rechaza cualquier intento de registro desde otro teléfono mostrando el mensaje «El vehículo ya está vinculado a otra cuenta». Por eso, la desvinculación debe hacerse delante del vendedor antes de entregar el dinero."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Segunda Mano",
+        "text": "Nunca cierres la compra de un patinete Xiaomi o Segway usado sin probar en ese mismo instante que puedes vincularlo con éxito en tu propio teléfono."
+      }
+    },
+    {
+      "id": "pasos-desvincular-xiaomi-home",
+      "heading": "Cómo desvincular un patinete en Xiaomi Home paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si el vendedor tiene el patinete en su cuenta de Xiaomi Home, el proceso dura menos de 30 segundos y no requiere estar conectado por Bluetooth en ese momento (basta con conexión a Internet en su móvil):"
+      ],
+      "bullets": [
+        "1. Abre la app Xiaomi Home en el teléfono del antiguo propietario.",
+        "2. Entra en la ficha del patinete y pulsa el icono de los tres puntos («...») arriba a la derecha.",
+        "3. Desplázate hasta abajo y pulsa «Eliminar dispositivo».",
+        "4. Confirma la eliminación y realiza un reinicio Bluetooth en el patinete (freno + gas + encendido 4 segundos) antes de añadirlo desde tu app."
+      ]
+    },
+    {
+      "id": "pasos-desvincular-segway-ninebot",
+      "heading": "Cómo desvincular en Segway-Ninebot y desactivar Apple Find My",
+      "level": 2,
+      "paragraphs": [
+        "En los patinetes Segway-Ninebot (como E2, F2, MAX G30 o MAX G2), además de desvincular la app oficial hay que vigilar dos ajustes adicionales: el CodeLock y Apple Find My.",
+        "Pide al vendedor que siga estos pasos antes de marcharse:"
+      ],
+      "bullets": [
+        "1. En la app Segway-Ninebot, entra en «Ajustes» (icono de engranaje) del vehículo y desactiva el CodeLock si estaba activo.",
+        "2. En el menú de ajustes del vehículo, pulsa «Desvincular» (Unbind) y confirma con la contraseña o código de verificación si lo solicita.",
+        "3. Muy importante en F2, F2 Pro y MAX G2: si el vendedor usaba iPhone, debe abrir la app «Buscar» (Find My) de Apple, seleccionar el patinete en «Objetos» y pulsar «Eliminar objeto».",
+        "4. Si el vendedor ya no tiene acceso al iPhone antiguo, en algunos modelos Segway puedes resetear Find My manteniendo pulsado el botón de encendido del patinete siguiendo el procedimiento del manual oficial tras desvincular la app."
+      ]
+    },
+    {
+      "id": "que-hacer-si-vendedor-no-responde",
+      "heading": "Qué hacer si ya lo compraste y sigue vinculado al dueño anterior",
+      "level": 2,
+      "paragraphs": [
+        "Si compraste el patinete sin comprobar la app y ahora no te deja vincularlo, tu primera opción es contactar con el vendedor para que elimine el dispositivo de su aplicación de forma remota; no necesita estar cerca del patinete para borrarlo de su cuenta.",
+        "Si el vendedor no responde o perdió el acceso a su cuenta antigua, el soporte oficial de Xiaomi o Segway-Ninebot puede solicitar el número de serie del chasis, la factura original de compra y un contrato de compraventa firmado para estudiar la desvinculación manual. Sin factura ni contacto con el titular, las marcas rara vez liberan el número de serie por política antirrobo."
+      ]
+    },
+    {
+      "id": "checklist-tecnico-segunda-mano",
+      "heading": "Checklist técnico antes de pagar un patinete usado",
+      "level": 2,
+      "paragraphs": [
+        "Aprovecha que vas a vincular el patinete en tu móvil durante la prueba para revisar la salud real de la batería en la app (ciclos de carga, voltaje de celdas y temperatura) y comprobar que no haya holguras en el mástil ni ruidos metálicos en los rodamientos.",
+        "En España, verifica también si el modelo dispone de placa de marcaje VMP de la DGT o si es un modelo anterior a 2024 (cuyo permiso de circulación transitorio termina en enero de 2027)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para una compra segura de segunda mano",
+    "paragraphs": [
+      "Dedica cinco minutos en persona antes de pagar: comprueba el número de serie grabado en el chasis, verifica la vinculación limpia en Xiaomi Home o Segway-Ninebot desde tu propio smartphone y confirma que Apple Find My esté desactivado.",
+      "Si el vendedor no puede desvincular el patinete delante de ti o duda sobre la procedencia de la factura, descarta la operación: evitarás un vehículo bloqueado electrónicamente o de origen dudoso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar un patinete Xiaomi o Ninebot si está vinculado a otra cuenta?",
+      "answer": "Si ya fue activado previamente, podrás encenderlo y circular con normalidad, pero no podrás conectarlo a tu app oficial para ver diagnósticos, cambiar el KERS, actualizar firmware ni usar el bloqueo electrónico."
+    },
+    {
+      "question": "¿El vendedor necesita estar al lado del patinete para desvincularlo de su app?",
+      "answer": "No. Tanto en Xiaomi Home como en Segway-Ninebot y en Apple Buscar (Find My), la eliminación del dispositivo se ejecuta contra la nube, por lo que el antiguo dueño puede hacerlo a distancia desde su casa."
+    },
+    {
+      "question": "¿Cómo sé si un Segway MAX G2 o F2 usado sigue ligado a Apple Find My?",
+      "answer": "Cuando intentes añadirlo en la app Buscar de tu iPhone tras pulsar el botón de encendido, te avisará de que el objeto está enlazado a otro Apple ID. Además, en tu iPhone puede aparecer una alerta de objeto desconocido desplazándose contigo."
+    },
+    {
+      "question": "¿El reseteo de freno + acelerador + botón borra la cuenta anterior?",
+      "answer": "No. Ese reseteo solo reinicia el emparejamiento Bluetooth local del tablero, pero el número de serie sigue registrado en los servidores del fabricante a nombre de la cuenta anterior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

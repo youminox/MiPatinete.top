@@ -1,0 +1,260 @@
+{
+  "id": 226,
+  "slug": "smartgyro-ziro-2",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "SmartGyro Ziro 2: Análisis Calidad Precio y Doble Suspensión",
+  "metaDescription": "Análisis técnico de SmartGyro Ziro 2: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "smartgyro ziro 2 analisis",
+  "secondaryKeywords": [
+    "smartgyro ziro 2",
+    "cecotec bongo serie m40",
+    "smartgyro k2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto SmartGyro Ziro 2 en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "SmartGyro Ziro 2",
+    "Cecotec Bongo Serie M40",
+    "SmartGyro K2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "350W / 500W pico",
+    "realRangeKm": "22–28 km reales",
+    "tireType": "10\" Neumáticas con cámara",
+    "dgtStatus": "Versiones Ziro 2 / Ziro 2 Pro DGT",
+    "weightKg": "15.5 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1689,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SmartGyro Ziro 2 es uno de los patinetes urbanos con doble suspensión más ligeros y asequibles del mercado (15,5 kg), pensado para quien busca comodidad sobre asfalto bacheado sin gastar más de 400 €. Su batería de 317 Wh (36V 8.8Ah) ofrece entre 22 y 28 km reales y su motor trasero de 350W nominales cumple en ciudad llana o pendientes suaves, aunque si pesas más de 85 kg o afrontas cuestas exigentes merece la pena dar el salto al SmartGyro K2 de 48V.",
+  "comparisonTable": {
+    "caption": "SmartGyro Ziro 2 frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Voltaje / Motor",
+      "Batería (Wh)",
+      "Suspensión",
+      "Autonomía real",
+      "Peso"
+    ],
+    "rows": [
+      [
+        "SmartGyro Ziro 2",
+        "36V / 350W (500W pico)",
+        "317 Wh (8.8Ah)",
+        "Doble (horquilla delantera + amortiguador trasero)",
+        "22–28 km reales",
+        "15.5 kg"
+      ],
+      [
+        "SmartGyro K2",
+        "48V / 500W (800W pico)",
+        "624 Wh (13Ah)",
+        "Doble (horquilla + doble trasero)",
+        "38–46 km reales",
+        "20.8 kg"
+      ],
+      [
+        "Cecotec Bongo Serie M40",
+        "36V / 400W (800W pico)",
+        "360 Wh (10Ah)",
+        "Sin suspensión mecánica",
+        "26–33 km reales",
+        "16.5 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SmartGyro Ziro 2",
+      "badge": "Protagonista del Análisis",
+      "bestFor": "Trayectos urbanos de 10–20 km diarios por asfalto irregular buscando ligereza y suspensión",
+      "priceRange": "349–419 € / $379–$449",
+      "keySpecs": [
+        "Motor Brushless 350W nominal / 500W pico (tracción trasera)",
+        "Batería 36V 8.8Ah (317 Wh)",
+        "Doble suspensión (delantera de horquilla + trasera)",
+        "Ruedas neumáticas de 10\" + freno de disco trasero"
+      ],
+      "pros": [
+        "Doble suspensión real en un chasis de solo 15,5 kg muy fácil de transportar",
+        "Tracción trasera más segura sobre pasos de cebra pintados y suelo húmedo",
+        "Amplia red de repuestos y servicio técnico oficial en España"
+      ],
+      "cons": [
+        "Batería justa de 317 Wh si recorres más de 25 km al día sin cargar",
+        "Motor de 36V y 350W algo limitado en cuestas superiores al 10–12 %"
+      ],
+      "analysis": "El SmartGyro Ziro 2 ocupa un nicho muy concreto y bien resuelto: ofrecer suspensión real en ambos ejes manteniendo el peso en torno a los 15,5 kg y el precio por debajo de la barrera psicológica de los 400 euros. Mientras la mayoría de patinetes con doble amortiguación superan los 20 kg (como el SmartGyro Speedway o el K2), el Ziro 2 permite subir tramos de escaleras o guardarlo en el maletero sin esfuerzo excesivo. Su motor brushless situado en la rueda trasera mejora la adherencia al acelerar en salidas de semáforo frente a los patinetes de tracción delantera, y sus neumáticos de 10 pulgadas con cámara trabajan junto a la horquilla telescópica frontal y el amortiguador trasero para suavizar tapas de alcantarilla y aceras rebajadas. No obstante, su sistema eléctrico de 36V con 8,8 Ah (317 Wh) deja claro que es un patinete urbano de media distancia: en conducción ágil a 25 km/h con un usuario de 75 kg rondará los 22–26 km reales antes de pedir enchufe.",
+      "queryES": "SmartGyro Ziro 2 patinete electrico amazon espana",
+      "queryUS": "SmartGyro Ziro 2 electric scooter"
+    },
+    {
+      "name": "SmartGyro K2",
+      "badge": "Hermano Mayor 48V",
+      "bestFor": "Usuarios con cuestas pronunciadas o rutas largas de 35–45 km diarios",
+      "priceRange": "549–629 € / $589–$669",
+      "keySpecs": [
+        "Motor 48V 500W nominal / 800W pico",
+        "Batería 624 Wh (48V 13Ah)",
+        "Doble suspensión + intermitentes integrados",
+        "Homologado DGT (según versión vigente)"
+      ],
+      "pros": [
+        "Diferencia abismal de par en cuestas gracias al salto a 48V",
+        "Prácticamente el doble de batería (624 Wh) que el Ziro 2",
+        "Chasis más ancho y estable a 25 km/h sostenidos"
+      ],
+      "cons": [
+        "Pesa 20,8 kg, incómodo si tienes que subirlo a un segundo piso sin ascensor",
+        "Cuesta alrededor de 200 € más que el Ziro 2"
+      ],
+      "analysis": "Si te gusta la ergonomía de SmartGyro pero vives en una ciudad con desniveles constantes (Vigo, Granada, Bilbao o zonas altas de Madrid), el SmartGyro K2 es la evolución lógica del Ziro 2. Al pasar de 36V a 48V y duplicar prácticamente la capacidad hasta los 624 Wh, mantiene los 25 km/h en rampas donde el Ziro 2 cae a 15 km/h y permite olvidarte del cargador durante dos o tres días de uso urbano.",
+      "queryES": "SmartGyro K2 patinete electrico DGT amazon espana",
+      "queryUS": "SmartGyro K2 electric scooter"
+    },
+    {
+      "name": "Cecotec Bongo Serie M40",
+      "badge": "Rival Urbano Sin Suspensión",
+      "bestFor": "Asfalto en buen estado donde prima mayor batería (360 Wh) sobre amortiguación",
+      "priceRange": "349–399 € / $379–$429",
+      "keySpecs": [
+        "Motor 400W nominal / 800W pico",
+        "Batería 360 Wh (36V 10Ah)",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Neumáticos tubeless de 10\" menos propensos a pinchazos por pellizco",
+        "Algo más de batería (360 Wh) y potencia pico que el Ziro 2 estándar"
+      ],
+      "cons": [
+        "Carece de suspensión delantera y trasera mecánica",
+        "Plataforma algo más rígida en adoquines y juntas de dilatación"
+      ],
+      "analysis": "El Cecotec Bongo Serie M40 compite en la misma franja de precio que el SmartGyro Ziro 2 con un enfoque opuesto: sacrifica la suspensión mecánica para invertir en neumáticos tubeless de 10 pulgadas, un motor con algo más de pico (800W) y una batería de 360 Wh. Si tu carril bici es liso y valoras no lidiar con cámaras de aire, el Cecotec es muy competitivo; si tu ruta tiene baches y badenes continuos, la doble suspensión del Ziro 2 marca la diferencia.",
+      "queryES": "Cecotec Bongo Serie M40 DGT amazon espana",
+      "queryUS": "Cecotec Bongo Serie M40 electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-plegado-y-construccion",
+      "heading": "Chasis, sistema de plegado y ergonomía del SmartGyro Ziro 2",
+      "level": 2,
+      "paragraphs": [
+        "El SmartGyro Ziro 2 utiliza una estructura de aluminio ligera con plataforma cubierta de goma antideslizante y un mástil de altura cómoda para usuarios de entre 1,60 m y 1,88 m. Con 15,5 kg totales en báscula, se sitúa en un punto intermedio muy agradecido: pesa un par de kilos más que un Xiaomi básico sin suspensión, pero es 5 kg más liviano que cualquier patinete de doble suspensión de gama media.",
+        "El mecanismo de plegado emplea una palanca inferior con pestillo de seguridad que encaja en el guardabarros trasero mediante un gancho. Conviene revisar tras las primeras semanas el tornillo de ajuste del cierre para evitar holguras o crujidos en la base del mástil, un mantenimiento habitual en sistemas de plegado clásicos."
+      ]
+    },
+    {
+      "id": "motor-350w-y-comportamiento-cuestas",
+      "heading": "Motor de 350W nominales y rendimiento real en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "Monta un motor brushless de 350W nominales (500W pico en la versión estándar, y variantes Ziro 2 Pro con mayor entrega pico) ubicado en la rueda trasera. En llano acelera con suavidad y alcanza sin problemas el límite legal de 25 km/h en modo Sport (disponen de 3 modos de velocidad seleccionables desde el display central).",
+        "En pendientes urbanas moderadas del 6 % al 8 % mantiene entre 18 y 21 km/h con un conductor de 70–75 kg. Cuando la rampa supera el 11–12 %, la física de los 36V se nota: la velocidad baja a 13–15 km/h y la batería sufre caída de voltaje momentánea. No es un patinete escalador, sino un commuter urbano diseñado para ciudad llana o con desniveles suaves."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Al llevar el motor en la rueda trasera en lugar de la delantera, el SmartGyro Ziro 2 evita que la rueda patine al arrancar sobre pintura vial mojada o adoquines húmedos."
+      }
+    },
+    {
+      "id": "bateria-317wh-y-autonomia-real",
+      "heading": "Batería de 317 Wh (36V 8.8Ah): autonomía real verificada",
+      "level": 2,
+      "paragraphs": [
+        "La ficha oficial suele anunciar hasta 30–35 km de autonomía en condiciones ideales (conductor ligero, modo Eco a 15 km/h, terreno llano y 25 °C). En uso real urbano a 22–25 km/h con semáforos y pequeñas rampas, su pack de 317 Wh entrega entre 22 y 28 km efectivos.",
+        "El cargador incluido tarda entre 5 y 6 horas en completar una carga del 10 % al 100 %. Para alargar la vida útil de sus celdas 18650, evita apurar el último 10 % de batería de forma sistemática, ya que por debajo de 33V el BMS recorta la potencia para proteger el pack."
+      ],
+      "table": {
+        "caption": "Autonomía real estimada del SmartGyro Ziro 2 según peso y modo",
+        "headers": [
+          "Peso del conductor",
+          "Modo Eco / Confort (18 km/h)",
+          "Modo Sport (25 km/h)",
+          "Cuestas frecuentes"
+        ],
+        "rows": [
+          [
+            "65 kg",
+            "28–31 km",
+            "24–26 km",
+            "20–23 km"
+          ],
+          [
+            "80 kg",
+            "25–28 km",
+            "21–24 km",
+            "17–20 km"
+          ],
+          [
+            "95 kg",
+            "21–24 km",
+            "18–20 km",
+            "14–17 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "suspension-frenos-y-neumaticos",
+      "heading": "Doble suspensión, frenos y neumáticos de 10 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde el Ziro 2 justifica su compra frente a patinetes rígidos de 350 euros. La horquilla delantera telescópica y el amortiguador trasero de muelle absorben los impactos secos de alcantarillas, grietas y bordillos rebajados, reduciendo de forma evidente la fatiga en rodillas y muñecas.",
+        "En frenada combina un freno de disco mecánico trasero con freno eléctrico regenerativo E-ABS. La potencia de detención es correcta para 25 km/h, aunque el cable mecánico requiere un ligero tensado cada 300–400 km para mantener la maneta firme. Sus ruedas de 10 pulgadas utilizan cámara de aire interior: ofrecen gran agarre y confort, pero es fundamental vigilar la presión (45–50 PSI) para prevenir pinchazos."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena el SmartGyro Ziro 2",
+      "level": 2,
+      "paragraphs": [
+        "Merece mucho la pena si buscas tu primer patinete con doble suspensión, pesas menos de 85 kg, haces trayectos urbanos de hasta 20 km diarios y necesitas subir el patinete por escaleras o meterlo en el coche con frecuencia gracias a sus 15,5 kg.",
+        "No es el modelo adecuado si pesas más de 95 kg, subes cuestas empinadas a diario o buscas olvidarte de revisar la presión de las cámaras de aire. Asimismo, si compras en España, asegúrate de adquirir la variante certificada con placa DGT si vas a circular por vía pública."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el SmartGyro Ziro 2 en Amazon",
+    "paragraphs": [
+      "Dentro de la familia Ziro existen distintas revisiones (Ziro 2, Ziro 2 Black/Blue y Ziro 2 Pro con mayor pico de potencia y certificación VMP DGT). Comprueba en el título y la ficha técnica del vendedor si la unidad incluye la placa identificativa de la DGT en el lateral del chasis.",
+      "Añade a tu carrito un inflador portátil y un bote de líquido antipinchazos preventivo (como Slime) para introducirlo en las cámaras de 10 pulgadas desde el primer día: te ahorrará el único mantenimiento molesto de este modelo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El SmartGyro Ziro 2 está homologado por la DGT?",
+      "answer": "SmartGyro comercializa versiones certificadas (como el Ziro 2 Pro / Ziro 2 homologado DGT) con placa de marcaje oficial. Sin embargo, todavía circulan unidades de stock antiguo sin homologar en algunos vendedores externos, por lo que debes verificar siempre el sello VMP DGT en la ficha del producto."
+    },
+    {
+      "question": "¿Qué presión deben llevar las ruedas del SmartGyro Ziro 2?",
+      "answer": "Las ruedas neumáticas de 10 pulgadas con cámara del Ziro 2 funcionan de forma óptima entre 45 y 50 PSI (3,1 a 3,5 Bar), ajustando hacia el rango alto si el conductor supera los 80 kg para evitar pinchazos por pellizco."
+    },
+    {
+      "question": "¿Se le puede poner líquido antipinchazos a sus ruedas?",
+      "answer": "Sí, al llevar neumáticos con cámara de aire estándar (válvula Schrader), puedes inyectar líquido sellante preventivo específico para cámaras (tipo Slime) retirando el obús de la válvula en menos de cinco minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

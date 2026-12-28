@@ -1,0 +1,214 @@
+{
+  "id": 306,
+  "slug": "que-revisar-comprar-patinete-electrico-segunda-mano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Qué Revisar Antes de Comprar un Patinete Eléctrico de Segunda Mano",
+  "metaDescription": "Guía técnica en español sobre que revisar comprar patinete segunda mano: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "que revisar comprar patinete segunda mano",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre que revisar comprar patinete segunda mano",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico (Ref.)",
+    "realRangeKm": "35–48 km reales",
+    "tireType": "10\" Tubeless con gel",
+    "dgtStatus": "Verificar placa VMP DGT",
+    "weightKg": "16–22 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1472,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de comprar un patinete eléctrico de segunda mano debes inspeccionar cinco puntos críticos: la presencia de la placa de certificación VMP de la DGT (obligatoria para modelos nuevos desde 2024 y clave a partir de 2027), la salud real de la batería mediante app o caída de voltaje bajo carga, la ausencia de holguras en el mecanismo de plegado del mástil, el desgaste de neumáticos y discos de freno, y el historial de factura para descartar unidades robadas o con firmware manipulado.",
+  "comparisonTable": {
+    "caption": "Checklist técnico de inspección rápida al probar un patinete eléctrico usado",
+    "headers": [
+      "Componente a revisar",
+      "Señal de buen estado",
+      "Señal de alerta / Descartar compra"
+    ],
+    "rows": [
+      [
+        "Placa DGT y número de serie",
+        "Placa metálica remachada legible y coincidente con factura",
+        "Número de serie borrado, sin factura o sin certificado VMP"
+      ],
+      [
+        "Batería y voltaje (BMS)",
+        "Carga al 100% (42V o 54.6V) y caída mínima en cuesta",
+        "Se apaga al 30–40% o cae 2 barras de golpe al acelerar"
+      ],
+      [
+        "Mástil y bisagra de plegado",
+        "Cierre firme sin juego adelante-atrás ni crujidos",
+        "Holgura superior a 2–3 mm o pasador doblado"
+      ],
+      [
+        "Motor y rodamientos",
+        "Giro libre silencioso sin roces ni vibración anómala",
+        "Zumbido metálico, tirones o holgura lateral en el eje"
+      ],
+      [
+        "Neumáticos y frenos",
+        "Dibujo uniforme, llanta recta y disco sin alabeo",
+        "Rueda pinchada, grietas laterales o disco rozando fuerte"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Alternativa Nueva Recomendada",
+      "bestFor": "Quienes prefieren estrenar patinete homologado DGT con garantía antes que arriesgar en segunda mano",
+      "priceRange": "449–499 € / $499–$549",
+      "keySpecs": [
+        "468 Wh (48V 10Ah)",
+        "400W nominal / 1000W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Batería nueva de 48V con 0 ciclos de degradación y 3 años de garantía en España",
+        "Certificado VMP de la DGT de serie con placa de marcaje e intermitentes",
+        "Neumáticos tubeless de 10 pulgadas con menor riesgo de pinchazos"
+      ],
+      "cons": [
+        "Sin suspensión delantera ni trasera, menos cómodo en adoquines",
+        "Peso de 19 kg algo superior al de patinetes ligeros básicos"
+      ],
+      "analysis": "Cuando un patinete de segunda mano en buen estado supera los 300–350 € y además necesita cambio de ruedas o pastillas, compensa valorar un modelo nuevo homologado como el Xiaomi Electric Scooter 4 Pro (2nd Gen). Incorpora arquitectura de 48V con 468 Wh de batería intacta, motor de 400W nominales capaz de alcanzar 1000W de pico en cuestas urbanas y neumáticos tubeless de 10 pulgadas. Además, cuentas con garantía oficial y certificado DGT vigente sin incertidumbre sobre el trato previo de las celdas 18650.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Imprescindible Post-Compra",
+      "bestFor": "Verificar y ajustar la presión exacta de los neumáticos tras comprar un patinete usado",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI (10,3 bar)",
+        "Manómetro digital preciso",
+        "Batería USB-C 2000 mAh",
+        "Boquilla rápida incluida"
+      ],
+      "pros": [
+        "Permite detectar pérdidas lentas de aire en neumáticos tubeless o con cámara",
+        "Lectura digital en PSI y Bar con parada automática",
+        "Cabe en cualquier mochila y sirve para bici, coche o patinete"
+      ],
+      "cons": [
+        "En válvulas traseras muy hundidas conviene usar un prolongador antirretorno",
+        "Hace ruido moderado al inflar por encima de 45 PSI"
+      ],
+      "analysis": "Más del 60% de los patinetes de segunda mano se venden con las ruedas por debajo de 25 PSI, lo que oculta pinchazos lentos y reduce la autonomía a la mitad. Llevar el Xiaomi Portable Electric Air Compressor 2 el día de la prueba o usarlo nada más llegar a casa te permite inflar a 45–50 PSI exactos, comprobar si la válvula pierde aire y evitar pellizcos en la cámara durante el primer trayecto.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-dgt-y-documentacion",
+      "heading": "Documentación, número de serie y certificación DGT",
+      "level": 2,
+      "paragraphs": [
+        "En España, la normativa de Vehículos de Movilidad Personal (VMP) marca una frontera clara: todos los patinetes vendidos como nuevos desde el 22 de enero de 2024 deben contar con certificado DGT y placa de marcaje. Los modelos anteriores sin certificado solo pueden circular de forma transitoria hasta el 22 de enero de 2027.",
+        "Por eso, si compras un patinete usado sin placa DGT, su vida legal en vía pública tiene fecha de caducidad cercana. Exige siempre la factura original o un contrato de compraventa entre particulares donde figure el número de serie grabado en el chasis y el DNI del vendedor."
+      ],
+      "bullets": [
+        "Comprueba que el número de serie del chasis coincide con el de la aplicación oficial del fabricante.",
+        "Desconfía de unidades sin cargador original: suele ser el primer indicio de un patinete sustraído.",
+        "Verifica si el vendedor ha desvinculado el patinete de su cuenta en la app (especialmente en Xiaomi y Segway-Ninebot)."
+      ]
+    },
+    {
+      "id": "diagnostico-real-de-la-bateria",
+      "heading": "Cómo evaluar la salud real de la batería sin abrir el patinete",
+      "level": 2,
+      "paragraphs": [
+        "La batería representa entre el 35% y el 45% del valor de un patinete eléctrico. Sustituir un pack degradado de 36V o 48V cuesta entre 150 y 280 €, por lo que comprar barato con celdas agotadas sale muy caro.",
+        "En marcas con conectividad Bluetooth (Xiaomi, Ninebot/Segway, NIU), apps de diagnóstico muestran los ciclos de carga completos y el voltaje individual de cada grupo de celdas en paralelo. Una diferencia superior a 0,05V entre grupos en reposo indica desequilibrio o celdas dañadas."
+      ],
+      "callout": {
+        "label": "Prueba en Cuesta de 60 Segundos",
+        "text": "Pide probar el patinete en una rampa del 8–10% con la batería por debajo del 70%. Si el indicador cae dos o tres rayas de golpe bajo carga y vuelve a subir al soltar el acelerador, las celdas tienen alta resistencia interna y están cerca del final de su vida útil."
+      }
+    },
+    {
+      "id": "holguras-chasis-y-plegado",
+      "heading": "Inspección de mástil, bisagra de plegado y chasis",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el pie sobre la plataforma, frena la rueda delantera y empuja el manillar hacia delante y hacia atrás con firmeza. Un ligero movimiento elástico de la goma del neumático es normal, pero cualquier golpe seco metálico o juego en la bisagra del mástil delata desgaste en el pasador o fisuras en la soldadura.",
+        "Observa también la parte inferior de la tapa de la batería. Los roces profundos por bajar bordillos sin cuidado pueden haber abollado la carcasa o roto las pestañas de estanqueidad IPX4/IPX5, dejando entrar agua en días de lluvia."
+      ],
+      "bullets": [
+        "Gira el manillar de tope a tope en parado para detectar puntos duros en los rodamientos de la dirección.",
+        "Revisa las soldaduras entre el tubo de dirección y la base en busca de líneas finas de pintura agrietada.",
+        "Comprueba que el cableado que entra por el mástil no esté pelado ni aprisionado al plegar."
+      ]
+    },
+    {
+      "id": "motor-ruedas-y-frenos",
+      "heading": "Motor, rodamientos, neumáticos y sistema de frenado",
+      "level": 2,
+      "paragraphs": [
+        "Levanta la rueda motriz y acelera suavemente en vacío. El motor brushless debe girar con un zumbido limpio y constante, sin clics ni vibraciones rítmicas. Después, haz girar ambas ruedas con la mano en silencio para escuchar los rodamientos: un sonido arenoso indica entrada de agua u óxido.",
+        "Revisa el estado de las cubiertas. Cambiar dos neumáticos de 10 pulgadas en taller suele costar entre 50 y 80 €, un gasto que debes descontar del precio pactado si el dibujo está liso o los flancos muestran grietas."
+      ]
+    },
+    {
+      "id": "cuanto-pagar-y-cuando-comprar-nuevo",
+      "heading": "Cuánto pagar como máximo y cuándo compensa estrenar",
+      "level": 2,
+      "paragraphs": [
+        "Como regla orientativa de mercado, un patinete de segunda mano en buen estado debería costar como máximo entre el 45% y el 60% de su precio nuevo actual en Amazon. Si tiene más de dos años o supera los 2.000 km recorridos, no conviene pagar más del 45%.",
+        "Si el vendedor pide más de 320 € por un modelo urbano estándar sin garantía y con neumáticos gastados, la diferencia respecto a un patinete nuevo homologado DGT con batería a estrenar es demasiado pequeña como para asumir el riesgo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Protocolo en 5 pasos para cerrar una compra segura",
+    "paragraphs": [
+      "Queda siempre en un lugar amplio, llano y con una pequeña pendiente cerca para probar aceleración y frenada real. Nunca compres un patinete eléctrico sin haberlo encendido, conectado a su cargador durante un par de minutos para verificar que el LED del cargador cambia a rojo (cargando) y comprobado que frena en pocos metros sin bloquear de golpe la rueda delantera.",
+      "Una vez en casa, realiza un mantenimiento preventivo inmediato: ajusta la presión de las ruedas a 45–50 PSI con un compresor digital, reaprieta los tornillos visibles del manillar y la potencia con llave Allen y comprueba el desgaste de las pastillas de freno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos kilómetros son muchos para un patinete eléctrico de segunda mano?",
+      "answer": "Entre 500 y 1.500 km se considera un uso moderado si la batería ha sido cuidada. A partir de 2.500–3.000 km es habitual encontrar rodamientos fatigados, holguras en el plegado y una pérdida de capacidad de batería cercana al 15–20%."
+    },
+    {
+      "question": "¿Puedo saber si un patinete Xiaomi usado tiene el firmware modificado?",
+      "answer": "Sí. Si al acelerar en modo Sport en vacío o en recta supera los 25 km/h en el marcador, lleva un firmware personalizado. Esto anula la conformidad VMP, aumenta el riesgo de quemar la controladora y puede acarrear multas."
+    },
+    {
+      "question": "¿Merece la pena comprar un patinete sin certificado DGT en segunda mano?",
+      "answer": "Solo si es muy barato y eres consciente de que en España su autorización transitoria finaliza en enero de 2027. Para uso diario a medio plazo, busca siempre modelos con placa de marcaje DGT visible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

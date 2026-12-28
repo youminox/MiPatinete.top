@@ -1,0 +1,277 @@
+{
+  "id": 93,
+  "slug": "pastillas-freno-ceramicas-nutt-zoom",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Pastillas de Freno Cerámicas vs Semimetálicas Zoom/Nutt",
+  "metaDescription": "Análisis técnico de Pastillas Cerámicas Zoom/XTech: materiales, compatibilidad real, pros, contras y alternativas en Amazon España y USA/Latam.",
+  "primaryKeyword": "pastillas freno ceramicas patinete",
+  "secondaryKeywords": [
+    "pastillas cerámicas zoom/xtech",
+    "pastillas semimetálicas shimano b05s",
+    "disco freno 140mm",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Pastillas Cerámicas Zoom/XTech en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Pastillas Cerámicas Zoom/XTech",
+    "Pastillas Semimetálicas Shimano B05S",
+    "Disco Freno 140mm"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Compuesto cerámico + cobre",
+    "realRangeKm": "Hasta 1.800 km de vida útil",
+    "tireType": "Compatibles disco 120–160 mm",
+    "dgtStatus": "Recambio compatible VMP",
+    "weightKg": "24 g el par con muelle"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "12 min de lectura",
+  "wordCount": 2507,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pastillas cerámicas para pinzas Zoom, XTech y Nutt ofrecen una frenada más progresiva, silenciosa y resistente al sobrecalentamiento (hasta 450 °C) que las orgánicas de serie, sin devorar el disco como las sinterizadas puras. Son la mejora más rentable para patinetes eléctricos de más de 18 kg que circulan por ciudad con pendientes, siempre que verifiques la geometría exacta de tu pinza (formato redondo tipo Zoom/XTech o rectangular tipo Nutt/Shimano B05S) y realices un rodaje correcto.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de pastillas y disco recomendado para patinete eléctrico",
+    "headers": [
+      "Componente / Modelo",
+      "Compuesto",
+      "Temperatura máxima",
+      "Comportamiento en lluvia",
+      "Desgaste del disco"
+    ],
+    "rows": [
+      [
+        "Pastillas Cerámicas Zoom/XTech",
+        "Cerámica + fibras de cobre y aramida",
+        "~450 °C (bajo fading)",
+        "Bueno, sin chirrido agudo",
+        "Bajo a moderado"
+      ],
+      [
+        "Pastillas Semimetálicas Shimano B05S",
+        "Resina mejorada (RX) con carga metálica",
+        "~350 °C (uso urbano diario)",
+        "Correcto, mordida suave",
+        "Muy bajo"
+      ],
+      [
+        "Pastillas Sinterizadas (genéricas)",
+        "Polvo metálico prensado en caliente",
+        "> 550 °C (uso extremo)",
+        "Excelente mordida en mojado",
+        "Alto (acelera surcos en 140 mm)"
+      ],
+      [
+        "Disco Freno 140mm acero inox",
+        "Acero inoxidable SUS410 (6 tornillos)",
+        "Disipación rápida ventilada",
+        "Evacuación rápida de agua",
+        "Superficie de referencia (1,8 mm)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pastillas Cerámicas Zoom/XTech",
+      "badge": "Mejor Equilibrio Térmico",
+      "bestFor": "Patinetes con pinzas Zoom HB-100, XTech o Nutt que bajan cuestas urbanas a diario",
+      "priceRange": "9–15 € (pack 2 o 4 pares) / $10–$17",
+      "keySpecs": [
+        "Compuesto cerámico con matriz de cobre disipadora",
+        "Placa trasera de acero estampado de alta rigidez",
+        "Incluye muelle separador de acero inoxidable",
+        "Estabilidad térmica hasta 450 °C sin cristalización temprana"
+      ],
+      "pros": [
+        "Eliminan el chirrido metálico típico de las pastillas baratas en frenadas suaves",
+        "Resisten mucho mejor el fading en descensos largos con patinetes de 20 a 30 kg",
+        "Menor acumulación de polvo negro en la pinza y la llanta"
+      ],
+      "cons": [
+        "Requieren 15–20 frenadas de rodaje (bedding-in) para alcanzar la mordida máxima",
+        "Existen dos formatos visuales parecidos bajo el nombre Zoom; hay que medir antes de pedir"
+      ],
+      "analysis": "En un patinete eléctrico urbano con ruedas de 8,5 o 10 pulgadas, la energía cinética que debe disipar un disco de 120 o 140 mm es proporcionalmente muy alta porque la rueda gira a muchas revoluciones por minuto. Las pastillas de resina baratas que montan de fábrica marcas como SmartGyro, Kukirin o los kits de conversión XTech suelen cristalizarse en pocas semanas si bajas pendientes pronunciadas con frecuencia. Este compuesto cerámico con trazas de cobre y fibra de aramida resuelve exactamente ese punto débil: mantiene el coeficiente de fricción estable incluso cuando la pinza supera los 300 °C, evitando que la maneta se hunda o pierda retención al final de la cuesta. Frente a unas metálicas sinterizadas, no rascan ni surcan el disco de acero inoxidable en dos meses, ofreciendo una modulación muy limpia tanto en seco como sobre asfalto húmedo. Si usas un sistema semihidráulico Zoom HB-100 o hidráulico Nutt, es la actualización más barata y notable que puedes hacer en cinco minutos.",
+      "queryES": "pastillas freno ceramicas zoom xtech patinete amazon espana",
+      "queryUS": "zoom xtech ceramic disc brake pads electric scooter"
+    },
+    {
+      "name": "Pastillas Semimetálicas Shimano B05S",
+      "badge": "Alternativa Silenciosa OEM",
+      "bestFor": "Usuarios de ciudad llana que priorizan tacto dosificable y mínimo desgaste del disco",
+      "priceRange": "8–12 € / $9–$14",
+      "keySpecs": [
+        "Evolución directa de las clásicas B01S y B03S",
+        "Compuesto de resina de quinta generación (50 % más durable que B03S)",
+        "Incluye pasador de retención y muelle original",
+        "Compatibles con pinzas hidráulicas/mecánicas estándar tipo MT200 y ciertos sistemas Nutt/Zoom"
+      ],
+      "pros": [
+        "Tacto extremadamente predecible desde los primeros kilómetros",
+        "Respetan al máximo la vida útil de discos finos de 1,8 mm",
+        "Cero vibraciones en frenadas a baja velocidad"
+      ],
+      "cons": [
+        "En bajadas muy exigentes o con lluvia intensa pierden mordida antes que unas cerámicas",
+        "El formato B05S no encaja en pinzas mecánicas redondas de Xiaomi M365 sin adaptador XTech"
+      ],
+      "analysis": "Las Shimano B05S-RX representan el estándar de referencia cuando tu pinza utiliza el formato rectangular con orejeta superior (muy común en frenos hidráulicos Nutt de serie en patinetes de gama media-alta y en pinzas mecánicas de doble pistón). Aunque Shimano las cataloga como resina mejorada con carga semimetálica, en la práctica su rendimiento urbano supera con creces a cualquier recambio genérico sin marca. Su mayor virtud es la progresividad: en un patinete eléctrico con ruedas pequeñas, bloquear la rueda delantera por una pastilla demasiado agresiva puede provocar una caída inmediata; las B05S permiten dosificar el 70 % de la frenada con un solo dedo antes de que entre el E-ABS trasero. Si tu ruta diaria es mayoritariamente llana y buscas silencio absoluto y cuidar el disco original, son la apuesta más segura.",
+      "queryES": "pastillas freno shimano b05s amazon espana",
+      "queryUS": "shimano b05s resin disc brake pads"
+    },
+    {
+      "name": "Disco Freno 140mm",
+      "badge": "Mejora de Frenada",
+      "bestFor": "Sustituir discos alabeados o pasar de 120 mm a 140 mm con adaptador",
+      "priceRange": "10–18 € / $12–$20",
+      "keySpecs": [
+        "Diámetro exterior de 140 mm con anclaje estándar de 6 tornillos (BCD 44 mm)",
+        "Acero inoxidable SUS410 endurecido de 1,8 a 2,0 mm de espesor",
+        "Diseño perforado para disipación térmica y limpieza de agua",
+        "Compatible con la mayoría de bujes traseros y delanteros de VMP"
+      ],
+      "pros": [
+        "Aumenta el brazo de palanca de frenado respecto a un disco de 110 o 120 mm",
+        "Reduce drásticamente la tendencia a alabearse por calor acumulado",
+        "Permite estrenar pastillas cerámicas sobre una pista perfectamente plana"
+      ],
+      "cons": [
+        "Si tu patinete lleva disco de 110 o 120 mm de fábrica, necesitarás un adaptador elevador para la pinza",
+        "Un disco de 140 mm queda más expuesto a golpes laterales en bordillos bajos"
+      ],
+      "analysis": "Cambiar a pastillas cerámicas sobre un disco viejo, rayado o ligeramente doblado desperdicia la mitad de la inversión. Un disco de freno de 140 mm en acero inoxidable endurecido aporta dos ventajas físicas inmediatas: mayor masa térmica para absorber el calor sin deformarse y mayor distancia desde el eje de la rueda hasta la pinza, lo que incrementa el par de frenado sin tener que apretar más la maneta. En patinetes que montan de serie discos de 120 mm, dar el salto a 140 mm junto con unas pastillas cerámicas Zoom o Nutt transforma por completo la distancia de detención a 25 km/h. Además, los orificios de ventilación limpian la película de agua y barro de la pastilla en cada giro completo de la rueda.",
+      "queryES": "disco freno 140mm 6 tornillos patinete electrico amazon espana",
+      "queryUS": "140mm 6 bolt disc brake rotor electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ceramica-vs-semimetalica-diferencias",
+      "heading": "Compuesto cerámico frente a semimetálico y orgánico: qué cambia al frenar",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia real entre unas pastillas de freno cerámicas y unas semimetálicas no está en el marketing del envase, sino en cómo gestionan la fricción y la temperatura dentro de una pinza compacta. Las pastillas orgánicas o de resina básica utilizan fibras vegetales o sintéticas aglutinadas con resina fenólica; ofrecen buen tacto en frío, pero cuando superan los 250 °C la resina se vitrifica, la superficie se vuelve brillante como un espejo y el freno pierde hasta un 40 % de su capacidad de retención.",
+        "Las pastillas cerámicas para pinzas Zoom, XTech y Nutt sustituyen gran parte de esa resina blanda por compuestos cerámicos de alta densidad mezclados con microfibras de cobre o aramida. Este material soporta picos de hasta 450 °C sin cristalizarse y disipa el calor hacia la placa trasera de acero de forma uniforme. Por su parte, las semimetálicas (como las Shimano B05S o variantes con un 30–50 % de viruta metálica) ofrecen un punto intermedio: muerden bien en frío y duran más que las orgánicas puras, aunque en descensos largos con patinetes de más de 22 kg acaban acusando antes el fading térmico."
+      ],
+      "bullets": [
+        "Cerámicas: ideales para cuestas urbanas, usuarios de más de 80 kg y pinzas hidráulicas o semihidráulicas.",
+        "Semimetálicas: recomendadas para trayectos llanos, máximo silencio y mínimo desgaste del disco.",
+        "Sinterizadas puras: solo aconsejables en patinetes off-road pesados con discos gruesos de 2,0 mm o más."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Si notas que al frenar fuerte en bajada el patinete emite un zumbido grave y la maneta requiere cada vez más fuerza para detenerte, tus pastillas actuales han sufrido fading térmico y probablemente estén cristalizadas."
+      }
+    },
+    {
+      "id": "compatibilidad-zoom-nutt-xtech",
+      "heading": "Compatibilidad exacta: cómo no equivocarte entre pinzas Zoom, Nutt y XTech",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar recambios en Amazon es asumir que todas las pinzas de una misma marca usan la misma pastilla. Bajo el paraguas de Zoom conviven al menos tres formatos distintos en el mercado VMP: las pastillas redondas con pequeña pestaña superior (típicas de pinzas mecánicas económicas y kits XTech HB-100), las pastillas rectangulares equivalentes al estándar Shimano B01S/B05S (usadas en pinzas Zoom hidráulicas y semihidráulicas de gama media), y las pastillas alargadas de cuatro pistones o formato específico Nutt.",
+        "Antes de confirmar el pedido, desmonta una de tus pastillas viejas (suele bastar con retirar un pasador o clip R y aflojar el tornillo guía) y mide tres cotas con una regla o calibre: ancho total de la placa metálica, alto total incluyendo la orejeta de sujeción y grosor del conjunto. En pinzas hidráulicas Nutt montadas en patinetes de 48V o 52V como SmartGyro, Kugirin o Dualtron, el formato suele coincidir con el perfil B05S (aproximadamente 30,5 mm de ancho por 35 mm de alto con orejeta) o con el formato redondo de 22,5 mm de diámetro en pinzas mecánicas compactas."
+      ],
+      "table": {
+        "caption": "Guía rápida de identificación de formato de pastillas en patinetes eléctricos",
+        "headers": [
+          "Pinza habitual",
+          "Forma de la placa",
+          "Patinetes frecuentes",
+          "Equivalencia estándar"
+        ],
+        "rows": [
+          [
+            "Zoom HB-100 / XTech",
+            "Rectangular con orejeta centrada (~30,5 × 35 mm)",
+            "Kits mejora Xiaomi, Ninebot, patinetes 10\"",
+            "Formato Shimano B01S / B05S"
+          ],
+          [
+            "Nutt Hidráulica 2 pistones",
+            "Rectangular estándar (~30,5 × 35 mm) o estrecha",
+            "SmartGyro Speedway, Kukirin G2 Max, Vsett",
+            "Shimano B05S / Nutt Y-2 / Y-5"
+          ],
+          [
+            "Pinza mecánica básica (Zoom DB / Jak)",
+            "Redonda con lengüeta lateral o superior (~22,5 mm)",
+            "Xiaomi M365/Pro serie, patinetes urbanos 36V",
+            "Zoom DB280 / Jak-5 / TP-11"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comportamiento-lluvia-y-cuestas",
+      "heading": "Comportamiento en seco, asfalto mojado y bajadas prolongadas",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones secas, tanto las pastillas cerámicas Zoom/XTech como las semimetálicas Shimano B05S detienen un patinete de 20 kg desde 25 km/h en menos de 4 metros si el neumático tiene buen agarre. La diferencia aparece cuando el asfalto está mojado o cuando encadenas tres semáforos cuesta abajo con un desnivel del 8–10 %. Las pastillas cerámicas evacuan la película de agua con rapidez gracias a su microestructura porosa y no producen ese chirrido agudo tan molesto que delata a cualquier patinete a cincuenta metros.",
+        "En patinetes con freno regenerativo trasero (E-ABS) configurado en nivel medio o alto, el freno delantero o trasero mecánico trabaja de apoyo, reduciendo la carga térmica. Sin embargo, si desconectas el freno motor o conduces un modelo de doble disco mecánico sin regeneración intensa, elegir compuesto cerámico evita que el calor viaje por los pistones hasta el líquido mineral de una pinza hidráulica Nutt, previniendo burbujas o tacto esponjoso."
+      ]
+    },
+    {
+      "id": "rodaje-y-ajuste-sin-roces",
+      "heading": "Cómo hacer el rodaje (bedding-in) y centrar la pinza sin roces",
+      "level": 2,
+      "paragraphs": [
+        "Instalar unas pastillas cerámicas nuevas y salir a frenar a fondo en la primera esquina es la receta perfecta para contaminarlas o acristalarlas. Durante los primeros kilómetros, el material cerámico debe transferir una microcapa uniforme sobre los poros del disco de acero inoxidable. Para lograrlo, acelera en una calle llana y despejada hasta unos 20 km/h y frena de forma progresiva y firme hasta bajar a 5 km/h sin llegar a detenerte del todo ni bloquear la rueda; repite este ciclo entre 12 y 15 veces.",
+        "Si al montar las pastillas nuevas notas que la rueda roza, recuerda que las pastillas nuevas tienen más espesor (alrededor de 4 mm en total por unidad). En pinzas mecánicas o semihidráulicas como la Zoom HB-100, afloja ligeramente los dos tornillos Allen que fijan la pinza al adaptador, mantén apretada la maneta de freno con firmeza para que la pinza se autocentre sobre el disco y, sin soltar la maneta, vuelve a apretar los tornillos de forma alterna. En pinzas hidráulicas Nutt, antes de meter las pastillas nuevas, empuja los pistones hacia atrás por completo usando una palanca de plástico limpia para no dañar los retenes."
+      ],
+      "callout": {
+        "label": "Precaución de Taller",
+        "text": "Nunca toques la superficie de fricción de las pastillas ni la pista del disco con los dedos desnudos. La grasa natural de la piel contamina el compuesto cerámico y provoca chirridos permanentes; limpia siempre el disco con alcohol isopropílico antes de estrenarlas."
+      }
+    },
+    {
+      "id": "cuando-cambiar-pastillas-y-disco",
+      "heading": "Mantenimiento del disco de 140 mm y límite de desgaste seguro",
+      "level": 2,
+      "paragraphs": [
+        "Revisa el grosor del material de fricción cada 300–400 km mirando con una linterna por la ranura superior de la pinza. Cuando al compuesto cerámico o semimetálico le quede menos de 1 mm de espesor (aproximadamente el grosor de una moneda de un céntimo, antes de llegar a la placa de acero y al muelle separador), toca sustituir el juego completo. Apurarlas hasta el metal raya el disco de forma irreversible en apenas dos frenadas.",
+        "Asimismo, mide el disco de freno con un calibre si ya llevas dos o tres cambios de pastillas: la mayoría de discos de 120 mm y 140 mm para VMP parten de 1,8 mm de espesor y marcan 1,5 mm como límite mínimo de seguridad. Un disco por debajo de ese umbral se calienta el doble de rápido y puede doblarse ante un frenazo brusco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir las pastillas adecuadas según tu patinete y peso",
+    "paragraphs": [
+      "Elegir bien el recambio de freno parte de dos datos objetivos: el tipo de pinza que monta tu patinete y la exigencia térmica de tu recorrido habitual. Si pesas menos de 75 kg, circulas por terreno llano y tu patinete lleva pinzas compatibles con formato Shimano B05S, unas pastillas semimetálicas de marca reconocida te darán un tacto suave, silencioso y una vida útil cercana a los 1.500 km cuidando al máximo el disco original.",
+      "Por el contrario, si tu patinete supera los 20 kg, bajas cuestas prolongadas a diario o has montado una pinza semihidráulica Zoom XTech o hidráulica Nutt, da el salto directo a pastillas cerámicas con mezcla de cobre. La diferencia de precio es de apenas 3 o 4 euros por pack, pero ganas resistencia al fading, menor desgaste en lluvia y una frenada consistente de principio a fin. Aprovecha el cambio para comprobar si tu disco de 120 o 140 mm está perfectamente plano; si oscila lateralmente o presenta escalones profundos, sustituir disco y pastillas a la vez te ahorrará ruidos y vibraciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las pastillas cerámicas Zoom sirven para frenos hidráulicos Nutt?",
+      "answer": "Depende del modelo exacto de pinza Nutt. Muchas pinzas Nutt de dos pistones montadas en patinetes de 48V utilizan el formato rectangular estándar equivalente a Shimano B01S/B05S (30,5 × 35 mm), compatible con las pastillas Zoom HB-100. Sin embargo, algunos modelos Nutt compactos llevan placa más estrecha. Mide siempre tu pastilla vieja antes de comprar."
+    },
+    {
+      "question": "¿Por qué chirrían mis pastillas cerámicas recién puestas?",
+      "answer": "Suele ocurrir por tres motivos: falta de rodaje (bedding-in), pinza ligeramente desalineada respecto al disco o contaminación por grasa o lubricante en aerosol. Limpia el disco con alcohol isopropílico, lija suavemente la cara de la pastilla con lija fina de grano 400 si se ha manchado, centra la pinza y realiza 15 frenadas progresivas."
+    },
+    {
+      "question": "¿Cuántos kilómetros duran unas pastillas cerámicas en un patinete eléctrico?",
+      "answer": "En uso urbano mixto con freno regenerativo E-ABS activo, un juego de pastillas cerámicas suele durar entre 1.200 y 1.800 km. Si circulas en zonas con muchas pendientes, lluvia frecuente o con el freno motor desactivado, la vida útil se sitúa en torno a los 700–1.000 km."
+    },
+    {
+      "question": "¿Merece la pena cambiar el disco a 140 mm al poner pastillas cerámicas?",
+      "answer": "Sí, especialmente si tu patinete monta de serie un disco de 110 o 120 mm y notas que la frenada se queda corta o el disco se alabea con facilidad. Al pasar a 140 mm aumentas el par de frenado y la disipación térmica, aunque deberás instalar el adaptador elevador correspondiente para la pinza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "kit-rodamientos-skf-6001-patinete",
+    "cargador-54-6v-patinete-48v",
+    "suspension-delantera-monorim-v4",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

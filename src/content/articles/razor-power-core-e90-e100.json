@@ -1,0 +1,246 @@
+{
+  "id": 67,
+  "slug": "razor-power-core-e90-e100",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-infantiles-juveniles",
+  "title": "Razor Power Core E90 y E100: Opiniones y Edad Recomendada",
+  "metaDescription": "Análisis técnico de Razor Power Core E90: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "razor power core e90 e100",
+  "secondaryKeywords": [
+    "razor power core e90",
+    "segway ninebot c2 pro",
+    "gotrax gks pro",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Razor Power Core E90 en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Razor Power Core E90",
+    "Segway Ninebot C2 Pro",
+    "Gotrax GKS Pro"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "85W–100W hub",
+    "realRangeKm": "10–14 km (65–80 min)",
+    "tireType": "Rueda maciza trasera / neumática delantera en E100",
+    "dgtStatus": "Uso recreativo privado (no DGT)",
+    "weightKg": "9.9–11.8 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1664,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Razor Power Core E90 y E100 son patinetes eléctricos infantiles muy resistentes pensados para uso recreativo en parques, patios o zonas privadas. El E90 está orientado a niños desde 8 años (hasta 54 kg, 16 km/h, 9,9 kg), mientras que el E100 sube la velocidad a 18 km/h y añade freno delantero manual y rueda delantera neumática. Su punto débil frente a rivales modernos es usar batería de plomo-ácido en lugar de litio.",
+  "comparisonTable": {
+    "caption": "Razor Power Core E90 vs E100 frente a rivales infantiles con batería de litio",
+    "headers": [
+      "Modelo",
+      "Edad / Peso máx.",
+      "Velocidad máx.",
+      "Batería",
+      "Autonomía / Tiempo",
+      "Peso"
+    ],
+    "rows": [
+      [
+        "Razor Power Core E90",
+        "8+ años / 54 kg",
+        "16 km/h (10 mph)",
+        "12V 7Ah Plomo-ácido (84 Wh)",
+        "Hasta 80 min (~12 km)",
+        "9,9 kg"
+      ],
+      [
+        "Razor Power Core E100",
+        "8+ años / 54 kg",
+        "18 km/h (11 mph)",
+        "24V (2x12V) Plomo-ácido",
+        "Hasta 60 min (~14 km)",
+        "11,8 kg"
+      ],
+      [
+        "Segway Ninebot C2 Pro",
+        "6–14 años / 50 kg",
+        "16 km/h (3 modos)",
+        "21.6V 5Ah Litio (108 Wh)",
+        "Hasta 17 km",
+        "10,7 kg"
+      ],
+      [
+        "Gotrax GKS Pro",
+        "6–12 años / 50 kg",
+        "12 km/h",
+        "25.2V 2.6Ah Litio (65 Wh)",
+        "Hasta 7–9 km",
+        "8,6 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Razor Power Core E90",
+      "badge": "Protagonista Infantil Duradero",
+      "bestFor": "Niños de 8 a 11 años que buscan su primer patinete eléctrico sencillo y robusto",
+      "priceRange": "159–219 € / $149–$199",
+      "keySpecs": [
+        "Motor hub trasero Power Core sin cadena",
+        "Velocidad máxima 16 km/h (arranque con impulso)",
+        "Batería sellada 12V (hasta 80 min de uso)",
+        "Chasis de acero y peso máximo 54 kg"
+      ],
+      "pros": [
+        "Motor integrado en la rueda trasera sin cadena ni correas que ajustar",
+        "Chasis de acero muy resistente a golpes y caídas infantiles",
+        "Ruedas de uretano sin mantenimiento que nunca pinchan",
+        "Arranque kick-to-start que evita acelerones accidentales en parado"
+      ],
+      "cons": [
+        "Batería de plomo-ácido pesada con tiempos de carga de 8–12 horas",
+        "No tiene pantalla ni limitador de velocidad por modos para principiantes",
+        "Apto solo para uso recreativo privado, no para vía pública como VMP"
+      ],
+      "analysis": "El Razor Power Core E90 es un clásico en Amazon tanto en España como en Estados Unidos y Latinoamérica gracias a una arquitectura mecánica simplificada al extremo. Frente a los antiguos Razor con transmisión por cadena ruidosa, la gama Power Core integra el motor directamente en el buje de la rueda trasera, eliminando tensores, engrases y averías comunes. Su botón acelerador de pulgar solo responde tras impulsarse con el pie hasta unos 5 km/h, un detalle de seguridad clave para evitar salidas bruscas en el garaje o el parque. El modelo E100 mantiene esa misma filosofía pero añade doble batería de 12V (24V totales), freno de mano delantero tipo bicicleta, rueda delantera inflable de 8 pulgadas para suavizar el terreno y una punta algo mayor de 18 km/h. Aunque su batería de plomo-ácido tarda toda la noche en recargarse y pierde vida útil si se deja descargada meses, por menos de 200 € ofrecen una robustez física difícil de igualar.",
+      "queryES": "Razor Power Core E90 amazon espana",
+      "queryUS": "Razor Power Core E90 electric scooter"
+    },
+    {
+      "name": "Segway Ninebot C2 Pro",
+      "badge": "Mejor Alternativa Moderna con Litio",
+      "bestFor": "Familias que prefieren batería de litio rápida, modos de velocidad y manillar ajustable",
+      "priceRange": "219–279 € / $199–$249",
+      "keySpecs": [
+        "Batería de litio 108 Wh (carga ~4 h)",
+        "Manillar regulable en 3 alturas",
+        "3 modos de velocidad (10 / 12 / 16 km/h)",
+        "Freno de tambor trasero y altavoz Bluetooth"
+      ],
+      "pros": [
+        "Batería de ion-litio mucho más rápida de cargar y duradera que el plomo",
+        "Manillar telescópico que acompaña el crecimiento de 6 a 14 años",
+        "Freno de tambor trasero mucho más seguro que el guardabarros de pie"
+      ],
+      "cons": [
+        "Precio habitualmente 60–80 € superior al Razor E90",
+        "Estética más tecnológica con luces LED menos discreta"
+      ],
+      "analysis": "El Segway Ninebot C2 Pro representa el salto generacional frente al Razor Power Core E90/E100. Sustituye el plomo-ácido por una batería de ion-litio de 108 Wh que carga en menos de 4 horas, incorpora un manillar ajustable en tres alturas para crecer con el niño y permite limitar la velocidad máxima en tres escalones mediante pantalla digital.",
+      "queryES": "Segway Ninebot C2 Pro amazon espana",
+      "queryUS": "Segway Ninebot C2 Pro electric scooter"
+    },
+    {
+      "name": "Gotrax GKS Pro",
+      "badge": "Opción Ligera para los Más Pequeños",
+      "bestFor": "Niños de 6 a 9 años que necesitan un patinete muy ligero y lento",
+      "priceRange": "129–169 € / $119–$149",
+      "keySpecs": [
+        "Motor 150W con sensor de gravedad en base",
+        "Velocidad máxima controlada de 12 km/h",
+        "Batería de litio 25.2V",
+        "Peso pluma de 8,6 kg"
+      ],
+      "pros": [
+        "Muy ligero (8,6 kg) para que un niño pequeño lo maneje sin ayuda",
+        "Velocidad máxima moderada de 12 km/h ideal para primer contacto",
+        "Batería de litio con carga rápida"
+      ],
+      "cons": [
+        "Autonomía corta de unos 7–9 km reales",
+        "Sin freno manual en el manillar, depende de soltar el pie del sensor"
+      ],
+      "analysis": "Para niños de 6 a 8 años a los que el Razor E100 les queda demasiado rápido o pesado, el Gotrax GKS Pro ofrece un peso de apenas 8,6 kg y una velocidad máxima acotada a 12 km/h. Su batería de litio es más pequeña, pero suficiente para sesiones cortas en el parque.",
+      "queryES": "Gotrax GKS Pro amazon espana",
+      "queryUS": "Gotrax GKS Pro electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-e90-vs-e100",
+      "heading": "Diferencias reales entre Razor Power Core E90 y Power Core E100",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten diseño tubular de acero y estética deportiva, el E90 y el E100 tienen diferencias mecánicas importantes que conviene conocer antes de elegir. El Razor Power Core E90 trabaja con una única batería de 12V, pesa 9,9 kg, alcanza los 16 km/h, monta ambas ruedas de uretano macizo y frena pisando el guardabarros trasero.",
+        "Por su parte, el Razor Power Core E100 duplica el sistema a 24V (dos baterías de 12V en serie), sube la velocidad máxima a 18 km/h e incorpora un freno delantero de pinza accionado por maneta en el manillar, además de una rueda delantera neumática de 8 pulgadas con cámara. Eso sí, el peso sube hasta los 11,8 kg y la altura del manillar es ligeramente mayor."
+      ],
+      "bullets": [
+        "Razor E90: más ligero (9,9 kg), freno trasero de pie, sin pinchazos, ideal de 8 a 10 años.",
+        "Razor E100: más rápido (18 km/h), freno manual en manillar y rueda delantera con aire para mayor confort."
+      ]
+    },
+    {
+      "id": "motor-power-core-sin-cadena",
+      "heading": "Motor Power Core sin cadena y rendimiento en juego diario",
+      "level": 2,
+      "paragraphs": [
+        "La tecnología Power Core de Razor sustituyó la antigua transmisión por cadena lateral por un motor hub sellado dentro de la propia rueda trasera. Esta mejora reduce las pérdidas mecánicas por fricción, elimina el ruido metálico característico y evita que los niños puedan engancharse cordones o pantalones con una cadena.",
+        "En aceleración, ambos modelos requieren impulso previo con el pie (kick-to-start) antes de activar el motor mediante el botón derecho (E90) o el acelerador giratorio de puño (E100). En asfalto liso o cemento de parque mantienen bien la velocidad, aunque en cuestas pronunciadas superiores al 8 % se quedan sin fuerza debido a su potencia contenida de 85W–100W."
+      ]
+    },
+    {
+      "id": "bateria-plomo-acido-mantenimiento",
+      "heading": "Batería de plomo-ácido: autonomía real y cuidados obligatorios",
+      "level": 2,
+      "paragraphs": [
+        "El aspecto más veterano de la gama Razor Power Core frente a marcas como Segway o Gotrax es el uso de baterías selladas de plomo-ácido (SLA) en lugar de ion-litio. En la práctica, el E90 ofrece hasta 80 minutos de uso continuo en llano (unos 11–13 km) y el E100 ronda los 60 minutos.",
+        "La contrapartida está en el tiempo de carga y en el almacenamiento. Una recarga completa necesita entre 8 y 12 horas en el enchufe, y si el patinete se guarda en un trastero durante todo el invierno sin recargarse cada 30 días, la batería de plomo se sulfata y pierde capacidad irreversiblemente."
+      ],
+      "callout": {
+        "label": "Consejo de Longevidad",
+        "text": "Si compras un Razor Power Core E90 o E100, cárgalo siempre durante 12 horas antes del primer uso y programa un recordatorio mensual para enchufarlo aunque el niño no lo haya utilizado."
+      }
+    },
+    {
+      "id": "edad-altura-peso-seguridad",
+      "heading": "Edad recomendada, altura del manillar y normativa de uso",
+      "level": 2,
+      "paragraphs": [
+        "Razor recomienda tanto el E90 como el E100 a partir de los 8 años y hasta un peso máximo de 54 kg (120 lbs). Como el manillar no es telescópico, resulta cómodo para niños entre 1,25 m y 1,55 m de estatura; a partir de 1,60 m la postura queda demasiado baja.",
+        "Un punto legal fundamental en España y gran parte de Europa: ninguno de estos patinetes infantiles está homologado como VMP por la DGT ni cuenta con luces reglamentarias para circular por calzada o carril bici urbano. Deben utilizarse exclusivamente en recintos privados, parques autorizados, aceras anchas bajo supervisión o zonas recreativas según la ordenanza municipal."
+      ]
+    },
+    {
+      "id": "cuando-elegir-razor-o-rival-litio",
+      "heading": "Cuándo elegir Razor Power Core y cuándo optar por un rival de litio",
+      "level": 2,
+      "paragraphs": [
+        "El Razor Power Core E90 o E100 sigue siendo una compra inteligente cuando buscas un patinete económico, indestructible a golpes contra bordillos y con repuestos sencillos (baterías SLA estándar muy baratas de reemplazar pasados dos años).",
+        "En cambio, si buscas un patinete infantil con carga rápida en 3–4 horas, control de velocidad por niveles para niños más pequeños (6–7 años) y manillar regulable en altura, el Segway Ninebot C2 Pro justifica la diferencia de precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación práctica para padres: E90, E100 o alternativa",
+    "paragraphs": [
+      "Entre los dos modelos de Razor, elige el Power Core E90 si tu hijo tiene entre 8 y 10 años, es su primer vehículo eléctrico y quieres olvidarte de pinchazos y pesos excesivos. Da el salto al Power Core E100 si ya domina el equilibrio en bicicleta, pesa cerca de 40–50 kg y agradecéis un freno delantero en el manillar y rueda delantera con cámara.",
+      "No olvides incluir en el pedido un casco infantil certificado y rodilleras/coderas: 16 o 18 km/h sobre cemento son velocidad suficiente para sufrir raspones serios en una caída tonta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la edad recomendada para el Razor Power Core E90 y E100?",
+      "answer": "El fabricante fija la edad mínima en 8 años y el peso máximo en 54 kg para ambos modelos. Para niños de 6 o 7 años es preferible un modelo con limitador a 10–12 km/h como el Segway C2 Pro o el Gotrax GKS Pro."
+    },
+    {
+      "question": "¿Se puede usar el Razor Power Core E90 en la calle en España?",
+      "answer": "No está homologado como VMP por la DGT para circular por la calzada ni vías urbanas abiertas al tráfico, ya que carece de placa de marcaje, luces y ficha técnica VMP. Está pensado para uso recreativo en recintos privados o parques."
+    },
+    {
+      "question": "¿Cuánto dura la batería del Razor E90 y cuánto tarda en cargar?",
+      "answer": "Ofrece hasta 80 minutos de autonomía continua en terreno llano, lo que equivale a unos 11–13 km. Al utilizar batería de plomo-ácido sellada, una carga completa tarda entre 8 y 12 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-ninos-adolescentes",
+    "mejores-patinetes-electricos-ligeros-ciudad",
+    "segway-ninebot-c2-pro",
+    "segway-ninebot-zing-e8-e10",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

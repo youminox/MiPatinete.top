@@ -1,0 +1,213 @@
+{
+  "id": 62,
+  "slug": "par-motor-nm-por-que-importa-mas-que-vatios-cuestas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Par Motor (Nm) vs Vatios: Qué Necesitas Realmente para Subir Cuestas",
+  "metaDescription": "Guía técnica en español sobre par motor nm vs vatios cuestas patinete: datos verificados, tabla práctica, mantenimiento y consejos reales en MiPatinete.top.",
+  "primaryKeyword": "par motor nm vs vatios cuestas patinete",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre par motor nm vs vatios cuestas patinete",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "40–50 km reales",
+    "tireType": "10\" Tubeless con gel",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1408,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El par motor en Newton-metro (Nm) mide la fuerza de giro directa en la rueda y es el factor decisivo para vencer la gravedad desde parado en una cuesta; los vatios (W) indican la potencia total sostenida para mantener velocidad. Un patinete de 48V con alto par (28–35 Nm) y buena controladora de amperaje sube rampas del 18 % con más solvencia que uno de 36V con cifras infladas de vatios pico.",
+  "comparisonTable": {
+    "caption": "Relación real entre voltaje, par motor (Nm), amperaje y comportamiento en cuestas",
+    "headers": [
+      "Configuración eléctrica",
+      "Par motor estimado",
+      "Potencia pico real",
+      "Velocidad en rampa 12% (80 kg)",
+      "Comportamiento térmico"
+    ],
+    "rows": [
+      [
+        "36V 15A (motor 350W nom.)",
+        "16–20 Nm",
+        "540–600 W",
+        "10–13 km/h",
+        "Riesgo de corte térmico en subidas >400 m"
+      ],
+      [
+        "48V 18–20A (motor 400–500W nom.)",
+        "26–34 Nm",
+        "900–1050 W",
+        "17–21 km/h",
+        "Estable y eficiente en cuestas urbanas"
+      ],
+      [
+        "48V 25A (motor 800W nom.)",
+        "35–42 Nm",
+        "1200–1350 W",
+        "23–25 km/h",
+        "Muy sólido incluso con 95–105 kg de carga"
+      ],
+      [
+        "Dual Motor 48V/52V",
+        "50–65 Nm combinados",
+        "2000–2800 W",
+        "25 km/h sin caída",
+        "Reparte el calor entre dos estatores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Salto a 48V Homologado",
+      "bestFor": "Conductores urbanos que necesitan escalar rampas del 15–20 % sin perder empuje",
+      "priceRange": "449–549 € / $499–$599",
+      "keySpecs": [
+        "Arquitectura 48V (468 Wh)",
+        "400W nominal / 1000W pico",
+        "Inclinación máxima declarada 22 %",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "El paso de 36V a 48V reduce las pérdidas por calor en subidas prolongadas",
+        "Entrega de par progresiva y muy controlable desde baja velocidad",
+        "Autonomía estable incluso en recorridos con desnivel acumulado"
+      ],
+      "cons": [
+        "Peso de 19 kg menos cómodo para subir tramos largos a pulso",
+        "Sin suspensión dedicada para firmes rotos"
+      ],
+      "analysis": "El cambio más relevante del Xiaomi Electric Scooter 4 Pro (2nd Gen) frente a la generación previa no está en su potencia nominal de catálogo, sino en su arquitectura de 48V capaz de entregar 1000W pico con menor amperaje en los cables de fase. Esto se traduce en mayor par disponible en la rueda trasera cuando la velocidad cae por debajo de 15 km/h en una pendiente del 15 % al 20 %, evitando el ahogamiento típico de los sistemas de 36V.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Control de Resistencia a la Rodadura",
+      "bestFor": "Evitar pérdidas de vatios y autonomía por ruedas bajas de presión",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI de presión",
+        "Pantalla digital con corte automático",
+        "Carga USB-C",
+        "Modos predefinidos"
+      ],
+      "pros": [
+        "Mantiene la presión óptima (45–50 PSI) para no desperdiciar par motor",
+        "Acople rápido sin fugas de aire en válvulas cortas",
+        "Tamaño compacto para llevar en mochila"
+      ],
+      "cons": [
+        "Vibración audible durante el inflado",
+        "No incluye bolsa rígida, solo funda blanda"
+      ],
+      "analysis": "Un neumático de 10 pulgadas rodando a 25 PSI en lugar de 45 PSI multiplica la resistencia a la rodadura y obliga al motor a consumir hasta un 20 % más de corriente en cada pendiente. El Xiaomi Portable Electric Air Compressor 2 permite verificar la presión semanalmente en 30 segundos y asegurar que todo el par eléctrico del motor se convierta en avance real y no en calor dentro de la goma.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-fisica-par-vatios",
+      "heading": "Diferencia física entre par motor (Nm) y potencia en vatios (W)",
+      "level": 2,
+      "paragraphs": [
+        "En un motor brushless hub (integrado en la rueda), la potencia mecánica es el producto del par por la velocidad angular: P = τ × ω. Los vatios indican cuánta energía por segundo es capaz de transformar el motor en movimiento, mientras que los Newton-metro (Nm) miden la fuerza pura de torsión aplicada sobre el neumático.",
+        "Cuando arrancas en una rampa de garaje o subes una calle empinada a 12 km/h, la velocidad angular es baja. En ese escenario, la cifra de vatios nominales escrita en la ficha técnica dice muy poco; lo que evita que el patinete se detenga es la capacidad del estator y de la controladora para generar par elevado a bajas revoluciones."
+      ],
+      "bullets": [
+        "Par motor (Nm): determina la aceleración inicial y la capacidad de trepar pendientes pronunciadas.",
+        "Vatios (W): determinan a qué velocidad máxima puedes mantener esa subida sin que el motor sature."
+      ]
+    },
+    {
+      "id": "papel-voltaje-amperaje-controladora",
+      "heading": "Por qué el voltaje (36V vs 48V) y los amperios mandan en la cuesta",
+      "level": 2,
+      "paragraphs": [
+        "Muchos fabricantes anuncian motores de 500W o 700W pico sobre baterías de 36V, pero la física impone un límite claro. Para entregar 900W a 36V, la controladora tiene que extraer 25 amperios continuos de la batería, provocando una caída de tensión (voltage sag) inmediata y calentando las celdas 18650 o 21700 y los MOSFET.",
+        "Al pasar a una batería de 48V (54,6V cargada al 100 %), esos mismos 900W solo requieren unos 18,7 amperios. Hay menos pérdidas por efecto Joule, menor caída de voltaje bajo carga y un margen térmico mucho mayor para mantener el par motor constante durante cuestas de varios cientos de metros."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si tu ciudad tiene desniveles frecuentes superiores al 10 %, prioriza siempre una arquitectura de 48V frente a un 36V, aunque ambos declaren los mismos 400W o 500W nominales."
+      }
+    },
+    {
+      "id": "bobinado-motor-diametro-rueda",
+      "heading": "Cómo influyen el diámetro de rueda y el bobinado interno del estator",
+      "level": 2,
+      "paragraphs": [
+        "Un mismo motor eléctrico rinde distinto par efectivo según el radio de la rueda que lo envuelve. Al aumentar el diámetro de 8,5 a 10 pulgadas, el brazo de palanca crece y, a igualdad de par en el eje, la fuerza de empuje contra el asfalto se reduce ligeramente si el fabricante no compensa con un bobinado orientado a par (más vueltas de hilo de cobre por polo) o mayor corriente de fase.",
+        "Además, los motores traseros superan claramente a los delanteros en pendientes con firme húmedo o pintura vial. Al subir una cuesta, el centro de gravedad se desplaza hacia atrás: la rueda delantera pierde carga normal y patina con facilidad, mientras la trasera gana agarre y aprovecha todo el par disponible."
+      ]
+    },
+    {
+      "id": "peso-conductor-eficiencia-termica",
+      "heading": "El impacto del peso total y el corte térmico del BMS",
+      "level": 2,
+      "paragraphs": [
+        "Las pruebas de inclinación de los fabricantes suelen realizarse con conductores de 70 a 75 kg, batería al 100 % y temperatura ambiente de 25 °C. Cuando el peso combinado (patinete más usuario y mochila) pasa de 95 kg a 120 kg, la demanda de par crece de forma lineal.",
+        "Si el patinete no dispone de suficiente par a bajas vueltas, el motor entra en zona de baja eficiencia: convierte más del 40 % de la electricidad en calor dentro de las bobinas de cobre, activando la protección térmica de la controladora o del BMS en mitad de la subida."
+      ]
+    },
+    {
+      "id": "como-interpretar-fichas-tecnicas",
+      "heading": "Cómo leer una ficha técnica sin caer en el marketing de los vatios pico",
+      "level": 2,
+      "paragraphs": [
+        "Dado que pocas marcas comerciales publican el par exacto en Nm en su hoja de especificaciones, puedes deducirlo cruzando tres datos reales: voltaje nominal (36V, 48V o 52V), corriente máxima de la controladora en amperios y capacidad de la batería en Wh.",
+        "Una batería de 36V y 7.8Ah (280 Wh) rara vez soporta descargas sostenidas altas sin degradarse rápido. En cambio, un pack de 48V y 10Ah o 12Ah (480–576 Wh) con celdas 21700 permite entregar picos de 1000W a 1200W reales con un par sostenido fiable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir potencia y par según tu peso y desnivel",
+    "paragraphs": [
+      "Para usuarios de hasta 75 kg en ciudades llanas o con falsos llanos del 5–8 %, un sistema de 36V y 350W nominales (18–20 Nm) cumple sin problemas y mantiene el patinete por debajo de 15 kg.",
+      "Si pesas entre 80 y 105 kg o afrontas cuestas habituales del 12 % al 18 %, busca obligatoriamente arquitectura de 48V, tracción trasera, neumáticos de 10 pulgadas y potencia pico real de 900W a 1200W (equivalente a 28–35 Nm). Para rampas extremas por encima del 20 % o cargas superiores a 105 kg, solo un doble motor ofrece margen sin fatiga térmica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos Nm necesita un patinete eléctrico para subir cuestas del 15 %?",
+      "answer": "Para un conductor de unos 80 kg, un patinete necesita entregar entre 25 y 32 Nm de par efectivo en rueda trasera para subir una pendiente del 15 % a una velocidad digna de 15–18 km/h sin ahogarse ni sobrecalentar la controladora."
+    },
+    {
+      "question": "¿Por qué un patinete de 350W a veces sube peor que otro de 350W?",
+      "answer": "Porque 350W es solo la potencia nominal continua homologada. Un modelo puede llevar controladora de 36V 15A (540W pico) y otro de 48V 20A (960W pico), ofreciendo casi el doble de par en los momentos de máxima exigencia en rampa."
+    },
+    {
+      "question": "¿El par motor alto reduce la autonomía?",
+      "answer": "No por sí mismo; un motor con buen par trabaja en una zona de mayor eficiencia cuando sube cuestas en comparación con un motor pequeño forzado al límite. Lo que reduce la autonomía es acelerar bruscamente de forma constante o subir pendientes largas a máxima potencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

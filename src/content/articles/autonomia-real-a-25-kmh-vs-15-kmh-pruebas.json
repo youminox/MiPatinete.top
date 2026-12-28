@@ -1,0 +1,228 @@
+{
+  "id": 162,
+  "slug": "autonomia-real-a-25-kmh-vs-15-kmh-pruebas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Cuánta Autonomía Pierdes por Ir a 25 km/h Frente a 18 km/h",
+  "metaDescription": "Guía técnica en español sobre cuanta autonomia se pierde a 25 kmh vs 15 kmh: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "cuanta autonomia se pierde a 25 kmh vs 15 kmh",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre cuanta autonomia se pierde a 25 kmh vs 15 kmh",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "32 km (25 km/h) vs 48 km (15 km/h)",
+    "tireType": "10\" Tubeless 45-50 PSI",
+    "dgtStatus": "Normativa VMP 25 km/h",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "9 min de lectura",
+  "wordCount": 1855,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Circular de forma constante a 25 km/h en lugar de hacerlo a 15-18 km/h reduce la autonomía real de un patinete eléctrico entre un 28% y un 40%. La resistencia aerodinámica crece de forma cuadrática con la velocidad, lo que multiplica los amperios exigidos a la batería de 36V o 48V, provoca mayor caída de tensión (voltage sag) y dispara el consumo específico en Wh/km.",
+  "comparisonTable": {
+    "caption": "Consumo real estimado en patinete de 468 Wh (48V 9.75Ah) con piloto de 75 kg en llano",
+    "headers": [
+      "Modo / Velocidad media",
+      "Potencia media demandada",
+      "Consumo específico",
+      "Autonomía real estimada",
+      "Pérdida frente a 15 km/h"
+    ],
+    "rows": [
+      [
+        "Modo Eco (15 km/h)",
+        "140 W – 165 W",
+        "9.5 – 11.0 Wh/km",
+        "42 – 49 km",
+        "Referencia (0%)"
+      ],
+      [
+        "Modo Drive (18-20 km/h)",
+        "220 W – 260 W",
+        "12.0 – 13.5 Wh/km",
+        "34 – 39 km",
+        "-18% a -22%"
+      ],
+      [
+        "Modo Sport (25 km/h)",
+        "360 W – 430 W",
+        "14.8 – 17.2 Wh/km",
+        "27 – 31 km",
+        "-30% a -38%"
+      ],
+      [
+        "25 km/h + viento en contra",
+        "480 W – 560 W",
+        "19.5 – 22.4 Wh/km",
+        "21 – 24 km",
+        "-48% a -52%"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia en Eficiencia 48V",
+      "bestFor": "Trayectos diarios de 25 a 35 km reales a ritmo alegre con buena gestión térmica",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "468 Wh (48V 9.75Ah) con BMS inteligente",
+        "400W nominales / 1000W pico",
+        "Ruedas 10\" Tubeless autosellantes",
+        "Homologado DGT con placa VMP"
+      ],
+      "pros": [
+        "Arquitectura de 48V que reduce la corriente y minimiza el calentamiento a 25 km/h sostenidos",
+        "Neumáticos tubeless de 60 mm de ancho que mantienen baja resistencia a la rodadura",
+        "Freno de tambor delantero + E-ABS trasero sin roces parásitos de disco"
+      ],
+      "cons": [
+        "Sin suspensión física delantera ni trasera para asfalto muy roto",
+        "Sus 19 kg penalizan si debes subir varios pisos sin ascensor"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) ilustra perfectamente cómo influye el voltaje del sistema en el consumo a máxima velocidad legal. Al dar el salto a 48V nominales (54.6V a carga completa) frente a los clásicos 36V, la controladora necesita menos amperios para entregar los mismos 400W sostenidos a 25 km/h. Esto se traduce en menos pérdidas por efecto Joule en los cables y en las celdas 18650, logrando en pruebas reales unos 31-33 km en modo Sport (25 km/h) frente a los 48 km alcanzables en modo D o Eco con piloto de 75 kg y neumáticos a 48 PSI.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Imprescindible para Autonomía",
+      "bestFor": "Mantener exactamente entre 45 y 50 PSI y evitar pérdidas ocultas de alcance",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI con corte automático",
+        "Batería interna de 2000 mAh por USB-C",
+        "Lectura digital con precisión de ±1 PSI",
+        "Incluye adaptador rápido anti-fuga"
+      ],
+      "pros": [
+        "Evita perder aire al desconectar la boquilla en válvulas cortas",
+        "Modo específico de patinete eléctrico memorizable",
+        "Compacto para llevar en la mochila en rutas largas"
+      ],
+      "cons": [
+        "La manguera roscada requiere cuidado en motores delanteros estrechos",
+        "Algo ruidoso si se usa en interiores"
+      ],
+      "analysis": "Circular a 25 km/h con las ruedas a 30 PSI en lugar de 50 PSI puede costarte otro 12% adicional de batería por deformación de la carcasa del neumático. El Xiaomi Portable Electric Air Compressor 2 permite clavar la presión recomendada antes de salir de casa en menos de 40 segundos por rueda, eliminando la principal fuga silenciosa de autonomía en ciudad.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-consumo-aerodinamica",
+      "heading": "Por qué ir a 25 km/h dispara el gasto de Wh/km frente a 15 o 18 km/h",
+      "level": 2,
+      "paragraphs": [
+        "La razón principal por la que tu batería se desploma al circular siempre en modo Sport no está en la electrónica, sino en la física aerodinámica. La resistencia al avance del aire aumenta con el cuadrado de la velocidad, pero la potencia mecánica necesaria para vencer esa resistencia crece con el cubo de la velocidad. En un patinete eléctrico la postura erguida del conductor ofrece una superficie frontal elevada (Cx alto), lo que convierte al viento relativo en el mayor consumidor de energía a partir de los 18 km/h.",
+        "Pasar de 15 km/h a 25 km/h supone incrementar la velocidad un 66%, pero la potencia necesaria únicamente para cortar el aire se multiplica por más de 4. Si a 15 km/h el motor apenas necesita unos 150 W continuos para mantener el crucero en llano, a 25 km/h esa demanda sube hasta los 380–430 W continuos. Esa diferencia directa es la que convierte una autonomía homologada de laboratorio de 55 km en apenas 29 o 32 km reales en calle."
+      ],
+      "bullets": [
+        "A 15 km/h predomina la resistencia a la rodadura de los neumáticos y rodamientos.",
+        "A partir de 20 km/h la resistencia aerodinámica supera el 60% del consumo total.",
+        "A 25 km/h con viento frontal de 15 km/h, el esfuerzo equivale a rodar a 40 km/h en calma."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Los fabricantes miden la autonomía oficial WLTP/propia con pilotos de 70-75 kg, 25 °C de temperatura ambiente, sin paradas y a una velocidad fija de 15 km/h. Por eso en modo Sport casi nunca superarás el 60% de la cifra anunciada en la caja."
+      }
+    },
+    {
+      "id": "caida-de-tension-y-efecto-peukert",
+      "heading": "Caída de tensión (Voltage Sag) y estrés en baterías de 36V vs 48V",
+      "level": 2,
+      "paragraphs": [
+        "Cuando exiges 400 W o más de forma sostenida a una batería de iones de litio de 36V, la corriente de descarga ronda los 11–13 amperios continuos, con picos de 20–25 A al arrancar en semáforos. Esta intensidad provoca una caída temporal de voltaje (voltage sag) debido a la resistencia interna de las celdas 18650 o 21700. Cuanto más rápido descargas una celda, menor es su capacidad útil efectiva antes de alcanzar el voltaje de corte del BMS (habitualmente 30V–31V en sistemas 10S).",
+        "En patinetes de 48V (configuración 13S), para entregar esos mismos 400 W a 25 km/h la corriente baja un 25%. Al circular menos amperios por los cables de fase y las pistas del BMS, el calor residual disminuye y la batería mantiene una curva de descarga mucho más estable hasta el último 15% de carga."
+      ],
+      "bullets": [
+        "A 15 km/h la corriente media en 36V es de ~4.2 A: estrés térmico mínimo.",
+        "A 25 km/h en 36V la corriente media sube a ~11.5 A: el voltage sag adelanta el aviso de batería baja.",
+        "En invierno (por debajo de 10 °C), la resistencia interna sube y la pérdida a 25 km/h puede llegar al 45%."
+      ]
+    },
+    {
+      "id": "aceleraciones-semaforos-y-frenada",
+      "heading": "El impacto oculto de los semáforos: acelerar hasta 25 km/h cada 200 metros",
+      "level": 2,
+      "paragraphs": [
+        "En ciudad rara vez mantienes 25 km/h constantes durante 10 kilómetros seguidos. Cada detención en un paso de cebra o semáforo obliga al motor a entregar su potencia pico (700 W a 1.000 W) para vencer la inercia desde 0 hasta 25 km/h. La energía cinética acumulada es proporcional al cuadrado de la velocidad, por lo que acelerar hasta 25 km/h consume casi tres veces más energía por arranque que acelerar hasta 15 km/h.",
+        "Aunque muchos patinetes incorporan freno regenerativo (KERS o E-ABS), la recuperación real en llano apenas devuelve entre un 4% y un 8% de la energía invertida en acelerar. En rutas urbanas muy densas, limitar las salidas bruscas suavizando el gatillo y anticipando los semáforos en rojo ahorra mucha más batería que depender del KERS."
+      ],
+      "callout": {
+        "label": "Consejo de Conducción",
+        "text": "Configura el KERS en nivel bajo o medio si tu ruta es llana: el nivel fuerte frena el patinete al soltar el acelerador y te impide aprovechar la inercia, obligándote a volver a acelerar antes de tiempo."
+      }
+    },
+    {
+      "id": "como-ganar-autonomia-sin-ir-lento",
+      "heading": "Cómo recuperar un 15-20% de autonomía sin bajar a paso de tortuga",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas circular a 15 km/h si vas justo de tiempo para llegar al trabajo. El punto dulce de eficiencia en la mayoría de patinetes VMP se sitúa entre los 19 y 21 km/h (habitualmente el modo Drive o estándar). Reducir la velocidad punta apenas 4 o 5 km/h recorta la resistencia del aire casi un 30%, lo que en un trayecto urbano de 10 km apenas añade 3 minutos extra al reloj mientras protege hasta 8 km adicionales de batería.",
+        "Junto a la gestión del acelerador, tres ajustes mecánicos marcan la diferencia: mantener la presión de los neumáticos tubeless o con cámara entre 45 y 50 PSI (3.1–3.4 bar), comprobar que las pinzas de freno de disco no rocen de forma continua con el rotor y evitar cargar mochilas excesivamente pesadas cuando la batería está por debajo del 30%."
+      ],
+      "bullets": [
+        "Presión baja (25-30 PSI): aumenta la superficie de contacto y resta hasta un 15% de alcance.",
+        "Modo Drive (20 km/h) en avenidas largas: el mejor equilibrio entre tiempo de trayecto y Wh/km.",
+        "Impulso inicial con el pie hasta 5 km/h antes de pulsar el acelerador en arrancadas repetidas."
+      ]
+    },
+    {
+      "id": "comparativa-baterias-segun-ruta",
+      "heading": "Qué capacidad en Wh necesitas según tu velocidad habitual",
+      "level": 2,
+      "paragraphs": [
+        "Para no quedarte tirado en los últimos dos kilómetros cuando el patinete entra en modo tortuga, calcula siempre tu compra usando los vatios-hora (Wh) y no los kilómetros de catálogo. Multiplica el voltaje nominal por los amperios-hora (por ejemplo, 36V x 10Ah = 360 Wh). Si planeas circular casi siempre a 25 km/h con alguna pendiente moderada, asume un consumo conservador de 16 Wh por cada kilómetro recorrido.",
+        "Con esa fórmula realista, una batería estándar de 275 Wh (como la de modelos básicos de entrada) apenas te dará para 16–17 km a 25 km/h. Si tu desplazamiento diario ida y vuelta suma 22 km y no puedes cargar en la oficina, necesitarás al menos 450–500 Wh reales para llegar con margen de seguridad y sin degradar las celdas por descargas profundas diarias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla práctica para calcular tu autonomía real antes de comprar",
+    "paragraphs": [
+      "Divide los Wh totales de la ficha técnica entre 16 si pesas entre 70 y 85 kg y vas siempre a 25 km/h; divide entre 12 si circulas en modo Drive a 18-20 km/h; y divide entre 19 si tu ciudad tiene cuestas frecuentes o mucho viento. Ese número es tu alcance real utilizable sin apurar la batería hasta el corte del BMS.",
+      "Prioriza modelos con arquitectura de 48V y ruedas neumáticas de 10 pulgadas cuando necesites superar los 25 km diarios a velocidad máxima legal. Las ruedas macizas de 8.5 pulgadas penalizan aún más a 25 km/h por su mayor histéresis de rodadura y transmiten vibraciones constantes a las soldaduras internas del pack de baterías."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta autonomía real se pierde exactamente por ir a 25 km/h en vez de 15 km/h?",
+      "answer": "En llano y con un conductor de 75 kg, ir a 25 km/h constantes reduce la autonomía entre un 30% y un 38% respecto a ir a 15 km/h. En un patinete de 468 Wh, esto supone pasar de unos 45 km reales en modo Eco a unos 28-31 km en modo Sport."
+    },
+    {
+      "question": "¿Es mejor ir a 20 km/h constantes que ir dando acelerones a 25 km/h?",
+      "answer": "Sí, claramente. Mantener 20 km/h constantes reduce tanto la resistencia aerodinámica como los picos de corriente en arrancadas, permitiéndote ganar entre un 18% y un 22% más de distancia total con apenas 2 o 3 minutos de diferencia en un trayecto de 8 km."
+    },
+    {
+      "question": "¿Circular siempre a 25 km/h daña la batería del patinete?",
+      "answer": "No la daña de forma inmediata si el BMS está bien calibrado, pero somete las celdas a mayor temperatura y ciclos de descarga más profundos. Mantener buena presión en las ruedas y evitar descargar la batería por debajo del 15% ayuda a conservar su vida útil por encima de los 500 ciclos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

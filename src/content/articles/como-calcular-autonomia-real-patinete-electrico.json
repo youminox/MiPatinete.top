@@ -1,0 +1,221 @@
+{
+  "id": 37,
+  "slug": "como-calcular-autonomia-real-patinete-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Cómo Calcular la Autonomía Real de un Patinete Eléctrico (Wh y km)",
+  "metaDescription": "Guía técnica en español sobre como calcular autonomia real patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como calcular autonomia real patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como calcular autonomia real patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Fórmula Wh = V × Ah",
+    "realRangeKm": "Consumo medio 11–14 Wh/km",
+    "tireType": "Presión óptima 45–50 PSI",
+    "dgtStatus": "Cálculo válido todo VMP",
+    "weightKg": "Factor peso + desnivel"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular la autonomía real de un patinete eléctrico a 25 km/h debes multiplicar el voltaje nominal por los amperios-hora de la batería (V × Ah = Wh) y dividir el resultado entre 12 Wh/km si pesas entre 70 y 85 kg en ciudad llana. Si tu ruta tiene cuestas frecuentes, viento o pesas más de 90 kg, divide entre 14 o 15 Wh/km. Como regla práctica, la autonomía real suele equivaler al 60%–70% de la cifra homologada.",
+  "comparisonTable": {
+    "caption": "Autonomía real estimada según capacidad de batería (Wh), peso y tipo de ruta a 25 km/h",
+    "headers": [
+      "Capacidad batería (Wh)",
+      "Conductor 65–75 kg (llano)",
+      "Conductor 75–90 kg (mixto)",
+      "Conductor >90 kg o muchas cuestas",
+      "Ejemplo comercial habitual"
+    ],
+    "rows": [
+      [
+        "270–275 Wh (36V 7.5Ah)",
+        "22–24 km",
+        "18–21 km",
+        "15–17 km",
+        "Modelos urbanos de entrada"
+      ],
+      [
+        "365 Wh (36V 10.2Ah / 48V 7.6Ah)",
+        "30–33 km",
+        "26–29 km",
+        "21–24 km",
+        "NIU KQi2 Pro / Navee V50"
+      ],
+      [
+        "460–468 Wh (48V 10Ah / 36V 12.8Ah)",
+        "39–43 km",
+        "34–38 km",
+        "28–32 km",
+        "Xiaomi 4 Pro (2nd Gen) / Segway F2 Pro"
+      ],
+      [
+        "551 Wh (36V 15.3Ah)",
+        "46–51 km",
+        "40–45 km",
+        "33–37 km",
+        "Segway Ninebot Max G2 / G30"
+      ],
+      [
+        "700–900 Wh (48V 15–18Ah)",
+        "58–70 km",
+        "50–60 km",
+        "40–48 km",
+        "Patinetes gran turismo y doble suspensión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia en Eficiencia 48V",
+      "bestFor": "Usuarios que buscan 38–44 km reales sin cargar un chasis de 24 kg",
+      "priceRange": "479–549 € / $529–$599",
+      "keySpecs": [
+        "468 Wh reales (48V 10Ah)",
+        "400W nominal / 1000W pico",
+        "Ruedas 10\" Tubeless con gel",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Sistema de 48V más eficiente térmicamente en subidas prolongadas",
+        "Freno regenerativo E-ABS configurable en intensidad",
+        "Autonomía real muy consistente hasta el último 15% de batería"
+      ],
+      "cons": [
+        "Sin suspensión mecánica para filtrar baches profundos",
+        "Tiempo de carga completo cercano a las 8–9 horas con cargador de serie"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) ilustra perfectamente cómo el salto a 48V y 468 Wh mejora la autonomía real frente a modelos antiguos de 36V. Al trabajar con mayor tensión, la controladora necesita menos corriente (amperios) para sostener los 25 km/h en pendiente, reduciendo pérdidas por calor en el cableado y las celdas 18650/21700. Con un piloto de 78 kg y neumáticos correctamente inflados a 48 PSI, supera con regularidad los 38 km reales en modo Sport.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Imprescindible para no perder Autonomía",
+      "bestFor": "Mantener la presión exacta (45–50 PSI) y evitar pérdidas del 15%–20% de alcance",
+      "priceRange": "39–49 € / $44–$55",
+      "keySpecs": [
+        "Manómetro digital con parada automática",
+        "Boquilla rápida compatible con válvulas cortas",
+        "Hasta 150 PSI / batería USB-C",
+        "Peso ligero de 490 g"
+      ],
+      "pros": [
+        "Evita pérdidas de aire al desconectar gracias al adaptador rápido",
+        "Detiene el inflado en el PSI exacto programado",
+        "Cabe dentro de cualquier bolsa de manillar de 3 litros"
+      ],
+      "cons": [
+        "Algo ruidoso al trabajar en espacios cerrados",
+        "En válvulas traseras muy hundidas requiere usar el prolongador incluido"
+      ],
+      "analysis": "Circular con 30 PSI en lugar de los 48–50 PSI recomendados aumenta la deformación de la carcasa del neumático, dispara la resistencia a la rodadura y recorta la autonomía real entre un 15% y un 20%. El Xiaomi Portable Electric Air Compressor 2 permite comprobar e igualar la presión en menos de un minuto cada quince días sin perder aire al desenroscar la boquilla.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-wh-consumo-real",
+      "heading": "La fórmula exacta: cómo pasar de voltios y amperios-hora a kilómetros reales",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores se fijan únicamente en los amperios-hora (Ah) de la ficha técnica, lo cual lleva a error: una batería de 10 Ah a 36V no almacena la misma energía que una de 10 Ah a 48V. La magnitud correcta para medir el depósito energético de un patinete es el vatio-hora (Wh), que se obtiene multiplicando el voltaje nominal por los amperios-hora.",
+        "Por ejemplo, una batería de 48V y 10Ah equivale a 480 Wh (468 Wh útiles según el voltaje nominal de celdas). En conducción urbana real a 22–25 km/h con paradas en semáforos, un patinete monomotor de 10 pulgadas consume de media entre 11,5 y 13 Wh por kilómetro. Dividir los Wh entre 12 te dará una cifra realista sin margen para sorpresas."
+      ],
+      "bullets": [
+        "36V × 7.5Ah = 270 Wh → ~22 km reales.",
+        "36V × 10.2Ah = 367 Wh → ~30 km reales.",
+        "48V × 10Ah = 480 Wh (468 Wh) → ~39 km reales."
+      ]
+    },
+    {
+      "id": "por-que-miente-homologacion",
+      "heading": "Por qué la autonomía homologada nunca coincide con tu trayecto diario",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un fabricante anuncia 'hasta 60 km de autonomía', esa prueba se realiza bajo condiciones de laboratorio o pista cerrada: piloto de 70–75 kg, temperatura constante de 25 °C, asfalto liso sin pendiente, presión máxima de neumáticos y velocidad fijada en modo Eco a 15 km/h sin aceleraciones bruscas.",
+        "En la vida real circulas a 25 km/h —donde la resistencia aerodinámica crece de forma cuadrática—, frenas y vuelves a acelerar decenas de veces por trayecto y afrontas falsos llanos. Cada arrancada desde cero hasta 25 km/h exige picos de 600W a 1000W que drenan la batería mucho más rápido que mantener un crucero constante."
+      ]
+    },
+    {
+      "id": "impacto-peso-frio-viento",
+      "heading": "Peso total, viento frontal y frío invernal: los tres recortes invisibles",
+      "level": 2,
+      "paragraphs": [
+        "El peso combinado de piloto, mochila y candado influye directamente en la energía necesaria para vencer la inercia y la gravedad. Pasar de 70 kg a 100 kg de carga total suele aumentar el consumo por kilómetro en torno a un 18%–22%, especialmente en ciudades con repechos frecuentes.",
+        "La temperatura ambiente es el segundo gran factor olvidado. Las celdas de litio 18650 y 21700 aumentan su resistencia interna por debajo de los 10 °C. En mañanas de invierno a 4–6 °C es completamente normal perder entre un 15% y un 25% de autonomía útil respecto a un día templado de primavera."
+      ],
+      "callout": {
+        "label": "Regla de reserva segura",
+        "text": "Planifica siempre tus trayectos contando con el 80% de tu autonomía calculada para no exprimir el último tramo del BMS ni quedarte sin potencia en subidas."
+      }
+    },
+    {
+      "id": "presion-neumaticos-rodadura",
+      "heading": "Presión de neumáticos: el ajuste gratuito que más kilómetros recupera",
+      "level": 2,
+      "paragraphs": [
+        "Llevar las ruedas de 10 pulgadas desinfladas a 25 o 30 PSI obliga al motor a trabajar con un rozamiento muy superior, además de provocar pellizcos en la cámara o destalonamientos en cubiertas tubeless. Ajustar la presión entre 45 y 50 PSI según el peso del usuario reduce el consumo entre 1,5 y 2 Wh/km.",
+        "En neumáticos pequeños de patinete, el volumen interno de aire es tan reducido que basta con desenroscar mal la manguera de una gasolinera para perder 5 PSI de golpe. Por eso compensa usar un compresor portátil con boquilla de liberación rápida cada dos semanas."
+      ]
+    },
+    {
+      "id": "cuidar-bms-bateria",
+      "heading": "Cómo evitar la caída brusca de porcentaje y alargar la vida de las celdas",
+      "level": 2,
+      "paragraphs": [
+        "El sistema de gestión de batería (BMS) equilibra la tensión entre grupos de celdas en serie. Si descargas el patinete habitualmente por debajo del 10% o lo dejas guardado meses al 100% en un trastero caluroso, las celdas pierden capacidad útil antes de los 300 ciclos.",
+        "Para mantener la autonomía original durante años, evita enchufar el cargador nada más llegar si la batería está caliente tras una cuesta larga —espera 20 minutos— y procura moverte en el rango del 20% al 85% para trayectos diarios cortos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué batería elegir según los kilómetros diarios que necesitas",
+    "paragraphs": [
+      "Suma la distancia exacta de ida y vuelta de tu recorrido habitual y multiplica el resultado por 1,35 para cubrir viento, invierno y degradación de la batería tras dos años. Si haces 12 km al día, necesitas al menos 16–18 km reales garantizados, lo que te sitúa en baterías de 270 a 365 Wh.",
+      "Si recorres entre 20 y 30 km diarios o quieres cargar únicamente cada dos o tres días, da el salto a modelos de 460–550 Wh como el Xiaomi Electric Scooter 4 Pro (2nd Gen) o el Segway Ninebot F2 Pro E. Evitarás sufrir caída de velocidad (voltage sag) en el tramo final del trayecto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué baja tan rápido el último 20% de batería en mi patinete?",
+      "answer": "Al bajar del 20%–25% de carga, el voltaje del paquete de celdas cae y el patinete tiene menos margen antes del corte de seguridad del BMS. Al pedir aceleración en una cuesta, el voltaje cae momentáneamente y el indicador se desploma más rápido."
+    },
+    {
+      "question": "¿El freno regenerativo KERS recarga realmente mucha autonomía?",
+      "answer": "No de forma milagrosa. En ciudad con muchas frenadas suaves puede recuperar entre un 4% y un 8% de energía, pero si lo llevas al máximo y te obliga a volver a acelerar después de cada pequeño corte de gas, puedes acabar gastando más que dejándolo en nivel bajo o medio."
+    },
+    {
+      "question": "¿Cuántos Wh necesito para hacer 30 km reales sin apuros?",
+      "answer": "Para recorrer 30 km reales a 25 km/h con un conductor de 75–85 kg y algo de margen de reserva, busca un patinete con al menos 450–470 Wh de batería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "mejores-bolsas-soportes-movil-patinete",
+    "bolsa-manillar-eva-wild-man-3l",
+    "soporte-movil-aluminio-grefay-lamicall",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}

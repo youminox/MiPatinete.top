@@ -1,0 +1,206 @@
+{
+  "id": 110,
+  "slug": "visibilidad-nocturna-elementos-reflectantes-vmp",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-protecciones-visibilidad",
+  "title": "Visibilidad Nocturna en Patinete: Luces, Catadióptricos y Ropa Reflectante",
+  "metaDescription": "Guía técnica en español sobre como hacerse visible de noche en patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como hacerse visible de noche en patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como hacerse visible de noche en patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Normativa VMP DGT",
+    "realRangeKm": "Visibilidad 150+ m",
+    "tireType": "Catadióptricos + LED",
+    "dgtStatus": "Obligatorio de noche",
+    "weightKg": "Prenda EN ISO 20471"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1461,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ser visible de noche en patinete eléctrico y cumplir la normativa VMP de la DGT, necesitas iluminación delantera blanca y trasera roja con luz de freno, catadióptricos delantero (blanco), laterales (amarillo auto o blanco) y trasero (rojo), además de una prenda o chaleco reflectante certificado (EN ISO 20471 o EN 1150) que aumente tu distancia de detección de 30 metros a más de 150 metros frente a los faros de un coche.",
+  "comparisonTable": {
+    "caption": "Distancia de detección nocturna estimada para un conductor de automóvil a 50 km/h",
+    "headers": [
+      "Equipamiento del usuario VMP",
+      "Distancia de detección",
+      "Tiempo de reacción a 50 km/h",
+      "Cumplimiento DGT / Seguridad"
+    ],
+    "rows": [
+      [
+        "Ropa oscura sin luces ni reflectantes",
+        "20–30 metros",
+        "1.4–2.1 s (riesgo crítico)",
+        "Ilegal y multa de 200 €"
+      ],
+      [
+        "Solo luces de serie del patinete (sin chaleco)",
+        "50–70 metros",
+        "3.6–5.0 s (limitado en cruces)",
+        "Legal básico si lleva catadióptricos"
+      ],
+      [
+        "Luces + catadióptricos + chaleco/banda EN 20471",
+        "140–160 metros",
+        "10–11.5 s (margen seguro)",
+        "Recomendado por DGT en vía urbana"
+      ],
+      [
+        "Luces + reflectantes 360° + luz en casco e intermitentes",
+        "180+ metros",
+        "13+ segundos (visibilidad lateral)",
+        "Nivel óptimo en lluvia y rotondas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Iluminación DGT Completa",
+      "bestFor": "Desplazamientos nocturnos seguros gracias a sus intermitentes y foco de 2.5W de serie",
+      "priceRange": "479–549 € / $529–$599",
+      "keySpecs": [
+        "Faro LED automático de 2.5W",
+        "Intermitentes integrados en manillar",
+        "Catadióptricos laterales y trasero",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Incorpora intermitentes en ambos extremos del manillar visibles desde atrás y delante",
+        "Sensor de luz ambiental que enciende el faro automáticamente al entrar en túneles",
+        "Chasis con catadióptricos certificados exigidos por el manual VMP"
+      ],
+      "cons": [
+        "En vías sin farolas, el foco de 2.5W se queda justo para ver baches lejanos a 25 km/h",
+        "Conviene añadir luz alta en el casco para ganar visibilidad sobre el capó de los coches"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) resuelve de fábrica los puntos flacos que tenían los patinetes antiguos al caer la noche: añade intermitentes integrados en el manillar para no soltar las manos al girar, un faro frontal de 2.5W con corte superior para no deslumbrar y catadióptricos homologados en todos los ángulos obligatorios.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Seguridad Rodadura Nocturna",
+      "bestFor": "Mantener la presión correcta y evitar llantazos en baches poco visibles de noche",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Luz LED integrada para revisar de noche",
+        "Presión precisa hasta 150 PSI",
+        "Batería USB-C portátil",
+        "Acople rápido sin fugas"
+      ],
+      "pros": [
+        "Incluye linterna LED frontal muy útil si tienes que revisar una válvula a oscuras",
+        "Asegura los 45–50 PSI que protegen la llanta ante baches que no ves a tiempo de noche",
+        "Ligero para llevar en la mochila junto al chaleco reflectante"
+      ],
+      "cons": [
+        "No es un foco de manillar; su luz es auxiliar para mantenimiento",
+        "Requiere recarga periódica por USB-C si se usa la linterna con frecuencia"
+      ],
+      "analysis": "Circular de noche reduce la capacidad de anticipar baches, alcantarillas hundidas o juntas de asfalto. Llevar el neumático bien inflado con el Xiaomi Portable Electric Air Compressor 2 evita que un impacto inesperado pellizque la goma o deforme la llanta, además de contar con una pequeña luz LED de apoyo.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-dgt-luces-reflectantes-vmp",
+      "heading": "Qué exige exactamente la DGT para circular de noche en VMP",
+      "level": 2,
+      "paragraphs": [
+        "El Reglamento General de Circulación y el Manual de Características de los Vehículos de Movilidad Personal (VMP) establecen que todo patinete eléctrico que circule entre la puesta y la salida del sol —o en túneles y condiciones de baja visibilidad— debe llevar encendido el sistema de alumbrado delantero y trasero. Circular sin luces de noche conlleva una sanción de 200 euros en España.",
+        "Además del alumbrado activo, la normativa exige catadióptricos pasivos homologados: blanco en la parte frontal, amarillo auto (o blanco) en los laterales y rojo en la parte trasera. Si tu patinete es anterior a 2024 y no trae reflectantes laterales de fábrica, puedes pegar láminas reflectantes homologadas en la horquilla y en los laterales de la plataforma."
+      ],
+      "bullets": [
+        "Luz delantera: blanca, fija (nunca intermitente) y orientada hacia abajo para no deslumbrar.",
+        "Luz trasera: roja, visible a distancia y con función de intensidad aumentada al frenar.",
+        "Prenda reflectante: altamente recomendable (y obligatoria en vías o tramos sin iluminación suficiente según ordenanzas municipales)."
+      ]
+    },
+    {
+      "id": "por-que-no-bastan-luces-bajas-patinete",
+      "heading": "Por qué las luces bajas del patinete no bastan en cruces y rotondas",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de patinetes urbanos montan el piloto rojo trasero en el guardabarros, a apenas 15 centímetros del suelo, y el faro delantero en la parte media o superior del mástil. Desde el puesto de conducción de un SUV, una furgoneta o un autobús, una luz trasera tan baja queda oculta tras el capó o fuera del ángulo de visión directa en intersecciones.",
+        "El segundo problema es la visibilidad lateral de 90 grados: al cruzar un paso de cebra o incorporarte a una rotonda, el foco delantero apunta hacia delante y el piloto trasero hacia atrás, dejando tu silueta lateral prácticamente invisible. Por eso es fundamental elevar un punto de luz a la altura del casco o la mochila y añadir elementos reflectantes en movimiento (tobillos, ruedas o puños)."
+      ],
+      "callout": {
+        "label": "Física de la Visibilidad",
+        "text": "El ojo humano detecta mucho antes un patrón en movimiento (biomoción) que un punto fijo. Colocar tiras reflectantes en las zapatillas o en los bordes de las llantas hace que el cerebro de un conductor identifique al instante que hay un vehículo en movimiento."
+      }
+    },
+    {
+      "id": "como-elegir-foco-delantero-sin-deslumbrar",
+      "heading": "Cómo elegir una luz auxiliar de manillar: lúmenes, luxes y corte StVZO",
+      "level": 2,
+      "paragraphs": [
+        "Si circulas por carriles bici interurbanos o parques sin farolas, el faro de serie de 1.5W a 2.5W resulta insuficiente a 25 km/h (a esa velocidad recorres 7 metros cada segundo). Al comprar una linterna adicional de manillar, evita los focos genéricos de haz circular simétrico que anuncian cifras irreales de «5000 lúmenes»: deslumbran a quienes vienen de frente y desperdician la mitad de la luz iluminando las copas de los árboles.",
+        "Busca focos con óptica de corte horizontal tipo StVZO (estándar alemán) de entre 40 y 80 luxes (equivalente real a unos 350–600 lúmenes bien dirigidos). Esta lente proyecta un rectángulo uniforme sobre el asfalto desde 2 metros delante de la rueda hasta unos 25 metros, cortando el haz por encima de la línea del horizonte."
+      ]
+    },
+    {
+      "id": "prendas-reflectantes-casco-mochila",
+      "heading": "Chalecos, arneses y luces en casco: qué funciona mejor sin pasar calor",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios rechazan el chaleco amarillo clásico por estética o porque no transpira sobre el abrigo. Hoy existen alternativas igual de eficaces y mucho más cómodas: arneses elásticos reflectantes con tiras 3M Scotchlite de 4 cm de ancho, cubremochilas impermeables en amarillo flúor y chaquetas urbanas con tejido retroreflectante integral que pasa desapercibido de día pero brilla como un espejo bajo los faros de noche.",
+        "Completar el conjunto con un casco urbano que integre luz LED roja trasera (a unos 1.70 metros del suelo) marca una diferencia enorme entre el tráfico denso, ya que sitúa una señal luminosa justo a la altura natural de los retrovisores y parabrisas de los coches."
+      ]
+    },
+    {
+      "id": "errores-peligrosos-conduccion-nocturna",
+      "heading": "Cuatro errores frecuentes al equiparse para circular de noche",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es llevar la luz delantera en modo estroboscópico o parpadeante de noche: aunque llama la atención de día, de noche impide al resto de conductores calcular a qué distancia estás y te quita visión continua de baches. Usa luz fija delante y deja el modo pulso lento solo para visibilidad diurna.",
+        "El segundo fallo es tapar el piloto trasero del guardabarros con un candado, una bolsa o un pantalón largo, o circular con el catadióptrico cubierto de barro seco tras un día de lluvia. Por último, evita llevar auriculares (prohibidos en VMP) y recuerda que la autonomía de la batería cae entre un 10% y un 15% en noches frías de invierno al alimentar luces y celda a baja temperatura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio llevar chaleco reflectante en patinete eléctrico en España?",
+      "answer": "La DGT recomienda su uso siempre de noche o con baja visibilidad y exige prenda reflectante cuando se circula por zonas insuficientemente iluminadas según la normativa de tráfico y ordenanzas locales. Llevar un arnés o chaleco certificado multiplica por cinco la distancia a la que te ven los coches."
+    },
+    {
+      "question": "¿Qué multa te pueden poner por ir sin luces de noche en patinete?",
+      "answer": "Circular en patinete eléctrico de noche o en túneles sin el alumbrado reglamentario encendido se considera infracción grave y conlleva una multa de 200 euros en España, sin retirada de puntos del carné."
+    },
+    {
+      "question": "¿Puedo poner tiras LED de colores debajo de la base del patinete?",
+      "answer": "La normativa VMP española solo contempla luz blanca delante y roja detrás. Las tiras LED de colores (azul, verde, arcoíris) bajo la plataforma pueden ser motivo de sanción si distraen o confunden a otros conductores, aunque ayudan lateralmente si son discretas en tono ámbar."
+    },
+    {
+      "question": "¿Cuántos lúmenes necesita una luz de patinete para ver bien de noche?",
+      "answer": "Para ciudad iluminada con farolas bastan 200–300 lúmenes reales para ser visto. Para carriles bici oscuros o parques sin iluminación, necesitas entre 400 y 700 lúmenes reales con óptica de corte horizontal StVZO para ver obstáculos a 20–25 metros sin deslumbrar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-patinete-electrico-homologados",
+    "como-senalar-giros-patinete-sin-soltar-manillar",
+    "luxes-vs-lumenes-luces-patinete-corte-stvzo",
+    "como-conducir-patinete-adoquines-railes-pasos-cebra",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

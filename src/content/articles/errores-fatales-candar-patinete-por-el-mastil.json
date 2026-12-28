@@ -1,0 +1,229 @@
+{
+  "id": 42,
+  "slug": "errores-fatales-candar-patinete-por-el-mastil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-antirrobo-seguridad",
+  "title": "Por Qué Atar el Candado Solo al Mástil Permite Robar el Patinete sin Cortarlo",
+  "metaDescription": "Guía técnica en español sobre por que no atar patinete por el mastil: datos verificados, tabla práctica, mantenimiento y consejos reales en MiPatinete.top.",
+  "primaryKeyword": "por que no atar patinete por el mastil",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre por que no atar patinete por el mastil",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Riesgo: 4 tornillos Allen M5",
+    "realRangeKm": "Tiempo de robo: 15–25 seg",
+    "tireType": "Solución: cuello / puente cerrado",
+    "dgtStatus": "Evitar deslizamiento vertical",
+    "weightKg": "Anclaje 100% estructural"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1575,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Atar un candado únicamente alrededor del tubo vertical del mástil deja el patinete vulnerable a dos robos sin cortar el acero: primero, el candado puede deslizarse hacia abajo si el diámetro no varía o hacia arriba tras quitar los 4 tornillos Allen del manillar (en menos de 20 segundos); segundo, en muchos modelos basta soltar el pasador de la bisagra de plegado o el eje de la dirección para extraer la barra vertical y llevarse el chasis con la batería y el motor intactos.",
+  "comparisonTable": {
+    "caption": "Análisis de vulnerabilidades según dónde coloques el candado en el patinete",
+    "headers": [
+      "Zona de colocación",
+      "Método de ataque sin cortar candado",
+      "Tiempo estimado de robo",
+      "Herramienta usada",
+      "Nivel de seguridad"
+    ],
+    "rows": [
+      [
+        "Mástil recto (a media altura)",
+        "Desmontaje de 4 tornillos del manillar + extracción hacia abajo",
+        "15 – 25 segundos",
+        "Llave Allen 3 mm o 4 mm",
+        "Muy bajo (crítico)"
+      ],
+      [
+        "Manillar (junto al timbre)",
+        "Soltar puños o potencia de dirección",
+        "10 – 20 segundos",
+        "Llave Allen estándar",
+        "Nulo"
+      ],
+      [
+        "Rueda delantera (sin cuadro)",
+        "Soltar eje de rueda o tuercas de horquilla",
+        "30 – 60 segundos",
+        "Llave fija 15 mm / Allen",
+        "Bajo"
+      ],
+      [
+        "Cuello de dirección (bucle cerrado)",
+        "Ninguno sin cortar chasis o candado",
+        "Requiere corte radial (>45 s)",
+        "Amoladora angular",
+        "Alto"
+      ],
+      [
+        "Esposa ceñida bajo tope de base",
+        "Imposible deslizar por geometría cónica",
+        "Requiere corte radial (>40 s)",
+        "Amoladora angular",
+        "Alto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock Street Cuff 8290",
+      "badge": "Antideslizamiento en Cuello",
+      "bestFor": "Patinetes sin triángulo abierto donde un U-Lock quedaría suelto en el mástil",
+      "priceRange": "75–95 € / $79–$99",
+      "keySpecs": [
+        "Grilletes de acero laminado con cierre ceñido",
+        "Diámetro interior ajustable a cuellos oblicuos",
+        "Eslabones giratorios de 55 cm en acero endurecido",
+        "Resiste cizalla manual y torsión"
+      ],
+      "pros": [
+        "Se cierra firmemente sobre la unión entre la base y la dirección sin holgura",
+        "No puede deslizarse hacia arriba por encima de la horquilla inferior",
+        "Elimina la tentación de candar al mástil cuando no cabe una U tradicional"
+      ],
+      "cons": [
+        "Requiere llevarlo en bolsa de manillar o mochila por sus 1,45 kg",
+        "El alcance de 55 cm exige aparcar pegado al aparcabicis"
+      ],
+      "analysis": "La razón número uno por la que tantos usuarios acaban atando el candado al mástil es que su U-Lock no cabe por el cuello inferior del patinete. El Master Lock Street Cuff 8290 elimina esa excusa: su mordaza articulada abraza directamente la zona baja más ancha donde el tubo oblicuo se suelda al deck, justo por encima de la bisagra inferior o por debajo del cabezal de dirección. Al quedar ceñido sobre una pieza soldada al chasis, resulta imposible extraer el patinete soltando el manillar.",
+      "queryES": "Master Lock Street Cuff 8290 amazon espana",
+      "queryUS": "Master Lock Street Cuff 8290"
+    },
+    {
+      "name": "Kryptonite Evolution Mini-7",
+      "badge": "Mejor U-Lock para Triángulo",
+      "bestFor": "Patinetes con hueco estructural en el cuello (Xiaomi, Ninebot, NIU)",
+      "priceRange": "59–79 € / $69–$89",
+      "keySpecs": [
+        "Arco compacto de 13 mm en acero templado",
+        "Doble cerrojo antitorsión",
+        "Cable de acero auxiliar de 120 cm incluido",
+        "Garantía antirrobo registrable Kryptonite"
+      ],
+      "pros": [
+        "Pasa con precisión por el triángulo del cuello sin tener que subir al mástil",
+        "Al quedar bloqueado en un lazo cerrado de aluminio, ni desmontando el manillar sale el patinete",
+        "Incluye soporte Transit FlexFrame para llevarlo fijado al cuadro"
+      ],
+      "cons": [
+        "Si tu patinete no tiene hueco en el cuello, no podrás pasarlo por la base",
+        "El cable auxiliar solo sirve para asegurar el casco, nunca como candado principal"
+      ],
+      "analysis": "En modelos populares como los Xiaomi Scooter o Ninebot Max, el Kryptonite Evolution Mini-7 encaja en el hueco triangular que une el tubo de dirección con la plataforma. Al cerrar el arco dentro de ese triángulo soldado, da igual que alguien desmonte el manillar, la rueda delantera o la bisagra: el chasis entero con la batería y el motor queda atrapado dentro de un bucle metálico cerrado imposible de liberar sin una radial.",
+      "queryES": "Kryptonite Evolution Mini 7 amazon espana",
+      "queryUS": "Kryptonite Evolution Mini 7 u lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "truco-cuatro-tornillos-manillar",
+      "heading": "El truco de los cuatro tornillos Allen: 20 segundos y sin hacer ruido",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de patinetes eléctricos comerciales llegan en una caja con el manillar desmontado y cuatro o seis tornillos Allen (normalmente métrica M5 de 3 mm o 4 mm) para fijar la consola superior al tubo del mástil. Lo que se monta en un minuto con la llave incluida, se desmonta en 15 segundos con una multiherramienta de bolsillo.",
+        "Cuando rodeas únicamente el mástil vertical con un candado en U o una cadena holgada, el ladrón no necesita tocar tu candado de 80 euros. Desatornilla la cabeza del manillar, deja colgando el cable interno del display o lo corta de un tijeretazo, desliza el candado por arriba como si quitara un anillo de un dedo y se lleva el patinete entero."
+      ],
+      "bullets": [
+        "El mástil es un tubo recto sin tope superior una vez retirada la consola.",
+        "El ladrón no genera chispas ni ruido de radial, pasando totalmente desapercibido a plena luz del día."
+      ]
+    },
+    {
+      "id": "desmontaje-bisagra-plegado",
+      "heading": "Desmontar el sistema de plegado o la horquilla desde abajo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si el mástil tiene un ensanchamiento superior que impide sacar el candado por arriba, muchos ladrones atacan por la parte inferior. En ciertos modelos con eje pasante visible en la bisagra de plegado o tuerca superior de dirección accesible, basta extraer un pasador o soltar dos tornillos para separar el mástil de la plataforma.",
+        "Al separar el mástil, se llevan la base completa —que contiene los dos componentes más caros del vehículo: la batería de litio y el motor— dejando tu candado intacto colgando de un tubo vacío en el aparcabicis."
+      ],
+      "callout": {
+        "label": "Comprueba tu propio patinete hoy",
+        "text": "Mira la zona donde termina tu candado cuando lo atas: si puedes imaginar sacar ese lazo deslizando el manillar hacia arriba o soltando el eje de plegado, ese punto de anclaje NO es seguro."
+      }
+    },
+    {
+      "id": "problema-cadenas-holgadas-en-mastil",
+      "heading": "Por qué las cadenas y pitones sueltos agravan el problema",
+      "level": 2,
+      "paragraphs": [
+        "El error se multiplica cuando se utiliza una cadena larga o un candado plegable demasiado holgado alrededor del mástil. Aunque el tubo tenga un gancho de plegado o una bolsa EVA montada, una cadena de eslabones anchos suele tener suficiente diámetro interior como para salvar pequeños topes plásticos o partir el soporte de plástico de la bolsa de un tirón seco.",
+        "Además, un candado largo alrededor del mástil permite girar el patinete como una palanca gigante contra el poste, forzando el bombín de cerraduras económicas en segundos."
+      ]
+    },
+    {
+      "id": "donde-si-atar-segun-tu-modelo",
+      "heading": "Alternativas seguras según la arquitectura de tu patinete",
+      "level": 2,
+      "paragraphs": [
+        "Cada chasis tiene un punto fuerte distinto. Si tu patinete cuenta con un puente hueco entre la plataforma y la tija de dirección (como Xiaomi, Segway F2/Max o NIU KQi), pasa siempre el U-Lock por el interior de ese hueco cerrado.",
+        "Si conduces un patinete de chasis macizo sin hueco frontal (como muchos modelos con doble suspensión delantera cerrada), tienes tres soluciones reales: usar unas esposas Master Lock Street Cuff ceñidas en la zona soldada inferior, instalar un soporte metálico atornillado con tornillos inviolables en el chasis, o combinar un U-Lock en el brazo de la suspensión trasera con un candado de disco."
+      ],
+      "bullets": [
+        "Chasis con triángulo frontal: U-Lock de 13–16 mm por el hueco interno.",
+        "Chasis sin hueco frontal: Street Cuff ceñido en el cuello bajo o brazo cerrado de suspensión.",
+        "Refuerzo adicional: sustituye los tornillos Allen visibles del manillar por tornillos Torx con pin central de seguridad (Security Torx)."
+      ]
+    },
+    {
+      "id": "tornillos-seguridad-como-complemento",
+      "heading": "Cómo blindar el manillar por menos de 5 euros",
+      "level": 2,
+      "paragraphs": [
+        "Aunque nunca debes depender del mástil como único punto de anclaje, cambiar los cuatro tornillos Allen estándar del manillar por tornillos de seguridad Torx inviolables (con tetón central) o cabeza hexagonal de seguridad es una mejora barata y muy eficaz para proteger también el display y el acelerador frente a hurtos parciales.",
+        "Aplica una gota de fijador de roscas medio (tipo Loctite 243 azul) al montarlos: evitarás que las vibraciones del asfalto los aflojen y dificultarás su extracción rápida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de elegir candado para tu chasis",
+    "paragraphs": [
+      "Antes de comprar un candado en U por internet, mide el hueco real de tu patinete en el cuello de dirección o en el brazo trasero de la suspensión. Un error habitual es comprar una U demasiado gruesa o ancha que luego no entra por el ángulo del chasis, obligando al usuario a terminar atándolo al mástil por pura frustración.",
+      "Si tu patinete no tiene ningún bucle cerrado donde quepa un U-Lock de 13 mm, descarta los candados en U grandes y ve directamente a unas esposas de acero laminado como las Master Lock Street Cuff 8290: abrazan cualquier geometría sin deslizarse."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Y si pongo una bolsa de manillar o un soporte de móvil en el mástil para que no salga el candado?",
+      "answer": "No sirve de nada. Las bolsas de manillar se sujetan con velcros que se sueltan en dos segundos, y los soportes de aluminio se quitan con una sola vuelta de llave Allen o rompiendo su abrazadera."
+    },
+    {
+      "question": "¿Es seguro atar el patinete por la horquilla delantera?",
+      "answer": "Solo si la horquilla forma un bucle cerrado soldado y la rueda no puede extraerse sin pasar por el arco del candado. Si atas únicamente una barra abierta de la suspensión, basta soltar el eje de la rueda para liberar el patinete."
+    },
+    {
+      "question": "¿Qué hago si mi patinete no tiene hueco en el triángulo delantero?",
+      "answer": "Utiliza unas esposas antirrobo tipo Street Cuff ceñidas en la zona más baja y ancha del cuello de dirección (por debajo de la bisagra superior o sobre el puente soldado), o bien pasa un U-Lock compacto por el brazo cerrado del basculante trasero junto con un segundo candado de disco."
+    },
+    {
+      "question": "¿Los tornillos antirrobo del manillar permiten atarlo por el mástil?",
+      "answer": "No sustituyen a un anclaje al chasis. Aunque retrasan el desmontaje del manillar, siguen siendo vulnerables al desmontaje por la parte inferior de la bisagra o al corte limpio del tubo de aluminio del mástil, que es mucho más blando que el acero de un buen candado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-antirrobo-patinete-electrico",
+    "mejores-alarmas-localizadores-gps-patinete",
+    "candado-kryptonite-evolution-mini-7",
+    "candado-master-lock-street-cuff",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

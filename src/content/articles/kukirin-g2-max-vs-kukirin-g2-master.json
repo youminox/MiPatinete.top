@@ -1,0 +1,228 @@
+{
+  "id": 313,
+  "slug": "kukirin-g2-max-vs-kukirin-g2-master",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "KuKirin G2 Max vs KuKirin G2 Master: Mono vs Doble Motor",
+  "metaDescription": "Comparativa directa KuKirin G2 Max y KuKirin G2 Master: autonomía real, subida de cuestas, suspensión, peso y cuál comprar en Amazon España y USA/Latam.",
+  "primaryKeyword": "kukirin g2 max vs g2 master",
+  "secondaryKeywords": [
+    "kukirin g2 max",
+    "kukirin g2 master",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre KuKirin G2 Max y KuKirin G2 Master en Amazon",
+  "amazonBrandsModels": [
+    "KuKirin G2 Max",
+    "KuKirin G2 Master"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "1000W vs 2×1000W (2000W)",
+    "realRangeKm": "42–55 km reales",
+    "tireType": "10\" Neumáticas Off-Road",
+    "dgtStatus": "Uso privado / Off-road (sin DGT)",
+    "weightKg": "31–33 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1723,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El KuKirin G2 Master es claramente superior en aceleración, tracción en tierra suelta, subida de cuestas extremas y absorción de impactos gracias a su doble motor de 2.000W totales, batería de 52V (1.082 Wh) y suspensión hidráulica. El KuKirin G2 Max resulta más práctico si buscas mayor autonomía a ritmo moderado, un precio sensiblemente más bajo, asiento desmontable incluido y 2 kg menos de peso en un chasis monomotor de 1.000W a 48V.",
+  "comparisonTable": {
+    "caption": "Especificaciones cara a cara: KuKirin G2 Max vs KuKirin G2 Master",
+    "headers": [
+      "Especificación",
+      "KuKirin G2 Max",
+      "KuKirin G2 Master"
+    ],
+    "rows": [
+      [
+        "Configuración de motor",
+        "1 motor trasero de 1.000 W nominales",
+        "2 motores (1.000 W × 2 = 2.000 W nominales)"
+      ],
+      [
+        "Batería y voltaje",
+        "48V 20 Ah (960 Wh)",
+        "52V 20.8 Ah (1.081.6 Wh)"
+      ],
+      [
+        "Velocidad máxima (recinto privado)",
+        "Hasta 55 km/h (limitable a 25 km/h)",
+        "Hasta 60 km/h (limitable a 25 km/h)"
+      ],
+      [
+        "Autonomía real exigente",
+        "45–55 km reales",
+        "40–50 km reales (doble motor)"
+      ],
+      [
+        "Suspensión",
+        "Muelles helicoidales delantero y trasero",
+        "Amortiguación hidráulica delantera y trasera"
+      ],
+      [
+        "Neumáticos",
+        "10\" × 2.75\" off-road con cámara",
+        "10\" × 2.75\" todo terreno con cámara"
+      ],
+      [
+        "Frenos",
+        "Doble disco mecánico + corte eléctrico",
+        "Doble disco mecánico + corte eléctrico"
+      ],
+      [
+        "Peso neto",
+        "31.0 kg",
+        "33.0 kg"
+      ],
+      [
+        "Homologación DGT (España)",
+        "No homologado para vía pública",
+        "No homologado para vía pública"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "KuKirin G2 Master",
+      "badge": "Rey en Potencia y Suspensión",
+      "bestFor": "Terrenos off-road, pendientes muy pronunciadas y usuarios que buscan tracción total 2×1000W con amortiguación hidráulica",
+      "priceRange": "899–999 € / $949–$1,099",
+      "keySpecs": [
+        "1.082 Wh (52V 20.8 Ah)",
+        "Doble motor 2 × 1000W",
+        "Suspensión hidráulica delante/detrás",
+        "Ruedas 10\" Off-Road"
+      ],
+      "pros": [
+        "Tracción integral con 2.000W nominales que devora rampas de tierra del 25–30 % sin perder ritmo",
+        "Amortiguadores hidráulicos que controlan mucho mejor el rebote en baches rápidos",
+        "Batería de 52V 20.8 Ah con menor caída de tensión bajo aceleración fuerte"
+      ],
+      "cons": [
+        "Sus 33 kg lo hacen prácticamente inmanejable para subir escaleras a pulso",
+        "Supera ampliamente los límites legales VMP de la DGT en España para vía pública"
+      ],
+      "analysis": "El KuKirin G2 Master da un salto cualitativo respecto al G2 Max en dos frentes críticos: tracción total y calidad de amortiguación. Al montar dos motores brushless de 1.000W alimentados por una batería de 52V y 20.8 Ah (1.081.6 Wh), la aceleración desde parado es contundente y la rueda delantera tracciona en grava, barro ligero o cuestas empinadas donde un monomotor trasero patina. Puedes alternar entre modo Single y Dual desde el manillar para ahorrar batería en tramos llanos. Además, sustituye los muelles secos del Max por amortiguadores hidráulicos que evitan el efecto rebote al bajar escalones o rodar por pistas rotas a 40 km/h. Su chasis en aleación de aluminio añade iluminación lateral LED y una estética más agresiva, manteniendo discos mecánicos de 140 mm que conviene ajustar con mimo dada su masa de 33 kg.",
+      "queryES": "KuKirin G2 Master patinete electrico amazon espana",
+      "queryUS": "KuKirin G2 Master electric scooter"
+    },
+    {
+      "name": "KuKirin G2 Max",
+      "badge": "Mejor Autonomía-Precio",
+      "bestFor": "Recorridos largos en caminos privados o países sin restricción de 250W donde prime el alcance sobre la aceleración extrema",
+      "priceRange": "699–779 € / $749–$849",
+      "keySpecs": [
+        "960 Wh (48V 20 Ah)",
+        "Motor trasero 1000W",
+        "Suspensión de 4 brazos con muelle",
+        "Incluye asiento desmontable"
+      ],
+      "pros": [
+        "Alrededor de 200 € más económico que el G2 Master manteniendo una batería enorme de 960 Wh",
+        "Menor consumo energético al mover un solo motor, logrando hasta 55 km reales a ritmo medio",
+        "Incluye asiento acolchado desmontable de serie en la caja"
+      ],
+      "cons": [
+        "La suspensión de muelles tiende a rebotar con sequedad en baches encadenados",
+        "Con 31 kg sigue siendo pesado y carece de certificación DGT en España"
+      ],
+      "analysis": "El KuKirin G2 Max sigue siendo una opción muy competitiva si no necesitas la brutalidad del doble motor. Su único propulsor trasero de 1.000W a 48V empuja con solvencia hasta los 50–55 km/h en pistas privadas y sube pendientes del 20 % con un conductor de 80 kg sin calentarse en exceso. Al alimentar una sola controladora desde su paquete de 960 Wh (48V 20 Ah), la autonomía real supera con facilidad a la del Master cuando ambos ruedan a velocidades de crucero de 30–35 km/h. Incluye de fábrica un sillín desmontable con tija amortiguada y una plataforma ancha cubierta de goma antideslizante. Su punto más mejorable frente al Master es el tacto de los amortiguadores de muelle helicoidal, más secos en extensión, y unos frenos mecánicos que piden revisión periódica.",
+      "queryES": "KuKirin G2 Max patinete electrico amazon espana",
+      "queryUS": "KuKirin G2 Max electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "monomotor-vs-doble-motor",
+      "heading": "1.000W traseros vs 2.000W en doble motor: diferencias reales en marcha",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de un motor trasero de 1.000W a dos motores de 1.000W no solo duplica la potencia nominal sobre el papel, sino que transforma por completo la dinámica de conducción. El KuKirin G2 Max entrega una aceleración progresiva y controlable desde la rueda trasera, suficiente para alcanzar los 55 km/h en llano y afrontar cuestas del 18–20 %.",
+        "El KuKirin G2 Master, al repartir 2.000W entre ambos ejes con una batería de 52V, ofrece una respuesta instantánea que exige sujetar con firmeza el manillar al pulsar el gatillo en modo Dual. En pistas de tierra suelta, grava o rampas de más del 25 % de inclinación, la rueda delantera tracciona mientras la trasera empuja, eliminando derrapes y caídas de velocidad."
+      ],
+      "bullets": [
+        "KuKirin G2 Master permite desconectar el motor delantero con un botón para rodar más suave y ahorrar batería.",
+        "KuKirin G2 Max simplifica el mantenimiento eléctrico al llevar una única controladora y un solo cable de fase al motor."
+      ]
+    },
+    {
+      "id": "bateria-52v-vs-48v-autonomia",
+      "heading": "Batería 48V 20Ah vs 52V 20.8Ah: voltaje, vatios-hora y autonomía real",
+      "level": 2,
+      "paragraphs": [
+        "En capacidad bruta la ventaja es del Master: 1.081,6 Wh (52V 20.8 Ah) frente a 960 Wh (48V 20 Ah) del G2 Max. El voltaje superior de 52V (58.8V a plena carga) reduce el efecto 'voltage sag' o caída de tensión cuando demandas mucha corriente en aceleraciones fuertes, manteniendo la potencia viva incluso por debajo del 40 % de carga.",
+        "No obstante, la autonomía real favorece al KuKirin G2 Max si conduces de forma similar. Al mover un solo motor y pesar 2 kg menos, el Max consigue entre 45 y 55 km reales a ritmo mixto, mientras que el G2 Master en modo Dual a ritmos altos suele quedarse entre 40 y 50 km, pudiendo estirarse hasta los 55 km únicamente si circulas en modo Single."
+      ]
+    },
+    {
+      "id": "suspension-hidraulica-vs-muelles",
+      "heading": "Suspensión hidráulica frente a muelles helicoidales en terreno roto",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde muchos compradores notan la diferencia más clara entre ambos modelos. El KuKirin G2 Max utiliza brazos oscilantes con muelles helicoidales expuestos delante y detrás. Absorben bien baches grandes, pero al carecer de retención hidráulica, el muelle devuelve la energía rápido y produce un rebote seco o 'clonk' al extenderse.",
+        "El KuKirin G2 Master incorpora amortiguadores hidráulicos que controlan tanto la compresión como el rebote. Esto mantiene las ruedas de 10 × 2.75 pulgadas pegadas al suelo sobre piedras, raíces o asfalto muy degradado, aumentando la seguridad en curva y reduciendo la fatiga en muñecas y rodillas."
+      ],
+      "callout": {
+        "label": "Aviso de Frenos",
+        "text": "Ninguno de los dos modelos monta frenos hidráulicos de serie (ambos usan disco mecánico de 140 mm). Si superas habitualmente los 40 km/h en pistas privadas, actualizar las pinzas a semi-hidráulicas como Xtech HB-100 mejora notablemente el tacto."
+      }
+    },
+    {
+      "id": "peso-ergonomia-equipamiento",
+      "heading": "Peso, ergonomía, asiento y portabilidad: dos pesos pesados de más de 30 kg",
+      "level": 2,
+      "paragraphs": [
+        "Con 31 kg en el G2 Max y 33 kg en el G2 Master, ninguno de los dos patinetes está pensado para subir escaleras a diario ni para entrar en transporte público en hora punta. Su volumen plegado ronda los 126 × 60 × 58 cm, cabiendo justo en el maletero de un SUV o berlina familiar.",
+        "En ergonomía, el KuKirin G2 Max destaca por incluir de serie un asiento desmontable con suspensión propia y un display central grande de fácil lectura. El KuKirin G2 Master prescinde del sillín para enfocarse en la conducción de pie agresiva, añadiendo una plataforma más despejada, iluminación LED ambiental en los laterales del deck y un diseño de mástil reforzado."
+      ]
+    },
+    {
+      "id": "legalidad-dgt-veredicto",
+      "heading": "Normativa DGT en España y veredicto final de compra",
+      "level": 2,
+      "paragraphs": [
+        "Es fundamental aclararlo antes de pasar por caja: ni el KuKirin G2 Max ni el KuKirin G2 Master cuentan con homologación VMP de la DGT en España. Su potencia nominal (1.000W y 2.000W) y su velocidad máxima deslimitada superan los límites legales de 25 km/h para vías públicas españolas, por lo que su uso en España queda restringido a fincas, circuitos o recintos privados, siendo en cambio muy populares en países de Latinoamérica o entornos off-road donde la regulación es diferente.",
+        "Si vas a utilizarlo en terrenos privados con desniveles fuertes, tierra o pistas rotas y tu presupuesto ronda los 950 €, el KuKirin G2 Master merece cada euro extra por su tracción total y suspensión hidráulica. Si prefieres ahorrar en torno a 200 €, valoras incluir asiento desmontable y buscas maximizar los kilómetros por carga en caminos menos extremos, el KuKirin G2 Max sigue siendo una compra muy sólida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el G2 Max o el G2 Master",
+    "paragraphs": [
+      "Valora primero la inclinación y el firme de tus rutas. En caminos de tierra con pendientes superiores al 18 %, el doble motor del G2 Master marca una diferencia abismal en tracción y temperatura de trabajo frente al monomotor del G2 Max. Si tus recorridos son pistas compactas o asfalto privado con desniveles moderados, el motor único de 1.000W del Max sobra y castiga menos la batería.",
+      "Ten en cuenta también el mantenimiento básico de cualquier patinete off-road de más de 30 kg: aplica fijador de roscas azul (tipo Loctite 243) en los tornillos del manillar, pinzas de freno y eje tras los primeros 50 km, y revisa la presión de las cámaras de 10 pulgadas (entre 42 y 45 PSI) antes de cada salida para evitar pellizcos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede circular por la calle en España con el KuKirin G2 Max o G2 Master?",
+      "answer": "No. Ninguno de los dos modelos dispone de certificado VMP ni placa de marcaje de la DGT en España, y sus motores de 1.000W y 2.000W exceden los límites reglamentarios para circular por vía pública española. Su uso en España se limita a recintos privados."
+    },
+    {
+      "question": "¿Cuántos kilómetros reales hacen con una carga completa?",
+      "answer": "En condiciones reales con un usuario de 75–85 kg y ritmo alegre, el KuKirin G2 Max alcanza entre 45 y 55 km. El KuKirin G2 Master ronda los 40–50 km utilizando el doble motor y puede acercarse a los 55 km en modo de un solo motor."
+    },
+    {
+      "question": "¿Cuál tiene mejor suspensión para caminos de tierra?",
+      "answer": "El KuKirin G2 Master es claramente superior porque incorpora amortiguadores hidráulicos delante y detrás, que filtran baches continuos y controlan el rebote mucho mejor que los muelles helicoidales del G2 Max."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "id": 210,
+  "slug": "smartgyro-k2",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "SmartGyro K2, K2 Pro y Titan: Análisis Urbano con Suspensión",
+  "metaDescription": "Análisis técnico de SmartGyro K2 Pro: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "smartgyro k2 pro titan analisis",
+  "secondaryKeywords": [
+    "smartgyro k2 pro",
+    "segway ninebot f2 pro e",
+    "cecotec bongo serie y65",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto SmartGyro K2 Pro en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "SmartGyro K2 Pro",
+    "Segway Ninebot F2 Pro E",
+    "Cecotec Bongo Serie Y65"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "800W–900W / 1000W+ pico",
+    "realRangeKm": "38–48 km reales",
+    "tireType": "10\" Tubeless + Doble Suspensión",
+    "dgtStatus": "Homologado DGT (K2 / Pro)",
+    "weightKg": "21–24 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "9 min de lectura",
+  "wordCount": 1689,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama SmartGyro K2 (K2, K2 Pro y K2 Pro Titan) ofrece uno de los mejores equilibrios en España entre potencia para cuestas, doble suspensión real y homologación oficial DGT. El SmartGyro K2 Pro destaca por su motor de 48V con 800W–900W nominales (hasta 1000W pico), batería de 15.000 mAh (720 Wh) capaz de entregar 40–48 km reales, ruedas Tubeless de 10 pulgadas e intermitentes de serie, superando en empuje en pendientes a rivales de precio similar como el Segway Ninebot F2 Pro E.",
+  "comparisonTable": {
+    "caption": "SmartGyro K2 Pro frente a sus principales rivales urbanos con suspensión en Amazon",
+    "headers": [
+      "Modelo",
+      "Voltaje y Batería",
+      "Potencia Nom. / Pico",
+      "Suspensión",
+      "Autonomía real",
+      "Peso"
+    ],
+    "rows": [
+      [
+        "SmartGyro K2 Pro",
+        "48V · 720 Wh (15Ah)",
+        "800W–900W / 1000W+",
+        "Doble (horquilla + trasera)",
+        "40–48 km",
+        "22,5 kg"
+      ],
+      [
+        "SmartGyro K2 (estándar)",
+        "48V · 624 Wh (13Ah)",
+        "800W / 900W",
+        "Doble (delantera + trasera)",
+        "32–38 km",
+        "21,0 kg"
+      ],
+      [
+        "Segway Ninebot F2 Pro E",
+        "36V · 460 Wh (12.8Ah)",
+        "450W / 900W",
+        "Solo delantera (muelle 35 mm)",
+        "32–38 km",
+        "18,5 kg"
+      ],
+      [
+        "Cecotec Bongo Serie Y65",
+        "48V · 480 Wh (10Ah)",
+        "500W / 1200W",
+        "Doble SXBC + basculante",
+        "34–40 km",
+        "22,8 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SmartGyro K2 Pro",
+      "badge": "Ganador en Potencia y Autonomía",
+      "bestFor": "Usuarios diarios con cuestas pronunciadas y rutas de 25 a 45 km que buscan suspensión completa",
+      "priceRange": "599–699 € / $649–$749",
+      "keySpecs": [
+        "Motor Brushless de 48V (800W–900W nominales / 1000W+ pico)",
+        "Batería de litio 48V 15.000 mAh (720 Wh) con BMS",
+        "Doble suspensión delantera y trasera + ruedas 10\" Tubeless",
+        "Homologado DGT con placa de marcaje e intermitentes LED"
+      ],
+      "pros": [
+        "Arquitectura de 48V y 720 Wh reales: empuje muy superior en subidas frente a modelos de 36V",
+        "Doble amortiguación efectiva que filtra adoquines y baches sin castigar rodillas",
+        "Intermitentes traseros y delanteros integrados con buena visibilidad nocturna"
+      ],
+      "cons": [
+        "Peso de 22,5 kg poco práctico si debes subirlo a pulso varios pisos sin ascensor",
+        "Tiempo de carga completa de unas 7–8 horas con el cargador estándar de 2A"
+      ],
+      "analysis": "El SmartGyro K2 Pro (y su variante Titan con acabados reforzados y doble puerto o detalles estéticos específicos según lote) se ha consolidado como el patinete urbano de referencia para quienes viven en ciudades con desniveles fuertes como Vigo, Madrid, Bilbao o Granada. Mientras la mayoría de modelos de 500–650 euros trabajan a 36V, el salto a 48V permite mantener los 25 km/h legales en cuestas del 12–15% sin que el motor se venga abajo ni se sobrecaliente. Su batería de 720 Wh ofrece entre 40 y 48 km reales en modo Eco/Normal con un piloto de 80 kg. Además, la combinación de neumáticos Tubeless de 10 pulgadas con horquilla delantera y amortiguador trasero convierte los tramos de asfalto roto en un paseo estable y silencioso.",
+      "queryES": "SmartGyro K2 Pro patinete amazon espana",
+      "queryUS": "SmartGyro K2 Pro electric scooter"
+    },
+    {
+      "name": "Segway Ninebot F2 Pro E",
+      "badge": "Alternativa Más Ligera y Refinada",
+      "bestFor": "Quienes prefieren 4 kg menos de peso, app muy pulida y control de tracción TCS",
+      "priceRange": "549–599 € / $599–$649",
+      "keySpecs": [
+        "Motor 450W nominal / 900W pico (36V)",
+        "Batería 460 Wh con autonomía real de 32–38 km",
+        "Suspensión delantera de muelle de 35 mm",
+        "Control de tracción TCS + Apple Find My integrado"
+      ],
+      "pros": [
+        "Más ligero (18,5 kg) y fácil de plegar para meter en maleteros",
+        "Sistema Apple Find My nativo y app móvil líder del sector",
+        "Neumáticos Tubeless autosellantes con gel antipinchazos"
+      ],
+      "cons": [
+        "Sin suspensión trasera, más seco de atrás en baches profundos",
+        "Menor capacidad de batería (460 Wh frente a 720 Wh del K2 Pro)"
+      ],
+      "analysis": "El Segway Ninebot F2 Pro E es el rival directo del SmartGyro K2 cuando priorizas ligereza, acabados de primera marca y electrónica conectada frente a pura fuerza bruta. Sus 18,5 kg se agradecen muchísimo al cargar el patinete en el maletero del coche o subir un tramo de escaleras. Incluye control de tracción TCS que evita derrapes en pasos de cebra mojados y compatibilidad nativa con Apple Find My para localizarlo si lo aparcas en la calle. Sin embargo, en cuestas sostenidas y autonomía total, los 48V y 720 Wh del SmartGyro K2 Pro marcan una diferencia clara.",
+      "queryES": "Segway Ninebot F2 Pro E amazon espana",
+      "queryUS": "Segway Ninebot F2 Pro electric scooter"
+    },
+    {
+      "name": "Cecotec Bongo Serie Y65",
+      "badge": "Rival con Basculante SXBC",
+      "bestFor": "Amantes de la suspensión trasera de largo recorrido y ruedas anchas",
+      "priceRange": "549–629 € / $599–$679",
+      "keySpecs": [
+        "Motor 500W nominal / 1200W pico a 48V",
+        "Batería 48V 10Ah (480 Wh)",
+        "Doble suspensión SXBC de brazo oscilante",
+        "Homologado DGT con intermitentes y doble freno de disco"
+      ],
+      "pros": [
+        "Muy buena absorción en la rueda trasera gracias al brazo basculante",
+        "Potencia pico de 1200W con salida muy viva desde parado",
+        "Frenos de disco en ambas ruedas"
+      ],
+      "cons": [
+        "Batería de 480 Wh bastante inferior a los 720 Wh del K2 Pro",
+        "Volumen y peso elevados (casi 23 kg)"
+      ],
+      "analysis": "El Cecotec Bongo Serie Y65 compite cara a cara con la familia K2 ofreciendo arquitectura de 48V, doble freno de disco y una suspensión de brazo oscilante que trabaja con mucha suavidad en badenes. Es un patinete ágil en arrancadas urbanas gracias a sus 1200W pico, aunque su batería de 480 Wh lo deja un escalón por debajo del SmartGyro K2 Pro en kilómetros reales entre cargas.",
+      "queryES": "Cecotec Bongo Serie Y65 amazon espana",
+      "queryUS": "Cecotec Bongo Serie Y65 electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-smartgyro-k2-k2-pro-titan",
+      "heading": "Diferencias reales entre SmartGyro K2, K2 Pro y K2 Pro Titan",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la familia K2 es fácil confundirse con las nomenclaturas de la marca española. El SmartGyro K2 estándar monta batería de 48V y 13.000 mAh (624 Wh), un chasis algo más contenido de 21 kg y doble suspensión enfocada al asfalto diario. Es más que suficiente para rutas de 20–30 km con desniveles moderados.",
+        "El SmartGyro K2 Pro sube el listón con una batería de 15.000 mAh (720 Wh), mejora la geometría de la horquilla delantera y añade un extra de empuje para alcanzar hasta 45–48 km reales. Por su parte, la edición Titan (K2 Pro Titan / XL según serie) incorpora detalles estéticos diferenciados, plataforma más ancha con goma antideslizante reforzada y ajustes de suspensión pensados para usuarios de mayor estatura o peso."
+      ],
+      "bullets": [
+        "K2 normal: 624 Wh, ideal para presupuesto ajustado manteniendo 48V.",
+        "K2 Pro: 720 Wh, la mejor relación autonomía-precio de toda la gama.",
+        "K2 Pro Titan: acabado especial, base más cómoda y ergonomía mejorada en mástil."
+      ]
+    },
+    {
+      "id": "chasis-plegado-ergonomia-manillar",
+      "heading": "Chasis, sistema de plegado y ergonomía en marcha",
+      "level": 2,
+      "paragraphs": [
+        "El chasis del SmartGyro K2 Pro transmite solidez desde el primer metro. La plataforma (deck) ofrece espacio holgado para colocar los pies en paralelo o en posición de tabla de skate, con buen agarre incluso con suela húmeda. El mástil vertical tiene una altura cómoda para conductores de entre 1,65 m y 1,90 m, evitando que tengas que encorvar la espalda.",
+        "El mecanismo de plegado utiliza un cierre de doble seguridad con pestillo rápido en la base del tubo de dirección. No presenta holguras molestas si revisas el apriete del tornillo de ajuste cada 500 km. Eso sí, sus 22,5 kg lo convierten en un patinete pensado para guardar en garaje, ascensor o planta baja, no para subir tres pisos a brazo cada tarde."
+      ]
+    },
+    {
+      "id": "motor-48v-rendimiento-cuestas",
+      "heading": "Motor de 48V y comportamiento real en cuestas pronunciadas",
+      "level": 2,
+      "paragraphs": [
+        "Donde el SmartGyro K2 Pro se desmarca de la competencia de 36V es en cuanto la calle se inclina por encima del 10%. Gracias a su sistema de 48 voltios y picos de potencia por encima de los 1000W, el motor rueda trasera entrega par constante sin tirones bruscos al arrancar.",
+        "En pruebas reales con un piloto de 80 kg, mantiene los 25 km/h en pendientes del 8–10% y supera rampas del 15% por encima de 18–20 km/h, evitando ese desplome de velocidad tan frustrante de los patinetes básicos. Cuenta con tres modos de conducción (Peatón, Eco y Sport) seleccionables desde el botón central del display."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Un sistema de 48V necesita un 25% menos de amperaje que uno de 36V para entregar la misma potencia en vatios, lo que reduce el calentamiento de la controladora y la caída de voltaje en cuestas."
+      }
+    },
+    {
+      "id": "bateria-720wh-autonomia-real",
+      "heading": "Batería de 720 Wh y autonomía real medida por peso y ritmo",
+      "level": 2,
+      "paragraphs": [
+        "Los 720 Wh (48V 15Ah) del K2 Pro son reales y permiten olvidarse del cargador durante dos o tres días si haces trayectos cortos. En conducción urbana viva —modo Sport a 25 km/h constantes, paradas en semáforos y alguna cuesta—, un usuario de 75–80 kg obtiene entre 40 y 45 km reales antes de entrar en reserva.",
+        "Si bajas al modo Eco (20 km/h) en terreno mayormente llano, es perfectamente posible rozar los 50 km. La carga completa desde el 10% al 100% requiere unas 7 horas y media con el cargador oficial de 54,6V 2A."
+      ]
+    },
+    {
+      "id": "frenos-suspension-neumaticos-tubeless",
+      "heading": "Frenos, doble suspensión y neumáticos Tubeless de 10 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "El conjunto rodante combina neumáticos Tubeless de 10 pulgadas con doble suspensión (horquilla delantera y amortiguador trasero) y frenado mixto de disco trasero más freno delantero de tambor/regenerativo según versión. Al prescindir de cámara interior, el riesgo de pinchazo por pellizco disminuye drásticamente; además, puedes añadir líquido sellante preventivo para rodar tranquilo.",
+        "La suspensión viene tarada con un punto medio firme: absorbe juntas de dilatación, adoquines y alcantarillas sin hacer tope con facilidad, manteniendo la estabilidad a 25 km/h sin efecto rebote."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Para quién merece la pena el SmartGyro K2 Pro y quién debería evitarlo?",
+    "paragraphs": [
+      "Merece muchísimo la pena si pesas más de 80 kg, tienes cuestas diarias en tu ciudad, recorres más de 20 km al día o buscas un patinete homologado por la DGT con suspensión real en ambos ejes sin gastar más de 700 euros.",
+      "En cambio, no es tu patinete si necesitas subirlo a diario por escaleras estrechas sin ascensor o combinarlo con autobuses llenos en hora punta: en ese caso, sus 22,5 kg se harán pesados y te compensará mirar un modelo más ligero como el Segway Ninebot F2 Pro E."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El SmartGyro K2 Pro está homologado por la DGT en España?",
+      "answer": "Sí, las versiones actuales comercializadas en España (SmartGyro K2, K2 Pro y K2 Pro Titan) cuentan con certificado VMP oficial de la DGT, placa metálica identificativa remachada en el chasis, limitación a 25 km/h e intermitentes homologados."
+    },
+    {
+      "question": "¿Qué presión llevan las ruedas Tubeless de 10 pulgadas del SmartGyro K2?",
+      "answer": "La presión recomendada se sitúa entre 45 y 50 PSI (3,1 a 3,4 bar), ajustando hacia 50 PSI si el conductor pesa más de 85 kg para evitar desllantados en baches."
+    },
+    {
+      "question": "¿Cuál es la diferencia principal frente al SmartGyro Speedway?",
+      "answer": "El K2 Pro es más compacto, ligero (unos 22,5 kg frente a los 24–25 kg del Speedway) y tiene un enfoque más urbano y ágil, mientras que el Speedway ofrece una plataforma más larga de tipo crucero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

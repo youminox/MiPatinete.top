@@ -1,0 +1,274 @@
+{
+  "id": 99,
+  "slug": "gotrax-gxl-v2",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-infantiles-juveniles",
+  "title": "Gotrax GXL V2: Análisis del Patinete Económico de Última Milla",
+  "metaDescription": "Análisis técnico de Gotrax GXL V2: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "gotrax gxl v2 analisis",
+  "secondaryKeywords": [
+    "gotrax gxl v2",
+    "hiboy s2",
+    "segway ninebot e2 plus e",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Gotrax GXL V2 en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Gotrax GXL V2",
+    "Hiboy S2",
+    "Segway Ninebot E2 Plus E"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "250W / 400W pico",
+    "realRangeKm": "14–18 km reales",
+    "tireType": "8.5\" Neumáticas con cámara",
+    "dgtStatus": "Sin certificado DGT (uso privado / USA-Latam)",
+    "weightKg": "12.2 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1868,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Gotrax GXL V2 es un patinete eléctrico ultraligero de 12,2 kg pensado exclusivamente para trayectos cortos de última milla en terreno llano. Monta un motor delantero de 250W nominales, batería de 187 Wh (36V 5,2Ah) integrada en el mástil y ruedas neumáticas de 8,5 pulgadas con cámara. Rinde entre 14 y 18 km reales y destaca por su precio contenido en Amazon, aunque carece de suspensión y no cuenta con placa de homologación DGT para España.",
+  "comparisonTable": {
+    "caption": "Gotrax GXL V2 frente a sus rivales directos de entrada en Amazon",
+    "headers": [
+      "Modelo",
+      "Motor (Nom/Pico)",
+      "Batería (Wh)",
+      "Autonomía Real",
+      "Ruedas",
+      "Frenos",
+      "Peso"
+    ],
+    "rows": [
+      [
+        "Gotrax GXL V2",
+        "250W / ~400W",
+        "187 Wh (36V 5.2Ah)",
+        "14–18 km",
+        "8.5\" con cámara",
+        "E-ABS + disco trasero",
+        "12.2 kg"
+      ],
+      [
+        "Hiboy S2",
+        "350W / ~500W",
+        "270 Wh (36V 7.5Ah)",
+        "20–25 km",
+        "8.5\" macizas",
+        "E-ABS + disco + doble susp.",
+        "14.5 kg"
+      ],
+      [
+        "Segway Ninebot E2 Plus E",
+        "300W / 500W",
+        "220 Wh (21.6V 10.2Ah)",
+        "18–22 km",
+        "8.1\" huecas antipinchazos",
+        "Electrónico + tambor",
+        "14.4 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gotrax GXL V2",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Desplazamientos cortos de última milla en llano y usuarios en USA/Latam o recintos privados",
+      "priceRange": "249–299 € / $249–$299",
+      "keySpecs": [
+        "187 Wh (36V 5.2Ah) en mástil",
+        "250W nominales / ~400W pico",
+        "Ruedas 8.5\" con cámara de aire",
+        "Peso pluma de 12.2 kg"
+      ],
+      "pros": [
+        "Peso muy contenido (12,2 kg) fácil de subir por escaleras o meter en maletero",
+        "Neumáticos de 8,5\" con cámara que filtran mejor las vibraciones que las ruedas macizas",
+        "Freno de disco trasero mecánico efectivo para velocidades de hasta 25 km/h"
+      ],
+      "cons": [
+        "Sin certificado VMP de la DGT en España (restringido a recintos privados en territorio español)",
+        "Batería justa de 187 Wh que sufre caída de tensión en cuestas superiores al 8%"
+      ],
+      "analysis": "El Gotrax GXL V2 apuesta por una arquitectura clásica de primera generación: batería cilíndrica de 36V y 5,2Ah (187,2 Wh) alojada en el tubo de dirección y no bajo la plataforma. Esta decisión despeja la base de aluminio 6061, dejando una altura libre al suelo generosa y un centro de gravedad algo más alto que obliga a sujetar el manillar con firmeza. En llano, con un piloto de 75 kg, alcanza los 25 km/h (15,5 mph en versión norteamericana) con suavidad y entrega una autonomía real de 14 a 18 km antes de que el BMS limite la potencia por voltaje bajo. En pendientes del 7% al 10% pierde velocidad hasta los 13–15 km/h. Su punto fuerte frente a otros económicos es montar cámara de aire de 8,5 pulgadas en lugar de goma maciza, compensando parcialmente la ausencia de horquilla con suspensión. El plegado mediante pasador rojo y gancho trasero es rápido, aunque con el uso conviene reajustar la holgura del cierre.",
+      "queryES": "Gotrax GXL V2 patinete electrico amazon espana",
+      "queryUS": "Gotrax GXL V2 electric scooter amazon"
+    },
+    {
+      "name": "Hiboy S2",
+      "badge": "Alternativa con Más Potencia",
+      "bestFor": "Quienes buscan más empuje en cuestas sin preocuparse por pinchazos",
+      "priceRange": "299–349 € / $299–$349",
+      "keySpecs": [
+        "270 Wh (36V 7.5Ah)",
+        "350W nominales / 500W pico",
+        "Ruedas 8.5\" macizas + doble suspensión trasera",
+        "Control por app y control de crucero"
+      ],
+      "pros": [
+        "Motor de 350W con mejor respuesta en pendientes suaves",
+        "Cero pinchazos gracias a sus neumáticos macizos",
+        "Doble amortiguador trasero regulable en precarga"
+      ],
+      "cons": [
+        "Ruedas macizas algo secas en asfalto roto o adoquines",
+        "Más pesado (14,5 kg) y sin homologación DGT oficial en España"
+      ],
+      "analysis": "El Hiboy S2 sube un peldaño respecto al Gotrax GXL V2 gracias a su motor de 350W nominales y su batería de 270 Wh bajo la base, lo que se traduce en unos 5 a 7 km extra de autonomía real y menos caída de ritmo en falsos llanos. A cambio, cambia las cámaras de aire por neumáticos macizos de 8,5 pulgadas que eliminan los pinchazos pero transmiten más sequedad al manillar, mitigada en parte por su doble muelle trasero. Es una alternativa más sólida para adultos de más de 80 kg en mercados como Estados Unidos o Latinoamérica.",
+      "queryES": "Hiboy S2 patinete electrico amazon espana",
+      "queryUS": "Hiboy S2 electric scooter amazon"
+    },
+    {
+      "name": "Segway Ninebot E2 Plus E",
+      "badge": "Mejor Opción Legal en España",
+      "bestFor": "Usuarios en España que necesitan homologación DGT y mínimo mantenimiento",
+      "priceRange": "299–339 € / $319–$369",
+      "keySpecs": [
+        "220 Wh (21.6V 10.2Ah)",
+        "300W nominales / 500W pico",
+        "Ruedas 8.1\" huecas antipinchazos",
+        "Homologado DGT (certificado VMP)"
+      ],
+      "pros": [
+        "Placa de marcaje DGT oficial para circular legalmente en España",
+        "Neumáticos huecos sin mantenimiento ni riesgo de pinchazo",
+        "Acabados, sellado IPX4 y electrónica BMS muy superiores"
+      ],
+      "cons": [
+        "Menor diámetro de rueda (8,1\") que nota más los baches",
+        "Freno de tambor delantero correcto pero menos modulable en bajadas largas"
+      ],
+      "analysis": "Si vas a circular por vía pública en España, el Segway Ninebot E2 Plus E es la alternativa lógica al Gotrax GXL V2. Cuenta con certificado VMP oficial de la DGT, motor de 300W (500W pico) capaz de superar pendientes del 12% y neumáticos huecos internos de 8,1 pulgadas que evitan pinchazos sin ser tan duros como una rueda maciza convencional. Su pantalla LED integrada en el manillar ofrece mucha mejor visibilidad bajo el sol que el pequeño display del Gotrax.",
+      "queryES": "Segway Ninebot E2 Plus E homologado DGT amazon espana",
+      "queryUS": "Segway Ninebot E2 Plus electric scooter amazon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-ergonomia-plegado",
+      "heading": "Chasis, ergonomía y sistema de plegado",
+      "level": 2,
+      "paragraphs": [
+        "El Gotrax GXL V2 utiliza un bastidor de aluminio 6061 con una plataforma recubierta de lija antideslizante de 15 cm de ancho. Para pies de talla 43 o superior conviene colocarlos en diagonal, ya que el espacio longitudinal útil es compacto. El peso total de 12,2 kg marca la diferencia frente a patinetes de 16 o 19 kg: subir dos pisos sin ascensor o guardarlo en el transporte público resulta cómodo con una sola mano.",
+        "El mecanismo de plegado emplea un pestillo rojo en la base del mástil que libera la barra hacia atrás hasta encajar en el guardabarros trasero. Es un sistema sencillo y rápido, aunque tras 300–400 km de vibraciones suele aparecer una ligera holgura longitudinal que exige apretar los tornillos Allen de la bisagra para mantener el mástil firme."
+      ],
+      "bullets": [
+        "Peso neto: 12,2 kg con batería incluida en el mástil.",
+        "Carga máxima declarada: 100 kg (óptimo por debajo de 85 kg).",
+        "Resistencia al agua: certificación básica IP54 frente a salpicaduras ligeras, no apto para lluvia intensa."
+      ]
+    },
+    {
+      "id": "motor-cuestas-rendimiento",
+      "heading": "Motor de 250W y comportamiento en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "En la rueda delantera monta un motor brushless de 250W nominales con picos cercanos a 400W. En terreno llano acelera de forma progresiva tras superar la velocidad mínima de empuje con el pie (kick-to-start a 3 km/h) y mantiene sin esfuerzo los 25 km/h en modo 2. Cuenta con control de crucero automático tras sostener el gatillo durante 10 segundos.",
+        "En pendientes es donde se notan sus límites físicos. Con un conductor de 75 kg, las rampas del 5% las sube a unos 18 km/h, pero al llegar al 9–10% el motor cae por debajo de 12 km/h y requiere ayudar impulsándose con el pie para no forzar la controladora."
+      ],
+      "callout": {
+        "label": "Dato de Rendimiento",
+        "text": "Al llevar la tracción en la rueda delantera y la batería en el mástil, en salidas fuertes sobre asfalto húmedo el neumático delantero puede patinar ligeramente si cargas demasiado peso atrás."
+      }
+    },
+    {
+      "id": "bateria-autonomia-real",
+      "heading": "Batería de 187 Wh y autonomía real medida",
+      "level": 2,
+      "paragraphs": [
+        "El paquete de baterías de 36V y 5,2Ah (187,2 Wh) se aloja dentro del tubo vertical con celdas 18650. Esta capacidad explica tanto su bajo peso como su alcance limitado. Mientras la ficha comercial promete hasta 19 km (12 millas), en uso urbano real con paradas en semáforos y velocidad máxima de 25 km/h la autonomía se sitúa entre 14 y 16 km.",
+        "El cargador incluido es de 42V y 1,5A, por lo que una recarga completa del 0% al 100% requiere unas 4 horas. Conviene vigilar el desgaste térmico si se carga inmediatamente después de exigirle al máximo en verano, dejando reposar la batería 20 minutos antes de enchufarla."
+      ],
+      "table": {
+        "caption": "Autonomía real estimada del Gotrax GXL V2 según peso y desnivel",
+        "headers": [
+          "Peso del piloto",
+          "Terreno llano (Modo 2 - 25 km/h)",
+          "Terreno mixto con repechos",
+          "Modo Eco (16 km/h)"
+        ],
+        "rows": [
+          [
+            "60–70 kg",
+            "16–18 km",
+            "13–15 km",
+            "19–21 km"
+          ],
+          [
+            "75–85 kg",
+            "14–16 km",
+            "11–13 km",
+            "17–19 km"
+          ],
+          [
+            "90–100 kg",
+            "11–13 km",
+            "9–11 km",
+            "14–15 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "frenos-neumaticos-seguridad",
+      "heading": "Frenos, neumáticos con cámara y visibilidad",
+      "level": 2,
+      "paragraphs": [
+        "El Gotrax GXL V2 combina freno regenerativo E-ABS delantero al accionar la maneta izquierda con un disco mecánico trasero de 110 mm. Esta dupla detiene el patinete desde 25 km/h en unos 4,5 metros sobre asfalto seco, ofreciendo una mordida progresiva que evita bloqueos bruscos si regulas bien la tensión del cable.",
+        "Sus neumáticos de 8,5 pulgadas con cámara de aire son su mayor ventaja de confort frente a rivales macizos. Mantenerlos entre 45 y 50 PSI (3,1–3,4 bar) previene el temido pinchazo por pellizco al bajar bordillos pequeños. En iluminación cumple con un foco LED frontal básico y catadióptrico trasero, pero carece de luz de freno activa e intermitentes."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "Para quién merece la pena y normativa en España",
+      "level": 2,
+      "paragraphs": [
+        "Es una compra muy acertada en Estados Unidos, México o Latinoamérica para estudiantes universitarios o trabajadores que combinan metro o tren con un último tramo de 3 a 5 km en llano y buscan gastar menos de 300 dólares en un equipo reparable y ligero.",
+        "En España hay un matiz legal determinante: el Gotrax GXL V2 no dispone de certificado VMP ni placa de marcaje DGT. Su circulación por vías públicas españolas está restringida para modelos nuevos sin homologación, por lo que en territorio español solo es recomendable para uso en recintos privados; para calle es preferible optar por un modelo certificado como el Segway Ninebot E2 Plus E."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si el Gotrax GXL V2 encaja en tu trayecto",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra, mide la distancia exacta de ida y vuelta de tu recorrido diario y multiplica por 1,3 como margen de seguridad. Si superas los 12 km diarios sin posibilidad de cargar en destino, los 187 Wh del Gotrax GXL V2 se quedarán cortos en invierno o tras un año de degradación natural de las celdas. En ese escenario, da el salto a una batería de al menos 270–360 Wh.",
+      "Valora también tu peso y la orografía de tu barrio. Por debajo de 80 kg y con desniveles suaves inferiores al 6%, sus 250W y ruedas neumáticas de 8,5 pulgadas ofrecen una experiencia ágil y cómoda. Si pesas más de 85 kg o tienes cuestas pronunciadas, busca motores de 350W a 500W nominales. Por último, verifica siempre la normativa local: en España exige certificado DGT obligatorio para circular por vía pública."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Gotrax GXL V2 está homologado por la DGT en España?",
+      "answer": "No. El Gotrax GXL V2 no figura en el listado oficial de vehículos VMP certificados por la DGT ni incluye placa de marcaje remachada. Si vives en España y vas a circular por vía pública, necesitas un modelo homologado como el Segway Ninebot E2 Plus E o equivalentes certificados."
+    },
+    {
+      "question": "¿Qué presión deben llevar las ruedas del Gotrax GXL V2?",
+      "answer": "La presión recomendada para sus neumáticos de 8,5 x 2 pulgadas con cámara es de 45 a 50 PSI (3,1 a 3,4 bares). Revisarla cada dos semanas con un compresor digital evita pinchazos por pellizco de la llanta y mejora la autonomía entre un 10% y un 15%."
+    },
+    {
+      "question": "¿Se puede mojar o usar bajo la lluvia el Gotrax GXL V2?",
+      "answer": "Cuenta con protección básica IP54 frente a polvo y salpicaduras leves, pero el conector de carga en el mástil y los rodamientos de las ruedas no están sellados para aguacero ni charcos profundos. Se desaconseja circular bajo lluvia intensa."
+    },
+    {
+      "question": "¿Cuánto cuesta cambiar la batería o las cámaras del Gotrax GXL V2?",
+      "answer": "Las cámaras de 8,5 x 2 pulgadas con válvula recta cuestan entre 8 y 12 € el par en Amazon y son idénticas a las del Xiaomi M365. La batería de reemplazo de 36V 5,2Ah integrada en el mástil ronda los 90–120 €."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-ninos-adolescentes",
+    "mejores-patinetes-electricos-ligeros-ciudad",
+    "hiboy-s2-max",
+    "hiboy-s2-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

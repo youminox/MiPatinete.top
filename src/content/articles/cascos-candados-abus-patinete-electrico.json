@@ -1,0 +1,270 @@
+{
+  "id": 230,
+  "slug": "cascos-candados-abus-patinete-electrico",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "cascos-protecciones-visibilidad",
+  "title": "Cascos y Candados Abus para Patinete Eléctrico: Guía de Gama",
+  "metaDescription": "Ranking de cascos y candados abus patinete: comparamos Abus Hyban 2.0 LED y Abus Pedelec 2.0 y más modelos reales en Amazon España y USA/Latam con tabla.",
+  "primaryKeyword": "cascos y candados abus patinete",
+  "secondaryKeywords": [
+    "abus hyban 2.0 led",
+    "abus pedelec 2.0",
+    "abus bordo granit 6500",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía comercial de catálogo y gamas de marca: cascos y candados abus patinete en Amazon",
+  "amazonBrandsModels": [
+    "Abus Hyban 2.0 LED",
+    "Abus Pedelec 2.0",
+    "Abus Bordo Granit 6500",
+    "Abus Bordo 6000K"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Seguridad Nivel 10–15",
+    "realRangeKm": "EN 1078 / NTA 8776",
+    "tireType": "Luz LED 180° + Acero 5.5 mm",
+    "dgtStatus": "Apto VMP DGT",
+    "weightKg": "400 g – 1.76 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "11 min de lectura",
+  "wordCount": 2114,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama de cascos y candados Abus para patinete eléctrico destaca por combinar certificación europea EN 1078 (y NTA 8776 en el Pedelec 2.0) con aceros cementados de hasta 5,5 mm en sus plegables Bordo. Para uso urbano diario a 25 km/h, el Abus Hyban 2.0 LED ofrece la mejor visibilidad trasera elevada, mientras que el Abus Bordo Granit XPlus 6500K es la referencia antirrobo para paradas prolongadas en vía pública.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de cascos y candados Abus para patinete eléctrico",
+    "headers": [
+      "Modelo Abus",
+      "Categoría",
+      "Normativa / Nivel Seguridad",
+      "Material / Construcción",
+      "Peso aprox.",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Abus Hyban 2.0 LED",
+        "Casco urbano",
+        "EN 1078 + LED 180°",
+        "Carcasa rígida ABS + EPS",
+        "400 g (M)",
+        "Desplazamiento urbano 25 km/h"
+      ],
+      [
+        "Abus Pedelec 2.0",
+        "Casco alta cobertura",
+        "EN 1078 + NTA 8776",
+        "In-Mold doble + visera + lluvia",
+        "350 g (M)",
+        "Lluvia, frío y VMP potentes"
+      ],
+      [
+        "Abus Bordo Granit 6500",
+        "Candado plegable",
+        "Nivel Abus 15 / 15",
+        "Barras acero 5,5 mm + XPlus",
+        "1,76 kg",
+        "Calle y zonas de riesgo alto"
+      ],
+      [
+        "Abus Bordo 6000K",
+        "Candado plegable",
+        "Nivel Abus 10 / 15",
+        "Barras acero 5 mm + XPlus",
+        "1,20 kg",
+        "Paradas medias en ciudad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Abus Hyban 2.0 LED",
+      "badge": "Mejor Casco Urbano",
+      "bestFor": "Conductores de VMP diarios que buscan resistencia a golpes cotidianos y luz alta integrada",
+      "priceRange": "59–79 € / $69–$89",
+      "keySpecs": [
+        "Certificación EN 1078",
+        "Carcasa exterior rígida ABS",
+        "Luz LED trasera 180° recargable o pila según versión",
+        "13 ventilaciones (5 entradas / 8 salidas)"
+      ],
+      "pros": [
+        "Carcasa ABS muy resistente frente a roces al guardarlo en mochilas o maleteros",
+        "Luz trasera situada en posición alta para ser vista por encima de los coches",
+        "Sistema de ajuste Zoom Ace Urban cómodo incluso con gafas graduadas"
+      ],
+      "cons": [
+        "Más caluroso en verano que un casco In-Mold muy perforado",
+        "Algo más pesado (400–460 g) que modelos deportivos ligeros"
+      ],
+      "analysis": "El Abus Hyban 2.0 LED resuelve uno de los puntos críticos al circular en patinete eléctrico: la baja altura del piloto respecto a los retrovisores de los SUV y furgonetas. Su luz LED triangular trasera queda a la altura de la vista del tráfico, operando en modo fijo o intermitente. La construcción de carcasa dura en ABS sobre núcleo EPS absorbe impactos urbanos y soporta sin abollarse el trato diario de colgarlo del manillar o meterlo bajo un escritorio. Dispone de rejilla antiinsectos en las tomas frontales y compatibilidad con coleta, un detalle práctico muy valorado. En entornos con tráfico denso y semáforos constantes a 25 km/h, ofrece un equilibrio sólido entre protección, durabilidad y precio.",
+      "queryES": "Abus Hyban 2.0 LED amazon espana",
+      "queryUS": "Abus Hyban 2.0 LED helmet"
+    },
+    {
+      "name": "Abus Pedelec 2.0",
+      "badge": "Máxima Cobertura",
+      "bestFor": "Usuarios que circulan todo el año, bajo lluvia o en patinetes de doble suspensión",
+      "priceRange": "115–145 € / $129–$159",
+      "keySpecs": [
+        "Doble homologación EN 1078 y NTA 8776",
+        "Funda impermeable integrada en la parte trasera",
+        "Cierre magnético Fidlock operable con guantes",
+        "Luz LED trasera recargable por USB"
+      ],
+      "pros": [
+        "Protección reforzada en sienes y nuca pensada para velocidades de hasta 45 km/h",
+        "Chubasquero retráctil oculto que sella las ventilaciones cuando empieza a llover",
+        "Hebilla magnética Fidlock que evita pellizcos y se abrocha con una mano"
+      ],
+      "cons": [
+        "Precio notablemente superior a un casco urbano estándar",
+        "La visera frontal fija puede limitar algo el campo visual si llevas postura muy agachada"
+      ],
+      "analysis": "El Abus Pedelec 2.0 da un salto técnico importante respecto a los cascos convencionales gracias a la certificación holandesa NTA 8776, diseñada originalmente para S-Pedelec pero ideal para patinetes eléctricos por su mayor energía de impacto en caídas frontales. Utiliza tecnología In-Mold con un perímetro inferior rebajado que cubre mejor la zona occipital. Incluye una capucha impermeable integrada que se despliega en diez segundos cuando sorprende un chaparrón, además de orejeras desmontables en versiones ACE. Su cierre Fidlock magnético y el dial Zoom Ace Urban permiten ajustarlo con guantes de invierno sin esfuerzo, convirtiéndolo en una inversión seria para quienes usan el VMP como transporte principal.",
+      "queryES": "Abus Pedelec 2.0 amazon espana",
+      "queryUS": "Abus Pedelec 2.0 helmet"
+    },
+    {
+      "name": "Abus Bordo Granit 6500",
+      "badge": "Máxima Seguridad Antirrobo",
+      "bestFor": "Aparcar el patinete en calle abierta o estaciones durante varias horas",
+      "priceRange": "119–149 € / $135–$169",
+      "keySpecs": [
+        "Nivel de seguridad Abus 15 de 15",
+        "Barras de acero endurecido de 5,5 mm",
+        "Cilindro Abus XPlus anti-ganzúa",
+        "Longitud 85 cm o 110 cm con funda para mástil"
+      ],
+      "pros": [
+        "Resistencia sobresaliente frente a cizallas manuales y palancas",
+        "Recubrimiento de silicona suave que no raya la pintura del chasis ni del mástil",
+        "Se pliega en un bloque compacto que cabe en el soporte del tubo de dirección"
+      ],
+      "cons": [
+        "Peso elevado de 1,76 kg que se nota si lo llevas en mochila",
+        "La versión de 85 cm queda justa para abrazar farolas anchas y el deck a la vez"
+      ],
+      "analysis": "Cuando un patinete supera los 600 euros, un candado de cable o un plegable básico no disuade a un ladrón con herramientas portátiles. El Abus Bordo Granit 6500 (y su actualización 6500K) emplea láminas de acero especial cementado de 5,5 mm unidas por remaches reforzados con protección contra taladro y serrado. Su cerradura XPlus ofrece cientos de miles de combinaciones y bloquea ataques por bumping o ganzuado. Para patinetes eléctricos conviene elegir la longitud de 110 cm si piensas anclarlo rodeando la zona inferior del mástil reforzado o la base del triángulo de dirección junto a aparcabicis gruesos, evitando siempre dejarlo suelto solo por el manillar desmontable.",
+      "queryES": "Abus Bordo Granit 6500 amazon espana",
+      "queryUS": "Abus Bordo Granit 6500 lock"
+    },
+    {
+      "name": "Abus Bordo 6000K",
+      "badge": "Equilibrio Peso-Seguridad",
+      "bestFor": "Paradas urbanas medias en comercios, gimnasios o campus universitarios",
+      "priceRange": "85–109 € / $95–$119",
+      "keySpecs": [
+        "Nivel de seguridad Abus 10 de 15",
+        "Barras de acero de 5 mm con recubrimiento 2K",
+        "Cilindro XPlus de alta precisión",
+        "Longitud de 90 cm o 120 cm"
+      ],
+      "pros": [
+        "Medio kilo más ligero que el Granit 6500 manteniendo formato plegable",
+        "Funda SH con fijación por correas adaptable al mástil del patinete",
+        "Excelente relación entre portabilidad diaria y resistencia física"
+      ],
+      "cons": [
+        "No alcanza el nivel 15 ante ataques prolongados con radial de batería",
+        "Requiere lubricación periódica con grafito si duerme bajo lluvia"
+      ],
+      "analysis": "El Abus Bordo 6000K sustituye al veterano 6000 incorporando el cilindro XPlus en lugar del antiguo bombin estándar, lo que eleva la resistencia frente a manipulación limpia sin aumentar el peso. Sus barras de 5 mm soportan ataques oportunistas con tenazas medianas y resultan mucho más manejables que una U rígida de acero macizo cuando necesitas guardarlas en el mástil estrecho de un patinete urbano. Con 1,2 kg de peso y un soporte SH que se instala mediante bridas tensoras sin taladrar el tubo de aluminio, es la opción más racional para trayectos diarios donde el patinete permanece atado entre 30 minutos y 3 horas en zonas con tránsito peatonal.",
+      "queryES": "Abus Bordo 6000K amazon espana",
+      "queryUS": "Abus Bordo 6000K folding lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-abus-en-vmp",
+      "heading": "Por qué la ingeniería alemana de Abus encaja en el patinete eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una bicicleta tradicional, el patinete eléctrico concentra un centro de gravedad más adelantado y ruedas pequeñas de 8,5 a 10 pulgadas que reaccionan de forma brusca ante baches o alcantarillas. En caso de caída frontal por encima del manillar, la cabeza impacta con un ángulo más vertical, lo que exige cascos con buena cobertura occipital y una retención firme que no gire sobre la frente.",
+        "En paralelo, la geometría de un VMP complica el uso de candados rígidos tipo U porque apenas existen triángulos cerrados en el cuadro. La familia plegable Bordo de Abus resuelve este problema adaptándose al cuello del chasis o al propio mástil sin golpear las rodillas durante la marcha."
+      ],
+      "bullets": [
+        "Homologaciones claras: todos los cascos urbanos Abus cumplen EN 1078 y los modelos superiores añaden NTA 8776.",
+        "Escala antirrobo transparente del 1 al 15 que permite dimensionar el candado al valor real del patinete.",
+        "Disponibilidad de repuestos originales como almohadillas interiores, soportes SH y copias de llave con tarjeta de código."
+      ]
+    },
+    {
+      "id": "comparativa-cascos-hyban-vs-pedelec",
+      "heading": "Abus Hyban 2.0 LED frente a Abus Pedelec 2.0: diferencias reales",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos modelos comparten la filosofía urbana de la marca, su construcción responde a perfiles distintos. El Hyban 2.0 LED utiliza una carcasa rígida externa de ABS pegada al poliestireno expandido (EPS), lo que lo hace muy tolerante a pequeños golpes diarios cuando apoyas el casco en el suelo o lo guardas sin funda. Además, su precio contenido lo convierte en el primer casco serio para quien acaba de estrenar patinete.",
+        "El Pedelec 2.0 apuesta por el proceso In-Mold, fusionando la capa exterior con el EPS bajo presión y añadiendo una subestructura interna que permite bajar más la protección en la nuca sin disparar el peso. Sumando la funda de lluvia escamoteable y el cierre magnético Fidlock, está pensado para usuarios intensivos que no dejan el patinete en casa cuando cambian las condiciones meteorológicas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Mide el perímetro de tu cabeza 1 cm por encima de las cejas antes de pedir talla en Amazon. En Abus, si estás justo en 58 cm (límite entre M y L), elige la talla L si piensas usar sotocasco térmico en invierno."
+      }
+    },
+    {
+      "id": "como-anclar-candado-bordo-en-patinete",
+      "heading": "Cómo instalar y usar un Abus Bordo en el mástil sin holguras",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar un candado plegable es fijar el soporte en la zona baja del mástil donde roza con el mecanismo de plegado o impide cerrar el gancho trasero. Lo ideal es colocar la funda SH en el tercio superior o medio del tubo de dirección, apretando las correas antideslizantes con firmeza para que el peso de 1,2 a 1,76 kg no vibre sobre los adoquines.",
+        "Al estacionar, pasa siempre las barras por el hueco estructural entre la horquilla y el chasis o abraza el mástil por debajo de los tornillos de fijación del manillar. Nunca candes únicamente el tubo vertical por encima del cierre rápido si ese modelo permite desmontar el manillar con cuatro tornillos allen."
+      ],
+      "bullets": [
+        "Evita orientar la cerradura hacia arriba para que no acumule agua de lluvia ni polvo urbano.",
+        "Si tu patinete pesa más de 22 kg o supera los 800 €, prioriza el Bordo Granit 6500 frente al 6000K.",
+        "Guarda la tarjeta metálica del código XPlus en casa; sin ella no podrás encargar duplicados de llave a fábrica."
+      ]
+    },
+    {
+      "id": "mantenimiento-casco-y-cerradura",
+      "heading": "Vida útil del casco y mantenimiento preventivo del cilindro XPlus",
+      "level": 2,
+      "paragraphs": [
+        "Un casco de policarbonato o ABS tiene una vida útil recomendada de entre tres y cinco años desde su primer uso, ya que la radiación ultravioleta y el sudor degradan progresivamente la capacidad de compresión del EPS. Si sufres una caída donde el casco golpee el asfalto, debes sustituirlo aunque por fuera no muestre grietas visibles.",
+        "En cuanto a los candados Bordo, los remaches y el cilindro XPlus trabajan expuestos al polvo de frenos y la humedad de la calle. Aplicar una pequeña cantidad de lubricante seco de grafito o spray específico para cerraduras cada tres meses evita que la llave entre forzada y previene atascos en invierno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo combinar casco y candado Abus según tu presupuesto y ruta",
+    "paragraphs": [
+      "Dimensionar bien la seguridad no consiste en comprar siempre lo más caro, sino en equilibrar el nivel de riesgo de tu entorno. Si realizas trayectos cortos de menos de 5 kilómetros por carril bici y guardas el patinete dentro de la oficina, el combo formado por el Abus Hyban 2.0 LED y un Abus Bordo 6000K de 90 cm cubre con solvencia la normativa VMP y las paradas breves en supermercados, manteniendo un peso contenido y un desembolso total inferior a 180 euros.",
+      "Por el contrario, si circulas entre tráfico motorizado rápido, llueve con frecuencia en tu ciudad o dejas el patinete candado en la calle durante la jornada laboral o universitaria, el salto al Abus Pedelec 2.0 junto al Abus Bordo Granit 6500 de 110 cm marca la diferencia real. Obtendrás certificación NTA 8776 para impactos de mayor energía, protección impermeable integrada y el máximo grado de resistencia física disponible dentro de la gama plegable de la marca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven los cascos Abus Hyban 2.0 y Pedelec 2.0 para cumplir la normativa DGT en España?",
+      "answer": "Sí. Ambos modelos cuentan con la certificación europea EN 1078 exigida para conductores de vehículos de movilidad personal (VMP) y bicicletas. Además, incorporan luz LED trasera integrada en posición elevada y reflectantes pasivos que mejoran la visibilidad nocturna exigida por las ordenanzas municipales."
+    },
+    {
+      "question": "¿Cabe el soporte del Abus Bordo 6500 en el mástil de un Xiaomi o Segway-Ninebot?",
+      "answer": "Sí, la funda SH incluye correas textiles con tensor que se adaptan a mástiles redondos, ovalados o con perfil en gota de entre 20 y 80 mm de diámetro. En patinetes con tubo muy grueso como algunos Segway-Ninebot MAX, conviene comprobar que el soporte quede por encima de la palanca de plegado."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Abus Bordo 6000K y el antiguo Bordo 6000?",
+      "answer": "La principal mejora del Bordo 6000K es la sustitución de la cerradura estándar por el cilindro de discos Abus XPlus, mucho más difícil de manipular con ganzúas y con una inserción de llave más suave. Las barras siguen siendo de acero endurecido de 5 mm."
+    },
+    {
+      "question": "¿Se puede usar la luz trasera del Abus Hyban 2.0 bajo la lluvia?",
+      "answer": "Sí, el módulo LED trasero está sellado para soportar lluvia moderada y salpicaduras urbanas habituales. En el caso del Pedelec 2.0, además incorpora un puerto de carga USB protegido por tapón de goma y una funda impermeable que cubre todo el casco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-patinete-electrico-homologados",
+    "guantes-invierno-protecciones-patinete",
+    "cascos-integrales-patinete-potente",
+    "cascos-plegables-patinete-electrico",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

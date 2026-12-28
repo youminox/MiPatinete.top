@@ -1,0 +1,203 @@
+{
+  "id": 156,
+  "slug": "valvula-recta-vs-valvula-curva-90-grados-camara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neumaticos-camaras-antipinchazos",
+  "title": "Válvula Recta vs Válvula Acodada 90°: Cuál Lleva Cada Patinete",
+  "metaDescription": "Guía técnica en español sobre valvula recta vs curva camara patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "valvula recta vs curva camara patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre valvula recta vs curva camara patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Estándar Schrader AV",
+    "realRangeKm": "45–55 PSI recomendados",
+    "tireType": "8.5\" y 10\" Cámara / Tubeless",
+    "dgtStatus": "Mantenimiento VMP",
+    "weightKg": "Vástago 0° / 45° / 90°"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1614,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La válvula recta (0°) se utiliza en ruedas delanteras o traseras con llantas anchas y acceso directo desde el lateral, como en los Xiaomi M365, 1S o Pro 2, donde el agujero de la llanta apunta hacia fuera o en ángulo abierto. La válvula acodada (curva de 45° o 90°) es obligatoria en ruedas con motor integrado y llantas estrechas (como muchos SmartGyro, Cecotec Bongo o Dualtron), donde el cuerpo del motor bloquea el paso de una boquilla recta y hace imposible enroscar el inflador sin doblar el obús.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre válvula recta, curva 45° y curva 90° en patinetes eléctricos",
+    "headers": [
+      "Tipo de Válvula",
+      "Ángulo de Salida",
+      "Dónde se Usa Habitualmente",
+      "Ventaja Principal",
+      "Inconveniente si se Elige Mal"
+    ],
+    "rows": [
+      [
+        "Válvula Recta (0°)",
+        "Recta perpendicular al aro",
+        "Xiaomi M365 / 1S / Pro 2 (rueda trasera y delantera), Segway Ninebot G30 (tubeless)",
+        "Fácil montaje en llantas abiertas; menor palanca centrífuga",
+        "Imposible acoplar el compresor si el tambor del motor está cerca"
+      ],
+      [
+        "Válvula Curva 45°",
+        "Inclinada 45° hacia el lateral",
+        "Cámaras de 8.5\"x2\" y 10\"x2.125\" en ruedas motorizadas compactas",
+        "Permite conectar boquillas sin tocar el disco o la carcasa del motor",
+        "Puede rozar con la pinza de freno si se orienta hacia el lado incorrecto"
+      ],
+      [
+        "Válvula Curva 90°",
+        "Codo de 90° paralelo al eje",
+        "Ruedas de 10\"x2.5\", SmartGyro Speedway/Rockway, Cecotec Serie Z, Kukirin",
+        "Acceso lateral inmediato en motores anchos de 500W–1000W",
+        "Si el vástago es demasiado largo puede golpear la horquilla al girar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Imprescindible para Inflado Preciso",
+      "bestFor": "Inflar válvulas cortas, rectas o curvas de 90° sin perder aire al desconectar",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI (10.3 bar) con corte automático",
+        "Adaptador rápido de palanca incluido",
+        "Batería interna USB-C de 2000 mAh",
+        "Lectura digital precisa en PSI y Bar"
+      ],
+      "pros": [
+        "El adaptador de conexión rápida evita la pérdida de 5 a 10 PSI al desenroscar en cámaras pequeñas",
+        "Manguera flexible que alcanza válvulas acodadas pegadas al motor",
+        "Corte automático exacto a 48–50 PSI"
+      ],
+      "cons": [
+        "Algo más pesado que una bomba manual, aunque cabe en cualquier mochila",
+        "En válvulas rectas muy hundidas de Xiaomi sigue recomendándose el prolongador"
+      ],
+      "analysis": "En un patinete eléctrico, el volumen de aire de una cámara de 8.5 o 10 pulgadas es minúsculo comparado con el de un coche. Basta medio segundo desenroscando una boquilla lenta para perder entre 8 y 12 PSI y volver a rodar bajo presión. El Xiaomi Portable Electric Air Compressor 2 resuelve este problema gracias a su conector rápido de palanca y su manómetro digital. Permite fijar exactamente 48 o 50 PSI tanto en válvulas rectas cortas como en vástagos curvos de 90 grados sin forzar la goma de la base.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia Tubeless sin Cámara",
+      "bestFor": "Quienes quieren olvidarse de cambiar cámaras y válvulas internas",
+      "priceRange": "479–549 € / $549–$599",
+      "keySpecs": [
+        "Ruedas 10\" Tubeless con gel autorreparable",
+        "Válvula metálica integrada en llanta",
+        "Motor trasero 400W / 1000W pico",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Elimina los pinchazos por pellizco de cámara y los desgarros de válvula",
+        "Válvula fija en la llanta con acceso cómodo",
+        "Mayor estabilidad y confort en ciudad"
+      ],
+      "cons": [
+        "Más pesado (19 kg) que modelos urbanos de 8.5 pulgadas",
+        "Requiere mantener la presión correcta para que el talón tubeless selle bien"
+      ],
+      "analysis": "Si estás cansado de pelear con cámaras interiores, válvulas que se rajan por rodar con poca presión o prolongadores incómodos, el Xiaomi Electric Scooter 4 Pro (2nd Gen) da el salto a neumáticos tubeless de 10 pulgadas con gel sellante de fábrica. Al prescindir de cámara interior, la válvula va anclada directamente a la llanta de aluminio, eliminando el riesgo de que la cámara gire dentro de la cubierta y degüelle el vástago.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-angulo-valvula",
+      "heading": "Por qué no puedes montar cualquier válvula en tu patinete",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar una cámara de repuesto en Amazon o en una tienda de recambios, muchos usuarios se fijan únicamente en el diámetro (8.5\" o 10\") y en el ancho (2\", 2.125\" o 2.5\"), pasando por alto el ángulo del vástago Schrader. Ese descuido provoca que, tras desmontar la rueda y montar la cubierta con esfuerzo, resulte imposible conectar el inflador o que la válvula choque contra la pinza de freno o la horquilla al girar.",
+        "La geometría de la llanta y la presencia del motor hub dictan qué válvula es compatible. En una rueda libre (sin motor), el centro de la llanta está despejado y permite válvulas rectas largas. En una rueda motorizada, el estator y las tapas laterales ocupan casi todo el diámetro interior, dejando apenas unos milímetros entre el orificio de la llanta y la carcasa metálica del motor."
+      ],
+      "bullets": [
+        "Válvula recta (0°): sale perpendicular al fondo de la llanta; requiere espacio libre hacia el centro de la rueda.",
+        "Válvula curva (45° o 90°): dobla el cuerpo metálico hacia el lateral exterior para librar la tapa del motor.",
+        "Orientación del codo: en válvulas de 90°, el codo debe apuntar hacia el lado opuesto al disco de freno cuando sea posible."
+      ]
+    },
+    {
+      "id": "modelos-valvula-recta-vs-curva",
+      "heading": "Qué válvula lleva cada marca popular: Xiaomi, Cecotec, SmartGyro y Kukirin",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir una cámara nueva, lo más seguro es inspeccionar la que ya lleva tu patinete o comprobar el diseño de la llanta. En la familia Xiaomi (M365, Essential, 1S, Pro 2), ambas ruedas utilizan cámara de 8.5x2 pulgadas con válvula recta corta (habitualmente de 25 a 32 mm). Sin embargo, en el motor delantero la válvula recta queda algo escondida, razón por la cual Xiaomi incluye de serie un tubo prolongador para inflarla.",
+        "En cambio, en modelos con llanta partida y motores traseros anchos de 10 pulgadas —como los SmartGyro Speedway, Rockway, Crossover, Cecotec Bongo Serie Z o Kukirin G2 Pro— es obligatorio montar cámara con válvula acodada a 90° (o 45° en algunas versiones de 8.5\"). Si montas una válvula recta en esas llantas partidas, el vástago quedará atrapado contra el bloque del motor."
+      ],
+      "callout": {
+        "label": "Regla de Oro al Montar",
+        "text": "En llantas partidas (split rim) fijadas con tornillos Allen, nunca pellizques la base de goma de la válvula entre las dos mitades de la llanta al apretar. Alinea la válvula en su rebaje antes de dar el par final a los tornillos."
+      }
+    },
+    {
+      "id": "como-evitar-degollar-valvula",
+      "heading": "Cómo evitar que la válvula se raje o se hunda dentro de la llanta",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más frustrantes en patinetes con cámara es encontrar la válvula torcida o arrancada de cuajo tras unos días de uso. Este problema no suele deberse a un defecto de fabricación de la goma, sino a rodar con baja presión (por debajo de 35 PSI / 2.4 bar). Cuando la cámara tiene poco aire, al acelerar o frenar fuerte la cubierta patina ligeramente sobre la llanta y arrastra consigo a la cámara, cizallando el cuello de la válvula contra el borde metálico del agujero.",
+        "Mantener la presión entre 45 y 50 PSI (o hasta 55 PSI para conductores de más de 85 kg) fija firmemente los talones del neumático contra la llanta e impide que la cámara gire. Asimismo, en válvulas rectas largas o acodadas con rosca exterior, colocar la tuerca de retención suave (sin apretar en exceso) evita que el vástago se hunda hacia el interior al presionar con la boquilla del inflador."
+      ]
+    },
+    {
+      "id": "prolongador-valvula-cuando-usarlo",
+      "heading": "Prolongadores rectos vs codos adaptadores de latón: cuándo usarlos",
+      "level": 2,
+      "paragraphs": [
+        "Si tu patinete lleva una válvula recta muy corta y te cuesta conectar el compresor, puedes usar un prolongador rígido o un adaptador de latón de 90°. No obstante, nunca los dejes instalados de forma permanente mientras circulas, salvo que sean ultraligeros y no sobresalgan del perfil de la llanta. Un adaptador metálico pesado girando a alta velocidad genera vibraciones y puede golpear la horquilla o romper el obús.",
+        "La práctica recomendada en taller es enroscar el adaptador solo durante los 30 segundos que dura el inflado y retirarlo inmediatamente después, colocando el tapón antipolvo de plástico o aluminio en la válvula original."
+      ],
+      "bullets": [
+        "Usa prolongadores con válvula antirretorno integrada para no perder presión al desenroscar.",
+        "Comprueba que el obús interior esté bien apretado con un extractor de obuses si notas pérdida lenta de aire.",
+        "Sustituye siempre el tapón de la válvula; el polvo y el agua bloquean el muelle interno del obús."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de comprar tu cámara de repuesto",
+    "paragraphs": [
+      "Revisa dos datos en el flanco de tu neumático actual y observa el orificio de tu llanta. Si el agujero mira directamente al eje y tienes espacio para los dedos, pide válvula recta (TR87 o recta estándar según medida). Si el agujero sale en diagonal o pegado a la tapa del motor, pide válvula acodada de 45° o 90°.",
+      "Combina siempre el cambio de cámara con un compresor digital fiable como el Xiaomi Portable Electric Air Compressor 2. Medir la presión cada diez días alarga la vida de la cámara, mejora la autonomía real de la batería al reducir la resistencia a la rodadura y evita degollar válvulas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una cámara con válvula curva de 90° donde antes había una recta?",
+      "answer": "En la mayoría de ruedas de 8.5 o 10 pulgadas es posible siempre que el codo de 90° no toque la pinza de freno ni la horquilla al girar. Sin embargo, al revés (poner una recta donde iba una curva) casi nunca funciona porque el cuerpo del motor bloquea el acceso para inflar."
+    },
+    {
+      "question": "¿Qué medida de cámara lleva un Xiaomi M365, 1S o Pro 2?",
+      "answer": "Llevan cámaras de 8.5 x 2 pulgadas con válvula recta corta (habitualmente de unos 25–30 mm de longitud). Para la rueda delantera con motor suele necesitarse un prolongador de válvula para poder inflarla cómodamente."
+    },
+    {
+      "question": "¿Por qué se desinfla la rueda justo al quitar el inflador?",
+      "answer": "Ocurre porque el volumen de aire de una cámara de patinete es muy pequeño y, al desenroscar una boquilla lenta, el pin central del obús sigue pulsado durante un segundo. Utilizar un conector rápido de palanca como el del Xiaomi Air Compressor 2 reduce esa pérdida casi a cero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neumaticos-ruedas-antipinchazos-patinete",
+    "mejores-infladores-compresores-portatiles-patinete",
+    "cuanta-autonomia-quita-rueda-maciza-vs-aire",
+    "como-usar-prolongador-valvula-sin-perder-aire",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

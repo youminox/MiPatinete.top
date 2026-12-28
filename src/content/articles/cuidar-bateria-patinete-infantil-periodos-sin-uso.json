@@ -1,0 +1,207 @@
+{
+  "id": 211,
+  "slug": "cuidar-bateria-patinete-infantil-periodos-sin-uso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-infantiles-juveniles",
+  "title": "Cómo Guardar un Patinete Infantil Meses sin Que Muera la Batería",
+  "metaDescription": "Guía técnica en español sobre guardar patinete electrico ninos meses sin usar: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "guardar patinete electrico ninos meses sin usar",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre guardar patinete electrico ninos meses sin usar",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Litio 21.6V / 36V o Plomo",
+    "realRangeKm": "Almacenaje al 50–60%",
+    "tireType": "Temperatura 10–22 °C",
+    "dgtStatus": "Revisión cada 60 días",
+    "weightKg": "Desconexión BMS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1534,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para guardar un patinete eléctrico infantil durante varios meses (invierno o curso escolar) sin que muera la batería, déjalo cargado entre el 50% y el 60% si es de ion-litio, o al 100% si es de plomo-ácido (SLA), apágalo por completo y guárdalo en un lugar seco entre 10 °C y 22 °C lejos de radiadores o heladas. Revisa el nivel cada 60 días para recargar brevemente si baja del 30% y evita dejar el cargador enchufado de forma permanente.",
+  "comparisonTable": {
+    "caption": "Protocolo de almacenamiento invernal según la química de la batería del patinete infantil",
+    "headers": [
+      "Tipo de batería",
+      "Nivel ideal al guardar",
+      "Frecuencia de revisión",
+      "Riesgo si se guarda al 0%",
+      "Temperatura segura"
+    ],
+    "rows": [
+      [
+        "Ion-Litio (21,6V / 25,2V / 36V)",
+        "50% – 60% (3,7–3,85V por celda)",
+        "Cada 60 días",
+        "BMS entra en bloqueo por subtensión irreversible",
+        "10 °C a 22 °C"
+      ],
+      [
+        "Plomo-Ácido sellada (SLA 12V/24V)",
+        "100% (carga completa)",
+        "Cada 30–45 días",
+        "Sulfatación de placas y pérdida permanente de capacidad",
+        "10 °C a 25 °C"
+      ],
+      [
+        "LiFePO4 (litio ferrofosfato)",
+        "50% – 70%",
+        "Cada 90 días",
+        "Descarga profunda si supera 6 meses sin control",
+        "5 °C a 25 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "BMS con Modo Reposo Inteligente",
+      "bestFor": "Familias con jóvenes que pasan a un patinete adulto DGT con gestión avanzada de batería",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "BMS inteligente con modo de bajo consumo en hibernación",
+        "Batería 468 Wh (48V 10Ah) con lectura exacta de % en app",
+        "Ruedas 10\" Tubeless con gel",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "La app Xiaomi Home permite comprobar el porcentaje exacto antes de guardarlo",
+        "Protección BMS automática frente a autodescarga excesiva",
+        "Neumáticos sin cámara que no se deforman con tanta facilidad si se revisa la presión"
+      ],
+      "cons": [
+        "Es un modelo para edad legal (16+ años en España), no para niños pequeños",
+        "Su peso de 19 kg requiere espacio de almacenaje en planta baja o trastero seco"
+      ],
+      "analysis": "Cuando los niños crecen y dejan atrás los patinetes infantiles de 12V o 21,6V, dar el salto a un modelo con gestión electrónica seria marca la diferencia en durabilidad. El Xiaomi Electric Scooter 4 Pro (2nd Gen) integra un BMS con lectura precisa desde la aplicación móvil: en lugar de adivinar el voltaje por tres rayitas LED imprecisas, puedes dejar la batería exactamente al 55% antes del invierno y activar el modo de reposo. Además, sus neumáticos Tubeless con gel sellante evitan que la goma se agriete o quede pinchada tras meses parado en el garaje.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Puesta a Punto Post-Invierno",
+      "bestFor": "Devolver la presión exacta a las ruedas antes del primer paseo de primavera",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Inflado digital automático de 3 a 150 PSI",
+        "Adaptadores incluidos para patinetes, bicis y balones",
+        "Batería interna recargable por USB-C",
+        "Pantalla LED de lectura instantánea"
+      ],
+      "pros": [
+        "Recupera la presión perdida durante los meses de inactividad en 30 segundos",
+        "Sirve también para las bicicletas infantiles y balones de la familia",
+        "Evita deformaciones de la goma y desgaste prematuro de la batería al volver a rodar"
+      ],
+      "cons": [
+        "No mide el voltaje de la batería del patinete",
+        "Conviene recargarlo tras varios meses guardado junto al patinete"
+      ],
+      "analysis": "Tras tres o cuatro meses guardado en un trastero o armario, cualquier patinete con ruedas neumáticas pierde entre 10 y 20 PSI por porosidad natural del caucho. Salir a rodar en primavera con las ruedas blandas fuerza el pequeño motor infantil y agota la batería en la mitad de tiempo. Con el Xiaomi Portable Electric Air Compressor 2 ajustas la presión de fábrica en segundos y, de paso, mantienes a punto las bicicletas de los niños.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mueren-baterias-patinetes-infantiles",
+      "heading": "Por qué mueren tantas baterías de patinetes infantiles tras el invierno",
+      "level": 2,
+      "paragraphs": [
+        "El escenario se repite cada primavera en miles de hogares: los niños usan su patinete eléctrico durante el verano, llega el frío o las lluvias de otoño, se guarda en el garaje con poca batería y, cinco meses después, al enchufarlo el cargador se queda con la luz verde fija y el patinete no da señales de vida.",
+        "Esto ocurre por la combinación de dos factores: la autodescarga natural de las celdas y el consumo parásito de la controladora y el circuito BMS (algunos miliamperios diarios aunque el botón esté apagado). Si una batería de litio de 21,6V o 36V cae por debajo de 2,5V por celda, el BMS bloquea el circuito por seguridad para evitar riesgos químicos, impidiendo que el cargador vuelva a despertar el paquete."
+      ],
+      "bullets": [
+        "Guardar un patinete de litio al 0% es la forma más rápida de inutilizar la batería en 4–8 semanas.",
+        "Dejarlo al 100% durante seis meses en un cuarto caluroso acelera la oxidación interna y reduce su autonomía un 20–30%.",
+        "En patinetes económicos con batería de plomo-ácido (tipo Razor antiguos), ocurre lo contrario: deben guardarse al 100%."
+      ]
+    },
+    {
+      "id": "paso-a-paso-nivel-carga-almacenamiento",
+      "heading": "Paso a paso para dejar el nivel de carga exacto antes de guardarlo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de guardar el patinete infantil, identifica qué tecnología de batería utiliza consultando el manual o la etiqueta del cargador. La mayoría de modelos modernos (Segway Ninebot Zing, Xiaomi infantiles, Cecotec jóvenes) emplean ion-litio de 21,6V, 25,2V o 36V. En estos casos, el punto dulce de almacenamiento (voltaje nominal de reposo) está entre el 50% y el 60% de capacidad.",
+        "Si el patinete no muestra porcentaje numérico en pantalla y solo tiene 4 luces LED, cárgalo hasta que queden encendidas 2 o 3 rayitas fijas, o bien cárgalo al máximo y haz rodar el patinete unos 15 minutos en casa o en el patio hasta que baje ligeramente. Si el modelo es antiguo de plomo-ácido (SLA), cárgalo al 100% completo antes de desconectarlo."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Pon un recordatorio en el calendario del móvil cada 60 días: enciende el patinete 10 segundos para comprobar las luces de batería; si solo queda 1 luz, enchúfalo unos 40 minutos para devolverlo al 50–60%."
+      }
+    },
+    {
+      "id": "temperatura-humedad-lugar-guardado",
+      "heading": "Dónde guardarlo: temperatura, humedad y cuidado de neumáticos",
+      "level": 2,
+      "paragraphs": [
+        "El lugar de almacenamiento influye tanto como el porcentaje de carga. Evita trasteros metálicos exteriores, balcones acristalados o garajes sin aislamiento donde en invierno se baje de 0 °C o en verano se superen los 35 °C. El rango óptimo para conservar la química del litio es un armario interior, pasillo o habitación seca entre 10 °C y 22 °C.",
+        "Aprovecha también para proteger las ruedas y el chasis: limpia el barro seco con un paño ligeramente húmedo (nunca manguera a presión), aplica una gota de lubricante seco en el mecanismo de plegado y apoya el patinete sobre su pata de cabra o tumbado de forma que las ruedas no soporten peso deformado en un único punto durante meses."
+      ]
+    },
+    {
+      "id": "como-despertar-bateria-tras-meses-parada",
+      "heading": "Puesta a punto segura al volver a sacarlo en primavera",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llegue el buen tiempo, no salgas a rodar directamente con la carga de almacenamiento. Realiza una carga completa supervisada en casa hasta que el LED del cargador pase a verde, desconéctalo y comprueba que los frenos (eléctrico, de pie en guardabarros o tambor) responden con firmeza.",
+        "Si al enchufar el cargador notas que la luz permanece verde desde el segundo uno y el patinete no enciende, es probable que la batería haya entrado en descarga profunda. No intentes abrir el pack de litio ni puentearlo con cargadores de coche: llévalo a un servicio técnico para comprobar si es recuperable con carga lenta controlada o si requiere reemplazo."
+      ]
+    },
+    {
+      "id": "errores-comunes-padres-cargador",
+      "heading": "Errores habituales que arruinan la batería sin darnos cuenta",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido es pensar que dejar el cargador enchufado todo el invierno 'mantiene' la batería lista para usar. En cargadores básicos infantiles, mantener la fuente conectada meses enteros genera microciclos de goteo y calor innecesario que degradan las celdas y suponen un riesgo eléctrico innecesario en casa.",
+        "Otro fallo frecuente es cargar el patinete inmediatamente después de traerlo de un trastero frío a 4 °C. Si las celdas están heladas, espera al menos 2 horas a que el patinete alcance la temperatura ambiente del salón antes de conectar el cargador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido en 4 pasos antes de guardar el patinete",
+    "paragraphs": [
+      "1) Limpia la suciedad superficial y seca bien el puerto de carga. 2) Deja la batería de litio entre el 50% y el 60% (o al 100% si es de plomo-ácido). 3) Apaga el interruptor principal y guárdalo en un armario o estancia seca entre 10 °C y 22 °C.",
+      "4) Revisa el nivel de carga cada dos meses y, antes de volver a usarlo en primavera, realiza una carga completa y ajusta la presión de las ruedas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dejar el patinete infantil enchufado todo el invierno para que no se descargue?",
+      "answer": "No es recomendable. Dejar un cargador conectado durante meses somete a las celdas de litio a estrés de voltaje continuo al 100% y mantiene un transformador activo sin supervisión. Es mucho más seguro desconectarlo al 50–60% y revisarlo cada 60 días."
+    },
+    {
+      "question": "¿Se puede recuperar una batería de litio que lleva 6 meses muerta?",
+      "answer": "Depende de cuánto haya caído el voltaje de las celdas. Si bajó ligeramente del umbral del BMS (por ejemplo a 2,2V por celda), un taller especializado puede intentar una reactivación controlada con fuente de laboratorio; si cayó por debajo de 1,5V, la batería es irrecuperable y peligrosa de cargar."
+    },
+    {
+      "question": "¿Cuánto tarda en descargarse solo un patinete eléctrico apagado?",
+      "answer": "En condiciones normales de temperatura, una batería de litio sana pierde entre un 3% y un 8% mensual por autodescarga y consumo residual del BMS. Si se guarda al 55%, aguanta cómodamente 3 a 4 meses sin caer en zona crítica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-ninos-adolescentes",
+    "mejores-patinetes-electricos-ligeros-ciudad",
+    "por-que-no-llevar-dos-personas-patinete-electrico",
+    "legalidad-asiento-patinete-electrico-espana-dgt",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

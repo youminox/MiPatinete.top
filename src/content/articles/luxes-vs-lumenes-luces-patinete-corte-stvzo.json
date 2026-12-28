@@ -1,0 +1,215 @@
+{
+  "id": 94,
+  "slug": "luxes-vs-lumenes-luces-patinete-corte-stvzo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-protecciones-visibilidad",
+  "title": "Luxes vs Lúmenes en Luces de Patinete: Por Qué Importa el Haz StVZO",
+  "metaDescription": "Guía técnica en español sobre diferencia luxes lumenes luz patinete stvzo: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "diferencia luxes lumenes luz patinete stvzo",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre diferencia luxes lumenes luz patinete stvzo",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Óptica StVZO vs foco estándar",
+    "realRangeKm": "Alcance útil 25–45 metros",
+    "tireType": "Corte horizontal antideslumbrante",
+    "dgtStatus": "Cumple requisitos de alumbrado VMP",
+    "weightKg": "Métrica clave: Lux a 10 m"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "10 min de lectura",
+  "wordCount": 1938,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los lúmenes miden la cantidad total de luz que emite una bombilla LED en todas las direcciones, mientras que los luxes miden la intensidad real que llega a una superficie concreta (1 lux = 1 lumen por metro cuadrado). En un patinete eléctrico a 25 km/h, un foco de 1.000 lúmenes sin óptica desperdicia la mitad de la luz hacia el cielo y deslumbra a otros usuarios; una luz con corte StVZO de 40–80 lux concentra el haz sobre el asfalto con una línea superior nítida y segura.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre focos por lúmenes genéricos y ópticas con corte StVZO",
+    "headers": [
+      "Parámetro óptico",
+      "Foco genérico (por lúmenes)",
+      "Foco con corte StVZO (por luxes)",
+      "Impacto en patinete a 25 km/h"
+    ],
+    "rows": [
+      [
+        "Métrica principal",
+        "Lúmenes (lm) totales en esfera",
+        "Luxes (lx) medidos a 10 metros",
+        "El lux indica cuánta luz ves en el suelo"
+      ],
+      [
+        "Forma del haz",
+        "Cono redondo simétrico",
+        "Trapecio asimétrico con corte horizontal",
+        "StVZO evita iluminar copas de árboles"
+      ],
+      [
+        "Deslumbramiento frontal",
+        "Muy alto si no se apunta al suelo",
+        "Mínimo por encima de la línea de corte",
+        "Evita cegar a conductores y peatones"
+      ],
+      [
+        "Uniformidad en calzada",
+        "Punto caliente central y bordes oscuros",
+        "Iluminación homogénea de 5 a 35 metros",
+        "Mejor lectura de baches y alcantarillas"
+      ],
+      [
+        "Eficiencia energética",
+        "Baja (requiere baterías grandes para 1000+ lm)",
+        "Alta (40–100 lx con 2,5W–5W reales)",
+        "Mayor autonomía o menor batería auxiliar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Alumbrado Integrado DGT",
+      "bestFor": "Quienes buscan un patinete homologado con luz delantera optimizada, luz trasera de freno e intermitentes",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Faro delantero LED de 2,5 W con lente de corte optimizado antideslumbrante",
+        "Motor 400W nominales / 1000W pico (48V 10Ah / 468 Wh)",
+        "Intermitentes homologados integrados en los puños del manillar",
+        "Neumáticos 10\" Tubeless autosellantes y certificado VMP DGT"
+      ],
+      "pros": [
+        "Sistema de iluminación integrado conectado directamente a la batería de 48V",
+        "Luz delantera automática por sensor ambiental con haz bien dirigido al asfalto",
+        "Incluye intermitentes laterales y piloto trasero de alta visibilidad"
+      ],
+      "cons": [
+        "En vías interurbanas totalmente a oscuras los 2,5 W integrados se quedan justos para anticipar baches lejanos",
+        "Peso de 19 kg poco práctico para subir varios tramos de escaleras"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 4 Pro (2nd Gen) ejemplifica cómo debe integrarse la iluminación en un VMP moderno homologado según la normativa española. Su faro frontal de 2,5 W no presume de cifras absurdas de lúmenes en la caja, pero utiliza una lente fresnel y un deflector superior que proyectan el haz hacia la calzada con un alcance útil cercano a los 15–20 metros en entorno urbano. Al alimentarse de la batería principal de 468 Wh, nunca te quedarás tirado sin luz por olvidar cargar un foco USB, y la incorporación de intermitentes en los extremos del manillar aporta un plus real de seguridad nocturna en giros y rotondas.",
+      "queryES": "xiaomi electric scooter 4 pro 2nd gen amazon espana",
+      "queryUS": "xiaomi electric scooter 4 pro 2nd gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Mantenimiento Nocturno Seguro",
+      "bestFor": "Mantener la presión exacta de 45–50 PSI y evitar llantazos en baches nocturnos",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión máxima de 150 PSI con manómetro digital de precisión (±1 PSI)",
+        "Batería interna de 2.000 mAh recargable por USB-C",
+        "Luz LED de emergencia integrada para inflar en garajes o arcenes oscuros",
+        "Boquilla de conexión rápida compatible con válvulas Schrader de patinete"
+      ],
+      "pros": [
+        "Un neumático a su presión correcta absorbe mejor los baches que ves tarde de noche",
+        "Incluye linterna LED integrada muy útil para revisar válvulas y discos sin luz ambiental",
+        "Compacto y rápido: infla una rueda de 10\" en menos de 40 segundos"
+      ],
+      "cons": [
+        "No incluye extensor flexible específico para motores con válvula muy embutida",
+        "Hace ruido notable al trabajar en espacios cerrados"
+      ],
+      "analysis": "Conducir de noche multiplica el riesgo de tragarse un bache o un bordillo rebajado que una luz mediocre no te dejó ver a tiempo. Llevar la presión exacta en tus neumáticos de 8,5 o 10 pulgadas (entre 45 y 50 PSI según tu peso) es la segunda línea de defensa para no pellizcar la cámara ni doblar la llanta. El Xiaomi Portable Electric Air Compressor 2 permite ajustar la presión al PSI exacto en segundos antes de salir de casa e incorpora una luz LED frontal en la carcasa para revisar la válvula en garajes poco iluminados.",
+      "queryES": "xiaomi portable electric air compressor 2 amazon espana",
+      "queryUS": "xiaomi portable electric air compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-lumenes-y-por-que-enganan",
+      "heading": "Qué son los lúmenes y por qué engañan en focos baratos",
+      "level": 2,
+      "paragraphs": [
+        "El lumen (lm) mide el flujo luminoso total que sale de un diodo LED en todas direcciones, medido dentro de una esfera integradora de laboratorio. Es un dato útil para saber cuánta luz bruta genera una bombilla doméstica en el techo de una habitación, pero resulta muy engañoso cuando se aplica a un vehículo de movilidad personal que avanza a 25 km/h en línea recta.",
+        "Muchos focos genéricos vendidos en marketplaces anuncian cifras de 2.000, 5.000 o incluso 10.000 lúmenes imposibles con una pequeña batería 18650. Más allá de la exageración comercial, incluso un foco real de 1.000 lúmenes con reflector redondo cónico desperdicia casi la mitad de su potencia iluminando las copas de los árboles, las fachadas y los ojos de los conductores que vienen de frente, mientras crea un círculo demasiado brillante justo delante de la rueda delantera que contrae tus pupilas y te impide ver lo que hay 25 metros más allá."
+      ],
+      "bullets": [
+        "Un foco de 800 lm sin lente asimétrica suele rendir peor en carretera que uno de 300 lm bien colimado.",
+        "El exceso de luz justo delante de la rueda reduce la visión periférica y la adaptación nocturna del ojo.",
+        "Muchos focos de alta potencia sin regulación térmica caen al 40 % de brillo tras diez minutos por calor."
+      ]
+    },
+    {
+      "id": "que-miden-luxes-distancia-vmp",
+      "heading": "Qué miden los luxes y a qué distancia importan a 25 km/h",
+      "level": 2,
+      "paragraphs": [
+        "El lux (lx) mide la iluminancia: cuántos lúmenes aterrizan efectivamente sobre un metro cuadrado de superficie a una distancia determinada (1 lx = 1 lm/m²). A diferencia del lumen, el lux sí refleja lo que tus ojos ven sobre el asfalto. En homologación de alumbrado para bicicletas y VMP, los fabricantes serios miden los luxes en el punto más brillante del haz proyectado sobre una pared situada a 10 metros de distancia.",
+        "A 25 km/h recorres casi 7 metros por segundo. Sumando el tiempo de reacción humano (0,7–1,0 segundos) y la distancia de frenada en seco (3,5–4,5 metros), necesitas detectar cualquier obstáculo, cristal o alcantarilla hundida con al menos 15–20 metros de antelación. Para circular por calles con farolas tenues basta con 20–30 lux a 10 metros; para carriles bici sin iluminación pública o parques oscuros, conviene contar con un foco de 50 a 80 lux reales."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si una marca seria declara 60 lux a 10 metros, significa que el centro del haz mantiene visibilidad clara hasta los 30–35 metros por delante del patinete, suficiente para frenar con margen a 25 km/h."
+      }
+    },
+    {
+      "id": "corte-optico-stvzo-explicado",
+      "heading": "El corte óptico StVZO explicado: cómo funciona la lente asimétrica",
+      "level": 2,
+      "paragraphs": [
+        "La norma alemana StVZO (Straßenverkehrs-Zulassungs-Ordnung, apartado § 67 para vehículos ligeros) exige que el faro delantero utilice un reflector parabólico invertido o una lente óptica compleja que redirija toda la luz emitida hacia arriba y la proyecte hacia abajo, formando un haz rectangular o trapezoidal con una línea de corte horizontal superior muy nítida.",
+        "Este diseño imita exactamente el funcionamiento de las luces de cruce de un automóvil o una motocicleta. Por encima de esa línea horizontal apenas escapa luz residual (lo justo para iluminar señales reflectantes sin deslumbrar), mientras que por debajo de la línea la luz se distribuye de forma gradual: más suave en los primeros 5 metros delante de la rueda para no saturar tu vista, y más intensa entre los 10 y los 30 metros donde necesitas anticipar el trazado."
+      ]
+    },
+    {
+      "id": "altura-montaje-angulo-normativa-dgt",
+      "heading": "Altura de montaje, ángulo de inclinación y normativa DGT en España",
+      "level": 2,
+      "paragraphs": [
+        "En un patinete eléctrico, la altura del punto de montaje condiciona por completo la geometría del haz. Si colocas un foco StVZO en la parte baja del mástil o sobre el guardabarros delantero (a unos 30–40 cm del suelo), la proyección será muy rasante y cualquier bache pequeño proyectará una sombra larga que puede confundirse con un socavón profundo. Si lo montas en el manillar (a 95–110 cm del suelo), obtienes una perspectiva mucho más natural y limpia de la calzada.",
+        "En España, el Manual de Características de los VMP de la DGT exige alumbrado delantero blanco y trasero rojo, además de catadióptricos. Aunque la DGT no impone el sello StVZO alemán de forma literal en accesorios auxiliares, sí prohíbe causar deslumbramiento a otros usuarios de la vía. Ajusta tu faro de modo que la línea de corte horizontal superior apunte ligeramente hacia abajo (aproximadamente 1 grado, de forma que a 10 metros de una pared el corte quede unos 15–18 cm más bajo que la altura del foco en tu patinete)."
+      ]
+    },
+    {
+      "id": "alimentacion-bateria-vs-usb",
+      "heading": "Alimentación desde batería de 36V/48V frente a focos USB recargables",
+      "level": 2,
+      "paragraphs": [
+        "Los focos integrados de fábrica (como los de Xiaomi, Segway o NIU) consumen entre 2 W y 4 W directamente de la batería principal de 36V o 48V a través de la controladora. Su impacto en la autonomía es insignificante: encender un foco de 3 W durante una hora consume apenas 3 Wh de una batería de 468 Wh, menos del 1 % de tu rango total. Su única limitación es la potencia máxima que entrega la salida de luces de la placa base.",
+        "Si necesitas más alcance nocturno y añades un foco externo StVZO recargable por USB-C (por ejemplo de marcas como Cateye, Busch & Müller, Sigma o Knog), busca baterías internas de al menos 2.000–3.000 mAh, indicador real de carga restante y soporte de liberación rápida con goma o abrazadera rígida para que no gire con las vibraciones del asfalto. Evita conectar focos auxiliares potentes directamente al cableado interno si no dominas el voltaje y el límite de amperaje del convertidor DC-DC de tu controladora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la iluminación correcta para tu patinete eléctrico",
+    "paragraphs": [
+      "Antes de comprar un foco adicional en Amazon, evalúa tu entorno real de conducción. Si siempre circulas por calles céntricas con alumbrado público denso, la luz integrada de un patinete homologado DGT es suficiente para ser visto y cumplir la ley, siempre que lleves la inclinación bien regulada y el cristal limpio. Solo necesitarás un foco auxiliar si atraviesas carriles bici periféricos, parques o zonas industriales sin farolas.",
+      "Cuando compres una luz externa, descarta los modelos sin marca que prometen miles de lúmenes sin mostrar fotos del haz proyectado contra una pared. Prioriza ópticas certificadas StVZO o con corte antideslumbrante declarado entre 40 y 80 lux reales, carcasa de aluminio con certificación IPX4 o superior frente a lluvia y puerto USB-C para evitar cables antiguos. Combina siempre un buen haz frontal con prendas reflectantes o luz secundaria en el casco para multiplicar tu visibilidad lateral en cruces."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos luxes necesito realmente en un patinete eléctrico para ir de noche?",
+      "answer": "Para ciudad con alumbrado público bastan 20–30 lux a 10 metros (es lo que ofrecen la mayoría de faros integrados decentes). Si circulas por carriles bici oscuros o vías sin farolas a 25 km/h, lo recomendable es un foco con corte StVZO de entre 50 y 80 lux reales."
+    },
+    {
+      "question": "¿Un foco de 1.000 lúmenes ilumina más que uno de 60 lux StVZO?",
+      "answer": "Emite más luz bruta en todas direcciones, pero en el asfalto útil puede iluminar peor. Sin lente de corte, gran parte de esos lúmenes se pierden hacia arriba y deslumbran a quien viene de frente, mientras el exceso de brillo cercano cierra tu pupila y empeora la visión a media distancia."
+    },
+    {
+      "question": "¿Es legal llevar un foco auxiliar potente en el manillar del patinete en España?",
+      "answer": "Sí, siempre que sea de color blanco, esté fijado de forma estable sin parpadear de manera cegadora hacia adelante y no deslumbre al resto de conductores. Por eso un foco con corte horizontal StVZO es la opción más segura y respetuosa con la normativa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-patinete-electrico-homologados",
+    "como-conducir-patinete-adoquines-railes-pasos-cebra",
+    "tecnica-frenada-emergencia-seco-y-lluvia-patinete",
+    "como-colocar-pies-tabla-patinete-postura-frenada",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

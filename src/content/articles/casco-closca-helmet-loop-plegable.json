@@ -1,0 +1,276 @@
+{
+  "id": 174,
+  "slug": "casco-closca-helmet-loop-plegable",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cascos-protecciones-visibilidad",
+  "title": "Casco Plegable Closca Helmet Loop: Análisis para Mochila",
+  "metaDescription": "Análisis técnico de Closca Helmet Loop: materiales, compatibilidad real, pros, contras y alternativas en Amazon España y USA/Latam.",
+  "primaryKeyword": "casco closca loop plegable",
+  "secondaryKeywords": [
+    "closca helmet loop",
+    "overade plixi fit",
+    "abus hyban 2.0 led",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Closca Helmet Loop en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Closca Helmet Loop",
+    "Overade Plixi Fit",
+    "Abus Hyban 2.0 LED"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "N/A (Casco urbano)",
+    "realRangeKm": "Plegado -45% volumen",
+    "tireType": "Carcasa PC + EPS",
+    "dgtStatus": "EN1078 y CPSC",
+    "weightKg": "0.34 kg (talla M)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "10 min de lectura",
+  "wordCount": 1925,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Closca Helmet Loop es un casco urbano plegable homologado bajo normas EN1078 (Europa) y CPSC (Estados Unidos) que reduce su volumen vertical en un 45% en menos de un segundo. Gracias a sus tres anillos concéntricos de policarbonato y espuma EPS, cabe plano en cualquier mochila de 15 litros o maletín de portátil sin sacrificar absorción de impactos, siendo la opción más práctica para quienes combinan patinete eléctrico con metro, autobús u oficina.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Closca Helmet Loop frente a rivales urbanos",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Homologación",
+      "Peso (M)",
+      "Volumen plegado / Tamaño",
+      "Luz trasera"
+    ],
+    "rows": [
+      [
+        "Closca Helmet Loop",
+        "Plegable 3 anillos",
+        "EN1078 + CPSC",
+        "340 g",
+        "-45% altura (plano)",
+        "No (reflectante)"
+      ],
+      [
+        "Overade Plixi Fit",
+        "Plegable articulado",
+        "EN1078 + CPSC",
+        "440 g",
+        "-66% volumen (compacto)",
+        "No (accesorio aparte)"
+      ],
+      [
+        "Abus Hyban 2.0 LED",
+        "Rígido urbano ABS",
+        "EN1078",
+        "400 g",
+        "No plegable",
+        "Sí (LED 180° integrado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Closca Helmet Loop",
+      "badge": "Mejor para Mochila",
+      "bestFor": "Usuarios intermodales que guardan el casco en mochila o bolso al bajar del patinete",
+      "priceRange": "59–79 € / $65–$85",
+      "keySpecs": [
+        "Reducción del 45% de volumen al plegarse",
+        "Homologación doble EN1078 y CPSC",
+        "Peso ligero de 340 g en talla M",
+        "Sistema de ventilación oculta Air Flow"
+      ],
+      "pros": [
+        "Se pliega en un gesto presionando la corona y queda totalmente plano para fundas de portátil",
+        "Peso muy contenido de 340 g que evita fatiga cervical en trayectos diarios",
+        "Estética minimalista mate que no parece equipamiento deportivo aparatoso"
+      ],
+      "cons": [
+        "Carece de luz LED trasera integrada para conducción nocturna",
+        "Su ventilación es discreta y en días de más de 30 °C retiene algo de calor"
+      ],
+      "analysis": "El Closca Helmet Loop resuelve el mayor freno psicológico para llevar casco en patinete eléctrico: qué hacer con él cuando llegas a clase, a la oficina o entras en una cafetería. Su arquitectura patentada de tres anillos móviles permite que, al aplicar presión vertical desde la parte superior, los segmentos encajen telescópicamente reduciendo su altura de unos 16 cm a menos de 9 cm. En uso real, la carcasa exterior de policarbonato unida al núcleo de poliestireno expandido (EPS) mantiene una rigidez estructural impecable una vez colocado en la cabeza; de hecho, por pura geometría craneal, es físicamente imposible que los anillos se plieguen mientras lo llevas puesto. El ajuste occipital mediante banda elástica trasera ofrece un calce rápido sin ruletas voluminosas que estorben al guardarlo, aunque quienes tengan cabeza estrecha deben revisar bien las tallas M (56-59 cm) y L (60-63 cm). Es un casco pensado para velocidad urbana legal de hasta 25 km/h en VMP y bicicleta.",
+      "queryES": "Closca Helmet Loop casco plegable amazon espana",
+      "queryUS": "Closca Helmet Loop foldable helmet"
+    },
+    {
+      "name": "Overade Plixi Fit",
+      "badge": "Máxima Compacidad",
+      "bestFor": "Quienes necesitan meter el casco en bolsos pequeños o mochilas muy justas",
+      "priceRange": "95–119 € / $105–$129",
+      "keySpecs": [
+        "Reduce su volumen hasta un tercio (66%)",
+        "14 aberturas de ventilación",
+        "Peso de 440 g en talla S/M",
+        "Certificación EN1078 y CPSC"
+      ],
+      "pros": [
+        "Se pliega tanto a lo ancho como a lo alto formando un bloque muy pequeño",
+        "Buena ventilación en verano gracias a sus 14 canales de aire",
+        "Sistema de ajuste occipital regulable más preciso que una banda elástica"
+      ],
+      "cons": [
+        "Pesa 100 gramos más que el Closca Loop y tiene más piezas móviles",
+        "Precio notablemente superior sin incluir luz trasera de serie"
+      ],
+      "analysis": "El Overade Plixi Fit es el rival directo del Closca Helmet Loop cuando el espacio en la mochila manda. En lugar de anillos concéntricos planos, utiliza un sistema de bisagras laterales y segmentos articulados que reducen su volumen total en dos tercios. Esto le permite entrar en mochilas tipo bandolera donde un casco plano como el Closca podría resultar demasiado ancho de diámetro. A cambio, el proceso de desplegado requiere unos segundos más y su peso sube hasta los 440 gramos. En ventilación supera al Closca gracias a sus 14 entradas de aire abiertas, lo que se agradece en ciudades cálidas o en rutas de más de 20 minutos en patinete eléctrico.",
+      "queryES": "Overade Plixi Fit casco plegable amazon espana",
+      "queryUS": "Overade Plixi Fit folding bike helmet"
+    },
+    {
+      "name": "Abus Hyban 2.0 LED",
+      "badge": "Máxima Visibilidad Nocturna",
+      "bestFor": "Conductores de patinete que circulan de noche o con lluvia y dejan el casco atado o en taquilla",
+      "priceRange": "65–89 € / $75–$99",
+      "keySpecs": [
+        "Carcasa rígida de ABS de alta resistencia",
+        "Luz LED trasera recargable visible a 180°",
+        "Visera integrada y red anti-insectos",
+        "Peso de 400 g (talla M)"
+      ],
+      "pros": [
+        "Luz LED trasera elevada muy visible para conductores de coche",
+        "Carcasa rígida ABS extremadamente resistente a golpes cotidianos",
+        "Ajuste micrométrico Zoom Ace Urban con espacio para coleta"
+      ],
+      "cons": [
+        "No se pliega, por lo que ocupa mucho espacio fuera de uso",
+        "Algo más caluroso que un casco deportivo ligero"
+      ],
+      "analysis": "Si no necesitas meter el casco dentro de una mochila de oficina cada día, el Abus Hyban 2.0 LED ofrece un nivel superior de seguridad activa y pasiva por un precio similar al del Closca Helmet Loop. Su carcasa de ABS duro resiste mucho mejor los pequeños roces diarios al apoyarlo o atarlo al candado del patinete, y su gran baza en VMP es la luz LED trasera colocada en posición alta, justo a la altura de la vista de los automovilistas, algo clave cuando los pilotos traseros del patinete quedan muy cerca del asfalto.",
+      "queryES": "Abus Hyban 2.0 LED casco urbano amazon espana",
+      "queryUS": "Abus Hyban 2.0 LED urban helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-plegado-closca",
+      "heading": "Cómo funciona el sistema de plegado de tres anillos del Closca Loop",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de otros cascos plegables que emplean bisagras metálicas o pasadores complejos, el Closca Helmet Loop basa su diseño en tres anillos concéntricos independientes conectados mediante guías internas flexibles. Cuando presionas la parte superior con la palma de la mano sobre una mesa o contra tu propio pecho, los anillos deslizan uno dentro del otro de forma uniforme.",
+        "Esta transición reduce la altura total del casco en un 45%, transformando una semiesfera voluminosa en una pieza casi plana de unos 8,5 centímetros de grosor. Gracias a esa geometría, puedes deslizarlo en el compartimento principal de una mochila urbana junto al ordenador portátil de 14 o 15 pulgadas sin deformar las cremalleras."
+      ],
+      "bullets": [
+        "Tiempo real de plegado y desplegado: menos de 2 segundos con una sola mano.",
+        "Diámetro exterior mantenido: ocupa plano como un plato hondo, ideal para mochilas anchas.",
+        "Bloqueo natural al usarlo: la propia forma de la cabeza impide el colapso de los anillos."
+      ],
+      "callout": {
+        "label": "Dato de seguridad",
+        "text": "Aunque los anillos se muevan al plegarlo, la absorción de impacto recae en el poliestireno expandido (EPS) de alta densidad y la carcasa externa de policarbonato, cumpliendo íntegramente las pruebas de choque EN1078 y CPSC."
+      }
+    },
+    {
+      "id": "materiales-comodidad-ajuste",
+      "heading": "Materiales, peso y comodidad en trayectos diarios en patinete",
+      "level": 2,
+      "paragraphs": [
+        "Con 340 gramos en talla M y unos 375 gramos en talla L, el Closca Helmet Loop resulta sorprendentemente liviano para ser un casco articulado. En patinete eléctrico, donde la postura es erguida y las vibraciones del asfalto se transmiten a través del mástil hasta los hombros, llevar un casco ligero marca la diferencia frente a modelos de ABS de casi medio kilo.",
+        "Las almohadillas interiores son extraíbles y lavables a mano con agua fría, un detalle imprescindible si usas el patinete todo el año y acumulas sudor. El cierre de barbilla utiliza hebilla estándar de liberación rápida con protector textil acolchado para evitar pellizcos, mientras que el ajuste trasero prescinde de rueda dentada a favor de una banda elástica tensada que se adapta automáticamente a la nuca."
+      ],
+      "bullets": [
+        "Talla M: recomendada para perímetros craneales de 56 a 59 cm.",
+        "Talla L: pensada para cabezas de 60 a 63 cm.",
+        "Sin visera frontal rígida: estética limpia, aunque requiere gafas de sol al atardecer."
+      ]
+    },
+    {
+      "id": "ventilacion-visibilidad-urbana",
+      "heading": "Ventilación Air Flow y visibilidad nocturna real",
+      "level": 2,
+      "paragraphs": [
+        "Para mantener una estética urbana discreta sin grandes agujeros visibles en la corona, Closca oculta las tomas de aire entre las ranuras que separan los tres anillos móviles. Este sistema Air Flow genera una corriente suficiente en primavera, otoño e invierno a velocidades de 20 a 25 km/h.",
+        "Sin embargo, en pleno julio o agosto en ciudades muy cálidas, notarás que ventila menos que un casco abierto tradicional. Por otro lado, la versión Loop incorpora un detalle reflectante trasero discreto en la cinta de ajuste, pero no incluye luz LED activa. Si circulas habitualmente de noche por calzadas compartidas con coches, conviene acoplar una pequeña luz USB de pinza en la mochila o en la parte trasera de la chaqueta."
+      ],
+      "table": {
+        "caption": "Dimensiones aproximadas y compatibilidad con mochilas estándar",
+        "headers": [
+          "Talla Closca Loop",
+          "Perímetro cabeza",
+          "Grosor abierto",
+          "Grosor plegado",
+          "Mochila mínima recomendada"
+        ],
+        "rows": [
+          [
+            "M",
+            "56–59 cm",
+            "16 cm",
+            "8.5 cm",
+            "14–15 litros (ancha)"
+          ],
+          [
+            "L",
+            "60–63 cm",
+            "16.5 cm",
+            "9 cm",
+            "18–20 litros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "normativa-dgt-seguridad-vmp",
+      "heading": "Homologación EN1078 y validez para la normativa VMP",
+      "level": 2,
+      "paragraphs": [
+        "En España y gran parte de Europa, la normativa para Vehículos de Movilidad Personal exige cascos homologados que cumplan los estándares de seguridad para circulación urbana en bicicleta o VMP. El Closca Helmet Loop cuenta con doble certificación: la europea EN1078 y la estadounidense CPSC, además de pruebas específicas de impacto tras múltiples ciclos de plegado.",
+        "Esto significa que es completamente válido ante controles municipales o exigencias de seguro de responsabilidad civil en patinete eléctrico. Como con cualquier casco fabricado con núcleo EPS, tras sufrir una caída fuerte contra el pavimento debes sustituirlo incluso si la carcasa exterior parece intacta, ya que la espuma interna habrá absorbido la energía deformándose."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Mide tu cabeza con una cinta métrica 2 cm por encima de las cejas antes de pedir la talla. Si estás justo en 59 cm y usas gorro fino en invierno, elige la talla L."
+      }
+    },
+    {
+      "id": "para-quien-merece-la-pena",
+      "heading": "Veredicto: para quién merece la pena el Closca Helmet Loop",
+      "level": 2,
+      "paragraphs": [
+        "El Closca Helmet Loop es la compra más lógica si haces desplazamientos mixtos: patinete hasta la estación, tren o metro, y caminata final hasta el trabajo o la universidad. Guardar el casco en la mochila en dos segundos evita llevarlo colgando del manillar o golpeando tu brazo durante todo el día.",
+        "En cambio, si buscas máxima ventilación para verano extremo, si necesitas luz LED integrada de serie para volver tarde por vías poco iluminadas o si dispones de un baúl o taquilla fija donde dejar un casco rígido, alternativas como el Abus Hyban 2.0 LED o el Overade Plixi Fit encajarán mejor con tu rutina."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar un casco plegable para patinete eléctrico",
+    "paragraphs": [
+      "Antes de decidirte por un casco plegable, comprueba las dimensiones reales de tu mochila habitual. Un modelo plano como el Closca Helmet Loop reduce la altura casi a la mitad, pero mantiene su anchura total de unos 22-24 cm; asegúrate de que tu bolsa tiene al menos 25 cm de ancho interior para que entre sin forzar las costuras.",
+      "Verifica también la postura de conducción y la compatibilidad con gafas graduadas o de sol. Al carecer de visera frontal fija, el Closca permite llevar cualquier gafa deportiva o urbana sin choques con el borde superior, y su peso de 340 gramos reduce la tensión en el cuello cuando giras la cabeza para comprobar el ángulo muerto antes de cambiar de carril."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Closca Helmet Loop cumple con la normativa obligatoria de casco para patinete eléctrico?",
+      "answer": "Sí. Cuenta con la homologación europea EN1078 y la certificación estadounidense CPSC, que son los estándares exigidos en España y Europa para cascos homologados de bicicleta y vehículos de movilidad personal (VMP) de hasta 25 km/h."
+    },
+    {
+      "question": "¿Se puede plegar por accidente mientras lo llevo puesto?",
+      "answer": "No. Para plegarse, los tres anillos necesitan desplazarse hacia el interior ocupando el espacio hueco central. Cuando llevas el casco puesto, tu propia cabeza ocupa ese volumen interior e impide mecánicamente que los anillos bajen."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el Closca Helmet Loop y el Closca Helmet clásico?",
+      "answer": "El Closca Helmet Loop es la versión optimizada y más accesible, con carcasa mate ligera, ajuste trasero elástico simplificado y un peso ligeramente menor, mientras que el modelo clásico suele incluir visera desmontable o acabados premium intercambiables."
+    },
+    {
+      "question": "¿Cómo se limpia el interior del Closca Helmet Loop?",
+      "answer": "Las almohadillas interiores están fijadas mediante velcro y se pueden retirar por completo para lavarlas a mano con agua tibia y jabón neutro. La carcasa exterior se limpia simplemente con un paño húmedo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-patinete-electrico-homologados",
+    "casco-livall-bh51m-neo",
+    "errores-principiantes-conduccion-urbana-patinete",
+    "mantenimiento-limpieza-almohadillas-casco-led",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": 264,
+  "slug": "navee-n65-st3-pro",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Navee N65i, GT3 y ST3 Pro: Análisis de la Gama Performance",
+  "metaDescription": "Análisis técnico de Navee ST3 Pro: autonomía real Wh, motor en cuestas, pros, contras y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "navee n65 gt3 st3 pro",
+  "secondaryKeywords": [
+    "navee st3 pro",
+    "navee s65",
+    "xiaomi electric scooter 5 max",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Análisis profundo del modelo exacto Navee ST3 Pro en Amazon con ficha técnica, pruebas y rivales",
+  "amazonBrandsModels": [
+    "Navee ST3 Pro",
+    "Navee S65",
+    "Xiaomi Electric Scooter 5 Max"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "600W / 1350W pico",
+    "realRangeKm": "48–56 km reales",
+    "tireType": "10\" Tubeless autosellante",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "24.8 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "10 min de lectura",
+  "wordCount": 1939,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Navee ST3 Pro lidera la gama performance de la marca frente a los N65i y GT3 gracias a su motor de 600W nominales (1350W pico), arquitectura de 48V con 597 Wh útiles y doble suspensión de brazo basculante con elastómero Damping Arm. Supera rampas del 24% sin desfallecer y ofrece entre 48 y 56 km reales con piloto de 78 kg, posicionándose como alternativa directa al Segway G2 y al Xiaomi 5 Max.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Navee ST3 Pro frente a Navee S65 y Xiaomi Electric Scooter 5 Max",
+    "headers": [
+      "Especificación",
+      "Navee ST3 Pro",
+      "Navee S65",
+      "Xiaomi Electric Scooter 5 Max"
+    ],
+    "rows": [
+      [
+        "Potencia nominal / pico",
+        "600W / 1350W",
+        "500W / 1000W",
+        "400W / 1000W"
+      ],
+      [
+        "Batería y arquitectura",
+        "48V 12.4Ah (597 Wh)",
+        "48V 12.75Ah (612 Wh)",
+        "48V 10.2Ah (477 Wh)"
+      ],
+      [
+        "Autonomía real estimada",
+        "48–56 km (25 km/h)",
+        "45–52 km (25 km/h)",
+        "38–45 km (25 km/h)"
+      ],
+      [
+        "Suspensión",
+        "Doble brazo Damping Arm",
+        "Doble brazo con muelle",
+        "Hidráulica del. / doble muelle tras."
+      ],
+      [
+        "Sistema de frenos",
+        "Tambor del. + disco tras. + E-ABS",
+        "Tambor del. + disco tras. + E-ABS",
+        "Tambor del. + E-ABS trasero"
+      ],
+      [
+        "Neumáticos",
+        "10\" Tubeless con gel",
+        "10\" Tubeless con gel",
+        "10\" Tubeless"
+      ],
+      [
+        "Peso total",
+        "24.8 kg",
+        "24.3 kg",
+        "22.3 kg"
+      ],
+      [
+        "Homologación DGT",
+        "Sí (con placa de marcaje)",
+        "Sí (con placa de marcaje)",
+        "Sí (con placa de marcaje)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Navee ST3 Pro",
+      "badge": "Mejor Rendimiento Global",
+      "bestFor": "Usuarios de hasta 120 kg con cuestas pronunciadas y asfalto irregular",
+      "priceRange": "699–799 € / $749–$849",
+      "keySpecs": [
+        "597 Wh (48V 12.4Ah) celdas 21700",
+        "600W nominal / 1350W pico trasero",
+        "Suspensión Damping Arm delante y detrás",
+        "TCS control de tracción + Apple Find My",
+        "Homologado DGT 25 km/h"
+      ],
+      "pros": [
+        "Empuje muy contundente en pendientes del 20–24% gracias a sus 1350W pico",
+        "Doble freno mecánico (tambor delantero y disco trasero) más E-ABS progresivo",
+        "Control de tracción TCS efectivo sobre pintura vial mojada o adoquín"
+      ],
+      "cons": [
+        "Peso cercano a los 25 kg que dificulta subir escaleras sin ascensor",
+        "El cargador incluido de 2A tarda algo más de 6 horas en completar el ciclo 0–100%"
+      ],
+      "analysis": "El Navee ST3 Pro refina la base mecánica del S65 y deja muy atrás al N65i en entrega de par y estabilidad a alta velocidad. Su chasis de acero automotriz combinado con aluminio 6061 en la plataforma absorbe torsiones laterales sin holguras en el mástil. Al instalar un motor trasero de 600W nominales alimentado a 48V, la controladora gestiona picos de hasta 28 amperios sin recortar potencia por temperatura en subidas largas de 1.5 km. Frente al GT3, que monta un tren delantero más sencillo y batería de menor capacidad, el ST3 Pro justifica la diferencia por su doble brazo basculante con elastómeros, el triple sistema de frenado y los neumáticos tubeless de 10 pulgadas con capa interior autosellante. Si buscas un patinete urbano robusto para trayectos diarios de 15 a 25 km con baches, bordillos rebajados y desniveles exigentes, es una de las plataformas más equilibradas de su rango.",
+      "queryES": "Navee ST3 Pro patinete electrico amazon espana",
+      "queryUS": "Navee ST3 Pro electric scooter"
+    },
+    {
+      "name": "Navee S65",
+      "badge": "Alternativa Clásica Robusta",
+      "bestFor": "Quienes buscan máxima capacidad de batería (612 Wh) con estética más discreta",
+      "priceRange": "649–729 € / $699–$799",
+      "keySpecs": [
+        "612 Wh (48V 12.75Ah)",
+        "500W nominal / 1000W pico",
+        "Ruedas 10\" Tubeless autosellantes",
+        "Resistencia al agua IPX5",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Batería de 612 Wh ligeramente superior en vatios-hora totales",
+        "Motor con reductora planetaria que entrega muy buen par a baja velocidad",
+        "Plataforma ancha y cómoda para calzado grande"
+      ],
+      "cons": [
+        "El motor con engranajes genera un zumbido mecánico más audible que el ST3 Pro",
+        "Menor potencia pico (1000W frente a 1350W) en recuperaciones a 20–25 km/h"
+      ],
+      "analysis": "El Navee S65 fue el precursor directo de la serie performance y sigue vendiéndose a precios muy competitivos en Amazon. Su principal baza frente al ST3 Pro reside en su motor trasero con reductora interna de 500W nominales, que multiplica el torque al arrancar en rampas de garaje desde parado. Sin embargo, esa misma reductora añade un sonido característico al rodar y limita la punta en zonas privadas frente a un motor direct-drive puro. Su pack de 48V y 12.75Ah (612 Wh) entrega entre 45 y 52 km reales a 25 km/h constantes, manteniendo una suspensión por brazo basculante cómoda aunque algo más seca en extensión que la del ST3 Pro.",
+      "queryES": "Navee S65 patinete electrico amazon espana",
+      "queryUS": "Navee S65 electric scooter"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 5 Max",
+      "badge": "Rival Directo en Comodidad",
+      "bestFor": "Conductores que priorizan ligereza relativa y horquilla hidráulica delantera",
+      "priceRange": "599–649 € / $649–$699",
+      "keySpecs": [
+        "477 Wh (48V 10.2Ah)",
+        "400W nominal / 1000W pico",
+        "Horquilla hidráulica delantera + doble muelle trasero",
+        "Peso contenido de 22.3 kg",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "2.5 kg más ligero que el ST3 Pro, más manejable al plegar y meter en el maletero",
+        "Ecosistema Mi Home muy pulido y recambios universales",
+        "Iluminación ambiental y luz automática bien calibrada"
+      ],
+      "cons": [
+        "Batería de 477 Wh claramente inferior para rutas largas sin recargar",
+        "Solo monta tambor delantero y E-ABS trasero, sin disco mecánico atrás"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 5 Max compite directamente en precio con la gama alta de Navee —fabricante que de hecho colabora industrialmente con el ecosistema Xiaomi—, pero apuesta por una filosofía algo más urbana y ligera. Con 22.3 kg y horquilla hidráulica delantera, filtra mejor las juntas de dilatación pequeñas, aunque su batería de 477 Wh recorta la autonomía real en unos 10 km respecto al Navee ST3 Pro. Es mejor opción si necesitas cargarlo a pulso un tramo de escaleras cada día y tus recorridos no superan los 30 km semanales entre cargas.",
+      "queryES": "Xiaomi Electric Scooter 5 Max amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 5 Max"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-n65i-gt3-st3-pro",
+      "heading": "Diferencias reales entre Navee N65i, GT3 y ST3 Pro",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del catálogo de Navee es habitual confundir tres nomenclaturas que comparten filosofía de diseño pero responden a segmentos distintos. El Navee N65i representa la evolución urbana sin suspensión activa: mantiene neumáticos anchos de 10.5 pulgadas, motor de 450W nominales (1000W pico) y sistema de doble plegado de la plataforma que reduce su anchura al guardarlo en casa. Es un modelo pensado para asfalto en buen estado donde prima la compacidad.",
+        "Por encima aparece el Navee GT3 (y su variante GT3 Pro/Max según mercado), que introduce suspensión delantera de horquilla telescópica y amortiguación trasera de elastómero en un chasis más estilizado de unos 21 kg. Sin embargo, el salto verdaderamente notable en ingeniería llega con el Navee ST3 Pro: adopta la arquitectura de doble brazo basculante Damping Arm en ambos ejes, eleva el motor hasta 1350W pico y monta un pack de 597 Wh a 48V capaz de sostener velocidades crucero estables incluso con viento en contra."
+      ],
+      "bullets": [
+        "Navee N65i: sin suspensión mecánica, ruedas 10.5\" con cámara, enfoque urbano compacto (~22.8 kg).",
+        "Navee GT3: suspensión delantera estándar y trasera compacta, motor 1000W pico, ideal para ciudad media.",
+        "Navee ST3 Pro: doble brazo basculante Damping Arm, 1350W pico, TCS, Apple Find My y doble freno mecánico."
+      ]
+    },
+    {
+      "id": "motor-cuestas-48v",
+      "heading": "Rendimiento del motor de 600W y comportamiento en cuestas",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja de trabajar con una arquitectura de 48V en lugar de 36V se aprecia en el amperaje necesario para entregar potencia. Para alcanzar 1350W pico a 48V nominales (unos 52V con carga alta), la controladora demanda alrededor de 26–28 amperios, reduciendo el calentamiento en bobinados y MOSFET respecto a un sistema de 36V sometido al mismo esfuerzo. En pruebas reales con un conductor de 80 kg, el ST3 Pro mantiene los 25 km/h legales en pendientes del 10% y corona rampas del 18–20% por encima de los 16 km/h.",
+        "Además, Navee integra control de tracción TCS desconectable desde la aplicación móvil. En arranques sobre pasos de cebra húmedos o tapas de alcantarilla, la electrónica detecta el deslizamiento repentino de la rueda trasera y modula el par en milisegundos para evitar latigazos de la zaga."
+      ],
+      "callout": {
+        "label": "Dato de ingeniería",
+        "text": "En cuestas prolongadas de más de 1 km, evita circular con menos del 25% de batería si pesas más de 90 kg: la caída de voltaje (voltage sag) bajo carga intensa puede activar el corte preventivo del BMS por debajo de los 41V."
+      }
+    },
+    {
+      "id": "bateria-autonomia-real-wh",
+      "heading": "Batería de 597 Wh y autonomía real medida",
+      "level": 2,
+      "paragraphs": [
+        "Navee declara hasta 75 km de autonomía bajo condiciones ideales de laboratorio (conductor de 75 kg, 15 km/h en llano sin paradas y 25 °C). En uso real en ciudad europea, circulando en modo Sport a 25 km/h con semáforos y repechos habituales, el consumo medio de un patinete de 25 kg se sitúa entre 10.5 y 12.2 Wh/km.",
+        "Dividiendo los 597 Wh útiles del ST3 Pro entre ese consumo real obtenemos una horquilla muy fiable de 48 a 56 km por carga completa. Si el peso total con mochila supera los 95 kg o el trayecto incluye desniveles fuertes, conviene calcular unos 40–44 km reales antes de entrar en el modo de reserva automática."
+      ],
+      "table": {
+        "caption": "Autonomía real estimada del Navee ST3 Pro según peso y modo de conducción",
+        "headers": [
+          "Perfil de uso (25 °C)",
+          "Consumo medio",
+          "Autonomía real esperada"
+        ],
+        "rows": [
+          [
+            "Piloto 70 kg, modo Drive (20 km/h), llano",
+            "9.5 Wh/km",
+            "58–62 km"
+          ],
+          [
+            "Piloto 78 kg, modo Sport (25 km/h), urbano mixto",
+            "11.2 Wh/km",
+            "48–53 km"
+          ],
+          [
+            "Piloto 95 kg, modo Sport (25 km/h), cuestas frecuentes",
+            "14.0 Wh/km",
+            "39–43 km"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "chasis-frenos-suspension",
+      "heading": "Chasis, suspensión Damping Arm, frenos y neumáticos",
+      "level": 2,
+      "paragraphs": [
+        "El conjunto rodante del ST3 Pro está claramente dimensionado para absorber castigo diario. Sus neumáticos de 10 pulgadas sin cámara (tubeless) incorporan una capa interna de gel autosellante capaz de taponar pinchazos de hasta 3–4 mm producidos por clavos o cristales finos, siempre que se mantenga la presión correcta entre 45 y 50 PSI (3.1–3.4 bar).",
+        "En frenada, combinar un freno de tambor delantero sellado contra polvo y agua con un disco mecánico trasero y E-ABS regenerativo ofrece un tacto mucho más progresivo y resistente a la fatiga que los sistemas de freno único. El tambor delantero requiere apenas mantenimiento durante miles de kilómetros, mientras que el disco trasero aporta mordida extra en descensos pronunciados."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena el Navee ST3 Pro",
+      "level": 2,
+      "paragraphs": [
+        "El Navee ST3 Pro es una compra acertada si realizas desplazamientos diarios de entre 10 y 30 km por recorridos con asfalto roto, adoquines o pendientes exigentes, y guardas el patinete en garaje, trastero o vivienda con ascensor amplio. Su estabilidad direccional a 25 km/h transmite la seguridad de un vehículo de mayor porte.",
+        "Por el contrario, no es el patinete adecuado si debes subir dos pisos por escaleras estrechas cada tarde o combinarlo diariamente con trenes de cercanías abarrotados: sus 24.8 kg y el volumen del manillar ancho con intermitentes integrados penalizan la portabilidad multimodal frente a opciones de 15–17 kg."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre la gama Navee y sus rivales directos",
+    "paragraphs": [
+      "Antes de decidirte por el Navee ST3 Pro, el S65 o el Xiaomi 5 Max, mide dos variables críticas de tu rutina: el desnivel máximo de tu ruta y si tendrás que levantar el patinete a pulso. Si tu trayecto supera el 12% de pendiente o pesas más de 85 kg, prioriza siempre sistemas de 48V con al menos 1200W pico para evitar caídas de velocidad a mitad de cuesta.",
+      "Verifica también en la ficha del vendedor de Amazon España que la versión incluye la placa de marcaje VMP homologada por la DGT y el certificado de circulación correspondiente, ya que existen unidades de importación paralela sin limitación o sin registro oficial que no cumplen la normativa vigente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Navee ST3 Pro está homologado por la DGT en España?",
+      "answer": "Sí, las unidades distribuidas oficialmente para España cuentan con certificado VMP de la DGT, limitación electrónica a 25 km/h, doble freno independiente, catadióptricos y placa de marcaje metálica remachada en el chasis."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el Navee N65i y el ST3 Pro?",
+      "answer": "El N65i carece de suspensión mecánica y monta un motor de 1000W pico con sistema de plataforma plegable pensado para ahorrar espacio en casa. El ST3 Pro añade doble suspensión basculante, 1350W pico, freno de disco trasero y control de tracción TCS."
+    },
+    {
+      "question": "¿Se puede usar bajo lluvia ligera el Navee ST3 Pro?",
+      "answer": "Cuenta con certificación IPX5 frente a salpicaduras y lluvia ligera, además de control de tracción TCS para evitar patinazos. Aun así, no debe sumergirse en charcos profundos que superen el eje de las ruedas ni lavarse con agua a presión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

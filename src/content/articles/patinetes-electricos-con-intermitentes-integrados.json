@@ -1,0 +1,261 @@
+{
+  "id": 233,
+  "slug": "patinetes-electricos-con-intermitentes-integrados",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Mejores Patinetes Eléctricos con Intermitentes Integrados",
+  "metaDescription": "Ranking de patinetes electricos con intermitentes: comparamos Segway Ninebot F2 Pro E y Xiaomi Electric Scooter 5 Pro y más modelos reales en Amazon.",
+  "primaryKeyword": "patinetes electricos con intermitentes",
+  "secondaryKeywords": [
+    "segway ninebot f2 pro e",
+    "xiaomi electric scooter 5 pro",
+    "segway ninebot max g2 e",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa comercial por subcategoría específica: patinetes electricos con intermitentes en Amazon",
+  "amazonBrandsModels": [
+    "Segway Ninebot F2 Pro E",
+    "Xiaomi Electric Scooter 5 Pro",
+    "Segway Ninebot MAX G2 E",
+    "SmartGyro Speedway"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W–500W / 900W–1000W pico",
+    "realRangeKm": "38–55 km reales",
+    "tireType": "10\" Tubeless con gel",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "18.5–24.3 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1646,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores patinetes eléctricos con intermitentes integrados de serie resuelven el peligro de soltar una mano del manillar para señalizar giros. En 2026–2027 destacan el Segway Ninebot F2 Pro E por su equilibrio entre peso (18,5 kg), suspensión delantera y control de tracción TCS; el Segway Ninebot MAX G2 E para máxima autonomía y doble suspensión; el Xiaomi Electric Scooter 5 Pro por su batería de 477 Wh; y el SmartGyro Speedway para quien busca base ancha y doble amortiguación.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores patinetes eléctricos con intermitentes integrados",
+    "headers": [
+      "Modelo",
+      "Motor (Nominal / Pico)",
+      "Batería (Wh)",
+      "Ubicación intermitentes",
+      "Suspensión",
+      "Peso / DGT"
+    ],
+    "rows": [
+      [
+        "Segway Ninebot F2 Pro E",
+        "450W / 900W",
+        "460 Wh (36V)",
+        "Extremos del manillar",
+        "Delantera de muelle (35 mm)",
+        "18,5 kg · DGT"
+      ],
+      [
+        "Xiaomi Electric Scooter 5 Pro",
+        "400W / 1000W",
+        "477 Wh (48V)",
+        "Extremos del manillar",
+        "Doble (delantera + trasera)",
+        "22,4 kg · DGT"
+      ],
+      [
+        "Segway Ninebot MAX G2 E",
+        "450W / 900W",
+        "551 Wh (36V)",
+        "Extremos del manillar",
+        "Hidráulica del. + doble tras.",
+        "24,3 kg · DGT"
+      ],
+      [
+        "SmartGyro Speedway",
+        "500W / 800W+",
+        "624 Wh (48V 13Ah)",
+        "Laterales del deck / base",
+        "Doble delantera y trasera",
+        "22,0 kg · DGT"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Segway Ninebot F2 Pro E",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Uso urbano diario buscando manillar ancho, intermitentes visibles y peso contenido",
+      "priceRange": "549–629 € / $599–$679",
+      "keySpecs": [
+        "Motor 450W nominal / 900W pico",
+        "Batería 460 Wh (hasta 55 km teóricos / 38–42 km reales)",
+        "Intermitentes certificados en los puños con aviso acústico",
+        "Suspensión delantera de muelle + Apple Find My + TCS"
+      ],
+      "pros": [
+        "Intermitentes situados a la altura de las manos, visibles desde delante y detrás",
+        "Mantiene un peso razonable de 18,5 kg pese a incluir suspensión delantera",
+        "Control de tracción TCS que evita derrapes en pasos de cebra mojados"
+      ],
+      "cons": [
+        "Sin suspensión en la rueda trasera",
+        "Freno de disco mecánico delantero que requiere tensado periódico"
+      ],
+      "analysis": "El Segway Ninebot F2 Pro E acierta de lleno con la ergonomía de sus intermitentes. Al ir alojados en los extremos de un manillar ancho de 57 cm y accionarse mediante un botón basculante junto al pulgar izquierdo, puedes señalizar rotondas y cambios de carril sin comprometer el agarre. Además, el cuadro emite un ligero clic sonoro para que no olvides apagarlos tras girar. Su motor trasero de 450W nominales y 900W pico empuja con soltura en pendientes urbanas de hasta el 22%, respaldado por ruedas tubeless de 10 pulgadas con gel autorreparable y una horquilla delantera que filtra juntas de dilatación y tapas de alcantarilla.",
+      "queryES": "Segway Ninebot F2 Pro E amazon espana",
+      "queryUS": "Segway Ninebot F2 Pro electric scooter"
+    },
+    {
+      "name": "Xiaomi Electric Scooter 5 Pro",
+      "badge": "Mejor Doble Suspensión 48V",
+      "bestFor": "Recorridos sobre asfalto roto o adoquines con buena respuesta en cuesta",
+      "priceRange": "499–579 € / $549–$629",
+      "keySpecs": [
+        "Motor 400W nominal / 1000W pico a 48V",
+        "Batería 477 Wh (10,2 Ah)",
+        "Doble amortiguación delantera y trasera",
+        "Intermitentes integrados en manillar + certificación DGT"
+      ],
+      "pros": [
+        "Arquitectura de 48V con 1000W pico que mantiene velocidad en repechos largos",
+        "Doble suspensión real en ambos ejes por debajo de 600 euros",
+        "Neumáticos tubeless de 10 pulgadas y 60 mm de ancho muy estables"
+      ],
+      "cons": [
+        "Peso de 22,4 kg menos cómodo para subir escaleras a diario",
+        "Freno delantero de tambor con tacto menos progresivo que uno hidráulico"
+      ],
+      "analysis": "El Xiaomi Electric Scooter 5 Pro consolida el salto a los 48V añadiendo suspensión trasera a la horquilla delantera de doble muelle. Sus intermitentes quedan perfectamente integrados en las puntas del manillar y cumplen con la homologación europea y de la DGT, ofreciendo una visibilidad lateral clara tanto de día como de noche. Con 477 Wh de capacidad real en batería, permite cubrir entre 40 y 48 km a 25 km/h en ciudad sin caída drástica de rendimiento cuando baja del 30% de carga.",
+      "queryES": "Xiaomi Electric Scooter 5 Pro amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 5 Pro"
+    },
+    {
+      "name": "Segway Ninebot MAX G2 E",
+      "badge": "Referencia en Autonomía y Confort",
+      "bestFor": "Trayectos largos interurbanos o diarios de más de 20 km con máxima comodidad",
+      "priceRange": "699–799 € / $799–$899",
+      "keySpecs": [
+        "Batería 551 Wh (15.3 Ah 36V) con cargador interno",
+        "Motor 450W nominal / 900W pico",
+        "Horquilla hidráulica delantera + doble muelle trasero",
+        "Intermitentes de manillar, bocina eléctrica y Apple Find My"
+      ],
+      "pros": [
+        "La mejor absorción de baches de su categoría gracias a la suspensión hidráulica",
+        "Cargador integrado en el deck: solo necesitas llevar un cable fino tipo C8",
+        "Autonomía real de 48 a 55 km en modo Sport"
+      ],
+      "cons": [
+        "Peso considerable de 24,3 kg poco práctico para transporte multimodal",
+        "Chasis voluminoso para maleteros pequeños"
+      ],
+      "analysis": "Si priorizas estabilidad y autonomía por encima de la ligereza, el Segway Ninebot MAX G2 E es el estándar de referencia. Sus intermitentes de manillar destacan por su intensidad lumínica y el tacto firme de la piña de mandos, situada junto a una bocina electrónica potente. Combinado con neumáticos RideyLONG de 10 pulgadas con capa gelatinosa antipinchazos y frenado regenerativo configurable, permite rodar decenas de kilómetros con fatiga mínima en muñecas y rodillas.",
+      "queryES": "Segway Ninebot MAX G2 E amazon espana",
+      "queryUS": "Segway Ninebot MAX G2 electric scooter"
+    },
+    {
+      "name": "SmartGyro Speedway",
+      "badge": "Mejor Base Ancha y 48V",
+      "bestFor": "Conductores altos o pesados que quieren tabla amplia y 624 Wh de batería",
+      "priceRange": "599–699 € / $649–$749",
+      "keySpecs": [
+        "Batería 48V 13 Ah (624 Wh)",
+        "Motor 500W nominales brushless",
+        "Intermitentes laterales delanteros y traseros en la base",
+        "Doble freno de disco y doble suspensión"
+      ],
+      "pros": [
+        "Gran capacidad de batería (624 Wh) a precio competitivo",
+        "Tabla ancha con reposapiés trasero que mejora la postura",
+        "Certificado VMP de la DGT con placa identificativa"
+      ],
+      "cons": [
+        "Los intermitentes en la base son menos visibles entre coches que los del manillar",
+        "Acabados de tornillería y guardabarros que requieren revisión periódica"
+      ],
+      "analysis": "El SmartGyro Speedway apuesta por una plataforma más grande y musculosa que los urbanos de Xiaomi o Segway. Sus 624 Wh a 48V entregan una autonomía real muy sólida y buena tracción en cuestas, aunque conviene recordar que sus intermitentes están ubicados en los laterales del deck. Esto mejora la visibilidad lateral de noche, pero resulta menos evidente a plena luz del día que los LED situados en los puños del manillar.",
+      "queryES": "SmartGyro Speedway homologado dgt amazon espana",
+      "queryUS": "SmartGyro Speedway electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-intermitentes-en-patinete",
+      "heading": "Por qué los intermitentes integrados cambian la seguridad en ciudad",
+      "level": 2,
+      "paragraphs": [
+        "En una bicicleta resulta relativamente estable soltar una mano para indicar un giro, porque la rueda de 28 pulgadas genera efecto giroscópico y el cuadro se sujeta entre las piernas. En un patinete eléctrico con ruedas de 10 pulgadas y centro de gravedad alto, soltar el manillar a 20 km/h sobre un bache multiplica el riesgo de perder el control.",
+        "Los intermitentes integrados resuelven este dilema técnico permitiendo señalizar cambios de carril, salidas de rotonda y giros sin quitar las manos de los puños ni de las manetas de freno."
+      ],
+      "bullets": [
+        "Evitan desequilibrios al pasar por tapas de alcantarilla mientras señalizas.",
+        "Permiten mantener el dedo en la maneta de freno ante imprevistos en cruces.",
+        "Mejoran la lectura de tus maniobras por parte de coches y autobuses al anochecer."
+      ]
+    },
+    {
+      "id": "intermitentes-en-manillar-vs-deck",
+      "heading": "Intermitentes en el manillar frente a intermitentes en la base (deck)",
+      "level": 2,
+      "paragraphs": [
+        "No todos los sistemas de señalización ofrecen la misma eficacia. Los modelos como Segway F2 Pro, MAX G2 y Xiaomi 5 Pro colocan los LED ámbar en los extremos del manillar, a aproximadamente un metro de altura del suelo. Esa elevación hace que queden dentro del campo visual natural de los retrovisores de turismos y furgonetas, visibles tanto de frente como por detrás.",
+        "Por contra, los intermitentes integrados en los laterales de la plataforma o en el guardabarros trasero quedan a apenas 15–20 cm del asfalto. Aunque cumplen función estética y ayudan de noche, a plena luz del sol o cuando un coche circula pegado detrás pierden visibilidad frente a la posición elevada del manillar."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Valora que el mando de intermitentes tenga retorno cómodo o aviso acústico. Dejar el intermitente derecho encendido tras una rotonda confunde al tráfico trasero casi tanto como no llevarlo."
+      }
+    },
+    {
+      "id": "normativa-dgt-y-homologacion",
+      "heading": "Qué exige la normativa VMP de la DGT sobre intermitentes",
+      "level": 2,
+      "paragraphs": [
+        "En España, el manual técnico de características de los VMP de la DGT exige obligatoriamente alumbrado delantero blanco, trasero rojo, luz de freno diferenciada y catadióptricos, pero no impone los intermitentes como obligatorios en todos los modelos homologados (aunque sí los regula si se instalan de fábrica).",
+        "No obstante, la tendencia de los fabricantes líderes desde 2024 ha sido incorporarlos de serie en sus gamas medias y altas homologadas, cumpliendo con los requisitos de color amarillo auto y frecuencia de parpadeo estándar."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-proteccion-punos",
+      "heading": "Cuidados de los intermitentes de manillar ante caídas y accesorios",
+      "level": 2,
+      "paragraphs": [
+        "El punto más vulnerable de los intermitentes en los extremos del manillar son las caídas laterales en parado al apoyar el patinete contra una pared o bordillo. Si el patinete cae de lado, la tulipa transparente recibe el primer impacto.",
+        "Además, si vas a instalar un espejo retrovisor, recuerda que los puños con LED en las puntas bloquean el montaje de espejos bar-end de tapón interno; tendrás que usar retrovisores de abrazadera al tubo del manillar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué patinete con intermitentes elegir según tu trayecto diario",
+    "paragraphs": [
+      "Si combinas el patinete con algún tramo de escaleras o buscas agilidad pura por debajo de los 19 kg, el Segway Ninebot F2 Pro E es el modelo más equilibrado del mercado: lleva intermitentes de manillar muy visibles, suspensión delantera suficiente para ciudad y control de tracción.",
+      "Si tu prioridad es rodar muchos kilómetros sobre asfalto deteriorado y no necesitas cargar el patinete a pulso, elige entre el Xiaomi Electric Scooter 5 Pro (mejor relación precio-potencia 48V con doble suspensión) o el Segway Ninebot MAX G2 E (máxima autonomía real de 551 Wh y comodidad hidráulica)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se ven bien de día los intermitentes del Segway F2 Pro y Xiaomi 5 Pro?",
+      "answer": "Sí, ambos montan LED ámbar de alta intensidad en los extremos del manillar visibles tanto frontal como posteriormente, aunque bajo sol directo de mediodía siempre conviene acompañarlos de una conducción previsible y contacto visual en cruces."
+    },
+    {
+      "question": "¿Puedo añadir intermitentes de manillar a un patinete antiguo que no los trae?",
+      "answer": "Sí, existen puños con intermitentes inalámbricos recargables por USB y mando remoto para el manillar, así como chalecos o cascos con señalización trasera. Sin embargo, los integrados de fábrica nunca se quedan sin pila por separado porque se alimentan de la batería principal."
+    },
+    {
+      "question": "¿Se apagan solos los intermitentes tras girar en estos patinetes?",
+      "answer": "La mayoría de modelos actuales como el Segway F2 Pro y MAX G2 requieren pulsar de nuevo el botón para apagarlos (aunque emiten un pitido recordatorio), o se desconectan automáticamente tras un tiempo prolongado según versión de firmware."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

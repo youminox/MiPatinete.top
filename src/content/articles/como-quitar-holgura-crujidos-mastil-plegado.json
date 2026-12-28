@@ -1,0 +1,209 @@
+{
+  "id": 237,
+  "slug": "como-quitar-holgura-crujidos-mastil-plegado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Cómo Quitar la Holgura y los Crujidos del Mástil y Cierre de Plegado",
+  "metaDescription": "Guía técnica en español sobre como quitar holgura mastil patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "como quitar holgura mastil patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como quitar holgura mastil patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Ajuste Mecánico VMP",
+    "realRangeKm": "Elimina Juego y Ruidos",
+    "tireType": "Allen + Fijatornillos",
+    "dgtStatus": "Seguridad Estructural",
+    "weightKg": "10–15 min de taller"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1355,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar la holgura y los crujidos del mástil de un patinete eléctrico, identifica primero si el juego viene del cierre de plegado o de la dirección/manillar. Ajusta la tuerca o varilla tensora interna del pestillo de plegado girándola un cuarto de vuelta hasta que la palanca cierre firme sin forzarla, revisa los 4–6 tornillos superiores de la potencia del manillar con fijatornillos azul y lubrica los puntos de fricción metálica con grasa de litio o teflón seco (nunca en la zona de frenos).",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el síntoma de holgura o crujido en el mástil",
+    "headers": [
+      "Síntoma percibido",
+      "Origen probable",
+      "Solución mecánica",
+      "Herramienta necesaria"
+    ],
+    "rows": [
+      [
+        "El mástil cabecea adelante/atrás al frenar",
+        "Varilla tensora del cierre de plegado floja",
+        "Tensar tuerca/eje del pestillo 1/4–1/2 vuelta",
+        "Llave fija 8–10 mm o Allen"
+      ],
+      [
+        "Crujido seco metálico al acelerar",
+        "Fricción aluminio-aluminio en la bisagra",
+        "Limpiar y aplicar grasa PTFE o junta goma",
+        "Trapo, alcohol y lubricante seco"
+      ],
+      [
+        "El manillar gira o baila respecto a la rueda",
+        "Tornillos de potencia o eje de horquilla flojos",
+        "Apretar tornillos del cuello y fijatornillos",
+        "Llave Allen 3–5 mm + Loctite 243"
+      ],
+      [
+        "Golpe seco en baches desde la base",
+        "Rodamientos de dirección sin precarga",
+        "Aflojar potencia, apretar tornillo central araña",
+        "Allen larga de 5 o 6 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Cierre Reforzado de Fábrica",
+      "bestFor": "Quienes buscan un chasis moderno con mecanismo de plegado robusto y sin holguras prematuras",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Estructura de acero al carbono y aluminio reforzado",
+        "Sistema de cierre rápido con pestillo de doble bloqueo",
+        "Motor 400W / 1000W pico (48V) y batería 468 Wh",
+        "Ruedas tubeless 10\" que reducen vibraciones al mástil"
+      ],
+      "pros": [
+        "Bisagra de plegado rediseñada mucho más rígida que las primeras generaciones M365",
+        "Neumáticos anchos de 60 mm que absorben golpes antes de llegar a la dirección",
+        "Homologación DGT con intermitentes integrados"
+      ],
+      "cons": [
+        "Peso de 19 kg algo superior al de modelos básicos",
+        "Sigue requiriendo revisión periódica de los tornillos del manillar cada 500 km"
+      ],
+      "analysis": "Gran parte de las holguras crónicas de los patinetes antiguos nacían de bisagras de aluminio blando combinadas con ruedas pequeñas de 8,5 pulgadas muy infladas. Modelos actuales como el Xiaomi Electric Scooter 4 Pro (2nd Gen) resuelven este punto crítico con una articulación reforzada y neumáticos tubeless de 10 pulgadas que filtran las vibraciones antes de que fatiguen el cierre del mástil.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Prevención de Vibraciones",
+      "bestFor": "Ajustar la presión exacta para que los impactos no castiguen el mástil",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Manómetro digital de alta precisión",
+        "Rango 3–150 PSI con parada automática",
+        "Batería interna recargable USB-C",
+        "Boquilla rápida sin pérdida de aire"
+      ],
+      "pros": [
+        "Evita sobreinflar las ruedas (que transmite golpes secos al cierre de plegado)",
+        "Portátil y muy rápido de usar",
+        "Compatible con válvulas de patinete y bicicleta"
+      ],
+      "cons": [
+        "Algo ruidoso en interiores",
+        "Sin estuche rígido incluido"
+      ],
+      "analysis": "Llevar las ruedas hinchadas a 65 PSI pensando que correrá más convierte cada grieta en un martillazo directo contra el eje de plegado. Con el Xiaomi Air Compressor 2 mantienes la presión en el rango exacto del fabricante (45–50 PSI), protegiendo tanto los rodamientos de dirección como el cierre del mástil.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-holgura-en-mastil",
+      "heading": "Por qué aparece la holgura en el mástil y por qué no debes ignorarla",
+      "level": 2,
+      "paragraphs": [
+        "El mástil de un patinete eléctrico soporta una palanca constante de casi un metro de altura cada vez que aceleras, frenas con fuerza o tiras del manillar para subir un rebaje. Con los kilómetros, las microvibraciones del asfalto van asentando las piezas metálicas del cierre y aflojando ligeramente la tornillería.",
+        "Circular con holgura no solo resulta molesto por los crujidos y el cabeceo; también acelera la fatiga del pasador de acero o aluminio del plegado, pudiendo provocar un desgaste irreversible en los alojamientos de la bisagra."
+      ]
+    },
+    {
+      "id": "ajustar-cierre-plegado-sin-pasarse",
+      "heading": "Cómo tensar el cierre de plegado paso a paso sin romper la palanca",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de patinetes urbanos (Xiaomi, Segway, SmartGyro, Cecotec), el cierre funciona mediante un eje o varilla roscada que tira de la bisagra cuando abates la palanca hacia arriba. Si notas juego hacia delante y atrás, pliega el mástil para acceder al tornillo o tuerca reguladora interior.",
+        "Gira la tuerca o varilla media vuelta en sentido de apriete (hacia fuera o según rosca del modelo) y prueba a cerrar la palanca. Debe requerir una presión firme con la palma de la mano para encajar, pero NUNCA debes golpearla ni forzarla con el pie: si queda demasiado tensa, podrías partir la leva de aluminio."
+      ],
+      "bullets": [
+        "En Xiaomi M365/1S/Pro 2: ajusta el tornillo superior del gancho mariposa con una llave fija de 10 mm o Allen de 3 mm en el prisionero lateral.",
+        "En Segway Ninebot G30/F2: ajusta la tuerca interior del mecanismo tras levantar el seguro rojo.",
+        "Si el desgaste ya es grande en la zona de contacto, una lámina fina de goma EVA o amortiguador de silicona de 0,8 mm elimina el juego residual."
+      ]
+    },
+    {
+      "id": "eliminar-crujidos-sin-engrasar-donde-no-debes",
+      "heading": "Cómo quitar los crujidos metálicos del tubo sin manchar ni aflojar tornillos",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces el mástil no tiene holgura peligrosa, pero emite un 'clic-clac' constante al acelerar o frenar. Esto se debe al roce en seco entre dos superficies de aluminio anodizado o entre el pasador de acero y el cuerpo de la bisagra.",
+        "Limpia primero el polvo negro acumulado en la articulación con un trapo y alcohol isopropílico. Después aplica una gota de lubricante seco de teflón (PTFE) o grasa blanca de litio únicamente en los ejes pivotantes y caras de contacto de la bisagra."
+      ],
+      "callout": {
+        "label": "Precaución",
+        "text": "Evita usar aceites penetrantes multiusos tipo WD-40 tradicional como lubricante definitivo: disuelven la grasa de los rodamientos de dirección y atraen polvo abrasivo que empeora el crujido semanas después."
+      }
+    },
+    {
+      "id": "revisar-potencia-manillar-y-direccion",
+      "heading": "Revisar los tornillos del manillar y la precarga de los rodamientos de dirección",
+      "level": 2,
+      "paragraphs": [
+        "Si al frenar con el delantero y mover el manillar notas que el juego viene de la parte superior o de la base inferior donde entra la horquilla, el problema no está en el cierre de plegado. Comprueba primero los 4 o 6 tornillos Allen que fijan la cabeza del manillar al tubo del mástil; suelen aflojarse tras los primeros 300 km.",
+        "Si el juego está abajo, en la unión entre el chasis y la horquilla delantera, tendrás que aflojar los dos tornillos laterales de la abrazadera de dirección, apretar suavemente el tornillo central superior (araña de precarga) hasta que desaparezca el juego sin endurecer el giro, y volver a apretar los laterales."
+      ]
+    },
+    {
+      "id": "buenos-habitos-para-no-volver-a-tener-holgura",
+      "heading": "Hábitos de conducción que evitan que el mástil vuelva a coger holgura",
+      "level": 2,
+      "paragraphs": [
+        "El 90% de las holguras prematuras no vienen de un defecto de fábrica, sino de usar el manillar como palanca de tracción. Cuando frenes fuerte, flexiona ligeramente las rodillas y desplaza el peso de tu cuerpo hacia atrás apoyándote en la tabla en lugar de colgarte del manillar.",
+        "Del mismo modo, al subir o bajar un bordillo pequeño, reduce la velocidad y acompaña el patinete sin dar tirones secos hacia arriba del mástil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit básico de mantenimiento para mantener el mástil firme",
+    "paragraphs": [
+      "Tener en casa un juego de llaves Allen de buena calidad (el acero blando redondea las cabezas de los tornillos Xiaomi), un bote pequeño de fijatornillos medio azul (tipo Loctite 243) y un spray de teflón seco te ahorrará visitas al taller y alargará años la vida del chasis.",
+      "Dedica cinco minutos cada mes a repasar el apriete del manillar y comprobar que el cierre de plegado encaja sin juego lateral."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Son peligrosas las gomas amortiguadoras de silicona para el cierre de Xiaomi?",
+      "answer": "No son peligrosas si eliges el grosor adecuado (0,4 mm a 0,8 mm). Eliminan el ruido y el pequeño juego residual, pero si colocas una goma demasiado gruesa (1,2 mm) forzarás la palanca de cierre y podrías romper el pestillo de aluminio."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo revisar la holgura del mástil?",
+      "answer": "Conviene hacer una comprobación rápida cada 300 a 500 kilómetros o cada mes de uso diario, especialmente si circulas por calles adoquinadas o bajas bordillos con frecuencia."
+    },
+    {
+      "question": "¿Qué hago si el tornillo del manillar ya gira loco y no aprieta?",
+      "answer": "Si se ha pasado la rosca de aluminio del mástil, no intentes pegarlo con pegamento instantáneo. Tendrás que pasar un macho de roscar a la medida superior (por ejemplo de M5 a M6) o instalar un inserto metálico Helicoil en un taller de bicicletas o VMP."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "cuando-cambiar-pastillas-freno-purgar-hidraulicos",
+    "como-ajustar-freno-tambor-delantero-ninebot-niu",
+    "como-ajustar-freno-disco-mecanico-roza-no-frena",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

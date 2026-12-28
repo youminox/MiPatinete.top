@@ -1,0 +1,254 @@
+{
+  "id": 154,
+  "slug": "celdas-bateria-18650-vs-21700-lg-samsung-eve",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-potentes-suspension",
+  "title": "Celdas de Litio 18650 vs 21700 (LG, Samsung, EVE) en Patinetes",
+  "metaDescription": "Guía técnica en español sobre celdas 18650 vs 21700 bateria patinete: datos verificados, tabla práctica, mantenimiento y consejos reales en MiPatinete.top.",
+  "primaryKeyword": "celdas 18650 vs 21700 bateria patinete",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre celdas 18650 vs 21700 bateria patinete",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Arquitectura 36V / 48V / 52V / 60V",
+    "realRangeKm": "Densidad 18650 vs 21700",
+    "tireType": "Packs LG, Samsung, EVE",
+    "dgtStatus": "Seguridad BMS y ciclos",
+    "weightKg": "2.5–6 kg por pack"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1498,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las celdas 21700 (21 mm de diámetro x 70 mm de largo) ofrecen entre un 40 % y un 55 % más de capacidad por unidad (4,000–5,000 mAh frente a 2,500–3,500 mAh de las 18650) y menor resistencia interna, reduciendo la caída de voltaje en cuestas exigentes. En patinetes eléctricos, elegir packs con celdas de fabricantes contrastados como LG, Samsung o EVE garantiza entre 600 y 800 ciclos útiles sin desequilibrios prematuros del BMS, frente a los 250–350 ciclos de celdas genéricas sin marca.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de celdas 18650 vs 21700 en packs de patinete eléctrico",
+    "headers": [
+      "Parámetro técnico",
+      "Celda 18650 estándar",
+      "Celda 21700 moderna",
+      "Impacto real en patinete"
+    ],
+    "rows": [
+      [
+        "Dimensiones físicas",
+        "18 mm diámetro × 65 mm largo",
+        "21 mm diámetro × 70 mm largo",
+        "Requiere deck algo más ancho/alto en 21700"
+      ],
+      [
+        "Capacidad típica por celda",
+        "2,500 – 3,500 mAh",
+        "4,000 – 5,000 mAh",
+        "Menos celdas en paralelo para lograr los mismos Ah"
+      ],
+      [
+        "Descarga continua (C-rate)",
+        "5A – 15A según química",
+        "10A – 35A (ej. Samsung 50E / 40T)",
+        "Menor sag (caída de voltaje) al subir cuestas"
+      ],
+      [
+        "Resistencia interna (IR)",
+        "20 – 45 mΩ",
+        "12 – 25 mΩ",
+        "Menor calentamiento del pack en verano"
+      ],
+      [
+        "Vida útil (80 % capacidad)",
+        "500 – 700 ciclos (LG/EVE)",
+        "600 – 800+ ciclos (Samsung/LG)",
+        "Mayor autonomía conservada tras 2–3 años"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Gestión BMS avanzada",
+      "bestFor": "Usuarios que buscan batería de 48V equilibrada con protección térmica inteligente",
+      "priceRange": "449–549 € / $499–$579",
+      "keySpecs": [
+        "468 Wh (48V / 10 Ah)",
+        "BMS inteligente con 6 protecciones",
+        "400W nominal / 1000W pico",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Arquitectura de 48V que reduce el amperaje y el estrés térmico sobre las celdas",
+        "Lectura de estado de batería y ciclos desde Xiaomi Home",
+        "Estanqueidad IPX4 frente a salpicaduras"
+      ],
+      "cons": [
+        "Peso total de 19 kg",
+        "Tiempo de carga estándar largo sin cargador rápido opcional"
+      ],
+      "analysis": "Más allá del formato de celda, pasar de 36V a 48V como hace el Xiaomi Electric Scooter 4 Pro (2nd Gen) permite entregar 1000W pico con menor corriente en amperios. Eso se traduce en menos calor acumulado en las soldaduras por puntos y una degradación mucho más lenta del pack de litio.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Ahorro de batería",
+      "bestFor": "Reducir el consumo en Wh/km manteniendo presión óptima",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI digitales",
+        "Batería interna USB-C",
+        "Lectura precisa de Bar / PSI",
+        "Válvula de conexión rápida"
+      ],
+      "pros": [
+        "Ahorra entre un 12 % y un 18 % de batería evitando ruedas bajas",
+        "Reduce los picos de descarga que envejecen las celdas",
+        "Uso sencillo en menos de un minuto por rueda"
+      ],
+      "cons": [
+        "Nivel de ruido moderado al comprimir aire",
+        "No incluye adaptador de válvula muy largo para llantas profundas"
+      ],
+      "analysis": "Incluso el mejor pack de celdas Samsung 21700 pierde autonomía si ruedas con neumáticos a 25 PSI. Mantener la presión entre 45 y 50 PSI con este compresor portátil reduce la resistencia a la rodadura y evita descargas innecesarias.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significan-18650-y-21700",
+      "heading": "Qué significan los números 18650 y 21700 en una batería de patinete",
+      "level": 2,
+      "paragraphs": [
+        "La nomenclatura de las celdas cilíndricas de iones de litio describe directamente su tamaño físico en milímetros. Una celda 18650 mide 18 mm de diámetro por 65 mm de longitud, mientras que una 21700 mide 21 mm de diámetro por 70 mm de altura. Ese incremento de volumen —aproximadamente un 46 % superior— permite alojar más material activo (cátodo NMC o NCA y ánodo de grafito/silicio) en cada cilindro.",
+        "En un patinete urbano ligero de 36V (10 series o 10S), usar celdas 18650 permite diseñar plataformas muy finas y ligeras. Sin embargo, cuando pasamos a patinetes potentes de 48V, 52V o 60V con autonomías reales de 50 a 80 km, las celdas 21700 permiten alcanzar 20 Ah o 25 Ah con menos soldaduras por puntos y mejor disipación térmica."
+      ],
+      "bullets": [
+        "Ejemplo práctico 48V 15Ah: con celdas 18650 de 2,500 mAh necesitas 13S6P (78 celdas); con 21700 de 5,000 mAh bastan 13S3P (39 celdas).",
+        "Menos celdas implican menos puntos de soldadura de níquel y menor probabilidad de fallo mecánico por vibraciones."
+      ]
+    },
+    {
+      "id": "marcas-celdas-lg-samsung-eve-vs-genericas",
+      "heading": "LG, Samsung y EVE frente a celdas chinas genéricas: diferencias reales",
+      "level": 2,
+      "paragraphs": [
+        "No todas las celdas 18650 o 21700 rinden igual aunque compartan etiqueta de capacidad. Fabricantes de primer nivel como Samsung SDI (series 35E, 50E, 40T), LG Chem (MJ1, M50LT) y EVE Energy (26V, 50E) aplican controles estrictos de emparejamiento por resistencia interna y voltaje antes de ensamblar un pack.",
+        "En las baterías económicas sin marca declarada es habitual encontrar celdas con tolerancias dispares. Tras 100 o 150 ciclos de carga, una fila en paralelo se degrada antes que el resto, el BMS detecta desequilibrio al llegar al 30 % de carga y corta el patinete de golpe en plena marcha."
+      ],
+      "callout": {
+        "label": "Cómo detectar marketing engañoso",
+        "text": "Desconfía de patinetes o baterías de repuesto que prometen 20 Ah en un tamaño diminuto a mitad de precio. Si el anuncio no especifica la capacidad real en Wh (Voltios × Amperios-hora) ni el fabricante de las celdas, suele montar celdas recicladas o de baja descarga."
+      }
+    },
+    {
+      "id": "caida-de-voltaje-y-potencia-en-cuestas",
+      "heading": "Por qué las celdas 21700 sufren menos caída de voltaje (voltage sag)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aceleras a fondo en una pendiente del 12 % o 15 %, la controladora demanda entre 20A y 35A a la batería. Si las celdas tienen una resistencia interna elevada —algo común en 18650 económicas—, la tensión instantánea cae bruscamente varios voltios (fenómeno conocido como voltage sag). En pantalla verás bajar dos rayas de batería de golpe que luego 'reaparecen' al soltar el acelerador en llano.",
+        "Las celdas 21700 de gama media-alta mantienen una curva de descarga mucho más estable gracias a su menor impedancia interna. Eso significa que el patinete conserva mejor su velocidad punta en la segunda mitad de la batería y entrega la potencia pico sin activar cortes térmicos del BMS."
+      ],
+      "table": {
+        "caption": "Modelos de celdas más utilizados en patinetes eléctricos fiables",
+        "headers": [
+          "Fabricante y modelo",
+          "Formato",
+          "Capacidad nominal",
+          "Descarga máx. continua",
+          "Uso ideal"
+        ],
+        "rows": [
+          [
+            "EVE INR18650-26V",
+            "18650",
+            "2,550 mAh",
+            "7.5 A",
+            "Patinetes urbanos 36V/48V (Xiaomi, Segway)"
+          ],
+          [
+            "LG INR18650-MJ1",
+            "18650",
+            "3,500 mAh",
+            "10 A",
+            "Packs compactos de alta autonomía"
+          ],
+          [
+            "Samsung INR21700-50E",
+            "21700",
+            "5,000 mAh",
+            "9.8 A",
+            "Patinetes gran turismo 48V–60V (largo alcance)"
+          ],
+          [
+            "Samsung INR21700-40T",
+            "21700",
+            "4,000 mAh",
+            "35 A",
+            "Patinetes doble motor de muy alta potencia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "papel-del-bms-y-soldadura-por-puntos",
+      "heading": "El papel del BMS y la calidad del ensamblaje más allá de la celda",
+      "level": 2,
+      "paragraphs": [
+        "Incluso las mejores celdas Samsung o LG pueden fallar prematuramente si el pack está mal ensamblado. En un patinete eléctrico, la batería soporta vibraciones constantes procedentes del asfalto sin suspensión o con suspensión firme. Un ensamblaje profesional utiliza soportes plásticos separadores (cell holders) y tiras de níquel puro soldadas por puntos con doble pestaña.",
+        "Igualmente crítico es el BMS (Battery Management System). Un buen BMS monitoriza la temperatura mediante sondas NTC repartidas entre las celdas, equilibra el voltaje de todas las series al final de la carga (top balancing) y protege frente a sobrecarga, cortocircuito y descarga profunda."
+      ]
+    },
+    {
+      "id": "habitos-para-duplicar-vida-util-bateria",
+      "heading": "Hábitos de carga que alargan la vida útil tanto en 18650 como en 21700",
+      "level": 2,
+      "paragraphs": [
+        "La química de iones de litio sufre estrés químico en sus dos extremos: permanecer semanas al 100 % (4.20V por celda) y bajar repetidamente por debajo del 10 % (menos de 3.2V). Si usas el patinete a diario, desconecta el cargador poco después de que el LED pase a verde y evita dejarlo enchufado toda la noche por sistema.",
+        "También es fundamental respetar la temperatura: nunca cargues el patinete justo al llegar de una ruta exigente bajo el sol de verano ni en un garaje bajo cero. Deja reposar la batería 20–30 minutos para que las celdas vuelvan a temperatura ambiente (15–25 °C) antes de iniciar la recarga."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir batería o patinete según el tipo de celda",
+    "paragraphs": [
+      "Si buscas un patinete urbano ligero por debajo de 17 kg, un pack bien ensamblado con celdas 18650 de EVE o LG (por ejemplo 36V 10Ah o 48V 10Ah) ofrece la mejor relación entre peso, tamaño de plataforma y fiabilidad durante años.",
+      "En cambio, si vas a invertir en un patinete de largo alcance o doble suspensión para rutas de 40 a 70 km, exige especificaciones claras con celdas 21700 de Samsung o LG: notarás menos caída de rendimiento en subidas y una autonomía mucho más estable conforme pasen los kilómetros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo cambiar la batería 18650 de mi patinete por una 21700?",
+      "answer": "Solo si el hueco interior de la plataforma (deck) tiene altura y anchura suficientes para alojar celdas de 21×70 mm, y siempre que la batería nueva mantenga exactamente el mismo voltaje nominal (por ejemplo 36V o 48V) y compatibilidad de comunicación con la controladora."
+    },
+    {
+      "question": "¿Son buenas las celdas EVE frente a LG y Samsung?",
+      "answer": "Sí. EVE Energy es uno de los mayores fabricantes mundiales de celdas de litio y provee baterías de serie para marcas como Xiaomi, Segway-Ninebot y NIU. Sus modelos 18650 y 21700 ofrecen una fiabilidad y consistencia muy superiores a las celdas genéricas sin fabricante declarado."
+    },
+    {
+      "question": "¿Cuántos años dura una batería de patinete eléctrico bien cuidada?",
+      "answer": "Con celdas de marca (LG, Samsung o EVE) y buenos hábitos de carga (evitar descargas totales frecuentes y no cargar en caliente), una batería conserva más del 80 % de su capacidad original durante 500 a 800 ciclos completos, lo que equivale a 3–5 años de uso urbano habitual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

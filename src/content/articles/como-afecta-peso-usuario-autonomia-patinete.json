@@ -1,0 +1,239 @@
+{
+  "id": 39,
+  "slug": "como-afecta-peso-usuario-autonomia-patinete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Cómo Afecta el Peso del Usuario a la Autonomía y Potencia del Patinete",
+  "metaDescription": "Guía técnica en español sobre como afecta el peso a la autonomia del patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos.",
+  "primaryKeyword": "como afecta el peso a la autonomia del patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre como afecta el peso a la autonomia del patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "350W–500W / 700W–1000W pico",
+    "realRangeKm": "-12% a -35% según carga",
+    "tireType": "10\" Tubeless a 45–50 PSI",
+    "dgtStatus": "Límite habitual chasis 100–120 kg",
+    "weightKg": "Carga útil 65–115 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 1928,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada 10 kg adicionales por encima de los 75 kg de referencia estándar reducen la autonomía real de un patinete eléctrico entre un 5% y un 8% en llano, y hasta un 12% en rutas con desnivel. Los fabricantes homologan el alcance máximo con un piloto de 70–75 kg en modo Eco a 15 km/h y sin viento. Si pesas entre 90 y 110 kg, la caída de voltaje (voltage sag) en aceleraciones y cuestas dispara el consumo en Wh/km y exige motores de al menos 400W nominales (900W pico) y presiones de neumático cercanas a 50 PSI.",
+  "comparisonTable": {
+    "caption": "Impacto estimado del peso total transportado en un patinete de 468 Wh (48V 9,75Ah) a 20–25 km/h",
+    "headers": [
+      "Peso del usuario + mochila",
+      "Consumo medio (Wh/km)",
+      "Autonomía real en llano",
+      "Autonomía con desnivel (6–8%)",
+      "Presión recomendada (10\" Tubeless)"
+    ],
+    "rows": [
+      [
+        "65 kg (ligero)",
+        "10,5 – 11,5 Wh/km",
+        "40 – 44 km",
+        "31 – 35 km",
+        "42 – 45 PSI (2,9 – 3,1 bar)"
+      ],
+      [
+        "75 kg (referencia fabricante)",
+        "12,0 – 13,0 Wh/km",
+        "36 – 39 km",
+        "27 – 30 km",
+        "45 PSI (3,1 bar)"
+      ],
+      [
+        "90 kg (carga media-alta)",
+        "14,2 – 15,5 Wh/km",
+        "30 – 33 km",
+        "21 – 24 km",
+        "48 – 50 PSI (3,3 – 3,4 bar)"
+      ],
+      [
+        "105 kg (cerca del límite VMP)",
+        "16,5 – 18,5 Wh/km",
+        "25 – 28 km",
+        "16 – 19 km",
+        "50 – 52 PSI (3,4 – 3,6 bar)"
+      ],
+      [
+        "115+ kg (sobrecarga frecuente)",
+        "19,5 – 22,0 Wh/km",
+        "21 – 24 km",
+        "12 – 15 km (riesgo corte BMS)",
+        "52 – 55 PSI (revisar límite flanco)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Recomendado para 85–110 kg",
+      "bestFor": "Usuarios de complexión media-alta que buscan chasis rígido y par real en cuestas",
+      "priceRange": "449–529 € / $499–$579",
+      "keySpecs": [
+        "468 Wh (48V 9,75Ah) con BMS de gestión térmica",
+        "Motor trasero 400W nominales / 1000W pico",
+        "Neumáticos 10\" Tubeless anchos (60 mm)",
+        "Carga máxima certificada 120 kg + Homologado DGT"
+      ],
+      "pros": [
+        "Arquitectura de 48V que reduce el amperaje y el calentamiento bajo cargas de 95–110 kg",
+        "Tracción trasera mucho más estable al subir rampas con peso elevado",
+        "Chasis de acero al carbono reforzado sin holguras prematuras en el mástil"
+      ],
+      "cons": [
+        "Peso propio de 19 kg, poco ágil para subir varios pisos sin ascensor",
+        "Freno delantero de tambor combinado con E-ABS trasero, suficiente pero sin mordiente hidráulico"
+      ],
+      "analysis": "Para conductores de más de 85 kg, dar el salto de un patinete básico de 36V y 300W a una plataforma de 48V como el Xiaomi Electric Scooter 4 Pro (2nd Gen) marca la diferencia entre subir una rampa del 12% a 18 km/h o quedarse clavado a 9 km/h. Su motor trasero de 400W nominales y 1000W pico entrega par sin patinar en asfalto húmedo, mientras que la batería de 468 Wh garantiza superar los 30 km reales incluso con mochila pesada. Además, los neumáticos de 10 pulgadas y 60 mm de sección soportan presiones de 50 PSI absorbiendo mejor los baches sin pellizcar cámara.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Esencial para Presión Exacta",
+      "bestFor": "Ajustar 48–52 PSI semanales y evitar pérdidas de autonomía por rodadura",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI con sensor digital ±1 PSI",
+        "Modo específico patinete con auto-stop",
+        "Batería interna 2000 mAh USB-C",
+        "Adaptador rápido de válvula incluido"
+      ],
+      "pros": [
+        "Evita perder entre un 10% y un 18% de autonomía por rodar con 30–35 PSI",
+        "Cabezal compacto que entra en llantas pequeñas de 8,5\" y 10\" sin perder aire al desenroscar",
+        "Permite subir la presión a 50 PSI en 25 segundos antes de salir"
+      ],
+      "cons": [
+        "Algo ruidoso en interiores (~75 dB)",
+        "No sustituye al líquido sellante si ya existe un pinchazo activo"
+      ],
+      "analysis": "Cuando el piloto supera los 85 kg, la deformación de la carcasa del neumático es el ladrón silencioso de batería más subestimado. Un neumático de 10 pulgadas a 32 PSI bajo un peso de 95 kg aumenta drásticamente la superficie de contacto y la histéresis de la goma, disparando el consumo en hasta 2,5 Wh/km extra. El Xiaomi Portable Electric Air Compressor 2 permite clavar exactamente 48 o 50 PSI en cuestión de segundos gracias a su válvula de acople rápido sin fuga de retorno, protegiendo tanto la autonomía como las llantas frente a llantazos.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-peso-consumo-vmp",
+      "heading": "La física detrás del peso: por qué no pierdes autonomía de forma lineal",
+      "level": 2,
+      "paragraphs": [
+        "La energía que consume un patinete eléctrico se reparte entre vencer la resistencia aerodinámica, la resistencia a la rodadura y la fuerza de la gravedad al ganar altura. En llano y a velocidades legales de 25 km/h, la resistencia aerodinámica depende de tu superficie frontal, pero la resistencia a la rodadura crece de forma directamente proporcional a la masa total del conjunto (patinete más conductor más equipaje).",
+        "Al aumentar el peso de 70 kg a 100 kg, la carga sobre las celdas 18650 o 21700 de la batería exige mayor corriente (amperios) para mantener la misma aceleración. Según la ley de Joule (P = I² × R), duplicar la corriente solicitada cuadruplica las pérdidas térmicas internas dentro de las celdas y del controlador ESC. Por eso un usuario de 105 kg no solo gasta más energía moviendo su masa, sino que convierte parte de esa batería en calor dentro del pack."
+      ],
+      "bullets": [
+        "Inercia en ciudad: cada arranque desde cero en un semáforo consume picos de 600W a 1000W durante 3–4 segundos; con 25 kg extra, el pico se alarga hasta 6 segundos.",
+        "Efecto Peukert y caída de voltaje: a mayor descarga en amperios, la tensión real cae temporalmente (voltage sag), haciendo que el BMS corte antes al llegar al umbral mínimo."
+      ],
+      "callout": {
+        "label": "Regla práctica de cálculo",
+        "text": "Por cada 15 kg por encima de los 75 kg estándar, resta aproximadamente un 10% a la autonomía real estimada en llano y un 15% si tu trayecto diario incluye puentes o cuestas superiores al 6%."
+      }
+    },
+    {
+      "id": "cuestas-y-potencia-pico",
+      "heading": "Comportamiento en cuestas: vatios nominales frente a vatios pico",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores cometen el error de fijarse únicamente en los vatios nominales de la ficha técnica. Un motor de 350W nominales puede montar un controlador limitado a 15A (unos 540W pico en 36V) o uno de 20A (720W pico). Si pesas 95 kg y te enfrentas a una pendiente del 10%, necesitarás alrededor de 750W–850W mecánicos sostenidos para mantener unos dignos 15–17 km/h.",
+        "Cuando el motor trabaja por debajo de su régimen óptimo (por ejemplo, subiendo a 8 km/h a gas a fondo), su eficiencia electromagnética cae por debajo del 60%. El resultado es un calentamiento rápido del bobinado del estator y del MOSFET del controlador, acompañado de una caída brusca de kilómetros restantes en el marcador."
+      ],
+      "bullets": [
+        "Peso hasta 75 kg: motores de 300W–350W nominales (36V) son suficientes para ciudad moderada.",
+        "Peso de 80 a 100 kg: busca plataformas de 48V con 400W–500W nominales y al menos 800W–1000W de potencia pico.",
+        "Peso de 100 a 120 kg: prioriza doble suspensión o neumáticos 10\" tubeless y motores de 500W reales o doble motor limitado a 25 km/h."
+      ]
+    },
+    {
+      "id": "presion-neumaticos-y-desgaste",
+      "heading": "Presión de neumáticos, llantazos y fatiga del chasis",
+      "level": 2,
+      "paragraphs": [
+        "Llevar el patinete con 30 PSI cuando pesas 95 kg es la receta perfecta para pinchar por pellizco (snakebite) en el primer bordillo y perder hasta 5 km de autonomía por carga. A mayor peso del piloto, mayor debe ser la presión dentro del rango seguro indicado en el flanco de la cubierta.",
+        "Además de la autonomía, el peso elevado somete a un estrés constante al mecanismo de plegado, los rodamientos de dirección y los ejes. En patinetes de aluminio 6061 económicos sin refuerzo en la tija, superar de forma habitual el límite de carga genera holguras en el pasador de cierre tras pocos cientos de kilómetros."
+      ],
+      "bullets": [
+        "Rango 60–75 kg: 42 a 45 PSI (2,9 – 3,1 bar) en ruedas de 10 pulgadas.",
+        "Rango 76–95 kg: 46 a 50 PSI (3,2 – 3,4 bar) revisando la presión cada 7–10 días.",
+        "Rango 96–115 kg: 50 a 55 PSI (3,4 – 3,8 bar), siempre sin superar el límite máximo grabado en la goma."
+      ]
+    },
+    {
+      "id": "frenado-y-distancia-seguridad",
+      "heading": "Distancia de frenado y regeneración E-ABS con carga alta",
+      "level": 2,
+      "paragraphs": [
+        "La energía cinética crece linealmente con la masa (Ec = ½ × m × v²). A 25 km/h, un usuario de 105 kg acumula un 40% más de energía cinética que uno de 75 kg. Esto significa que los frenos electrónicos E-ABS de motor o un único freno de tambor trasero necesitarán varios metros adicionales para detener el vehículo en una frenada de emergencia.",
+        "Para conductores pesados es recomendable optar por patinetes con doble sistema de freno independiente (por ejemplo, disco mecánico o hidráulico trasero combinado con tambor o freno motor delantero) y mantener el freno regenerativo en nivel medio, evitando picos de corriente inversa que podrían sobrecargar el BMS con la batería al 100%."
+      ]
+    },
+    {
+      "id": "como-maximizar-autonomia-si-pesas-mas",
+      "heading": "Estrategias reales para ganar entre un 15% y un 20% de autonomía",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas cambiar de patinete para rascar kilómetros extra cada semana. Pequeños ajustes en tu conducción y mantenimiento compensan gran parte de la penalización por peso sin sacrificar seguridad.",
+        "El mayor ahorro proviene de suavizar las arrancadas y aprovechar las inercias. En lugar de acelerar a fondo desde parado, impulsa el patinete con dos zancadas hasta alcanzar 6–7 km/h antes de apretar el gatillo; ese simple gesto evita el pico de consumo más alto del motor eléctrico."
+      ],
+      "bullets": [
+        "Impulso inicial con el pie hasta 6 km/h antes de acelerar.",
+        "Circular en modo Drive (20 km/h) en lugar de Sport (25 km/h) reduce la resistencia aerodinámica y los picos de amperaje en un 18%.",
+        "Controlar semanalmente los 50 PSI con compresor digital y lubricar rodamientos si ruedan en lluvia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué especificaciones mínimas exigir según tu peso corporal",
+    "paragraphs": [
+      "Si pesas más de 85 kg y compras un patinete fijándote solo en la autonomía anunciada de '45 km', te llevarás una decepción en la primera semana: en uso real rondarás los 24–28 km. Para elegir con criterio, divide siempre los Wh de la batería entre 15 Wh/km si pesas unos 90 kg, o entre 17 Wh/km si superas los 100 kg. Así obtendrás la cifra real de kilómetros sin quedarte tirado.",
+      "Prioriza arquitecturas de 48V frente a 36V, motores traseros de al menos 400W nominales, ruedas de 10 pulgadas tubeless y una carga máxima homologada por el fabricante de 120 kg reales (no 100 kg justos). De este modo tendrás margen estructural para llevar mochila, candado U-lock y circular sobre adoquines sin fatigar el mástil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué peso calculan los fabricantes la autonomía oficial?",
+      "answer": "La inmensa mayoría de marcas (Xiaomi, Segway-Ninebot, Cecotec, NIU) realizan sus pruebas de homologación con un piloto de 70 o 75 kg, a una temperatura ambiente de 25 °C, en asfalto completamente llano, sin viento y circulando a velocidad constante de 15 km/h en modo Eco."
+    },
+    {
+      "question": "¿Se puede romper el patinete si supero en 5 o 10 kg el peso máximo?",
+      "answer": "El chasis suele tener un margen de seguridad estructural estático, pero superar el límite de 100 kg o 120 kg de forma habitual acelera la aparición de holguras en el sistema de plegado, fatiga los rodamientos de las ruedas, aumenta el riesgo de reventón en baches y puede invalidar la garantía ante una rotura de horquilla."
+    },
+    {
+      "question": "¿Es mejor un patinete de 48V si peso más de 90 kg?",
+      "answer": "Sí, rotundamente. Para entregar los mismos 800W en una cuesta, un sistema de 36V necesita extraer más de 22 amperios de la batería, mientras que uno de 48V solo necesita 16,6 amperios. Menos amperios significan menor caída de voltaje, menos calor en las celdas y mayor vida útil del pack."
+    },
+    {
+      "question": "¿Las ruedas macizas honeycomb ayudan si peso mucho?",
+      "answer": "Aunque evitan pinchazos por pellizco, las ruedas macizas aumentan el consumo eléctrico entre un 10% y un 15% y transmiten todas las vibraciones al chasis y a tus rodillas. Para usuarios de más de 85 kg es mucho más eficiente usar neumáticos tubeless de 10 pulgadas con líquido antipinchazos a 50 PSI."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "mejores-bolsas-soportes-movil-patinete",
+    "bolsa-manillar-eva-wild-man-3l",
+    "soporte-movil-aluminio-grefay-lamicall",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}

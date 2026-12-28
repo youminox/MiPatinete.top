@@ -1,0 +1,287 @@
+{
+  "id": 49,
+  "slug": "codigos-de-error-xiaomi-patinete-guia-completa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "frenos-cargadores-repuestos",
+  "title": "Códigos de Error en Patinetes Xiaomi: Lista Completa y Soluciones",
+  "metaDescription": "Guía técnica en español sobre codigos de error patinete xiaomi pitidos: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "codigos de error patinete xiaomi pitidos",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre codigos de error patinete xiaomi pitidos",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "400W / 1000W pico",
+    "realRangeKm": "45–55 km reales",
+    "tireType": "10\" Tubeless con gel",
+    "dgtStatus": "Homologado DGT",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 1933,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos de error en patinetes Xiaomi (M365, 1S, Essential, Pro 2, Scooter 3 y serie 4) se comunican mediante un número rojo en el panel LED o mediante secuencias de pitidos: los pitidos largos indican las decenas y los pitidos cortos las unidades. Por ejemplo, un pitido largo seguido de cuatro cortos equivale al Error 14 (acelerador). La mayoría se resuelven revisando conectores del manillar, sensores Hall o el bus UART entre controladora y BMS.",
+  "comparisonTable": {
+    "caption": "Tabla completa de códigos de error más frecuentes en patinetes Xiaomi y Ninebot",
+    "headers": [
+      "Código",
+      "Secuencia de pitidos",
+      "Componente afectado",
+      "Causa habitual",
+      "Solución prioritaria"
+    ],
+    "rows": [
+      [
+        "10",
+        "1 largo, 0 cortos",
+        "Comunicación BLE / Controladora",
+        "Cable de datos suelto o humedad en placa",
+        "Revisar conector de 4 pines en el mástil"
+      ],
+      [
+        "11 / 12 / 13",
+        "1 largo, 1–3 cortos",
+        "Fases A, B o C del motor",
+        "MOSFET quemado o cable de fase fundido",
+        "Medir resistencia entre fases y revisar ESC"
+      ],
+      [
+        "14",
+        "1 largo, 4 cortos",
+        "Acelerador (sensor Hall)",
+        "Imán desplazado o cableado cortado",
+        "Comprobar tensión 0.8V–4.2V o cambiar gatillo"
+      ],
+      [
+        "15",
+        "1 largo, 5 cortos",
+        "Maneta de freno (sensor Hall)",
+        "Maneta atascada o sensor Hall dañado",
+        "Ajustar retorno de maneta y limpiar imán"
+      ],
+      [
+        "18",
+        "1 largo, 8 cortos",
+        "Sensores Hall del motor",
+        "Humedad en el eje o cable de 5 pines roto",
+        "Revisar mazo de 5 cables finos del motor"
+      ],
+      [
+        "21",
+        "2 largos, 1 corto",
+        "Comunicación BMS batería",
+        "Fallo en bus UART o BMS bloqueado",
+        "Reiniciar BMS y revisar conector de datos"
+      ],
+      [
+        "24",
+        "2 largos, 4 cortos",
+        "Voltaje del sistema anómalo",
+        "Cargador incorrecto o celda desequilibrada",
+        "Medir voltaje en vacío (36V–42V)"
+      ],
+      [
+        "27 / 35",
+        "2L+7C / 3L+5C",
+        "Número de serie / Contraseña",
+        "Error tras flasheo o cambio de placa",
+        "Reescribir S/N correcto vía ST-Link o app"
+      ],
+      [
+        "39 / 40",
+        "3L+9C / 4L+0C",
+        "Temperatura batería / ESC",
+        "Sobrecalentamiento (>55 °C) o termistor NTC",
+        "Dejar enfriar 30 min y revisar sensor NTC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Referencia Actual DGT",
+      "bestFor": "Quienes buscan renovar un M365 o Pro 2 con avería grave por un modelo homologado DGT",
+      "priceRange": "499–549 € / $529–$579",
+      "keySpecs": [
+        "468 Wh (48V 10Ah)",
+        "400W / 1000W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Cableado interno mejor sellado contra humedad IPX4/IPX5",
+        "Arquitectura de 48V más eficiente y menos estrés térmico en la ESC",
+        "Placa de marcaje oficial DGT y neumáticos sin cámara de 10 pulgadas"
+      ],
+      "cons": [
+        "Peso de 19 kg menos cómodo para subir escaleras a diario",
+        "Repuestos específicos de serie 4 aún menos económicos que los de M365"
+      ],
+      "analysis": "Cuando un patinete antiguo acumula fallos críticos en la controladora o la batería (errores 11, 21 o 24 tras varios años de uso), reparar placas completas suele superar el 45 % del valor del vehículo. El Xiaomi Electric Scooter 4 Pro (2nd Gen) corrige dos puntos débiles históricos de la marca: mejora el sellado de conectores en el mástil y da el salto a 48V con 400W nominales (1000W pico), reduciendo el calentamiento de los MOSFET en pendientes prolongadas. Además, incorpora ruedas tubeless de 10 pulgadas y certificación DGT vigente.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Mantenimiento Preventivo",
+      "bestFor": "Evitar sobreesfuerzo del motor y calentamiento de controladora por baja presión",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI (10.3 Bar)",
+        "Batería 2000 mAh USB-C",
+        "Boquilla rápida anti-fugas",
+        "Lectura digital exacta"
+      ],
+      "pros": [
+        "Mantiene la presión exacta de 45–55 PSI para evitar consumo extra de amperios",
+        "Boquilla de liberación rápida que no pierde aire al desenroscar en ruedas pequeñas",
+        "Compacto para llevar en mochila en rutas largas"
+      ],
+      "cons": [
+        "No incluye maletín rígido de transporte",
+        "Algo ruidoso en interiores durante el inflado"
+      ],
+      "analysis": "Circular con las ruedas por debajo de 30 PSI multiplica la resistencia a la rodadura, obliga al motor a demandar más amperios continuos y dispara la temperatura de la controladora, provocando errores 39 o 40 en verano. El Xiaomi Portable Electric Air Compressor 2 permite ajustar la presión al PSI exacto con parada automática y sin pérdida de aire al desconectar la válvula.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-pitidos-y-parpadeos-xiaomi",
+      "heading": "Cómo interpretar los pitidos y el LED rojo en patinetes Xiaomi",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos sin pantalla numérica avanzada —como el Xiaomi M365 original o el Essential tras un fallo de comunicación— traducen cada avería mediante un código morse acústico y luminoso. El zumbador del dashboard (placa superior) emite una serie de pitidos largos de aproximadamente 0,8 segundos seguidos de pitidos cortos de 0,2 segundos, mientras el LED inferior o la luz trasera parpadean al mismo ritmo.",
+        "El primer bloque de pitidos largos representa la decena y el segundo bloque de pitidos cortos marca la unidad. Si escuchas un pitido largo y cinco cortos, el sistema está reportando el Error 15; si oyes dos pitidos largos y un corto, se trata del Error 21. Entre ciclo y ciclo hay una pausa de unos dos segundos para que puedas contar sin equivocarte."
+      ],
+      "bullets": [
+        "Pitido largo = +10 en el código de error.",
+        "Pitido corto = +1 en el código de error.",
+        "En modelos con pantalla (1S, Pro 2, Scooter 3, Serie 4), el número aparece en rojo junto al icono de llave inglesa."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Graba un vídeo de 10 segundos del manillar con el móvil si los pitidos van muy rápidos; reproducirlo después te evita desmontar piezas por una lectura errónea."
+      }
+    },
+    {
+      "id": "errores-manillar-y-comunicacion-10-14-15",
+      "heading": "Errores del manillar y comunicación: códigos 10, 14 y 15",
+      "level": 2,
+      "paragraphs": [
+        "Los códigos 10, 14 y 15 concentran más del 60 % de las incidencias en patinetes Xiaomi y Ninebot porque dependen de componentes expuestos a golpes, vibraciones del mástil y lluvia. El Error 10 señala que el dashboard no logra dialogar con la controladora (ESC) inferior a través del bus serie de 4 cables que baja por el tubo de dirección.",
+        "Por su parte, los errores 14 y 15 afectan respectivamente al gatillo del acelerador y al sensor de la maneta de freno. Ambos funcionan mediante un pequeño sensor de efecto Hall alimentado a 5V que devuelve una señal analógica proporcional al movimiento de un imán interno. Cuando la tensión de retorno cae por debajo de 0,6V o supera los 4,4V al encender el patinete, la controladora bloquea la tracción por seguridad."
+      ],
+      "bullets": [
+        "Revisa el conector JST de 4 pines oculto dentro del mástil a unos 15 cm bajo el manillar.",
+        "Comprueba que ni el gatillo ni la maneta de freno estén ligeramente pulsados al encender.",
+        "Si ha llovido, seca el dashboard con aire frío y aplica limpiador de contactos residuo cero."
+      ]
+    },
+    {
+      "id": "errores-motor-y-controladora-11-12-13-18",
+      "heading": "Errores de potencia, fases del motor y sensores Hall (11, 12, 13, 18)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aparecen los códigos 11, 12 o 13, la controladora detecta una corriente anómala en una de las tres fases trifásicas (azul, verde o amarilla) que alimentan el motor brushless. Es una avería frecuente tras forzar el patinete en cuestas pronunciadas con firmware modificado o con la rueda frenada, lo que perfora uno de los seis MOSFET de potencia de la placa.",
+        "El Error 18, en cambio, apunta a los sensores Hall alojados en el estator del motor. Sin esa lectura de posición angular del rotor, la controladora no sabe en qué orden conmutar las fases y el patinete emite tirones o se niega a arrancar. Antes de sustituir el motor entero, conviene inspeccionar el cable fino de 5 hilos (rojo, negro, amarillo, verde, azul) en la zona donde entra al eje de la rueda, punto habitual de rozaduras."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido con multímetro en motor y controladora",
+        "headers": [
+          "Prueba eléctrica",
+          "Valor normal",
+          "Lectura de avería",
+          "Componente dañado"
+        ],
+        "rows": [
+          [
+            "Continuidad entre fases A-B-C (motor desconectado)",
+            "Resistencia muy baja y simétrica (< 0.5 Ω)",
+            "Circuito abierto o desbalance claro",
+            "Bobinado o conector de fase fundido"
+          ],
+          [
+            "Tensión en bornes de fase hacia batería +/- (ESC)",
+            "Sin cortocircuito directo",
+            "0 Ω entre fase y B+ o B-",
+            "MOSFET en corto en controladora"
+          ],
+          [
+            "Alimentación sensores Hall (rojo y negro)",
+            "4.8V – 5.2V DC con patinete encendido",
+            "0V o caída por debajo de 4V",
+            "Regulador de 5V en placa o cable roto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-bateria-bms-y-temperatura-21-24-39-40",
+      "heading": "Errores de batería, BMS y temperatura: códigos 21, 24, 39 y 40",
+      "level": 2,
+      "paragraphs": [
+        "La batería de litio de un patinete Xiaomi integra un BMS (Battery Management System) que mide el voltaje de cada grupo de celdas en serie (10S en modelos de 36V y 13S en modelos de 48V) y la temperatura mediante termistores NTC. El Error 21 indica que la controladora no recibe paquetes de datos del BMS, ya sea por un cable de comunicación roto o porque el BMS ha entrado en modo protección.",
+        "El Error 24 advierte de un voltaje del sistema fuera de rango (por ejemplo, conectar un cargador de 54,6V en un patinete de 36V cuyo máximo es 42V), mientras que los códigos 39 y 40 saltan cuando las celdas o los MOSFET superan el umbral térmico seguro. En días de calor intenso, dejar el patinete al sol o subir puertos largos con poca presión en las ruedas acelera la aparición de estos avisos."
+      ],
+      "callout": {
+        "label": "Seguridad Eléctrica",
+        "text": "Si el patinete muestra Error 21 o Error 24 tras un golpe fuerte en la base, no lo pongas a cargar sin verificar antes el voltaje real de la batería con un multímetro."
+      }
+    },
+    {
+      "id": "protocolo-reset-y-prevencion",
+      "heading": "Protocolo de reinicio seguro y mantenimiento preventivo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar repuestos, aplica un reinicio completo de la electrónica. En modelos Xiaomi, mantén pulsados simultáneamente el botón de encendido, la maneta de freno y el acelerador durante 8 segundos hasta que el patinete pite y se reinicie. Si el fallo persiste, desmonta la tapa inferior de aluminio 6061 (con llave Torx T15 o Allen según versión) y desconecta el conector amarillo XT30 o XT60 de la batería durante 10 minutos para descargar los condensadores de la controladora.",
+        "A nivel preventivo, tres hábitos reducen drásticamente los códigos de error: evitar lavar el patinete con agua a presión, revisar la presión de los neumáticos cada dos semanas para no sobrecargar la electrónica y apretar periódicamente los cuatro tornillos del mástil para que las vibraciones no fatiguen los cables internos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo reparar tu patinete Xiaomi y cuándo compensa cambiarlo",
+    "paragraphs": [
+      "La rentabilidad de una reparación depende del coste de la pieza y del estado de la batería. Sustituir un acelerador (Error 14), una maneta de freno (Error 15) o un cable de comunicación del mástil (Error 10) cuesta entre 12 € y 25 € en repuestos compatibles y se resuelve en menos de treinta minutos con herramientas básicas.",
+      "Sin embargo, cuando coinciden una batería degradada por debajo del 70 % de capacidad real (Error 21 o 24) y una controladora con MOSFET quemados (Error 11/12/13), la suma de piezas supera los 180–240 €. En patinetes previos a la certificación VMP de la DGT, invertir esa cifra suele ser menos recomendable que dar el salto a un modelo actual homologado con mayor voltaje, frenos más fiables y garantía oficial."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo quitar un código de error en un patinete Xiaomi sin desmontar nada?",
+      "answer": "Puedes intentar un hard reset manteniendo pulsados a la vez el botón de encendido, el freno y el acelerador durante 8 a 10 segundos con el patinete parado. Esto borra errores temporales de calibración o lecturas puntuales de tensión, aunque si existe un cable cortado o un sensor Hall averiado el código volverá a aparecer al instante."
+    },
+    {
+      "question": "¿Qué significa que el patinete Xiaomi pite seguido sin parar?",
+      "answer": "Un pitido continuo o una secuencia repetitiva en bucle indica un fallo activo detectado por el autodiagnóstico de la controladora. Debes contar los pitidos largos (decenas) y cortos (unidades) separados por una pausa de dos segundos para identificar el código exacto y localizar si el origen está en el manillar, el motor o la batería."
+    },
+    {
+      "question": "¿Puedo seguir circulando si aparece un código de error en la pantalla?",
+      "answer": "En la gran mayoría de códigos críticos (10, 11, 14, 15, 18, 21 o 24), la controladora corta automáticamente la asistencia del motor por seguridad para evitar aceleraciones involuntarias o daños mayores en la batería. Solo algunos avisos térmicos leves (39/40) desaparecen tras dejar enfriar el vehículo en la sombra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuestos-patinete-electrico",
+    "mejores-frenos-hidraulicos-pastillas-patinete",
+    "freno-hidraulico-xtech-hb-100-zoom",
+    "cargador-42v-2a-xiaomi-ninebot",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

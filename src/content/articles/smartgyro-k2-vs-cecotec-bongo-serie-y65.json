@@ -1,0 +1,224 @@
+{
+  "id": 307,
+  "slug": "smartgyro-k2-vs-cecotec-bongo-serie-y65",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "patinetes-potentes-suspension",
+  "title": "SmartGyro K2 Pro vs Cecotec Bongo Serie Y65: Comparativa DGT",
+  "metaDescription": "Comparativa directa SmartGyro K2 Pro y Cecotec Bongo Serie Y65: autonomía real, subida de cuestas, suspensión, peso y cuál comprar en Amazon España y.",
+  "primaryKeyword": "smartgyro k2 vs cecotec bongo y65",
+  "secondaryKeywords": [
+    "smartgyro k2 pro",
+    "cecotec bongo serie y65",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre SmartGyro K2 Pro y Cecotec Bongo Serie Y65 en Amazon",
+  "amazonBrandsModels": [
+    "SmartGyro K2 Pro",
+    "Cecotec Bongo Serie Y65"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "900W vs 500W / 1200W pico",
+    "realRangeKm": "38–48 km reales",
+    "tireType": "10\" Tubeless",
+    "dgtStatus": "Ambos Homologados DGT",
+    "weightKg": "21.5–24 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1476,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SmartGyro K2 Pro supera al Cecotec Bongo Serie Y65 en potencia nominal (900W frente a 500W), capacidad real de batería (720 Wh frente a ~624 Wh) y ligereza (unos 21–22 kg frente a 23–25 kg), lo que se traduce en mejor empuje sostenido en cuestas largas y entre 5 y 8 km extra de autonomía real. El Cecotec Bongo Serie Y65 responde con picos de 1200W, doble suspensión confortable y precios habitualmente más agresivos en ofertas puntuales de Amazon.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: SmartGyro K2 Pro vs Cecotec Bongo Serie Y65",
+    "headers": [
+      "Especificación",
+      "SmartGyro K2 Pro (DGT)",
+      "Cecotec Bongo Serie Y65 (DGT)"
+    ],
+    "rows": [
+      [
+        "Potencia nominal / pico",
+        "900W nominales / 1000W+ pico (48V)",
+        "500W nominales / 1200W pico (48V)"
+      ],
+      [
+        "Batería y energía (Wh)",
+        "48V 15 Ah (720 Wh)",
+        "48V 13 Ah (~624 Wh)"
+      ],
+      [
+        "Autonomía real (75 kg, uso mixto)",
+        "42–48 km reales",
+        "35–42 km reales"
+      ],
+      [
+        "Neumáticos",
+        "10\" Tubeless",
+        "10\" Tubeless"
+      ],
+      [
+        "Suspensión",
+        "Horquilla delantera + amortiguación trasera",
+        "Doble suspensión delantera y trasera"
+      ],
+      [
+        "Frenos",
+        "Disco + tambor/disco + E-ABS según revisión",
+        "Doble freno de disco + regenerativo"
+      ],
+      [
+        "Peso aproximado",
+        "21.0 – 22.0 kg",
+        "23.0 – 25.0 kg"
+      ],
+      [
+        "Certificación DGT",
+        "Sí, homologado VMP (25 km/h)",
+        "Sí, homologado VMP (25 km/h)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SmartGyro K2 Pro (Homologado DGT)",
+      "badge": "Ganador en Batería y Cuestas",
+      "bestFor": "Usuarios con rutas largas de 30–40 km diarios o pendientes exigentes que buscan ligereza relativa",
+      "priceRange": "599–699 € / $649–$749",
+      "keySpecs": [
+        "720 Wh (48V 15Ah)",
+        "900W nominal / 1000W+ pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Batería de 720 Wh (48V 15Ah) que aporta un colchón real de autonomía sobresaliente",
+        "Motor de 900W nominales muy solvente en subidas prolongadas sin fatiga térmica",
+        "Más ligero que el Bongo Y65 (unos 21–22 kg), más manejable al plegar"
+      ],
+      "cons": [
+        "Precio habitualmente entre 50 y 100 € superior al del Cecotec en campañas de rebajas",
+        "La suspensión delantera tiene un recorrido algo firme para pesos por debajo de 65 kg"
+      ],
+      "analysis": "El SmartGyro K2 Pro representa el equilibrio más maduro dentro del catálogo urbano-potente de la marca. Su combinación de 720 Wh de batería (48V y 15 Ah) con un peso contenido en torno a 21–22 kg le otorga una relación autonomía/peso difícil de igualar en este rango de precio. En uso real a 25 km/h con paradas de semáforo, un usuario de 75–80 kg alcanza sin apuros los 42–48 km reales antes de entrar en reserva. Además, sus 900W nominales ofrecen un empuje continuo en rampas largas del 12–15% donde motores de menor potencia nominal empiezan a ceder velocidad tras los primeros 200 metros. Incluye neumáticos tubeless de 10 pulgadas, intermitentes integrados y homologación DGT con placa identificativa.",
+      "queryES": "SmartGyro K2 Pro homologado DGT amazon espana",
+      "queryUS": "SmartGyro K2 Pro electric scooter 48V"
+    },
+    {
+      "name": "Cecotec Bongo Serie Y65 (Homologado DGT)",
+      "badge": "Mejor Precio en Ofertas",
+      "bestFor": "Quienes buscan doble suspensión cómoda y pico de 1200W a un precio más contenido",
+      "priceRange": "499–589 € / $549–$629",
+      "keySpecs": [
+        "624 Wh (48V 13Ah)",
+        "500W nominal / 1200W pico",
+        "Ruedas 10\" Tubeless",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Pico de potencia de 1200W con salida ágil desde parado en semáforos",
+        "Doble freno de disco y doble suspensión muy cómoda en firmes irregulares",
+        "Suele encontrarse en Amazon con descuentos frecuentes frente al K2 Pro"
+      ],
+      "cons": [
+        "Peso elevado de 23 a 25 kg en báscula que dificulta subir escaleras",
+        "Batería de ~624 Wh frente a los 720 Wh de su rival directo"
+      ],
+      "analysis": "El Cecotec Bongo Serie Y65 compite directamente en el segmento de patinetes de 48V homologados por la DGT apostando por una estética musculosa, plataforma ancha y doble suspensión. Aunque su potencia nominal es de 500W, el controlador permite picos de hasta 1200W en aceleraciones puntuales y repechos cortos, por lo que no se siente lento en ciudad. Su batería de 48V y 13 Ah (~624 Wh) ofrece entre 35 y 42 km reales según peso y desnivel, lejos de los 65 km teóricos de catálogo pero suficientes para varios días de trayectos urbanos cortos. Su principal peaje frente al K2 Pro es el peso en orden de marcha cercano a los 23–25 kg, rozando el límite práctico para manipularlo a pulso.",
+      "queryES": "Cecotec Bongo Serie Y65 homologado DGT amazon espana",
+      "queryUS": "Cecotec Bongo Serie Y65 electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "potencia-nominal-vs-pico-en-cuestas",
+      "heading": "Potencia nominal frente a potencia pico: qué ocurre en cuestas reales",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, el Cecotec Bongo Serie Y65 presume de 1200W de potencia máxima frente a los 1000W+ declarados habitualmente en el SmartGyro K2 Pro. Sin embargo, el dato que determina cómo sube un patinete una avenida larga de 500 metros es la potencia nominal continua.",
+        "El K2 Pro parte de 900W nominales, lo que significa que su bobinado y disipación térmica están dimensionados para sostener un amperaje alto durante más tiempo sin recortar entrega. En repechos cortos de garaje ambos suben sin problema, pero en pendientes sostenidas del 12% el SmartGyro mantiene mejor el crucero."
+      ],
+      "bullets": [
+        "Ambos operan a 48V, evitando las caídas de tensión típicas de los patinetes de 36V.",
+        "La velocidad máxima está limitada a 25 km/h en ambos modelos por homologación DGT.",
+        "El Cecotec entrega una patada inicial muy viva gracias a su pico de 1200W."
+      ]
+    },
+    {
+      "id": "bateria-720wh-vs-624wh-autonomia",
+      "heading": "720 Wh frente a 624 Wh: autonomía real medida en kilómetros",
+      "level": 2,
+      "paragraphs": [
+        "La física no engaña: con consumos urbanos medios de 14 a 17 Wh/km a 25 km/h, los 720 Wh del SmartGyro K2 Pro frente a los ~624 Wh del Cecotec Bongo Y65 suponen un 15% más de energía almacenada. En la práctica, esto equivale a entre 5 y 8 kilómetros adicionales por carga completa.",
+        "Si tu trayecto diario suma 18 km ida y vuelta, el K2 Pro te permite completar dos días seguidos con un margen cómodo antes de enchufarlo, mientras que con el Y65 llegarás al final del segundo día muy cerca de la zona roja de la batería."
+      ],
+      "callout": {
+        "label": "Consejo de Longevidad",
+        "text": "Evita apurar cualquiera de los dos patinetes por debajo del 15% de batería de forma habitual; trabajar entre el 20% y el 90% alarga notablemente la vida de las celdas de litio."
+      }
+    },
+    {
+      "id": "peso-ergonomia-y-portabilidad",
+      "heading": "Peso, dimensiones y comodidad sobre la plataforma",
+      "level": 2,
+      "paragraphs": [
+        "Aquí se produce una diferencia importante para el día a día. El SmartGyro K2 Pro ronda los 21–22 kg, mientras que el Cecotec Bongo Serie Y65 se sitúa entre 23 y 25 kg en báscula según la masa en orden de marcha.",
+        "Esos 2 a 3 kilogramos extra del Cecotec se notan cada vez que hay que salvar cuatro escalones, meter el patinete en el maletero del coche o moverlo apagado en un portal estrecho. A cambio, el Bongo Y65 ofrece una sensación de chasis muy aplomado en línea recta."
+      ]
+    },
+    {
+      "id": "suspension-frenos-y-neumaticos-tubeless",
+      "heading": "Doble suspensión, frenos y neumáticos tubeless de 10 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos apuestan por ruedas de 10 pulgadas sin cámara (tubeless), una medida ideal para ciudad porque absorbe mejor los baches y permite rodar con líquido sellante preventivo frente a pequeños pinchazos.",
+        "En frenada, el Bongo Serie Y65 monta doble disco mecánico combinado con freno regenerativo, mientras que el K2 Pro combina freno de disco con freno trasero y E-ABS de tacto progresivo. En ambos casos, mantener los neumáticos entre 45 y 50 PSI es clave para no perder adherencia ni autonomía."
+      ]
+    },
+    {
+      "id": "cual-comprar-segun-tu-caso",
+      "heading": "Veredicto: SmartGyro K2 Pro o Cecotec Bongo Serie Y65",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas el patinete técnicamente más completo entre los dos, el SmartGyro K2 Pro gana por batería (720 Wh), potencia nominal (900W) y menor peso. Es la compra más lógica para trayectos largos o ciudades con cuestas continuas.",
+        "El Cecotec Bongo Serie Y65 tiene sentido cuando aparece en oferta por debajo de los 520 € en Amazon y no necesitas cargarlo a pulso por escaleras, ofreciéndote doble suspensión, gran pico de salida y certificación DGT a un precio muy competitivo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar entre ambos modelos homologados DGT",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra, mide el desnivel real de tu ruta y el número de veces que tendrás que levantar el patinete a pulso. Si hay escaleras en tu portal o en el trabajo, los 21–22 kg del SmartGyro K2 Pro ya exigen esfuerzo, y pasar a los 24 kg del Bongo Y65 puede acabar resultando incómodo.",
+      "Revisa también la disponibilidad de talleres o repuestos locales en tu ciudad y guarda siempre la factura junto con el certificado VMP que acompaña al patinete, ya que ambos documentos son fundamentales para el registro y eventuales coberturas de seguro de responsabilidad civil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál sube mejor las cuestas, el SmartGyro K2 Pro o el Cecotec Bongo Y65?",
+      "answer": "En arrancada desde cero en un repecho corto el Cecotec empujará con mucha fuerza gracias a su pico de 1200W, pero en cuestas largas y sostenidas el SmartGyro K2 Pro mantiene mejor la velocidad al contar con 900W nominales frente a 500W."
+    },
+    {
+      "question": "¿Alguno de los dos necesita carnet o seguro especial?",
+      "answer": "Al estar limitados a 25 km/h y homologados como VMP por la DGT, no requieren permiso de conducir. No obstante, conviene revisar la ordenanza de tu ayuntamiento y la normativa estatal vigente sobre seguro obligatorio de responsabilidad civil para VMP."
+    },
+    {
+      "question": "¿Son reales los 60–65 km de autonomía que anuncian?",
+      "answer": "No en conducción real a 25 km/h. Esas cifras se obtienen en banco o en modo Eco a 15 km/h con piloto ligero en llano. En ciudad real espera entre 42 y 48 km con el K2 Pro y entre 35 y 42 km con el Bongo Y65."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-doble-suspension",
+    "mejores-patinetes-electricos-subir-cuestas",
+    "segway-ninebot-max-g2",
+    "smartgyro-speedway",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

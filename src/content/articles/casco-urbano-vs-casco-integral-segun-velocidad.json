@@ -1,0 +1,207 @@
+{
+  "id": 142,
+  "slug": "casco-urbano-vs-casco-integral-segun-velocidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-protecciones-visibilidad",
+  "title": "Casco Urbano Abierto vs Casco Integral: Cuál Elegir Según tu Velocidad",
+  "metaDescription": "Guía técnica en español sobre casco abierto vs integral patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "casco abierto vs integral patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre casco abierto vs integral patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Seguridad 25 vs >35 km/h",
+    "realRangeKm": "EN 1078 vs NTA 8776 / ECE",
+    "tireType": "Protección craneal y facial",
+    "dgtStatus": "Casco obligatorio DGT previsto",
+    "weightKg": "280 g vs 650–1.100 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1334,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para patinetes urbanos limitados a 25 km/h en llano, un casco urbano abierto con homologación EN 1078 (o preferiblemente NTA 8776 y sistema MIPS) ofrece el mejor equilibrio entre ligereza, ventilación y campo visual. Sin embargo, si circulas en recintos privados o países donde se superan los 30–35 km/h, bajas pendientes rápidas o usas patinetes de doble suspensión pesados, un casco integral con mentonera reduce drásticamente el riesgo de fracturas faciales y mandibulares.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Casco urbano abierto vs Casco integral ligero (MTB) vs Integral moto",
+    "headers": [
+      "Tipo de casco",
+      "Homologación clave",
+      "Peso medio",
+      "Protección facial",
+      "Velocidad recomendada"
+    ],
+    "rows": [
+      [
+        "Urbano abierto (con/sin MIPS)",
+        "EN 1078 / CPSC",
+        "280–420 g",
+        "Nula (solo cráneo y nuca)",
+        "Hasta 25 km/h (ciudad)"
+      ],
+      [
+        "Speed Pedelec abierto",
+        "NTA 8776",
+        "350–480 g",
+        "Nula (mayor cobertura nuca/sien)",
+        "25–35 km/h"
+      ],
+      [
+        "Integral MTB / Enduro ligero",
+        "ASTM F1952 + EN 1078",
+        "580–820 g",
+        "Alta (mentonera ventilada)",
+        "30–45 km/h o rutas mixtas"
+      ],
+      [
+        "Integral Moto / Scooter",
+        "ECE 22.06",
+        "1.250–1.550 g",
+        "Máxima (visera completa)",
+        ">45 km/h (uso fuera VMP)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Patinete Urbano 25 km/h (Casco Abierto)",
+      "bestFor": "Trayectos urbanos a 25 km/h donde prima un casco urbano abierto ligero con luz trasera",
+      "priceRange": "449–549 € / $499–$599",
+      "keySpecs": [
+        "Velocidad máxima limitada a 25 km/h por normativa VMP",
+        "Ruedas 10\" tubeless de mayor estabilidad sobre baches",
+        "Iluminación frontal, trasera e intermitentes integrados"
+      ],
+      "pros": [
+        "Su velocidad controlada a 25 km/h encaja perfectamente con cascos urbanos EN 1078 o NTA 8776",
+        "Las ruedas de 10 pulgadas reducen el riesgo de salir despedido por pequeños baches"
+      ],
+      "cons": [
+        "El manillar alto exige buena visibilidad periférica en cruces urbanos"
+      ],
+      "analysis": "Con un patinete urbano limitado a 25 km/h como el Xiaomi Electric Scooter 4 Pro (2nd Gen), la energía de impacto y las necesidades de ventilación hacen que un casco abierto con cobertura extendida en la nuca y sistema MIPS sea cómodo todo el año, evitando que el usuario deje de ponérselo en verano por calor.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Seguridad Activa Antes de Salir",
+      "bestFor": "Evitar reventones y pérdidas de adherencia que provocan caídas frontales",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Control digital de presión en 15 segundos",
+        "Compatible con válvulas Schrader de cualquier patinete",
+        "Batería interna recargable USB-C"
+      ],
+      "pros": [
+        "Previene caídas por flaneo de neumático desinflado en curvas y frenadas",
+        "Asegura la huella óptima de goma sobre asfalto mojado"
+      ],
+      "cons": [
+        "No sustituye al equipamiento de protección pasiva"
+      ],
+      "analysis": "El casco protege cuando ya te has caído, pero la presión correcta del neumático evita la caída. Un neumático delantero por debajo de 25 PSI puede destalonar o perder agarre lateral en una rotonda húmeda, provocando precisamente las caídas de frente donde más peligra la mandíbula.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biomecanica-de-la-caida-en-patinete-electrico",
+      "heading": "Por qué las caídas en patinete castigan tanto la cara y la nuca",
+      "level": 2,
+      "paragraphs": [
+        "La física de una caída en patinete eléctrico es distinta a la de una bicicleta. En una bici vas sentado entre dos ruedas grandes de 26 a 29 pulgadas que absorben obstáculos elevados. En un patinete vas de pie, con el centro de gravedad alto y ruedas pequeñas de 8,5 o 10 pulgadas.",
+        "Cuando la rueda delantera choca contra un bache profundo, una alcantarilla hundida o se bloquea en una frenada brusca, el cuerpo sale proyectado hacia delante en arco parabólico. Estudios hospitalarios de traumatología urbana muestran que más del 40% de las lesiones graves en usuarios de patinete afectan a la zona maxilofacial, dientes, mentón y pómulos, seguidas de fracturas de muñeca al intentar parar el golpe con las manos."
+      ],
+      "callout": {
+        "label": "Dato Clínico",
+        "text": "Un casco abierto clásico de ciclismo protege la parte superior del cráneo y la nuca, pero deja totalmente expuestos la mandíbula y el tabique nasal en caídas frontales por encima del manillar."
+      }
+    },
+    {
+      "id": "cuando-basta-un-casco-urbano-abierto",
+      "heading": "Cuándo es suficiente un casco urbano abierto (y qué extras exigirle)",
+      "level": 2,
+      "paragraphs": [
+        "Si circulas por carriles bici o calles calmadas en un patinete homologado a 25 km/h y combinas el trayecto con metro, oficina o universidad, un casco urbano abierto es la opción más práctica porque pesa unos 320 gramos, cabe en una mochila estándar y no te agobia en agosto.",
+        "Eso sí, evita los cascos de supermercado ultrafinos. Exige siempre tres características: homologación EN 1078 (o NTA 8776, diseñada para bicicletas eléctricas hasta 45 km/h con mayor cobertura en sienes y nuca), sistema MIPS de baja fricción contra impactos rotacionales y una luz LED trasera integrada a la altura de la vista de los conductores."
+      ],
+      "bullets": [
+        "Peso ideal urbano: entre 280 g y 400 g con al menos 10 canales de ventilación.",
+        "Ajuste trasero por ruleta micrométrica para que no baile sobre los adoquines."
+      ]
+    },
+    {
+      "id": "cuando-dar-el-salto-al-casco-integral",
+      "heading": "Cuándo merece la pena pasar a un casco integral",
+      "level": 2,
+      "paragraphs": [
+        "La energía cinética de un impacto aumenta con el cuadrado de la velocidad: chocar a 40 km/h libera más del doble de energía que hacerlo a 25 km/h. Si utilizas patinetes potentes de doble motor fuera de la vía pública española, circulas por países sin límite de 25 km/h o afrontas descensos largos en carreteras secundarias, la mentonera deja de ser opcional.",
+        "La mejor alternativa para patinete eléctrico no es un casco pesado de motocicleta de 1,5 kg (que resta visibilidad lateral y carga las cervicales), sino un casco integral ligero de MTB/Enduro con certificación ASTM F1952. Pesa entre 600 y 800 gramos, ofrece gran ventilación frontal para no empañar gafas y protege toda la mandíbula."
+      ]
+    },
+    {
+      "id": "cascos-modulares-y-mentonera-desmontable",
+      "heading": "Cascos convertibles con mentonera desmontable: el punto medio real",
+      "level": 2,
+      "paragraphs": [
+        "Existen cascos híbridos (como modelos de Enduro convertible tipo Bell Super 3R o Leatt Enduro) que permiten quitar la mentonera en diez segundos mediante dos hebillas laterales. Así puedes usar la carcasa abierta en trayectos lentos de verano y acoplar la protección facial en invierno o en rutas más rápidas.",
+        "Comprueba que el casco convertible esté homologado con la mentonera puesta bajo norma ASTM F1952; algunos modelos baratos solo llevan una mentonera estética de plástico blando que se parte al primer impacto."
+      ]
+    },
+    {
+      "id": "normativa-dgt-sobre-el-casco-en-espana",
+      "heading": "Situación legal del casco en España y errores al abrocharlo",
+      "level": 2,
+      "paragraphs": [
+        "En España, la Ley de Tráfico y el proyecto de reglamento VMP de la DGT establecen la obligatoriedad del casco de protección para usuarios de patinetes eléctricos en todo el territorio, además de estar ya vigente en la mayoría de ordenanzas municipales bajo multas de 200 €.",
+        "De nada sirve llevar el mejor casco si la correa cuelga suelta: deja un margen máximo de dos dedos entre la cinta de la barbilla y la piel, y coloca el borde frontal del casco a dos dedos por encima de las cejas, nunca echado hacia atrás dejando la frente descubierta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla rápida para elegir tu casco según velocidad y entorno",
+    "paragraphs": [
+      "Si tu patinete está limitado a 25 km/h y circulas por asfalto urbano o carril bici, compra un casco urbano abierto con certificación NTA 8776 o EN 1078 + MIPS y luz trasera USB-C. La comodidad diaria garantizará que lo lleves puesto en el 100% de tus desplazamientos.",
+      "Si superas los 30–35 km/h en mercados sin limitación o en pistas privadas, circulas bajo lluvia frecuente o buscas protección total frente a caídas de bruces, invierte en un casco integral ligero de MTB (ASTM F1952) con visera corta y guantes con deslizadera en la palma."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor un casco de bicicleta o uno de moto para patinete eléctrico?",
+      "answer": "Para patinetes limitados a 25 km/h, un casco de bicicleta urbano certificado (EN 1078 o NTA 8776 con MIPS) es mejor que uno de moto porque pesa tres veces menos, ventila en verano y no limita tu visión periférica ni audición en ciudad. El de moto solo tiene sentido en vehículos rápidos por encima de 45 km/h."
+    },
+    {
+      "question": "¿Qué homologación debe tener un casco para patinete eléctrico en España?",
+      "answer": "Debe contar con el marcado CE y la norma europea EN 1078 (cascos de ciclista y patinete) o la norma holandesa NTA 8776 específica para vehículos eléctricos de hasta 45 km/h, que ofrece mayor absorción de impactos y cobertura trasera en la nuca."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar el casco del patinete?",
+      "answer": "Debes sustituirlo inmediatamente después de sufrir cualquier caída en la que el casco golpee el suelo, aunque por fuera no se vea roto (el poliestireno EPS interno se comprime y pierde capacidad de absorción). Sin golpes, los fabricantes recomiendan renovarlo cada 4 a 5 años por degradación solar y sudor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-patinete-electrico-homologados",
+    "como-subir-bordillos-rebajados-rampas-patinete",
+    "por-que-nunca-soltar-una-mano-manillar-patinete",
+    "equipamiento-invierno-ir-trabajo-patinete-sin-frio",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

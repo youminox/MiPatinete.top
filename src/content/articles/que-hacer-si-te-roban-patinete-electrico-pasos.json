@@ -1,0 +1,233 @@
+{
+  "id": 44,
+  "slug": "que-hacer-si-te-roban-patinete-electrico-pasos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-antirrobo-seguridad",
+  "title": "Qué Hacer al Instante si Te Roban el Patinete (Número de Serie y Denuncia)",
+  "metaDescription": "Guía técnica en español sobre que hacer si me roban el patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "que hacer si me roban el patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "patinete electrico"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre que hacer si me roban el patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Seguridad VMP",
+    "realRangeKm": "Denuncia < 2 h",
+    "tireType": "N.º Serie + MAC",
+    "dgtStatus": "Registro DGT",
+    "weightKg": "Protocolo 5 pasos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1837,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si te roban el patinete eléctrico, actúa en los primeros 30 minutos: comprueba si cuenta con rastreo Bluetooth o GPS activo, bloquea el motor desde la app oficial del fabricante, recopila el número de serie del chasis, la factura de compra y la dirección MAC del controlador, y presenta denuncia presencial en Policía Nacional, Guardia Civil o policía autonómica aportando fotos y posibles cámaras cercanas.",
+  "comparisonTable": {
+    "caption": "Cronograma de actuación y documentación clave tras el robo de un VMP",
+    "headers": [
+      "Fase",
+      "Plazo ideal",
+      "Acción prioritaria",
+      "Dato o prueba imprescindible"
+    ],
+    "rows": [
+      [
+        "1. Respuesta in situ",
+        "0–15 minutos",
+        "Revisar entorno, preguntar a comercios y activar rastreo",
+        "Ubicación exacta y hora aproximada"
+      ],
+      [
+        "2. Bloqueo digital",
+        "15–30 minutos",
+        "Activar bloqueo de motor en app y desvincular cuenta si procede",
+        "Captura de pantalla del estado y MAC BLE"
+      ],
+      [
+        "3. Recopilación",
+        "30–60 minutos",
+        "Reunir factura, número de serie y certificado VMP",
+        "S/N grabado en base o mástil + fotos"
+      ],
+      [
+        "4. Denuncia formal",
+        "Menos de 2 horas",
+        "Acudir a comisaría con pruebas y testigos",
+        "Número de atestado para seguro y rastreo"
+      ],
+      [
+        "5. Vigilancia activa",
+        "1–30 días",
+        "Alertas en Wallapop, Milanuncios y Cash Converters",
+        "Enlace del anuncio para adjuntar al atestado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kryptonite Evolution Mini-7 con Cable Flex",
+      "badge": "Antirrobo Recomendado",
+      "bestFor": "Evitar el robo tras recuperar o sustituir el patinete en estacionamientos urbanos",
+      "priceRange": "69–85 € / $75–$90",
+      "keySpecs": [
+        "Grillete acero endurecido 13 mm",
+        "Doble cerrojo antipalanca",
+        "Cable acero 120 cm incluido",
+        "Nivel seguridad 7/10 Kryptonite"
+      ],
+      "pros": [
+        "Resiste cizallas manuales estándar de hasta 75 cm",
+        "Tamaño compacto que cabe en mochila o soporte al mástil",
+        "Incluye programa de registro de llaves Key Safe"
+      ],
+      "cons": [
+        "No resiste ataques prolongados con amoladora radial",
+        "Peso de 1,43 kg con el cable incluido"
+      ],
+      "analysis": "Tras sufrir un robo o intentar prevenir el primero, sustituir cables espirales finos por un candado en U de acero endurecido de 13 mm marca la diferencia real en la calle. El Kryptonite Evolution Mini-7 permite anclar la parte inferior del mástil o el triángulo del chasis a un aparcabicis homologado mientras el cable secundario asegura la rueda delantera o trasera. Su cilindro de discos dificulta el ganzuado rápido y su doble cerrojo obliga al ladrón a realizar dos cortes completos con radial, reduciendo drásticamente la probabilidad de hurto oportunista en paradas de 15 a 60 minutos.",
+      "queryES": "Kryptonite Evolution Mini 7 candado U amazon espana",
+      "queryUS": "Kryptonite Evolution Mini 7 U lock"
+    },
+    {
+      "name": "Apple AirTag (Pack 1 unidad)",
+      "badge": "Rastreo Oculto",
+      "bestFor": "Localización pasiva mediante red Buscar sin cuotas mensuales",
+      "priceRange": "32–39 € / $25–$29",
+      "keySpecs": [
+        "Red global Buscar (Find My)",
+        "Batería CR2032 reemplazable (~1 año)",
+        "Resistencia al agua IP67",
+        "Peso de 11 gramos y 31,9 mm"
+      ],
+      "pros": [
+        "Autonomía de un año sin recargas frecuentes",
+        "Tamaño mínimo para ocultar dentro del mástil o bajo el deck",
+        "Sin suscripción mensual de datos móviles"
+      ],
+      "cons": [
+        "Depende de dispositivos Apple cercanos para actualizar posición",
+        "Emite alerta de seguimiento en iPhone ajeno tras varias horas"
+      ],
+      "analysis": "Ocultar un localizador Bluetooth de red comunitaria dentro de la cavidad superior del manillar o junto a la controladora (envuelto en espuma aislante para no perder señal ni provocar ruidos) ofrece una segunda oportunidad realista durante las primeras horas tras el hurto. Aunque no sustituye a un tracker GPS con tarjeta SIM en tiempo real, el AirTag resulta ligero, económico y muy efectivo en entornos urbanos densos donde pasan peatones con iPhone cada pocos segundos. Conviene retirar o amortiguar el altavoz interno si se busca discreción antes de avisar a la policía.",
+      "queryES": "Apple AirTag localizador amazon espana",
+      "queryUS": "Apple AirTag tracker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "primeros-minutos-en-el-lugar-del-robo",
+      "heading": "Qué hacer en los primeros 15 minutos en el lugar del robo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando descubres que tu patinete eléctrico ha desaparecido del punto donde lo dejaste candado, la rapidez de reacción determina en gran medida si existe posibilidad de recuperarlo. Antes de abandonar la zona, inspecciona los alrededores en un radio de 100 a 200 metros: muchos ladrones opportunistas rompen el candado y empujan el patinete unos metros hasta un callejón, portal o furgoneta para comprobar si lleva alarma sonora o bloqueo electrónico.",
+        "Observa con atención los restos del candado roto si han quedado en el suelo. Un corte limpio y fino suele indicar el uso de cizalla, mientras que virutas metálicas o marcas de disco delatan una amoladora portátil. Toma fotografías nítidas del punto exacto de anclaje, de los restos del antirrobo y de cualquier cámara de videovigilancia pública o privada (bancos, farmacias, supermercados, paradas de autobús) que apunte hacia esa acera."
+      ],
+      "bullets": [
+        "Anota la hora exacta en la que lo estacionaste y la hora en que detectaste la sustracción.",
+        "Pregunta inmediatamente en comercios cercanos si vieron a alguien manipulando el candado.",
+        "Si el local tiene cámara exterior, solicita amablemente que no sobrescriban la grabación mientras tramitas la denuncia policial."
+      ],
+      "callout": {
+        "label": "Importante",
+        "text": "Nunca exijas ni intentes ver las grabaciones privadas por tu cuenta: la normativa de protección de datos exige que sea la Policía quien solicite la copia mediante oficio tras abrirse la denuncia."
+      }
+    },
+    {
+      "id": "bloqueo-app-y-rastreo-digital",
+      "heading": "Bloqueo desde la app oficial y rastreo Bluetooth o GPS",
+      "level": 2,
+      "paragraphs": [
+        "Si tu modelo pertenece a marcas como Xiaomi, Segway-Ninebot, NIU o SmartGyro con conectividad Bluetooth, abre la aplicación oficial desde el móvil antes de alejarte. Si el ladrón sigue cerca (menos de 15 a 30 metros), podrás intentar conectar y activar el bloqueo electrónico del motor, lo que frena la rueda motriz por resistencia electromagnética e impide que circule con asistencia.",
+        "Ten en cuenta que este bloqueo no es infalible: un usuario con conocimientos básicos puede cargar el patinete en un maletero o sustituir la pantalla BLE y la controladora por piezas de repuesto. Aun así, dejar registrado el bloqueo y guardar capturas de pantalla de la app con el número de serie interno, el kilometraje acumulado y la dirección MAC Bluetooth aporta pruebas técnicas muy sólidas para demostrar la propiedad legítima."
+      ],
+      "bullets": [
+        "No desvincules el patinete de tu cuenta Xiaomi Home, Segway-Ninebot o NIU: si lo haces, facilitas que otra persona lo empareje como nuevo propietario.",
+        "Si instalaste un AirTag, SmartTag o localizador GPS con SIM, captura las coordenadas y la hora de última conexión sin enfrentarte tú solo al presunto ladrón."
+      ]
+    },
+    {
+      "id": "numero-de-serie-y-documentacion-necesaria",
+      "heading": "Dónde encontrar el número de serie y qué documentos reunir",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al denunciar el robo de un VMP es acudir a comisaría sin el número de serie (S/N) del chasis. Sin ese identificador único, la policía no puede introducir el vehículo en las bases de datos de objetos sustraídos ni cotejarlo si aparece en una inspección rutinaria o en una tienda de segunda mano.",
+        "El número de serie suele estar grabado mediante láser o troquelado en la parte inferior del deck (base), en el lateral del chasis junto a la rueda trasera o en la parte baja del mástil de dirección. Además, aparece en una pegatina lateral, en la caja original de cartón, en la factura de compra y en la placa de marcaje VMP homologada por la DGT si tu patinete cuenta con certificado."
+      ],
+      "bullets": [
+        "Factura o ticket de compra donde figure modelo exacto, fecha y precio.",
+        "Número de serie completo (S/N) y, si aplica, número de certificado VMP de la DGT.",
+        "Fotografías del patinete donde se aprecien pegatinas, arañazos, puños cambiados o accesorios propios.",
+        "Captura del perfil de la app oficial con el odómetro y la MAC del controlador."
+      ]
+    },
+    {
+      "id": "como-poner-la-denuncia-y-reclamar-al-seguro",
+      "heading": "Cómo presentar la denuncia y qué cubre tu seguro",
+      "level": 2,
+      "paragraphs": [
+        "Acude presencialmente a la comisaría más cercana de Policía Nacional, cuartel de la Guardia Civil o comisaría de Mossos d'Esquadra / Ertzaintza. Aunque algunos cuerpos permiten iniciar denuncias telemáticas para hurtos menores, cuando hay rotura de candado (fuerza en las cosas) o cámaras que solicitar con urgencia, la vía presencial agiliza el atestado.",
+        "En la declaración especifica claramente si el patinete estaba sujeto mediante candado a un elemento fijo (esto marca la diferencia legal entre hurto y robo con fuerza, clave para muchas pólizas de seguro). Si dispones de seguro específico de VMP con cobertura de robo o de un seguro de hogar que incluya robo en la vía pública o en trastero, comunica el siniestro dentro del plazo contractual —normalmente 24 a 72 horas— adjuntando copia de la denuncia y la factura."
+      ],
+      "callout": {
+        "label": "Dato Legal",
+        "text": "La diferencia entre 'hurto' (sin fuerza) y 'robo con fuerza' (candado fracturado) puede determinar si tu aseguradora indemniza o rechaza el siniestro."
+      }
+    },
+    {
+      "id": "rastreo-en-portales-de-segunda-mano",
+      "heading": "Cómo vigilar Wallapop, Milanuncios y tiendas de segunda mano",
+      "level": 2,
+      "paragraphs": [
+        "Gran parte de los patinetes sustraídos acaban publicados en plataformas de compraventa entre particulares en un plazo de 24 horas a dos semanas, a menudo con un precio un 30 % o 40 % inferior al de mercado y sin cargador original. Crea alertas automáticas en Wallapop, Milanuncios y Facebook Marketplace filtrando por tu modelo exacto y un radio de 50 a 100 kilómetros.",
+        "Si reconoces tu patinete por algún rasguño, accesorio o falta de cargador, no quedes con el vendedor para recuperarlo por la fuerza ni le acuses por chat, ya que borrará el anuncio al instante. Guarda capturas de pantalla del perfil, del anuncio y de la URL, y lleva esa información a la comisaría donde tramitaste el atestado para que la policía coordine la identificación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo blindar tu próximo patinete para reducir el riesgo de robo",
+    "paragraphs": [
+      "La prevención real combina tres capas: lugar de estacionamiento, antirrobo físico certificado y rastreo oculto. Evita dejar el patinete durante horas en puntos ciegos o durante la noche en la vía pública; prioriza zonas iluminadas, con tránsito peatonal continuo y siempre anclando el chasis —nunca solo una rueda desmontable o el manillar— a un aparcabicis anclado al suelo.",
+      "Invierte al menos entre un 10 % y un 15 % del valor del patinete en un candado en U de acero endurecido de 13 a 16 mm o una cadena cementada de eslabones cuadrados. Complementa la protección física con un localizador oculto en el interior del mástil y registra desde el primer día el número de serie en tu nube personal junto con tres fotos detalladas y la factura en PDF."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo recuperar un patinete eléctrico robado si no tengo el número de serie?",
+      "answer": "Es mucho más difícil, aunque no imposible. Sin número de serie, la policía no puede emitir una requisitoria exacta del chasis. Aun así, aporta la factura de compra, capturas de la aplicación oficial con la dirección MAC Bluetooth y fotografías de marcas, golpes o accesorios únicos para acreditar la propiedad si aparece."
+    },
+    {
+      "question": "¿El seguro del hogar cubre el robo del patinete eléctrico?",
+      "answer": "Depende de la póliza. Muchas aseguradoras cubren el robo dentro de la vivienda o del trastero cerrado (si hay fuerza en las cosas y el VMP está declarado), pero excluyen el hurto en la calle o limitan la indemnización por robo en vía pública a cantidades bajas. Revisa las condiciones particulares."
+    },
+    {
+      "question": "¿Sirve de algo bloquear el patinete desde la app de Xiaomi o Ninebot?",
+      "answer": "Sirve como medida disuasoria inmediata si estás cerca, ya que frena el motor eléctrico y pita al moverlo, pero un ladrón puede transportarlo en volandas o en furgoneta. Su mayor utilidad tras el robo es impedir el uso normal inmediato y conservar el vínculo de tu cuenta con el dispositivo."
+    },
+    {
+      "question": "¿Qué hago si veo mi patinete robado en venta en Wallapop?",
+      "answer": "No confrontes al vendedor ni le escribas acusándolo. Haz capturas de pantalla completas del anuncio, fotos, ubicación aproximada y enlace del perfil, y acude de inmediato a la comisaría donde pusiste la denuncia para ampliar el atestado y que los agentes gestionen la intervención."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-antirrobo-patinete-electrico",
+    "mejores-alarmas-localizadores-gps-patinete",
+    "candado-kryptonite-evolution-mini-7",
+    "candado-master-lock-street-cuff",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

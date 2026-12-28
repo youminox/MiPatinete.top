@@ -1,0 +1,226 @@
+{
+  "id": 191,
+  "slug": "seguro-hogar-cubre-robo-patinete-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-antirrobo-seguridad",
+  "title": "¿Cubre el Seguro de Hogar la Responsabilidad Civil y Robo del Patinete?",
+  "metaDescription": "Guía técnica en español sobre cubre el seguro de hogar el patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "cubre el seguro de hogar el patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre cubre el seguro de hogar el patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "RC Familiar vs VMP",
+    "realRangeKm": "Robo en Casa vs Calle",
+    "tireType": "Póliza Específica",
+    "dgtStatus": "Ley Seguro Obligatorio",
+    "weightKg": "Límites Contenido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1528,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, la mayoría de seguros de hogar cubren el robo del patinete eléctrico únicamente dentro de la vivienda (y en trasteros si figuran declarados con cerradura), pero excluyen el hurto o robo en la vía pública salvo cláusulas específicas de atraco con violencia. En cuanto a la Responsabilidad Civil, muchas pólizas multirriesgo excluyen expresamente los vehículos a motor y VMP, por lo que con la entrada en vigor del seguro obligatorio para patinetes es imprescindible revisar el condicionado o contratar una póliza VMP independiente.",
+  "comparisonTable": {
+    "caption": "Qué suele cubrir un seguro de hogar estándar frente a un seguro específico de VMP",
+    "headers": [
+      "Supuesto / Siniestro",
+      "Seguro de Hogar Estándar",
+      "Seguro Específico VMP",
+      "Matiz clave en la póliza"
+    ],
+    "rows": [
+      [
+        "Robo dentro de la vivienda",
+        "Cubierto (como contenido)",
+        "Cubierto (según modalidad)",
+        "Exige fuerza en puertas o ventanas"
+      ],
+      [
+        "Robo en trastero comunitario",
+        "Limitado (300–1.500 €)",
+        "Cubierto si hay efracción",
+        "Debe constar el trastero en póliza"
+      ],
+      [
+        "Robo candado en la calle",
+        "No cubierto (salvo excepción)",
+        "Cubierto con candado homologado",
+        "Suelen exigir candado en U o cadena cementada"
+      ],
+      [
+        "Atraco con violencia en calle",
+        "Cubierto parcialmente (atracos fuera)",
+        "Cubierto",
+        "Límite habitual de 500–1.000 € en hogar"
+      ],
+      [
+        "Responsabilidad Civil (daños a terceros)",
+        "Excluido en la mayoría tras reforma",
+        "Cubierto (150.000–300.000 €)",
+        "Confirmar por escrito si incluye VMP"
+      ],
+      [
+        "Incendio de batería cargando en casa",
+        "Cubierto si VMP está homologado",
+        "No cubre daños al inmueble",
+        "Peligro de exclusión si la batería está trucada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Homologado DGT",
+      "bestFor": "Cumplir sin problemas con los requisitos técnicos exigidos por aseguradoras y DGT",
+      "priceRange": "479–549 € / $529–$599",
+      "keySpecs": [
+        "Placa de marcaje VMP DGT",
+        "Velocidad limitada a 25 km/h",
+        "Batería 468 Wh protegida",
+        "Peso 19 kg (<25 kg)"
+      ],
+      "pros": [
+        "Número de serie y certificado VMP válidos para registrar en cualquier seguro",
+        "Sin modificaciones de firmware, evitando anulaciones de cobertura",
+        "Sistema de frenado E-ABS + tambor con baja distancia de detención"
+      ],
+      "cons": [
+        "No incluye ojal de acero integrado para candado en U",
+        "Requiere candado externo certificado si se deja en vía pública"
+      ],
+      "analysis": "Las compañías aseguradoras verifican cada vez con más celo que el patinete cumpla el Manual de Características de los VMP antes de emitir una póliza o pagar una indemnización por siniestro. El Xiaomi Electric Scooter 4 Pro (2nd Gen) llega con su placa metálica remachada en el chasis, velocidad limitada de fábrica a 25 km/h y un peso de 19 kg que lo mantiene dentro de la categoría estándar VMP, facilitando tanto el alta en el registro como la cobertura de daños e incendio.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Prevención de Siniestros",
+      "bestFor": "Mantener la presión óptima de frenado y agarre para reducir riesgo de accidentes",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Presión digital 3–150 PSI",
+        "Batería recargable USB-C",
+        "Válvula de conexión rápida",
+        "Linterna LED integrada"
+      ],
+      "pros": [
+        "Evita reventones y pérdidas de adherencia en frenadas de emergencia",
+        "Mantiene la presión exacta de 45–50 PSI recomendada por fabricantes",
+        "Muy ligero para llevar en desplazamientos diarios"
+      ],
+      "cons": [
+        "Requiere recarga periódica tras varios inflados",
+        "El tubo flexible es corto para válvulas muy escondidas"
+      ],
+      "analysis": "Un neumático desinflado en un patinete eléctrico multiplica la distancia de frenado en mojado y aumenta la probabilidad de caída o colisión contra peatones y vehículos estacionados. Llevar el mantenimiento de presión al día con el Xiaomi Portable Electric Air Compressor 2 reduce las posibilidades de sufrir un parte de Responsabilidad Civil y protege las llantas frente a golpes.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-robo-hurto-en-hogar",
+      "heading": "Robo dentro de casa, en el trastero o en la calle: diferencias legales",
+      "level": 2,
+      "paragraphs": [
+        "Para entender qué cubre exactamente tu póliza de hogar, debes distinguir tres conceptos jurídicos que las aseguradoras aplican al pie de la letra: robo, hurto y atraco. El robo implica fuerza en las cosas (romper una cerradura, forzar una puerta o cortar un candado); el hurto es la sustracción sin fuerza ni intimidación (por ejemplo, dejar el patinete sin candar en un portal abierto).",
+        "Dentro de tu domicilio habitual, el patinete eléctrico se considera parte del mobiliario o ajuar doméstico (contenido). Si entran a robar en tu piso, está cubierto hasta el valor pactado, siempre que conserves la factura de compra o fotos con el número de serie. Sin embargo, si lo guardas en un trastero comunitario, muchas pólizas fijan un sublímite muy bajo (a menudo entre 300 y 600 €) o exigen puerta blindada."
+      ],
+      "bullets": [
+        "En la calle: el seguro de hogar estándar NO cubre el robo de un patinete candado a una farola.",
+        "Atraco con violencia: algunas pólizas multirriesgo incluyen la garantía de 'atraco fuera del hogar', pero suelen limitar la indemnización a 600–1.000 € y excluir vehículos.",
+        "Hurto: prácticamente ninguna póliza de hogar ni de VMP cubre el descuido sin candado."
+      ]
+    },
+    {
+      "id": "responsabilidad-civil-y-nueva-ley",
+      "heading": "Responsabilidad Civil del seguro de hogar frente a la ley española",
+      "level": 2,
+      "paragraphs": [
+        "Durante años existió un vacío donde muchas familias confiaban en la Responsabilidad Civil (RC) privada del seguro de hogar para cubrir un atropello accidental con patinete. Sin embargo, la mayoría de aseguradoras han actualizado sus condicionados generales excluyendo expresamente la circulación de vehículos a motor y Vehículos de Movilidad Personal (VMP).",
+        "Además, la reforma de la Ley sobre responsabilidad civil y seguro en la circulación de vehículos a motor en España establece la obligatoriedad de un seguro específico para vehículos personales ligeros. Aunque tu póliza de hogar mencione genéricamente 'vehículos sin motor' o bicicletas, un patinete eléctrico lleva propulsión eléctrica y queda fuera de esa cobertura salvo anexo explícito por escrito."
+      ],
+      "callout": {
+        "label": "Verificación Obligatoria",
+        "text": "Llama a tu compañía de hogar y solicita por correo electrónico una confirmación de si la RC familiar cubre daños causados circulando en VMP de hasta 25 km/h. Si la respuesta es ambigua o negativa, contrata una póliza VMP dedicada (suelen costar entre 20 y 45 € al año)."
+      }
+    },
+    {
+      "id": "incendio-bateria-en-vivienda",
+      "heading": "Cobertura por incendio de la batería mientras carga en casa",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto menos conocido pero crítico es qué ocurre si la batería de litio sufre una fuga térmica mientras se carga en el salón o el pasillo. En principio, la garantía de incendio del seguro de hogar cubre los daños al continente y contenido causados por un electrodoméstico o dispositivo doméstico.",
+        "El problema surge si el perito determina que el patinete tenía la batería manipulada, montaba un cargador incompatible no homologado o había sido deslimitado por software. En esos supuestos, la aseguradora puede alegar negligencia grave o modificación no autorizada del riesgo para rehusar la indemnización."
+      ]
+    },
+    {
+      "id": "requisitos-candado-seguros-robo",
+      "heading": "Qué exigen los seguros específicos para cubrir el robo en la calle",
+      "level": 2,
+      "paragraphs": [
+        "Si aparcas el patinete con frecuencia en la vía pública y contratas un seguro específico de VMP con cobertura de robo, lee la letra pequeña antes de firmar. Casi todas las pólizas exigen dos condiciones acumulativas para pagar tras un robo en la calle.",
+        "La primera es que el patinete esté sujeto por el chasis (nunca solo por la rueda o un cable fino) a un punto fijo anclado al suelo mediante un candado homologado (habitualmente certificaciones Sold Secure Gold/Diamond o ART 3/4 estrellas). La segunda es presentar la denuncia policial junto con la factura del candado y, en ocasiones, restos del candado cortado o fotos."
+      ],
+      "bullets": [
+        "Antigüedad del patinete: muchas aseguradoras aplican depreciación del 10 %–20 % anual desde el primer año.",
+        "Franquicia: habitual entre 50 € y 150 € en caso de robo total.",
+        "Horarios nocturnos: algunas pólizas excluyen el robo si el VMP permanece en la calle entre las 22:00 y las 06:00."
+      ]
+    },
+    {
+      "id": "documentacion-que-debes-guardar",
+      "heading": "Documentación imprescindible para evitar rechazos del perito",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si confías en tu seguro de hogar para proteger el patinete en casa como si contratas una póliza VMP aparte, la carga de la prueba recae sobre el propietario. Sin documentación previa, el perito puede valorar el vehículo a la baja o rechazar el siniestro.",
+        "Guarda en la nube una carpeta con la factura oficial de compra (con IVA y fecha visibles), fotografías nítidas del número de serie grabado en el chasis, la placa de homologación DGT y la factura del candado antirrobo si tienes cobertura exterior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo blindar tu patinete económica y legalmente",
+    "paragraphs": [
+      "Lo más sensato es combinar tres capas de protección: revisar el límite de contenido y trastero de tu seguro de hogar, contratar una póliza específica de Responsabilidad Civil para VMP (desde unos 25 €/año) y utilizar un candado en U de acero endurecido o cadena cementada si alguna vez lo dejas en la calle.",
+      "Evita almacenar el patinete en zonas comunes como portales o rellanos sin vigilancia, ya que ni el seguro de la comunidad ni el de tu vivienda cubrirán el hurto en espacios compartidos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El seguro de hogar cubre el robo del patinete en el garaje comunitario?",
+      "answer": "Por norma general no. Los garajes comunitarios abiertos son espacios de tránsito común y las pólizas de hogar excluyen objetos dejados fuera de recintos cerrados de uso privativo, incluso aunque estén atados a una columna."
+    },
+    {
+      "question": "¿Qué pasa si mi hijo menor de edad tiene un accidente con el patinete?",
+      "answer": "Los padres responden civilmente de los daños causados por menores. Si el seguro de hogar excluye los VMP, la familia tendría que afrontar los gastos médicos o materiales de su propio bolsillo, salvo que el patinete cuente con un seguro VMP que incluya conductores menores autorizados."
+    },
+    {
+      "question": "¿Necesito declarar el patinete expresamente en el seguro de hogar?",
+      "answer": "Si su valor supera el límite de objeto de valor unitario de tu póliza o si lo guardas habitualmente en un trastero anexo, es muy recomendable declararlo por escrito ante tu aseguradora para evitar infraaseguramiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-antirrobo-patinete-electrico",
+    "certificaciones-seguridad-candados-sold-secure-art",
+    "como-esconder-airtag-o-gps-en-patinete-electrico",
+    "sirve-bloqueo-bluetooth-app-contra-robos",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

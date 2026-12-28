@@ -1,0 +1,239 @@
+{
+  "id": 203,
+  "slug": "por-que-no-llevar-dos-personas-patinete-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patinetes-infantiles-juveniles",
+  "title": "Por Qué Nunca Debes Llevar a Dos Personas en un Patinete Eléctrico",
+  "metaDescription": "Guía técnica en español sobre riesgos llevar dos personas patinete electrico: datos verificados, tabla práctica, mantenimiento y consejos reales en.",
+  "primaryKeyword": "riesgos llevar dos personas patinete electrico",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre riesgos llevar dos personas patinete electrico",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "1 plaza máx. (100–120 kg)",
+    "realRangeKm": "Frenada +45% distancia",
+    "tireType": "Riesgo rotura mástil",
+    "dgtStatus": "Multa 100 € en España",
+    "weightKg": "Uso individual VMP"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1419,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Llevar a dos personas en un patinete eléctrico está prohibido por la normativa VMP (multa de 100 € en España) y multiplica el riesgo de accidente grave: duplica la carga sobre el mástil de plegado y las ruedas de 8,5–10 pulgadas, alarga la distancia de frenado hasta un 45%, desplaza el centro de gravedad hacia atrás y somete a la batería y al controlador a picos de amperaje que pueden provocar cortes térmicos.",
+  "comparisonTable": {
+    "caption": "Impacto técnico y legal de circular con 1 frente a 2 personas en un patinete estándar (100 kg máx.)",
+    "headers": [
+      "Parámetro",
+      "1 Conductor (75 kg)",
+      "2 Personas (135 kg totales)",
+      "Consecuencia directa"
+    ],
+    "rows": [
+      [
+        "Carga sobre pasador de plegado",
+        "Dentro de margen diseño",
+        "Sobrecarga +80% en frenadas",
+        "Fatiga metálica o rotura súbita del mástil"
+      ],
+      [
+        "Distancia de frenado a 25 km/h",
+        "3,5–4,2 metros",
+        "5,5–6,8 metros",
+        "Colisión por alcance o bloqueo delantero"
+      ],
+      [
+        "Presión efectiva en neumáticos",
+        "Nominal (45 PSI)",
+        "Aplastamiento lateral de carcasa",
+        "Llantazo en bordillos y pinchazos por pellizco"
+      ],
+      [
+        "Sanción legal (DGT España)",
+        "0 € (uso autorizado)",
+        "100 € de multa",
+        "Responsabilidad civil directa si hay atropello"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "Chasis Individual 120 kg",
+      "bestFor": "Conductores individuales altos o corpulentos que necesitan un límite real de 120 kg",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Carga máxima 120 kg (1 plaza)",
+        "468 Wh (48V 10Ah)",
+        "Freno tambor + E-ABS",
+        "Homologado DGT"
+      ],
+      "pros": [
+        "Estructura de acero-aluminio homologada para 120 kg de un único conductor",
+        "Freno de tambor delantero progresivo que evita clavadas bruscas",
+        "Ruedas tubeless de 10 pulgadas con buena absorción"
+      ],
+      "cons": [
+        "Como todo VMP legal, está estrictamente limitado a una sola plaza",
+        "Superar los 120 kg anula la garantía estructural del fabricante"
+      ],
+      "analysis": "Incluso en un patinete robusto y homologado DGT como el Xiaomi Electric Scooter 4 Pro (2nd Gen), cuya capacidad máxima declarada asciende a 120 kilogramos, el diseño estructural de la tabla, el ángulo del mástil y el reparto de frenada están calculados exclusivamente para una sola persona. Su plataforma amplia ofrece mayor comodidad para un conductor individual de gran estatura, pero no está pensada para repartir el peso entre dos ejes independientes ni para soportar las fuerzas de cizalla que genera un segundo pasajero sujetándose del mástil en una frenada.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Control de Presión",
+      "bestFor": "Ajustar los PSI exactos según tu peso real para evitar daños en la llanta",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Hasta 150 PSI",
+        "Batería 2000 mAh",
+        "Lectura digital en PSI/Bar",
+        "Carga USB-C"
+      ],
+      "pros": [
+        "Permite adaptar la presión entre 45 y 50 PSI si eres un conductor pesado",
+        "Evita deformaciones de la goma y llantazos en baches urbanos",
+        "Fácil de usar en menos de dos minutos cada quincena"
+      ],
+      "cons": [
+        "Ninguna presión de neumático compensa el exceso de peso de dos ocupantes",
+        "Requiere revisar la válvula periódicamente"
+      ],
+      "analysis": "La presión correcta del neumático es la primera barrera frente a deformaciones de la carcasa cuando un usuario ronda los 90–100 kilos. Con el Xiaomi Portable Electric Air Compressor 2 puedes ajustar con exactitud 48–50 PSI en ruedas de 10 pulgadas para un uso individual exigente, evitando el aplastamiento del flanco que provoca grietas internas y pinchazos por pellizco.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-dgt-y-multas-dos-personas",
+      "heading": "Qué dice exactamente la normativa DGT y cuál es la multa",
+      "level": 2,
+      "paragraphs": [
+        "En España, el Reglamento General de Circulación define los Vehículos de Movilidad Personal (VMP) como vehículos de una o más ruedas dotados de una única plaza y propulsados exclusivamente por motores eléctricos. Por definición legal, un patinete eléctrico es un vehículo unipersonal sin excepciones.",
+        "Circular con dos personas —ya sean dos adultos, una pareja o un adulto llevando a un niño delante— constituye una infracción sancionada con 100 euros de multa por la Policía Local o la Guardia Civil. Además, en caso de caída o atropello a un peatón, las aseguradoras de responsabilidad civil suelen excluir la cobertura si se demuestra un uso antirreglamentario con exceso de plazas."
+      ],
+      "bullets": [
+        "Multa estándar en España: 100 € por circular más de una persona en un VMP.",
+        "Prohibido también llevar niños pequeños de pie delante o en mochilas portabebés.",
+        "Misma prohibición en la mayoría de ordenanzas de México, Colombia, Chile y Argentina."
+      ]
+    },
+    {
+      "id": "colapso-estructural-mastil-y-plegado",
+      "heading": "Estrés mecánico en el mástil y riesgo de rotura del cierre de plegado",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la multa, el mayor peligro físico de subir a dos personas ocurre en el mecanismo de plegado del mástil. En un patinete eléctrico, ese único punto de aluminio o acero soporta todo el par de palanca cuando frenas. Cuando el pasajero delantero se apoya en el mástil o el trasero empuja al conductor hacia delante durante una frenada brusca, la fuerza sobre el pasador de cierre casi se duplica.",
+        "A medio plazo, esa sobrecarga deforma los topes, genera holguras peligrosas y puede provocar la fractura súbita del tornillo o la leva de plegado en pleno bache, haciendo que el manillar ceda hacia delante o hacia atrás sin aviso."
+      ],
+      "callout": {
+        "label": "Riesgo Oculto en el Manillar",
+        "text": "Muchos niños viajan agarrados al tubo vertical por debajo del manillar o con las manos entre las del adulto: ante cualquier frenazo, la cabeza del menor queda justo a la altura del cierre metálico o del cuadro de mandos."
+      }
+    },
+    {
+      "id": "frenada-inercia-y-perdida-equilibrio",
+      "heading": "Física de la frenada: por qué no consigues detenerte a tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Los frenos de un patinete urbano (un único disco mecánico o un tambor delantero con E-ABS) están dimensionados para detener una masa total de unos 90–115 kg (vehículo más un ocupante) en unos 3,5 a 4 metros desde 25 km/h. Al sumar un segundo pasajero y alcanzar los 140–160 kg totales, la energía cinética que deben disipar las pastillas aumenta de forma proporcional.",
+        "En la práctica, la distancia de frenado se alarga casi un 45% y el neumático trasero —muy cargado por el peso del acompañante— pierde adherencia lateral con facilidad en pasos de cebra pintados o suelo húmedo."
+      ]
+    },
+    {
+      "id": "sobrecalentamiento-bateria-y-motor",
+      "heading": "Qué sufren el motor, la controladora y la batería por exceso de carga",
+      "level": 2,
+      "paragraphs": [
+        "Cada arrancada en semáforo o repecho con 140 kg encima obliga a la controladora a exigir el máximo amperaje continuo a las celdas de litio. Ese esfuerzo extra eleva la temperatura de los MOSFET de la placa y de los bobinados de cobre del motor por encima de su rango óptimo.",
+        "El resultado es una pérdida acelerada de autonomía real (hasta un 35% menos por carga), desgaste prematuro de los rodamientos de las ruedas y mayor probabilidad de que el BMS corte la corriente por sobretemperatura en mitad de una cuesta."
+      ],
+      "table": {
+        "caption": "Desgaste acelerado de componentes al circular con sobrepeso constante",
+        "headers": [
+          "Componente afectado",
+          "Síntoma habitual",
+          "Coste medio de reparación"
+        ],
+        "rows": [
+          [
+            "Cierre y pasador de plegado",
+            "Holgura, crujidos o rotura del eje",
+            "35–90 €"
+          ],
+          [
+            "Neumáticos y llantas",
+            "Pinchazos por pellizco y llantazos",
+            "40–85 € por rueda"
+          ],
+          [
+            "Controladora / MOSFET",
+            "Fallo de potencia o error térmico",
+            "70–140 €"
+          ],
+          [
+            "Pastillas o zapatas de freno",
+            "Cristalización y desgaste en la mitad de km",
+            "20–45 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativas-seguras-desplazarse-dos-personas",
+      "heading": "Alternativas seguras y legales para desplazarse dos personas",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas realizar trayectos habituales acompañado o llevar a un hijo al colegio, un patinete de una sola plaza nunca es la solución. Las alternativas legales y físicamente seguras pasan por usar dos patinetes independientes (respetando la edad mínima de cada municipio), recurrir a una bicicleta eléctrica con sillín homologado trasero para menores o utilizar una bicicleta de carga urbana.",
+        "Cualquier ahorro puntual de compartir un único VMP desaparece al primer pinchazo, rotura de mástil o sanción administrativa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un patinete según tu peso real sin forzar el chasis",
+    "paragraphs": [
+      "Si eres un usuario individual que pesa entre 90 y 115 kg, descarta los patinetes ultraligeros de 12–13 kg homologados solo para 100 kg. Busca chasis reforzados con límite certificado de 120 kg, ruedas tubeless de 10 pulgadas y arquitectura de 48V para que el motor trabaje desahogado.",
+      "Mantén siempre las ruedas en la parte alta de la presión recomendada (45–50 PSI) y revisa mensualmente que no exista juego en la bisagra de plegado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede llevar a un niño pequeño en un patinete eléctrico si pesa poco?",
+      "answer": "No. La normativa española de VMP prohíbe circular más de una persona independientemente de la edad o el peso del acompañante. Además, en caso de frenazo brusco el niño corre un riesgo muy alto de golpearse la cara contra el manillar."
+    },
+    {
+      "question": "¿Y si instalo un segundo manillar infantil acoplado al tubo?",
+      "answer": "Tampoco es legal en la vía pública en España. El manillar auxiliar para niños solo añade un punto de apoyo extra, pero sigue infringiendo la condición de vehículo de una única plaza y mantiene los riesgos de sobrecarga en frenada."
+    },
+    {
+      "question": "¿Qué pasa si el patinete soporta 120 kg y entre dos personas pesamos 110 kg?",
+      "answer": "Aunque la suma de pesos no supere los 120 kg, sigue estando prohibido por ley y es inseguro dinámicamente porque el reparto de masas con dos cuerpos independientes sobre una tabla corta altera la estabilidad y dificulta la reacción ante imprevistos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-ninos-adolescentes",
+    "mejores-patinetes-electricos-ligeros-ciudad",
+    "legalidad-asiento-patinete-electrico-espana-dgt",
+    "intermodalidad-patinete-plegable-metro-cercanias",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

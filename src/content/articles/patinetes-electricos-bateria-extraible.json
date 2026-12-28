@@ -1,0 +1,285 @@
+{
+  "id": 225,
+  "slug": "patinetes-electricos-bateria-extraible",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "patinetes-urbanos-diarios",
+  "title": "Mejores Patinetes Eléctricos con Batería Extraíble",
+  "metaDescription": "Ranking de patinetes electricos bateria extraible: comparamos Cecotec Bongo Serie A+ Connected y TurboAnt X7 Max y más modelos reales en Amazon España y.",
+  "primaryKeyword": "patinetes electricos bateria extraible",
+  "secondaryKeywords": [
+    "cecotec bongo serie a+ connected",
+    "turboant x7 max",
+    "cecotec bongo serie a advance",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa comercial por subcategoría específica: patinetes electricos bateria extraible en Amazon",
+  "amazonBrandsModels": [
+    "Cecotec Bongo Serie A+ Connected",
+    "TurboAnt X7 Max",
+    "Cecotec Bongo Serie A Advance"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "350W / 700W pico",
+    "realRangeKm": "22–38 km reales",
+    "tireType": "8.5\" / 10\" Tubeless",
+    "dgtStatus": "Verificar placa VMP DGT",
+    "weightKg": "13.5–15.8 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1770,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores patinetes eléctricos con batería extraíble destacan por permitir cargar la batería en casa o en la oficina sin subir los 15 kg del chasis. El TurboAnt X7 Max lidera en autonomía real (360 Wh) y ruedas de 10 pulgadas con buena absorción, mientras que el Cecotec Bongo Serie A+ Connected es la alternativa más popular y accesible en España con conectividad móvil y recambio de baterías económico, seguido por el Cecotec Bongo Serie A Advance para recorridos llanos más largos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de patinetes eléctricos con batería extraíble",
+    "headers": [
+      "Modelo",
+      "Potencia nominal / pico",
+      "Batería extraíble (Wh)",
+      "Autonomía real",
+      "Ruedas",
+      "Peso"
+    ],
+    "rows": [
+      [
+        "TurboAnt X7 Max",
+        "350W / ~700W pico",
+        "36V 10Ah (360 Wh)",
+        "28–36 km reales",
+        "10\" neumáticas con cámara",
+        "15.5 kg"
+      ],
+      [
+        "Cecotec Bongo Serie A+ Connected",
+        "350W / 700W pico",
+        "36V 6.4Ah (230 Wh)",
+        "18–23 km reales",
+        "8.5\" Tubeless",
+        "13.5 kg"
+      ],
+      [
+        "Cecotec Bongo Serie A Advance",
+        "350W / 700W pico",
+        "36V 10Ah (360 Wh)",
+        "26–33 km reales",
+        "10\" Tubeless",
+        "15.0 kg"
+      ],
+      [
+        "HX X8 (TurboAnt X7 Pro)",
+        "350W / 700W pico",
+        "36V 10Ah (360 Wh)",
+        "26–34 km reales",
+        "10\" neumáticas",
+        "15.0 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TurboAnt X7 Max",
+      "badge": "Mejor Calidad-Precio Global",
+      "bestFor": "Quienes suben la batería a cargar en pisos sin ascensor y recorren 20–30 km diarios",
+      "priceRange": "449–529 € / $479–$549",
+      "keySpecs": [
+        "360 Wh (36V 10Ah) extraíble en el mástil",
+        "Motor delantero 350W nominal",
+        "Ruedas neumáticas de 10 pulgadas",
+        "Triple sistema de frenado (disco + E-ABS + pie)"
+      ],
+      "pros": [
+        "Batería de 360 Wh real que duplica la capacidad de los modelos extraíbles de entrada",
+        "Neumáticos de 10\" mucho más cómodos en asfalto roto que las ruedas de 8,5\"",
+        "Mecanismo de extracción de batería rápido y con cerradura de seguridad"
+      ],
+      "cons": [
+        "Al llevar la batería en el tubo de dirección, el centro de gravedad es algo más alto",
+        "Su motor de 350W sufre en pendientes sostenidas superiores al 12 %"
+      ],
+      "analysis": "El TurboAnt X7 Max resuelve el mayor punto débil histórico de los patinetes con batería intercambiable: la escasa capacidad. Mientras muchos modelos desmontables se quedan en 180–230 Wh, el X7 Max integra un pack cilíndrico de 36V y 10Ah (360 Wh) dentro del mástil, suficiente para cubrir entre 28 y 36 km reales a 20–25 km/h con un conductor de 75 kg. Al desmontar la batería en apenas tres segundos, el resto del patinete puede quedarse en el maletero del coche o en un trastero sin toma de corriente. Sus ruedas neumáticas de 10 pulgadas compensan la ausencia de suspensión mecánica en calles con juntas o alcantarillas, aunque conviene mantenerlas a 45–50 PSI para evitar pellizcos.",
+      "queryES": "TurboAnt X7 Max patinete electrico bateria extraible amazon espana",
+      "queryUS": "TurboAnt X7 Max electric scooter"
+    },
+    {
+      "name": "Cecotec Bongo Serie A+ Connected",
+      "badge": "Más Ligero y Accesible",
+      "bestFor": "Trayectos urbanos cortos de menos de 15 km combinados con transporte público",
+      "priceRange": "329–399 € / $349–$429",
+      "keySpecs": [
+        "230 Wh (36V 6.4Ah) extraíble",
+        "Motor 350W nominal / 700W pico",
+        "Ruedas 8.5\" Tubeless",
+        "App móvil con modos de conducción y bloqueo"
+      ],
+      "pros": [
+        "Peso muy contenido de 13,5 kg para subir escaleras o meterlo en metro y tren",
+        "Baterías de repuesto fáciles de encontrar en España a precio razonable",
+        "Ruedas tubeless de 8,5\" resistentes a pinchazos cotidianos"
+      ],
+      "cons": [
+        "Autonomía real ajustada a 18–23 km en modo Sport",
+        "Ruedas de 8,5\" algo secas en firmes irregulares o adoquines"
+      ],
+      "analysis": "El Cecotec Bongo Serie A+ Connected es el referente nacional para quienes priorizan ligereza y facilidad de carga en casa sobre la autonomía de largo alcance. Su batería de 230 Wh se extrae del tubo vertical para cargarla sobre el escritorio de la oficina mientras el patinete queda plegado en una esquina, o para intercambiarla por una segunda batería si necesitas duplicar la distancia. Con 13,5 kg resulta mucho más manejable que los patinetes modernos de 19 kg con batería fija bajo la base. A cambio, su plataforma es más estrecha y los neumáticos de 8,5 pulgadas exigen flexionar ligeramente las rodillas al cruzar badenes.",
+      "queryES": "Cecotec Bongo Serie A+ Connected amazon espana",
+      "queryUS": "Cecotec Bongo Serie A+ Connected electric scooter"
+    },
+    {
+      "name": "Cecotec Bongo Serie A Advance",
+      "badge": "Alternativa 10 Pulgadas",
+      "bestFor": "Usuarios de la gama Bongo que necesitan mayor autonomía y mejor pisada",
+      "priceRange": "399–469 € / $429–$489",
+      "keySpecs": [
+        "360 Wh (36V 10Ah) extraíble",
+        "Motor 350W nominal / 700W pico",
+        "Ruedas 10\" Tubeless antipinchazos",
+        "Freno de disco trasero + regenerativo delantero"
+      ],
+      "pros": [
+        "Salto claro de autonomía frente al Serie A estándar (hasta ~30 km reales)",
+        "Neumáticos tubeless de 10 pulgadas que filtran mejor baches pequeños",
+        "Chasis de aluminio ligero con extracción sencilla en mástil"
+      ],
+      "cons": [
+        "No cuenta con suspensión delantera ni trasera",
+        "Verificar si la unidad concreta incluye placa VMP DGT si circulas en España"
+      ],
+      "analysis": "Si te atrae el ecosistema de repuestos de Cecotec pero los 230 Wh del Serie A+ Connected se te quedan cortos para ir y volver del trabajo sin cargar, el Cecotec Bongo Serie A Advance da el salto necesario hasta los 360 Wh y ruedas tubeless de 10 pulgadas. Mantiene la arquitectura de batería desmontable en el mástil, lo que permite dejar el patinete en el garaje comunitario sin sufrir las bajas temperaturas de invierno en las celdas de litio, subiendo únicamente el módulo de batería a casa para cargarlo a temperatura ambiente.",
+      "queryES": "Cecotec Bongo Serie A Advance amazon espana",
+      "queryUS": "Cecotec Bongo Serie A Advance electric scooter"
+    },
+    {
+      "name": "HX X8 (TurboAnt X7 Pro)",
+      "badge": "Opción Intercambiable Clásica",
+      "bestFor": "Presupuestos ajustados que buscan formato tipo Xiaomi con batería desmontable",
+      "priceRange": "369–439 € / $399–$469",
+      "keySpecs": [
+        "360 Wh (36V 10Ah) extraíble",
+        "350W nominal delantero",
+        "Ruedas 10\" con cámara",
+        "Grado de protección IP54"
+      ],
+      "pros": [
+        "Formato muy probado con amplia disponibilidad de repuestos genéricos",
+        "Buena autonomía por su precio gracias a los 10 Ah reales",
+        "Plegado rápido y manillar estable"
+      ],
+      "cons": [
+        "Las ruedas con cámara requieren vigilar la presión cada dos semanas",
+        "Freno trasero de disco mecánico que precisa reajustes periódicos"
+      ],
+      "analysis": "Fabricado sobre la popular plataforma HX (comercializada también bajo marcas como TurboAnt X7 Pro), el HX X8 ofrece exactamente lo que busca el usuario práctico: batería extraíble de 360 Wh en el mástil, motor delantero de 350W suficiente para ciudad llana y ruedas de 10 pulgadas. Su plataforma queda completamente despejada y delgada al no alojar celdas en la base, lo que mejora la distancia libre al suelo al bajar bordillos suaves.",
+      "queryES": "HX X8 patinete electrico bateria extraible amazon espana",
+      "queryUS": "HX X8 electric scooter removable battery"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventajas-reales-bateria-extraible",
+      "heading": "Ventajas reales de tener un patinete con batería extraíble",
+      "level": 2,
+      "paragraphs": [
+        "El principal motivo para elegir un patinete con batería desmontable es logístico: vives en un piso sin ascensor, trabajas en una oficina donde no te dejan meter el vehículo completo o aparcas en un garaje comunitario sin enchufe. Poder extraer un cilindro de 2 a 2,5 kg y subirlo en la mochila para cargarlo junto al escritorio cambia por completo la comodidad diaria.",
+        "Además, aporta un beneficio térmico importante para la vida útil de las celdas de litio. Cargar una batería por debajo de 0–5 °C en un garaje frío degrada las celdas 18650 con rapidez; al subirla a casa, siempre carga a unos óptimos 18–22 °C. También permite comprar una segunda batería para duplicar tu autonomía al instante en rutas largas."
+      ]
+    },
+    {
+      "id": "por-que-hay-menos-modelos-dgt",
+      "heading": "Por qué casi todos llevan la batería en el mástil y qué debes vigilar con la DGT",
+      "level": 2,
+      "paragraphs": [
+        "Para que la batería sea fácil de extraer sin herramientas, los fabricantes la alojan dentro del tubo vertical de dirección (el mástil). Esta solución deja una base muy fina y ligera, pero limita el tamaño máximo del pack a unos 360 Wh (36V 10Ah) y desplaza parte del peso hacia arriba, haciendo la dirección ligeramente más nerviosa al girar en parado.",
+        "Si compras en España, hay un detalle normativo clave: desde enero de 2024 los patinetes nuevos comercializados deben contar con certificado VMP y placa de marcaje de la DGT, y muchos modelos clásicos con batería extraíble de generaciones anteriores no fueron homologados. Comprueba siempre en la ficha del vendedor si incluye certificación VMP vigente."
+      ],
+      "callout": {
+        "label": "Aviso Normativo",
+        "text": "Antes de comprar un patinete con batería extraíble en Amazon España, confirma en la descripción si corresponde a la versión homologada DGT con placa de marcaje para poder circular sin restricciones a partir de 2027."
+      }
+    },
+    {
+      "id": "mantenimiento-contactos-y-cerradura",
+      "heading": "Cuidados específicos de los pines de conexión y el cierre",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una batería sellada bajo el deck, una batería extraíble conecta y desconecta sus terminales de potencia decenas de veces al mes. Si entra polvo metálico, humedad o se generan holguras en el conector del mástil, pueden aparecer microcortes de corriente al pasar por baches.",
+        "Conviene revisar visualmente los pines cada mes, limpiarlos con un paño seco o limpiacontactos dieléctrico si circulas bajo lluvia, y asegurarte de que la pestaña o cerradura superior haga clic firme antes de iniciar la marcha."
+      ],
+      "table": {
+        "caption": "Comparativa rápida: batería extraíble en mástil vs batería integrada en base",
+        "headers": [
+          "Aspecto",
+          "Batería extraíble (mástil)",
+          "Batería integrada (base)"
+        ],
+        "rows": [
+          [
+            "Comodidad de carga",
+            "Muy alta (cargas solo 2,5 kg)",
+            "Debes llevar el patinete al enchufe"
+          ],
+          [
+            "Capacidad máxima habitual",
+            "230–360 Wh",
+            "360–765+ Wh"
+          ],
+          [
+            "Centro de gravedad",
+            "Más alto (dirección más viva)",
+            "Muy bajo (mayor aplomo a 25 km/h)"
+          ],
+          [
+            "Estanqueidad bajo lluvia",
+            "Media (proteger ranura superior)",
+            "Alta (sellado IPX5/IPX6)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "potencia-y-cuestas-en-modelos-extraibles",
+      "heading": "Qué esperar en cuestas y autonomía real",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los patinetes de batería extraíble trabajan a 36V con motores delanteros de 350W nominales. En llano alcanzan los 25 km/h sin dificultad, pero en rampas del 10 % o superiores pierden velocidad con rapidez si el conductor supera los 80 kg, además de que la tracción delantera tiende a perder agarre sobre asfalto mojado en subida.",
+        "Respecto a la autonomía, divide siempre la cifra comercial entre 1,5. Un pack de 230 Wh entrega entre 16 y 22 km reales en ciudad con paradas de semáforo, mientras que uno de 360 Wh alcanza entre 26 y 35 km reales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar un patinete de batería extraíble",
+    "paragraphs": [
+      "Valora primero cuántos kilómetros diarios haces: si superas los 15 km al día entre ida y vuelta, descarta baterías de 6.4 Ah (230 Wh) porque tendrás que cargarla cada trayecto y reducirás sus ciclos de vida útiles antes de tiempo. Apunta directamente a versiones de 10 Ah (360 Wh) como el TurboAnt X7 Max o el Cecotec Bongo Serie A Advance.",
+      "Si en tu edificio tienes ascensor y enchufe fácil en casa, recuerda que un patinete moderno de batería fija en la base (de 468 Wh o más) te dará mejor estabilidad, mayor autonomía y menos problemas de estanqueidad por el mismo presupuesto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo llevar una batería extraíble de patinete en el equipaje de mano del avión?",
+      "answer": "No. Las aerolíneas y la normativa IATA prohíben transportar baterías de litio superiores a 100 Wh (y excepcionalmente hasta 160 Wh con permiso previo) en cabina o bodega. Las baterías extraíbles de patinete tienen entre 230 Wh y 360 Wh, por lo que no pueden viajar en avión."
+    },
+    {
+      "question": "¿Cuánto cuesta una batería de repuesto extraíble?",
+      "answer": "Dependiendo de la capacidad y la marca, una batería original extraíble de 36V 6.4Ah suele costar entre 110 y 150 €, mientras que las de 36V 10Ah oscilan entre 160 y 220 €."
+    },
+    {
+      "question": "¿Se puede robar fácilmente la batería extraíble si dejo el patinete candado en la calle?",
+      "answer": "La mayoría de modelos como el TurboAnt X7 Max incorporan una cerradura con llave en el cierre superior, pero en otros modelos antiguos basta pulsar una palanca. Si aparcas en vía pública y tu modelo no tiene llave en el módulo, lo más seguro es llevarte la batería contigo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-calidad-precio",
+    "mejores-patinetes-electricos-homologados-dgt",
+    "xiaomi-electric-scooter-4-pro-2nd-gen",
+    "xiaomi-electric-scooter-5-pro",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

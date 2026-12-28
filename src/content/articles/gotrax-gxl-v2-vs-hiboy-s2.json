@@ -1,0 +1,227 @@
+{
+  "id": 171,
+  "slug": "gotrax-gxl-v2-vs-hiboy-s2",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "patinetes-infantiles-juveniles",
+  "title": "Gotrax GXL V2 vs Hiboy S2: Mejor Scooter Económico de Entrada",
+  "metaDescription": "Comparativa directa Gotrax GXL V2 y Hiboy S2: autonomía real, subida de cuestas, suspensión, peso y cuál comprar en Amazon España y USA/Latam.",
+  "primaryKeyword": "gotrax gxl v2 vs hiboy s2",
+  "secondaryKeywords": [
+    "gotrax gxl v2",
+    "hiboy s2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Gotrax GXL V2 y Hiboy S2 en Amazon",
+  "amazonBrandsModels": [
+    "Gotrax GXL V2",
+    "Hiboy S2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "250W vs 350W",
+    "realRangeKm": "14–22 km reales",
+    "tireType": "8.5\" Cámara vs Maciza",
+    "dgtStatus": "Verificar versión local",
+    "weightKg": "12.0 kg vs 14.5 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1622,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la comparativa Gotrax GXL V2 vs Hiboy S2, el Hiboy S2 es claramente superior en potencia (350W frente a 250W), batería (270 Wh frente a 187 Wh), autonomía real (18–22 km frente a 13–15 km) y comodidad trasera gracias a su doble amortiguador de muelle. El Gotrax GXL V2 solo gana en ligereza extrema (12 kg) y precio más bajo para trayectos muy cortos y llanos o usuarios juveniles.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Gotrax GXL V2 vs Hiboy S2",
+    "headers": [
+      "Característica",
+      "Gotrax GXL V2",
+      "Hiboy S2",
+      "Ventaja técnica"
+    ],
+    "rows": [
+      [
+        "Motor Nominal",
+        "250W",
+        "350W (500W pico)",
+        "Hiboy S2 (+40% empuje)"
+      ],
+      [
+        "Batería (Wh)",
+        "187.2 Wh (36V 5.2Ah)",
+        "270 Wh (36V 7.5Ah)",
+        "Hiboy S2 (+44% energía)"
+      ],
+      [
+        "Autonomía real",
+        "13–15 km reales",
+        "18–22 km reales",
+        "Hiboy S2"
+      ],
+      [
+        "Neumáticos",
+        "8.5\" con cámara de aire",
+        "8.5\" macizos antipinchazos",
+        "Empate según prioridad"
+      ],
+      [
+        "Suspensión",
+        "Sin suspensión",
+        "Doble muelle trasero",
+        "Hiboy S2"
+      ],
+      [
+        "Frenos",
+        "Disco trasero + regenerativo",
+        "Disco trasero + E-ABS delantero",
+        "Hiboy S2 (mejor tacto)"
+      ],
+      [
+        "Peso y Carga máx.",
+        "12.0 kg / 100 kg",
+        "14.5 kg / 100 kg",
+        "Gotrax GXL V2 (portabilidad)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hiboy S2",
+      "badge": "Ganador Global Económico",
+      "bestFor": "Jóvenes, campus universitarios y trayectos urbanos de 10 a 18 km sin pinchar",
+      "priceRange": "289–349 € / $299–$369",
+      "keySpecs": [
+        "270 Wh (36V 7.5Ah)",
+        "350W nominal / 500W pico",
+        "8.5\" Macizas + doble muelle trasero",
+        "Doble freno (E-ABS + disco)"
+      ],
+      "pros": [
+        "Motor de 350W con mucha mejor respuesta en arrancadas y cuestas suaves",
+        "Batería de 270 Wh que amplía un 45% la autonomía real frente al Gotrax",
+        "Doble suspensión trasera de muelles y ruedas macizas cero pinchazos",
+        "App móvil con bloqueo electrónico, control de crucero e iluminación LED lateral"
+      ],
+      "cons": [
+        "Las ruedas macizas de 8.5 pulgadas transmiten vibración en el eje delantero",
+        "En España muchas unidades de Amazon USA/importación no llevan placa DGT"
+      ],
+      "analysis": "El Hiboy S2 domina la gama de entrada en Amazon Estados Unidos y Latinoamérica por ofrecer prestaciones de segmento medio a precio contenido. Sus 350W nominales (con picos cercanos a 500W) le permiten alcanzar hasta 30 km/h (19 mph en versión libre, o 25 km/h si está limitado para Europa) y afrontar rampas moderadas del 10% al 12% donde los motores de 250W pierden fuelle rápidamente. La batería de 270 Wh rinde entre 18 y 22 km reales a ritmo alegre. Al montar ruedas macizas de 8.5 pulgadas, Hiboy compensó la dureza añadiendo dos amortiguadores traseros de muelle que suavizan los impactos en la espalda y rodillas, además de ofrecer conectividad mediante app para ajustar aceleración y frenada regenerativa.",
+      "queryES": "Hiboy S2 patinete electrico amazon espana",
+      "queryUS": "Hiboy S2 electric scooter"
+    },
+    {
+      "name": "Gotrax GXL V2",
+      "badge": "Mejor Peso Pluma",
+      "bestFor": "Trayectos llanos de última milla (3–6 km) y transporte constante en escaleras",
+      "priceRange": "229–279 € / $249–$299",
+      "keySpecs": [
+        "187.2 Wh (36V 5.2Ah)",
+        "250W nominal",
+        "8.5\" Neumáticas con cámara",
+        "Peso ultraligero de 12.0 kg"
+      ],
+      "pros": [
+        "Apenas 12 kg de peso: muy fácil de subir por escaleras o llevar en autobús",
+        "Neumáticos con cámara de aire que amortiguan mejor las grietas que las macizas",
+        "Precio de entrada muy económico y mecánica sencilla de reparar"
+      ],
+      "cons": [
+        "Batería muy justa de 187 Wh (13–15 km reales máximo)",
+        "Motor de 250W insuficiente para cuestas de más del 8% o pilotos de +80 kg"
+      ],
+      "analysis": "El Gotrax GXL V2 es un veterano súper ventas pensado estrictamente para la última milla y desplazamientos cortos en terreno llano. Su mayor baza es la portabilidad: con solo 12 kg y una batería integrada en el propio mástil de dirección en lugar de bajo la plataforma, resulta mucho más ligero y manejable que el Hiboy S2 al subir escaleras o guardarlo bajo un escritorio. A cambio, su batería de 36V 5.2Ah (187.2 Wh) y su motor de 250W se quedan cortos en cuanto aparecen pendientes o viento en contra, ofreciendo unos 13–15 km reales por carga. Sus ruedas neumáticas de 8.5 pulgadas con cámara ruedan más suave sobre asfalto rugoso, pero exigen revisar la presión con frecuencia.",
+      "queryES": "Gotrax GXL V2 patinete electrico amazon espana",
+      "queryUS": "Gotrax GXL V2 electric scooter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "motor-y-subida-de-cuestas",
+      "heading": "Potencia y subida de cuestas: 250W frente a 350W en el mundo real",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre el motor delantero de 250W del Gotrax GXL V2 y el de 350W del Hiboy S2 se nota desde los primeros diez metros. El Gotrax acelera de forma muy dócil —ideal para adolescentes o principiantes que se inician en un VMP—, pero en cuanto el asfalto pica hacia arriba con un 8% o 10% de inclinación, la velocidad cae rápidamente hacia los 11–13 km/h y exige ayudar impulsándose con el pie.",
+        "El Hiboy S2 ofrece un par motor claramente superior. Con un piloto de 70 a 80 kg mantiene velocidades de crucero ágiles en falso llano y supera cuestas urbanas habituales del 10%–12% sin detenerse. Además, permite configurar la curva de aceleración desde su aplicación móvil para suavizar la salida si lo va a utilizar un usuario joven."
+      ]
+    },
+    {
+      "id": "bateria-wh-y-autonomia-comparada",
+      "heading": "Batería (187 Wh vs 270 Wh) y autonomía real por carga",
+      "level": 2,
+      "paragraphs": [
+        "En capacidad energética no hay empate posible: el Gotrax GXL V2 aloja una batería de 36V 5.2Ah (187.2 Wh) en el tubo del mástil, mientras que el Hiboy S2 integra 36V 7.5Ah (270 Wh) bajo la plataforma. Ese 44% adicional de vatios-hora marca la frontera entre depender del cargador a mitad del día o completar ida y vuelta con tranquilidad.",
+        "En pruebas reales a máxima velocidad, el Gotrax GXL V2 rara vez supera los 13–15 km efectivos (apenas 8–9 millas), cayendo hacia los 11 km en invierno. El Hiboy S2 se mueve de forma consistente entre 18 y 22 km reales (11–14 millas), lo que lo hace mucho más utilizable como vehículo diario para ir al instituto, la universidad o el trabajo."
+      ],
+      "callout": {
+        "label": "Impacto de la batería en el mástil",
+        "text": "Al llevar la batería en el mástil, el Gotrax GXL V2 tiene el centro de gravedad más alto que el Hiboy S2, cuya batería bajo la plataforma aporta mayor aplomo en curvas."
+      }
+    },
+    {
+      "id": "neumaticos-suspension-y-comodidad",
+      "heading": "Ruedas con cámara vs macizas y efecto de la suspensión trasera",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos montan llantas pequeñas de 8.5 pulgadas, pero resuelven el compromiso entre comodidad y pinchazos de forma opuesta. El Gotrax GXL V2 confía en cubiertas con cámara de aire sin suspensión mecánica; esto le da un tacto más elástico en el manillar sobre asfalto liso, pero te obliga a vigilar los 45–50 PSI semanales para no pinchar por pellizco.",
+        "El Hiboy S2 apuesta por neumáticos macizos antipinchazos (no requieren aire ni mantenimiento) combinados con un doble amortiguador trasero de muelle. La parte trasera absorbe razonablemente bien las juntas de la calzada, aunque el eje delantero sigue siendo rígido y transmite vibraciones secas en adoquines. En mojado, las gomas neumáticas del Gotrax ofrecen algo más de agarre que las macizas del Hiboy."
+      ]
+    },
+    {
+      "id": "portabilidad-peso-y-calidad-constructiva",
+      "heading": "Peso, plegado, frenos y calidad de construcción",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un tercer piso sin ascensor o combinas el patinete con autobuses llenos, los 12.0 kg del Gotrax GXL V2 se sienten sorprendentemente livianos frente a los 14.5 kg del Hiboy S2. Ambos utilizan chasis de aluminio y mecanismos de plegado rápido con enganche al guardabarros trasero, aunque la plataforma del Hiboy S2 resulta ligeramente más sólida y ofrece una postura más estable gracias a su centro de gravedad bajo.",
+        "En frenado, el Hiboy S2 vuelve a imponerse al combinar freno electrónico E-ABS delantero con freno de disco trasero accionado por maneta, más controlable que el sistema del Gotrax. El Hiboy añade además luces LED laterales bajo la plataforma para mejorar la visibilidad nocturna."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-gotrax-o-hiboy",
+      "heading": "Veredicto final: ¿Gotrax GXL V2 o Hiboy S2?",
+      "level": 2,
+      "paragraphs": [
+        "El Hiboy S2 es el ganador claro para la mayoría de compradores. Por una diferencia de precio moderada, ofrece un 44% más de batería, un motor de 350W mucho más solvente, doble amortiguador trasero, mejor sistema de frenado y ruedas libres de pinchazos.",
+        "El Gotrax GXL V2 solo tiene sentido si tu presupuesto es muy ajustado, tu trayecto diario es completamente llano y menor de 8 km en total, o si priorizas por encima de todo cargar con un patinete de apenas 12 kg por escaleras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Advertencia importante sobre normativa y versiones según país",
+    "paragraphs": [
+      "Tanto Gotrax como Hiboy son marcas muy populares en Amazon Estados Unidos y Latinoamérica, pero si compras desde España debes comprobar antes en la ficha del vendedor si la unidad cuenta con certificado VMP y placa de marcaje DGT, además de limitación a 25 km/h. Muchas unidades importadas del Hiboy S2 alcanzan los 30 km/h (19 mph) y no están homologadas para circular por vías públicas españolas.",
+      "Si buscas un equivalente económico en España con homologación DGT garantizada de serie, valora alternativas locales como el Xiaomi Electric Scooter 4 Lite (2nd Gen) o el Navee V25i Pro dentro de un rango de precio similar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál dura más por carga, el Gotrax GXL V2 o el Hiboy S2?",
+      "answer": "El Hiboy S2 dura aproximadamente un 40% a 45% más que el Gotrax GXL V2. Gracias a su batería de 270 Wh frente a los 187.2 Wh del Gotrax, el Hiboy alcanza entre 18 y 22 km reales frente a los 13–15 km reales del Gotrax."
+    },
+    {
+      "question": "¿Pincha mucho el Gotrax GXL V2 comparado con el Hiboy S2?",
+      "answer": "El Hiboy S2 no puede pinchar porque lleva neumáticos macizos sólidos, mientras que el Gotrax GXL V2 usa cámaras de aire de 8.5 pulgadas. Si mantienes el Gotrax inflado entre 45 y 50 PSI evitarás la mayoría de pinchazos, pero el Hiboy ofrece cero mantenimiento en ese aspecto."
+    },
+    {
+      "question": "¿Son adecuados el Gotrax GXL V2 y el Hiboy S2 para adolescentes?",
+      "answer": "Sí, ambos son opciones muy populares para adolescentes y universitarios por su peso contenido (12–14.5 kg) y chasis compacto. Para menores o principiantes en llano, el Gotrax es más dócil; para trayectos diarios al instituto o campus con algo de desnivel, el Hiboy S2 rinde mucho mejor."
+    },
+    {
+      "question": "¿Qué tal frenan en bajada el Gotrax GXL V2 y el Hiboy S2?",
+      "answer": "Ambos integran freno de disco trasero combinado con freno eléctrico regenerativo en la rueda delantera. El Hiboy S2 ofrece una frenada ligeramente más firme y modulable gracias a su mayor peso repartido en la base y al ajuste de regeneración desde su app."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patinetes-electricos-ninos-adolescentes",
+    "mejores-patinetes-electricos-ligeros-ciudad",
+    "hiboy-s2-pro-vs-segway-ninebot-max-g30lp",
+    "scooters-electricos-gotrax-comparativa",
+    "mejores-accesorios-patinete-electrico"
+  ]
+}

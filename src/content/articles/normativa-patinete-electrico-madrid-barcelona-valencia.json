@@ -1,0 +1,219 @@
+{
+  "id": 120,
+  "slug": "normativa-patinete-electrico-madrid-barcelona-valencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-transporte-normativa",
+  "title": "Normativa Municipal de Patinetes en Madrid, Barcelona, Valencia y Sevilla",
+  "metaDescription": "Guía técnica en español sobre ordenanza patinete electrico madrid barcelona valencia: datos verificados, tabla práctica, mantenimiento y consejos reales.",
+  "primaryKeyword": "ordenanza patinete electrico madrid barcelona valencia",
+  "secondaryKeywords": [
+    "xiaomi electric scooter 4 pro (2nd gen)",
+    "xiaomi portable electric air compressor 2",
+    "amazon espana",
+    "movilidad urbana"
+  ],
+  "searchIntentSummary": "Guía informativa técnica y tendencia en español sobre ordenanza patinete electrico madrid barcelona valencia",
+  "amazonBrandsModels": [
+    "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+    "Xiaomi Portable Electric Air Compressor 2"
+  ],
+  "scooterSpecBadge": {
+    "powerNominalPeak": "Máx. 25 km/h DGT",
+    "realRangeKm": "45–55 km urbanos",
+    "tireType": "10\" Tubeless + timbre",
+    "dgtStatus": "Certificado VMP obligatorio",
+    "weightKg": "19.0 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1538,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque la DGT fija el marco general en España (límite de 25 km/h, prohibición en aceras y certificado VMP obligatorio desde enero de 2027), cada ayuntamiento regula aspectos clave mediante su ordenanza municipal. En Barcelona el casco es obligatorio para todos y la edad mínima es de 16 años; Madrid exige casco a menores de 18 y fija 15 años; Valencia y Sevilla regulan estrictamente qué carriles bici, calzadas 30 y zonas peatonales puedes usar.",
+  "comparisonTable": {
+    "caption": "Comparativa de ordenanzas municipales de VMP en Madrid, Barcelona, Valencia y Sevilla",
+    "headers": [
+      "Ciudad",
+      "Edad mínima",
+      "Casco obligatorio",
+      "Dónde circular",
+      "Seguro R.C. / Registro",
+      "Transporte público"
+    ],
+    "rows": [
+      [
+        "Madrid",
+        "15 años",
+        "Obligatorio < 18 años (recomendado adultos)",
+        "Calzadas zona 30, ciclocarriles y carriles bici",
+        "Según ley estatal VMP + ordenanza",
+        "Prohibido en Metro, EMT y Cercanías Madrid"
+      ],
+      [
+        "Barcelona",
+        "16 años",
+        "Obligatorio para TODOS los conductores",
+        "Carril bici y calzada límite 30 km/h",
+        "Obligatorio según normativa vigente",
+        "Prohibido en TMB (Metro/Bus), FGC y TRAM"
+      ],
+      [
+        "Valencia",
+        "16 años",
+        "Obligatorio (según ordenanza local y DGT)",
+        "Carril bici (máx 15–20 km/h) y ciclocalle",
+        "Recomendado / obligatorio según uso",
+        "Prohibido en Metrovalencia y EMT"
+      ],
+      [
+        "Sevilla",
+        "15 años",
+        "Obligatorio < 18 años y en vías interurbanas",
+        "Carril bici (máx 15 km/h) y calzada 30",
+        "Obligatorio seguro R.C. en ordenanza",
+        "Prohibido en Metro de Sevilla y TUSSAM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Electric Scooter 4 Pro (2nd Gen)",
+      "badge": "100% Legal DGT",
+      "bestFor": "Cumplir ordenanzas municipales en Madrid, Barcelona, Valencia y Sevilla",
+      "priceRange": "499–549 € / $549–$599",
+      "keySpecs": [
+        "Placa de marcaje y certificado VMP DGT",
+        "Velocidad limitada por hardware a 25 km/h",
+        "Intermitentes homologados en manillar + timbre",
+        "Doble sistema de freno independiente (tambor + E-ABS)"
+      ],
+      "pros": [
+        "Incluye certificado VMP DGT de fábrica válido tras el fin de la moratoria de 2027",
+        "Intermitentes integrados para señalizar cambios de carril en calzadas 30",
+        "Catadióptricos frontales, laterales y traseros exigidos por las ordenanzas"
+      ],
+      "cons": [
+        "Sus 19 kg resultan pesados si debes subir escaleras al estar prohibido en el metro",
+        "Requiere añadir casco homologado en ciudad para cumplir en Barcelona y Valencia"
+      ],
+      "analysis": "Con el fin de la moratoria de patinetes sin certificar, circular por grandes capitales exige un VMP con placa de marcaje oficial DGT. El Xiaomi Electric Scooter 4 Pro (2nd Gen) cumple punto por punto el Manual de Características de la DGT: doble freno independiente, timbre, luces delanteras y traseras, reflectantes en los cuatro costados y limitación electrónica a 25 km/h imposible de desbloquear sin alterar el firmware.",
+      "queryES": "Xiaomi Electric Scooter 4 Pro 2nd Gen amazon espana",
+      "queryUS": "Xiaomi Electric Scooter 4 Pro 2nd Gen electric scooter"
+    },
+    {
+      "name": "Xiaomi Portable Electric Air Compressor 2",
+      "badge": "Mantenimiento Vial",
+      "bestFor": "Garantizar la distancia de frenado y estabilidad en calzada",
+      "priceRange": "39–49 € / $45–$55",
+      "keySpecs": [
+        "Manómetro digital con precisión ±1 PSI",
+        "Inflado rápido hasta 150 PSI",
+        "Batería recargable USB-C",
+        "Compacto para guardar bajo el escritorio"
+      ],
+      "pros": [
+        "Mantiene la presión óptima para que el freno de tambor y E-ABS respondan en menos metros",
+        "Reduce el riesgo de reventón al bajar bordillos en carriles bici urbanos",
+        "Permite comprobar la presión en segundos antes de salir a calzada compartida"
+      ],
+      "cons": [
+        "No incluye bolsa rígida impermeable de serie",
+        "El nivel sonoro alcanza ~78 dB durante el inflado"
+      ],
+      "analysis": "Circular por calzadas compartidas con autobuses y coches en Madrid o Barcelona exige una respuesta de frenada impecable. Un neumático de 10 pulgadas desinflado alarga la frenada sobre asfalto pulido y compromete la estabilidad en giros rápidos. El Xiaomi Portable Electric Air Compressor 2 te asegura llevar siempre los 45–50 PSI recomendados sin depender de gasolineras con boquillas incompatibles.",
+      "queryES": "Xiaomi Portable Electric Air Compressor 2 amazon espana",
+      "queryUS": "Xiaomi Portable Electric Air Compressor 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dgt-vs-ordenanzas-municipales",
+      "heading": "Qué regula la DGT a nivel nacional y qué deciden los ayuntamientos",
+      "level": 2,
+      "paragraphs": [
+        "En España existe una doble capa legal para los Vehículos de Movilidad Personal (VMP). Por un lado, el Reglamento General de Circulación de la DGT establece las normas comunes en todo el territorio: velocidad máxima de 25 km/h, prohibición absoluta de circular por aceras y zonas peatonales, prohibición de viajar dos personas, tasa de alcoholemia idéntica a la de los conductores de coche, prohibición de auriculares y obligatoriedad de circular con patinete certificado VMP tras enero de 2027.",
+        "Por otro lado, la Ley de Tráfico delega en cada ayuntamiento la potestad de fijar la edad mínima de conducción, la obligatoriedad del casco en adultos dentro de núcleo urbano, las calles concretas por las que se puede circular y las condiciones de estacionamiento."
+      ],
+      "bullets": [
+        "La prohibición de ir por la acera y de usar auriculares se aplica igual en todas las ciudades (multa de 200 €).",
+        "Las ordenanzas municipales sí cambian la edad mínima (15 o 16 años) y los límites de velocidad dentro de carriles bici.",
+        "El casco en vías interurbanas y para menores de 16 años es obligatorio en todo el país por ley estatal."
+      ]
+    },
+    {
+      "id": "madrid-ordenanza-movilidad-sostenible",
+      "heading": "Normativa en Madrid: calzadas 30, ciclocarriles y aparcamiento",
+      "level": 2,
+      "paragraphs": [
+        "La Ordenanza de Movilidad Sostenible de Madrid permite circular en patinete eléctrico a partir de los 15 años por carriles bici, ciclocalles, calles residenciales (máximo 20 km/h) y calzadas de un único carril por sentido o con límite de 30 km/h. Está prohibido circular por carriles bus, túneles urbanos (como la M-30 o pasos subterráneos) y vías con límite de 50 km/h sin carril bici segregado.",
+        "En Madrid el casco es obligatorio para menores de 18 años y altamente recomendable para adultos, aunque las flotas de alquiler compartidas están sujetas a restricciones muy severas. Para aparcar, debes usar los espacios reservados para bicicletas y VMP; atar el patinete a árboles o señales de tráfico que obstaculicen el paso peatonal conlleva multa y retirada por la grúa municipal."
+      ]
+    },
+    {
+      "id": "barcelona-casco-obligatorio-multas",
+      "heading": "Normativa en Barcelona: casco obligatorio para todos y tolerancia cero",
+      "level": 2,
+      "paragraphs": [
+        "Barcelona aplica una de las ordenanzas más estrictas de Europa tras la actualización de su Ordenanza de Circulación de Peatones y Vehículos. La edad mínima para conducir un VMP es de 16 años y el uso del casco homologado pasa a ser obligatorio para todos los conductores sin excepción de edad.",
+        "Además, los patinetes deben circular obligatoriamente por la red de carriles bici o por calzadas limitadas a 30 km/h, manteniendo una velocidad máxima de 25 km/h (y 10 km/h en plataformas únicas compartidas con peatones). La Guardia Urbana realiza controles frecuentes de alumbrado nocturno, uso de móvil y presencia de certificado VMP."
+      ],
+      "callout": {
+        "label": "Atención en Barcelona",
+        "text": "En Barcelona está prohibido circular por aceras incluso bajando la velocidad al paso de peatón: si necesitas cruzar una plaza peatonal, debes bajarte del patinete y empujarlo a pie."
+      }
+    },
+    {
+      "id": "valencia-y-sevilla-carriles-bici",
+      "heading": "Valencia y Sevilla: reglas en carriles bici y calles peatonales",
+      "level": 2,
+      "paragraphs": [
+        "En Valencia, los VMP personales (tipo A y B según ordenanza) tienen prohibido circular por la acera y por calzadas de más de un carril si existe carril bici disponible. Dentro de los carriles bici sobre acera la velocidad suele estar limitada a 15 km/h, y en calzadas 30 a 25 km/h. La edad mínima se fija en 16 años y las luces delantera y trasera son obligatorias tanto de noche como en pasos inferiores.",
+        "En Sevilla, la ordenanza exige tener al menos 15 años (o menor acompañado bajo condiciones específicas) y destaca por exigir explícitamente un seguro de responsabilidad civil para VMP, además de limitar la velocidad en carriles bici a 15 km/h y obligar a respetar la prioridad absoluta del peatón en las calles del centro histórico."
+      ]
+    },
+    {
+      "id": "transporte-publico-seguro-vmp",
+      "heading": "Prohibición en transporte público y seguro obligatorio",
+      "level": 2,
+      "paragraphs": [
+        "Un punto en el que coinciden Madrid, Barcelona, Valencia y Sevilla es el veto al acceso de patinetes eléctricos en el transporte público (Metro, autobuses urbanos, tranvías y trenes de cercanías como Renfe). La medida, motivada por incidentes previos con baterías manipuladas, obliga a los usuarios intermodales a completar todo el trayecto en VMP o dejar el patinete en aparcamientos seguros junto a las estaciones.",
+        "Respecto al seguro de responsabilidad civil y registro en la DGT, la tendencia legislativa española unifica la exigencia de contar con certificado de circulación VMP y póliza en vigor para cubrir daños a terceros. Llevar la ficha técnica digital o física del patinete junto con el recibo del seguro evita inmovilizaciones en controles policiales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar multas al circular entre municipios",
+    "paragraphs": [
+      "Si te mueves por áreas metropolitanas (por ejemplo, de L'Hospitalet a Barcelona o de Getafe a Madrid), aplica siempre la regla más restrictiva de las ciudades que atraviesas: usa casco homologado en todo momento, lleva luces y chaleco o banda reflectante de noche, y circula exclusivamente por carril bici o calzada 30.",
+      "Antes de comprar un patinete nuevo o de segunda mano, verifica la placa metálica remachada en el chasis con el número de certificado de la DGT. Sin esa placa oficial, tu patinete no cumple los requisitos legales actuales y puede ser sancionado con multas de 200 a 500 euros según la infracción."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es obligatorio el casco en patinete eléctrico en Madrid y Barcelona?",
+      "answer": "Depende de la ciudad: en Barcelona el casco es obligatorio para todos los conductores de cualquier edad. En Madrid es obligatorio para los menores de 18 años y muy recomendable para adultos, aunque las ordenanzas y la ley estatal pueden endurecer este requisito."
+    },
+    {
+      "question": "¿Puedo subir mi patinete eléctrico al Metro o al autobús si va plegado?",
+      "answer": "No. Actualmente tanto Madrid (Metro, EMT y Cercanías) como Barcelona (TMB, FGC, TRAM), Valencia (Metrovalencia y EMT) y Sevilla (Metro y TUSSAM) prohíben el acceso de patinetes eléctricos, incluso plegados o dentro de una funda."
+    },
+    {
+      "question": "¿Qué multa me ponen por circular por la acera con patinete eléctrico?",
+      "answer": "Circular por la acera o zona peatonal está tipificado como infracción grave en toda España y conlleva una sanción estándar de 200 euros (100 euros por pronto pago), salvo que la ordenanza municipal establezca una cuantía específica adicional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-patinete-electrico",
+    "llevar-patinete-electrico-tren-renfe-metro-bus",
+    "multas-patinete-electrico-espana-cuantias",
+    "fin-prorroga-patinetes-sin-certificado-dgt",
+    "mejores-candados-antirrobo-patinete-electrico"
+  ]
+}
