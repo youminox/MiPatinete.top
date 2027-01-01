@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelScooterScrollFilm from "@/components/home/RavelScooterScrollFilm";
 import RavelScooterShowcaseSection from "@/components/home/RavelScooterShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import ScooterAutonomyCalculator from "@/components/ScooterAutonomyCalculator";
 
 export const revalidate = 86400;
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Scooter Autonomy & Electricity Consumption Calculator */}
       <ScooterAutonomyCalculator publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon Creators API Showcase (Strict Hybrid ES/US) */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
